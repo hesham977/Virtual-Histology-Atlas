@@ -1,0 +1,278 @@
+/* Histology atlas: labelled light and electron micrographs, by chapter, with on-demand labels.
+   Images, labels and descriptions: Digital Histology (Virginia Commonwealth University; A. S. Pakurar and J. W. Bigbee),
+   CC BY-NC-SA 4.0, adapted (resized, labels repacked). Website-only material (data-histo/): not part of the offline app. */
+import { t } from './i18n.js?v=ui13';
+
+const $ = (s) => document.querySelector(s);
+const DIR = 'data-histo/', VER = 'h1';
+const esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const SECS = ['basics', 'cells', 'tissues', 'organs'];
+let IDX = null;
+const CH = {};                                 // loaded chapter files
+const S = { ch: null, i: -1, list: null, on: new Set(), all: false, hover: -1, zoom: 1, px: 0, py: 0, quiz: null, score: [0, 0], q: '' };
+let cv, g, img = null, spr = null, sprData = null, raf = 0, started = false;
+
+const get = async (f) => { const r = await fetch(`${DIR}${f}?v=${VER}`); if (!r.ok) throw new Error(`${f}: ${r.status}`); return r; };
+const chap = async (id) => CH[id] || (CH[id] = await (await get(`${id}.json`)).json());
+const loadImg = (src) => new Promise((ok, no) => { const im = new Image(); im.decoding = 'async'; im.onload = () => ok(im); im.onerror = () => no(new Error(src)); im.src = src; });
+
+/* ---------------------------------------------------------------- panel */
+function buildNav() {
+  const box = $('#hNav'); box.innerHTML = '';
+  const hb = document.createElement('button'); hb.dataset.c = ''; hb.className = 'home';
+  hb.innerHTML = `<span>${esc(t('h_home'))}</span><small>${IDX.chapters.reduce((a, c) => a + c.n, 0)}</small>`;
+  hb.onclick = () => { S.q = ''; $('#hSearch').value = ''; home(); };
+  box.appendChild(hb);
+  for (const sec of SECS) {
+    const cs = IDX.chapters.filter(c => c.sec === sec); if (!cs.length) continue;
+    const h = document.createElement('div'); h.className = 'hSec'; h.textContent = t('hs_' + sec); box.appendChild(h);
+    for (const c of cs) {
+      const b = document.createElement('button'); b.dataset.c = c.id;
+      b.innerHTML = `<span>${esc(c.name)}</span><small>${c.n}</small>`;
+      b.onclick = () => { S.q = ''; $('#hSearch').value = ''; gallery(c.id); };
+      box.appendChild(b);
+    }
+  }
+}
+function markNav() { for (const b of $('#hNav').querySelectorAll('button')) b.classList.toggle('on', b.dataset.c === (S.ch || '')); }
+
+/* ---------------------------------------------------------------- gallery */
+const thumbStyle = (cid, n) => {
+  const T = IDX.thumb, x = (n % T.cols) * T.w, y = Math.floor(n / T.cols) * T.h;
+  return `background-image:url(${DIR}thumb/${cid}.webp?v=${VER});background-position:-${x}px -${y}px`;
+};
+function tile(cid, n, title, sub) {
+  const d = document.createElement('button'); d.className = 'hTile';
+  d.innerHTML = `<i style="${thumbStyle(cid, n)}"></i><span>${esc(title)}</span>${sub ? `<small>${esc(sub)}</small>` : ''}`;
+  d.onclick = () => openImage(cid, n);
+  return d;
+}
+function gallery(cid) {
+  S.ch = cid; S.i = -1; markNav(); stopQuiz(true);
+  const c = IDX.chapters.find(x => x.id === cid);
+  $('#hViewer').hidden = true; $('#hGal').hidden = false; $('#hLabsBox').hidden = true;
+  const g = $('#hGal'); g.innerHTML = `<header><small>${esc(t('hs_' + c.sec))}</small><h2>${esc(c.name)}</h2><p>${esc(t('h_count', c.n))}</p></header>`;
+  for (const tp of c.topics) {
+    if (c.topics.length > 1 || tp.name !== c.name) { const h = document.createElement('h3'); h.textContent = tp.name; g.appendChild(h); }
+    let grid = null, sub = null;
+    for (const n of tp.items) {
+      const sb = c.subs[n] || '';
+      if (!grid || sb !== sub) {
+        sub = sb;
+        if (sb) { const h4 = document.createElement('h4'); h4.textContent = sb; g.appendChild(h4); }
+        grid = document.createElement('div'); grid.className = 'hGrid'; g.appendChild(grid);
+      }
+      grid.appendChild(tile(cid, n, c.titles[n]));
+    }
+  }
+  g.scrollTop = 0;
+}
+function home() {
+  S.ch = null; S.i = -1; markNav(); stopQuiz(true);
+  $('#hViewer').hidden = true; $('#hGal').hidden = false; $('#hLabsBox').hidden = true;
+  const g = $('#hGal'), total = IDX.chapters.reduce((a, c) => a + c.n, 0);
+  g.innerHTML = `<header class="hero"><small>${esc(t('histo'))}</small><h2>${esc(t('h_title'))}</h2><p>${esc(t('h_intro', total, IDX.chapters.length))}</p></header>`;
+  for (const sec of SECS) {
+    const cs = IDX.chapters.filter(c => c.sec === sec); if (!cs.length) continue;
+    const h = document.createElement('h3'); h.textContent = t('hs_' + sec); g.appendChild(h);
+    const grid = document.createElement('div'); grid.className = 'hGrid big';
+    for (const c of cs) {
+      const d = document.createElement('button'); d.className = 'hTile';
+      d.innerHTML = `<i style="${thumbStyle(c.id, c.cover || 0)}"></i><span>${esc(c.name)}</span><small>${esc(t('h_count', c.n))}</small>`;
+      d.onclick = () => gallery(c.id); grid.appendChild(d);
+    }
+    g.appendChild(grid);
+  }
+  g.scrollTop = 0;
+}
+function search(q) {
+  S.q = q.trim().toLowerCase();
+  if (!S.q) { S.ch ? gallery(S.ch) : home(); return; }
+  const words = S.q.split(/\s+/);
+  $('#hViewer').hidden = true; $('#hGal').hidden = false; $('#hLabsBox').hidden = true; S.i = -1;
+  const g = $('#hGal'); g.innerHTML = '';
+  const grid = document.createElement('div'); grid.className = 'hGrid'; let n = 0;
+  for (const c of IDX.chapters) c.words.forEach((w, k) => {
+    if (n < 240 && words.every(x => w.includes(x))) { grid.appendChild(tile(c.id, k, c.titles[k], c.name)); n++; }
+  });
+  g.innerHTML = `<header><h2>${esc(t('h_results', n))}</h2></header>`;
+  if (n) g.appendChild(grid); else g.insertAdjacentHTML('beforeend', `<p class="hint">${esc(t('h_none'))}</p>`);
+}
+
+/* ---------------------------------------------------------------- viewer */
+async function openImage(cid, n, keepQuiz) {
+  if (!keepQuiz) stopQuiz(true);
+  const C = await chap(cid), it = C.items[n];
+  S.ch = cid; S.i = n; S.on.clear(); S.hover = -1; markNav();
+  $('#hGal').hidden = true; $('#hViewer').hidden = false; $('#hBusy').hidden = false;
+  const c = IDX.chapters.find(x => x.id === cid);
+  $('#hTitle').innerHTML = `<small>${esc(c.name)} › ${esc(it.topic)}${it.sub ? ' › ' + esc(it.sub) : ''}</small><b>${esc(it.t)}</b>`;
+  $('#hPos').textContent = `${n + 1} / ${C.items.length}`;
+  const credit = it.src === 'michigan'
+    ? t('h_cred_um')
+    : t('h_cred_vcu');
+  $('#hDesc').innerHTML = `<p>${esc(it.desc)}</p><small>${esc(credit)} · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a> · <a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(t('h_source'))}</a></small>`;
+  labelsPanel(it);
+  try {
+    const [im, sp] = await Promise.all([loadImg(`${DIR}img/${it.id}.webp?v=${VER}`), it.labels.length ? loadImg(`${DIR}lab/${it.id}.webp?v=${VER}`) : null]);
+    if (S.ch !== cid || S.i !== n) return;
+    img = im; spr = sp; sprData = null;
+    if (sp) { const o = document.createElement('canvas'); o.width = sp.width; o.height = sp.height; const og = o.getContext('2d', { willReadFrequently: true }); og.drawImage(sp, 0, 0); sprData = og.getImageData(0, 0, o.width, o.height).data; }
+    fit(); draw();
+  } finally { $('#hBusy').hidden = true; }
+  // warm the cache for the next image
+  const nx = C.items[n + 1]; if (nx) { new Image().src = `${DIR}img/${nx.id}.webp?v=${VER}`; }
+}
+function labelsPanel(it) {
+  $('#hLabsBox').hidden = !it.labels.length;
+  const ul = $('#hLabs'); ul.innerHTML = '';
+  it.labels.forEach((L, k) => {
+    const li = document.createElement('li'); li.dataset.k = k; li.style.paddingInlineStart = `${10 + L.l * 14}px`;
+    li.textContent = L.t;
+    li.onclick = () => { if (S.quiz) return; S.on.has(k) ? S.on.delete(k) : S.on.add(k); paintList(); draw(); };
+    li.onmouseenter = () => { if (S.quiz) return; S.hover = k; draw(); };
+    li.onmouseleave = () => { S.hover = -1; draw(); };
+    ul.appendChild(li);
+  });
+  paintList();
+}
+function paintList() { for (const li of $('#hLabs').children) li.classList.toggle('on', S.all || S.on.has(+li.dataset.k)); }
+function step(d) {
+  if (S.i < 0) return;
+  const n = IDX.chapters.find(c => c.id === S.ch).n, k = S.i + d;
+  if (k >= 0 && k < n) openImage(S.ch, k);
+}
+
+/* drawing, zoom and pan */
+function fit() {
+  const r = cv.getBoundingClientRect(), dpr = Math.min(2, devicePixelRatio || 1);
+  cv.width = Math.round(r.width * dpr); cv.height = Math.round(r.height * dpr);
+  S.zoom = 1; S.px = 0; S.py = 0;
+}
+function base() {
+  const s = Math.min(cv.width / img.width, cv.height / img.height) * S.zoom;
+  return { s, x: (cv.width - img.width * s) / 2 + S.px, y: (cv.height - img.height * s) / 2 + S.py };
+}
+function draw() {
+  cancelAnimationFrame(raf);
+  raf = requestAnimationFrame(() => {
+    if (!img || !cv) return;
+    g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, cv.width, cv.height);
+    const B = base(); g.imageSmoothingQuality = 'high';
+    g.drawImage(img, B.x, B.y, img.width * B.s, img.height * B.s);
+    const it = CH[S.ch].items[S.i]; if (!spr || !it) return;
+    const show = (k) => S.all || S.on.has(k) || S.hover === k || (S.quiz && S.quiz.k === k);
+    it.labels.forEach((L, k) => {
+      if (!show(k)) return;
+      g.globalAlpha = S.hover === k && !S.on.has(k) && !S.all ? 0.85 : 1;
+      g.drawImage(spr, L.sx, L.sy, L.sw, L.sh, B.x + L.x * B.s, B.y + L.y * B.s, L.w * B.s, L.h * B.s);
+    });
+    g.globalAlpha = 1;
+  });
+}
+function hit(ev) {   // which label's arrow or outline is under the pointer (only labels currently shown)
+  if (!sprData || S.quiz) return -1;
+  const it = CH[S.ch].items[S.i], r = cv.getBoundingClientRect(), dpr = cv.width / r.width, B = base();
+  const ix = ((ev.clientX - r.left) * dpr - B.x) / B.s, iy = ((ev.clientY - r.top) * dpr - B.y) / B.s;
+  for (let k = it.labels.length - 1; k >= 0; k--) {
+    const L = it.labels[k]; if (!(S.all || S.on.has(k))) continue;
+    for (let dy = -3; dy <= 3; dy += 3) for (let dx = -3; dx <= 3; dx += 3) {
+      const x = Math.round((ix + dx - L.x) * L.sw / L.w), y = Math.round((iy + dy - L.y) * L.sh / L.h);
+      if (x < 0 || y < 0 || x >= L.sw || y >= L.sh) continue;
+      if (sprData[((L.sy + y) * spr.width + L.sx + x) * 4 + 3] > 60) return k;
+    }
+  }
+  return -1;
+}
+function wire() {
+  cv = $('#hCv'); g = cv.getContext('2d');
+  const pts = new Map(); let drag = null, pinch = null;
+  cv.addEventListener('pointerdown', (e) => { cv.setPointerCapture(e.pointerId); pts.set(e.pointerId, e); if (pts.size === 1) drag = { x: e.clientX, y: e.clientY, px: S.px, py: S.py }; else { drag = null; const [a, b] = [...pts.values()]; pinch = { d: Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY), z: S.zoom }; } });
+  cv.addEventListener('pointermove', (e) => {
+    if (pts.has(e.pointerId)) pts.set(e.pointerId, e);
+    const dpr = cv.width / cv.getBoundingClientRect().width;
+    if (pinch && pts.size === 2) { const [a, b] = [...pts.values()]; S.zoom = Math.max(1, Math.min(12, pinch.z * Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY) / pinch.d)); draw(); return; }
+    if (drag) { S.px = drag.px + (e.clientX - drag.x) * dpr; S.py = drag.py + (e.clientY - drag.y) * dpr; cv.style.cursor = 'grabbing'; draw(); return; }
+    const k = hit(e), tip = $('#hTip');
+    if (k >= 0) { const L = CH[S.ch].items[S.i].labels[k]; tip.textContent = L.t; tip.hidden = false; const r = $('#histoView').getBoundingClientRect(); tip.style.left = `${e.clientX - r.left + 14}px`; tip.style.top = `${e.clientY - r.top + 14}px`; cv.style.cursor = 'help'; }
+    else { tip.hidden = true; cv.style.cursor = 'grab'; }
+  });
+  const up = (e) => { pts.delete(e.pointerId); if (pts.size < 2) pinch = null; if (!pts.size) { drag = null; cv.style.cursor = 'grab'; } };
+  cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
+  cv.addEventListener('wheel', (e) => {
+    e.preventDefault(); if (!img) return;
+    const r = cv.getBoundingClientRect(), dpr = cv.width / r.width, mx = (e.clientX - r.left) * dpr, my = (e.clientY - r.top) * dpr;
+    const B0 = base(), ix = (mx - B0.x) / B0.s, iy = (my - B0.y) / B0.s;
+    S.zoom = Math.max(1, Math.min(12, S.zoom * Math.exp(-e.deltaY * 0.0015)));
+    const B1 = base(); S.px += mx - (B1.x + ix * B1.s); S.py += my - (B1.y + iy * B1.s);
+    if (S.zoom === 1) { S.px = 0; S.py = 0; }
+    draw();
+  }, { passive: false });
+  cv.addEventListener('dblclick', () => { S.zoom = 1; S.px = 0; S.py = 0; draw(); });
+  new ResizeObserver(() => { if (img && !$('#hViewer').hidden) { const z = S.zoom, x = S.px, y = S.py; fit(); S.zoom = z; S.px = x; S.py = y; draw(); } }).observe(cv);
+  $('#hBack').onclick = () => S.q ? search(S.q) : S.ch ? gallery(S.ch) : home();
+  $('#hPrev').onclick = () => step(-1); $('#hNext').onclick = () => step(1);
+  $('#hZin').onclick = () => { S.zoom = Math.min(12, S.zoom * 1.4); draw(); };
+  $('#hZout').onclick = () => { S.zoom = Math.max(1, S.zoom / 1.4); if (S.zoom === 1) { S.px = S.py = 0; } draw(); };
+  $('#hAll').onchange = (e) => { S.all = e.target.checked; paintList(); draw(); };
+  $('#hClear').onclick = () => { S.on.clear(); S.all = false; $('#hAll').checked = false; paintList(); draw(); };
+  $('#hSearch').oninput = (e) => search(e.target.value);
+  $('#hQuiz').onclick = () => S.quiz ? stopQuiz() : startQuiz();
+  document.addEventListener('keydown', (e) => {
+    if ($('#histoView').hidden || e.target.matches('input,textarea,select')) return;
+    if (e.key === 'ArrowRight') step(document.dir === 'rtl' ? -1 : 1);
+    else if (e.key === 'ArrowLeft') step(document.dir === 'rtl' ? 1 : -1);
+    else if (e.key === 'Escape' && !$('#hViewer').hidden) $('#hBack').click();
+  });
+}
+
+/* ---------------------------------------------------------------- quiz: name the highlighted structure */
+async function startQuiz() {
+  S.quiz = { k: -1 }; S.score = [0, 0]; $('#hQuiz').textContent = t('h_quiz_stop'); await nextQ();
+}
+function stopQuiz(silent) {
+  if (!S.quiz) return; S.quiz = null; $('#hQ').innerHTML = ''; $('#hQuiz').textContent = t('h_quiz');
+  $('#hLabs').classList.remove('hide');
+  if (!silent) draw();
+}
+async function nextQ() {
+  const pool = IDX.chapters.filter(c => !S.ch || c.id === S.ch);
+  const c = pool[Math.floor(Math.random() * pool.length)], C = await chap(c.id);
+  const cand = C.items.map((it, n) => [it, n]).filter(([it]) => it.labels.length >= 2);
+  if (!cand.length) return;
+  const [it, n] = cand[Math.floor(Math.random() * cand.length)];
+  const k = Math.floor(Math.random() * it.labels.length), ans = it.labels[k].t;
+  const names = [...new Set(C.items.flatMap(x => x.labels.map(l => l.t)))].filter(x => x.toLowerCase() !== ans.toLowerCase());
+  const opts = [ans]; while (opts.length < 4 && names.length) opts.push(names.splice(Math.floor(Math.random() * names.length), 1)[0]);
+  opts.sort(() => Math.random() - 0.5);
+  S.quiz = { k: -1, ans, done: false };
+  await openImage(c.id, n, true);
+  S.quiz.k = k; S.on.clear(); S.all = false; $('#hAll').checked = false; $('#hLabs').classList.add('hide'); draw();
+  const box = $('#hQ'); box.innerHTML = `<p class="qh">${esc(t('h_which'))}</p><div class="qopts"></div><p class="qfb"></p>`;
+  for (const o of opts) {
+    const b = document.createElement('button'); b.textContent = o;
+    b.onclick = () => {
+      if (S.quiz.done) return; S.quiz.done = true; S.score[1]++;
+      const ok = o === ans; if (ok) S.score[0]++;
+      for (const x of box.querySelectorAll('.qopts button')) { x.disabled = true; if (x.textContent === ans) x.classList.add('ok'); else if (x === b) x.classList.add('bad'); }
+      box.querySelector('.qfb').textContent = `${ok ? t('correct') : t('qb_wrong', ans)} · ${t('score', `${S.score[0]}/${S.score[1]}`)}`;
+      $('#hLabs').classList.remove('hide');
+      const nb = document.createElement('button'); nb.className = 'gold'; nb.textContent = t('next'); nb.onclick = nextQ; box.appendChild(nb);
+    };
+    box.querySelector('.qopts').appendChild(b);
+  }
+}
+
+/* ---------------------------------------------------------------- entry points */
+export async function openHisto() {
+  if (location.protocol === 'app:') return;   // website only
+  if (!started) { started = true; wire(); }
+  if (!IDX) { $('#hBusy').hidden = false; IDX = await (await get('index.json')).json(); $('#hBusy').hidden = true; buildNav(); home(); }
+  else if (S.i >= 0 && img) { fit(); draw(); }
+}
+export function histoLang() {
+  if (!IDX) return;
+  buildNav(); markNav();
+  if (S.i >= 0) openImage(S.ch, S.i, !!S.quiz); else if (S.q) search(S.q); else if (S.ch) gallery(S.ch); else home();
+  $('#hQuiz').textContent = t(S.quiz ? 'h_quiz_stop' : 'h_quiz');
+}

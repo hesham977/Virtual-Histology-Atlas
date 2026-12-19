@@ -1,0 +1,23 @@
+MIT License (code)
+
+Copyright (c) 2026 Hesham N. Mustafa
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of the source code of this
+atlas (app.js, index.html, style.css and the build notes) to deal in it without restriction, including without
+limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies, and to
+permit persons to whom it is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
+THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN IT.
+
+---------------------------------------------------------------------------------------------------------------
+Anatomy data (data/, data-female/) is NOT covered by the MIT licence. It keeps the licences of its sources:
+- BodyParts3D 4.0, (c) The Database Center for Life Science - CC BY 4.0
+- Human Reference Atlas 3D Reference Object Library (HuBMAP) - CC BY 4.0
+- BodyParts3D 3.0 (six organs, entries with "src":"BodyParts3D 3.0") - CC BY-SA 2.1 Japan
+- three.js (vendor/) - MIT, see vendor/LICENSE-three.txt
+Full credits and the list of changes are in ATTRIBUTION.md. Keep them when you reuse the data.
