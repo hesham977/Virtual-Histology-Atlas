@@ -1,0 +1,330 @@
+{
+ "id": "cell",
+ "title": "Cell biology",
+ "questions": [
+  {
+   "id": "H-cell-01",
+   "type": "sba",
+   "stem": "Which organelle is the main site of synthesis of proteins destined for secretion?",
+   "options": [
+    "Smooth endoplasmic reticulum",
+    "Rough endoplasmic reticulum",
+    "Free polyribosomes",
+    "Lysosome",
+    "Peroxisome"
+   ],
+   "answer": 1,
+   "explanation": "Ribosomes bound to the rough ER translate secretory, membrane and lysosomal proteins into its lumen. Free polyribosomes make cytosolic proteins.",
+   "links": [
+    "rough endoplasmic reticulum"
+   ]
+  },
+  {
+   "id": "H-cell-02",
+   "type": "sba",
+   "stem": "A cell actively synthesising steroid hormones contains abundant:",
+   "options": [
+    "Rough endoplasmic reticulum and secretory granules",
+    "Smooth endoplasmic reticulum, mitochondria with tubular cristae and lipid droplets",
+    "Lysosomes and phagosomes",
+    "Glycogen rosettes only",
+    "Microvilli and a terminal web"
+   ],
+   "answer": 1,
+   "explanation": "Steroid-secreting cells (adrenal cortex, Leydig cells, corpus luteum) have plentiful SER, lipid droplets holding cholesterol esters and mitochondria with tubular cristae.",
+   "links": [
+    "smooth endoplasmic reticulum"
+   ]
+  },
+  {
+   "id": "H-cell-03",
+   "type": "sba",
+   "stem": "Mannose-6-phosphate added in the Golgi apparatus targets proteins to:",
+   "options": [
+    "The plasma membrane",
+    "Lysosomes",
+    "Mitochondria",
+    "The nucleus",
+    "Peroxisomes"
+   ],
+   "answer": 1,
+   "explanation": "Lysosomal enzymes are tagged with mannose-6-phosphate in the cis-Golgi and bind M6P receptors in the trans-Golgi network. Its absence causes I-cell disease.",
+   "links": [
+    "Golgi apparatus"
+   ]
+  },
+  {
+   "id": "H-cell-04",
+   "type": "sba",
+   "stem": "Very-long-chain fatty acids are oxidised and hydrogen peroxide is broken down by catalase in:",
+   "options": [
+    "Lysosomes",
+    "Peroxisomes",
+    "Mitochondria",
+    "Golgi apparatus",
+    "Proteasomes"
+   ],
+   "answer": 1,
+   "explanation": "Peroxisomes carry out beta-oxidation of very-long-chain fatty acids and contain catalase. Their failure causes Zellweger syndrome and adrenoleukodystrophy.",
+   "links": []
+  },
+  {
+   "id": "H-cell-05",
+   "type": "sba",
+   "stem": "The nucleolus is the site of:",
+   "options": [
+    "DNA replication",
+    "Ribosomal RNA synthesis and ribosome subunit assembly",
+    "Messenger RNA splicing only",
+    "Protein glycosylation",
+    "Histone synthesis"
+   ],
+   "answer": 1,
+   "explanation": "The nucleolus forms around rRNA genes; it transcribes rRNA and assembles ribosomal subunits. It is prominent in cells that make a lot of protein.",
+   "links": [
+    "nucleolus"
+   ]
+  },
+  {
+   "id": "H-cell-06",
+   "type": "sba",
+   "stem": "Heterochromatin seen as dense clumps in the nucleus is:",
+   "options": [
+    "Transcriptionally active DNA",
+    "Condensed, transcriptionally inactive chromatin",
+    "The nucleolus",
+    "Ribosomal RNA",
+    "Mitochondrial DNA"
+   ],
+   "answer": 1,
+   "explanation": "Heterochromatin is condensed and largely inactive; euchromatin is dispersed and active. The Barr body is the inactive X chromosome as heterochromatin.",
+   "links": [
+    "heterochromatin"
+   ]
+  },
+  {
+   "id": "H-cell-07",
+   "type": "sba",
+   "stem": "Which cytoskeletal element forms the core of cilia and the mitotic spindle?",
+   "options": [
+    "Actin microfilaments",
+    "Intermediate filaments",
+    "Microtubules",
+    "Myosin II filaments",
+    "Spectrin"
+   ],
+   "answer": 2,
+   "explanation": "Microtubules (tubulin) form the 9+2 axoneme of cilia, the spindle and tracks for kinesin and dynein transport.",
+   "links": [
+    "cilia"
+   ]
+  },
+  {
+   "id": "H-cell-08",
+   "type": "sba",
+   "stem": "Cytokeratin staining is used in pathology to identify tumours derived from:",
+   "options": [
+    "Muscle",
+    "Epithelium",
+    "Glial cells",
+    "Fibroblasts",
+    "Lymphocytes"
+   ],
+   "answer": 1,
+   "explanation": "Intermediate filaments are cell-type specific: cytokeratin in epithelium, vimentin in mesenchymal cells, desmin in muscle, GFAP in astrocytes, neurofilaments in neurons.",
+   "links": []
+  },
+  {
+   "id": "H-cell-09",
+   "type": "sba",
+   "stem": "Patients with primary ciliary dyskinesia have defective:",
+   "options": [
+    "Tubulin",
+    "Dynein arms of the axoneme",
+    "Actin",
+    "Keratin",
+    "Basal lamina"
+   ],
+   "answer": 1,
+   "explanation": "Loss of axonemal dynein arms immobilises cilia and sperm flagella, causing chronic sinusitis, bronchiectasis and male infertility; half have situs inversus (Kartagener syndrome).",
+   "links": [
+    "cilia"
+   ]
+  },
+  {
+   "id": "H-cell-10",
+   "type": "sba",
+   "stem": "The junction that seals adjacent epithelial cells and blocks paracellular passage is the:",
+   "options": [
+    "Desmosome",
+    "Gap junction",
+    "Zonula occludens (tight junction)",
+    "Hemidesmosome",
+    "Zonula adherens"
+   ],
+   "answer": 2,
+   "explanation": "Tight junctions (claudins and occludin) seal the intercellular space and separate apical from basolateral membrane domains.",
+   "links": [
+    "junctional complex"
+   ]
+  },
+  {
+   "id": "H-cell-11",
+   "type": "sba",
+   "stem": "Pemphigus vulgaris is caused by autoantibodies against a component of:",
+   "options": [
+    "Tight junctions",
+    "Desmosomes",
+    "Hemidesmosomes",
+    "Gap junctions",
+    "Basal lamina collagen IV"
+   ],
+   "answer": 1,
+   "explanation": "Antibodies to desmoglein 3 in desmosomes cause acantholysis and intraepidermal blisters. Bullous pemphigoid targets hemidesmosomes and gives subepidermal blisters.",
+   "links": []
+  },
+  {
+   "id": "H-cell-12",
+   "type": "sba",
+   "stem": "Connexons that allow ions and small molecules to pass directly between cells form:",
+   "options": [
+    "Desmosomes",
+    "Gap junctions",
+    "Tight junctions",
+    "Focal adhesions",
+    "Hemidesmosomes"
+   ],
+   "answer": 1,
+   "explanation": "Gap junctions couple cells electrically and metabolically, for example in cardiac muscle and smooth muscle.",
+   "links": [
+    "intercalated disc"
+   ]
+  },
+  {
+   "id": "H-cell-13",
+   "type": "sba",
+   "stem": "Mitochondria are unusual among organelles because they:",
+   "options": [
+    "Lack membranes",
+    "Contain their own circular DNA and ribosomes",
+    "Are made in the Golgi",
+    "Are found only in muscle",
+    "Contain hydrolytic enzymes"
+   ],
+   "answer": 1,
+   "explanation": "Mitochondria have a double membrane, circular DNA inherited from the mother and their own ribosomes; most of their proteins are still encoded in the nucleus.",
+   "links": [
+    "mitochondria"
+   ]
+  },
+  {
+   "id": "H-cell-14",
+   "type": "sba",
+   "stem": "Lipofuscin granules accumulating in long-lived cells such as neurons and cardiac muscle are:",
+   "options": [
+    "Glycogen stores",
+    "Residual bodies of undigested lysosomal material",
+    "Melanin granules",
+    "Secretory granules",
+    "Mitochondrial inclusions"
+   ],
+   "answer": 1,
+   "explanation": "Lipofuscin, the wear-and-tear pigment, is the indigestible residue of lysosomal digestion and increases with age.",
+   "links": []
+  },
+  {
+   "id": "H-cell-15",
+   "type": "sba",
+   "stem": "Programmed cell death with cell shrinkage, chromatin condensation and no inflammation is:",
+   "options": [
+    "Necrosis",
+    "Apoptosis",
+    "Hypertrophy",
+    "Metaplasia",
+    "Autolysis"
+   ],
+   "answer": 1,
+   "explanation": "Apoptosis is an orderly, caspase-mediated death; fragments are phagocytosed without inflammation, unlike necrosis.",
+   "links": []
+  },
+  {
+   "id": "H-cell-16",
+   "type": "sba",
+   "stem": "Which phase of the cell cycle is when DNA is replicated?",
+   "options": [
+    "G1",
+    "S",
+    "G2",
+    "M",
+    "G0"
+   ],
+   "answer": 1,
+   "explanation": "DNA synthesis takes place in S phase; G1 and G2 are growth phases and M is mitosis. Non-dividing cells rest in G0.",
+   "links": []
+  },
+  {
+   "id": "H-cell-17",
+   "type": "sba",
+   "stem": "Glycogen in hepatocytes is seen on electron microscopy as:",
+   "options": [
+    "Membrane-bound granules",
+    "Rosettes of electron-dense particles in the cytosol",
+    "Lipid droplets",
+    "Crystalloid peroxisomes",
+    "Stacks of membranes"
+   ],
+   "answer": 1,
+   "explanation": "Glycogen is not membrane-bound; it forms alpha-rosettes in hepatocytes and is stained magenta by PAS.",
+   "links": []
+  },
+  {
+   "id": "H-cell-18",
+   "type": "sba",
+   "stem": "Microvilli are supported by a core of:",
+   "options": [
+    "Microtubules",
+    "Actin filaments",
+    "Keratin filaments",
+    "Collagen fibrils",
+    "Myosin II"
+   ],
+   "answer": 1,
+   "explanation": "Microvilli contain bundles of actin filaments anchored in the terminal web. They increase the absorptive surface, as in the brush border.",
+   "links": [
+    "microvilli"
+   ]
+  },
+  {
+   "id": "H-cell-19",
+   "type": "sba",
+   "stem": "The basal lamina, seen by electron microscopy under epithelia, consists mainly of:",
+   "options": [
+    "Type I collagen and elastin",
+    "Type IV collagen, laminin and perlecan",
+    "Type II collagen and aggrecan",
+    "Fibrillin only",
+    "Reticular fibres only"
+   ],
+   "answer": 1,
+   "explanation": "The basal lamina (lamina lucida and densa) contains type IV collagen and laminin. With the reticular lamina it forms the basement membrane seen by light microscopy.",
+   "links": [
+    "basement membrane"
+   ]
+  },
+  {
+   "id": "H-cell-20",
+   "type": "sba",
+   "stem": "Proteins tagged with ubiquitin are degraded by:",
+   "options": [
+    "Lysosomes",
+    "Proteasomes",
+    "Peroxisomes",
+    "Golgi apparatus",
+    "Endosomes"
+   ],
+   "answer": 1,
+   "explanation": "The proteasome breaks down ubiquitinated, misfolded or short-lived cytosolic proteins.",
+   "links": []
+  }
+ ]
+}

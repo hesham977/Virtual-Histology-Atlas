@@ -1,0 +1,326 @@
+{
+ "id": "glands",
+ "title": "Liver, pancreas and salivary glands",
+ "questions": [
+  {
+   "id": "H-glands-01",
+   "type": "sba",
+   "stem": "In the classic hepatic lobule, blood flows from:",
+   "options": [
+    "Central vein to portal triad",
+    "Portal triad through sinusoids to the central vein",
+    "Bile duct to portal vein",
+    "Hepatic artery to bile canaliculi",
+    "Central vein to bile duct"
+   ],
+   "answer": 1,
+   "explanation": "Blood from the portal vein and hepatic artery branches mixes in the sinusoids and drains to the central vein; bile flows the opposite way.",
+   "links": [
+    "liver lobule"
+   ]
+  },
+  {
+   "id": "H-glands-02",
+   "type": "sba",
+   "stem": "A portal triad contains:",
+   "options": [
+    "Central vein, artery, nerve",
+    "Branches of the portal vein, hepatic artery and a bile ductule",
+    "Lymph node, vein, nerve",
+    "Sinusoids only",
+    "Hepatic vein, artery and duct"
+   ],
+   "answer": 1,
+   "explanation": "Lymphatics and nerves also run in the portal tract.",
+   "links": [
+    "portal triad"
+   ]
+  },
+  {
+   "id": "H-glands-03",
+   "type": "sba",
+   "stem": "Kupffer cells are:",
+   "options": [
+    "Fat-storing cells",
+    "Macrophages lining the hepatic sinusoids",
+    "Hepatocyte stem cells",
+    "Bile duct cells",
+    "Endothelial cells with Weibel-Palade bodies"
+   ],
+   "answer": 1,
+   "explanation": "Kupffer cells remove particles, bacteria and old red cells from portal blood.",
+   "links": [
+    "Kupffer cells"
+   ]
+  },
+  {
+   "id": "H-glands-04",
+   "type": "sba",
+   "stem": "Hepatic stellate (Ito) cells in the space of Disse store vitamin A and, when activated, cause:",
+   "options": [
+    "Hepatitis",
+    "Liver fibrosis and cirrhosis",
+    "Bile duct proliferation",
+    "Gallstones",
+    "Steatosis"
+   ],
+   "answer": 1,
+   "explanation": "Activated stellate cells become myofibroblasts that lay down collagen.",
+   "links": []
+  },
+  {
+   "id": "H-glands-05",
+   "type": "sba",
+   "stem": "Bile canaliculi are:",
+   "options": [
+    "Lined by cholangiocytes",
+    "Small channels formed between adjacent hepatocytes, sealed by tight junctions",
+    "Branches of the portal vein",
+    "Lymphatic vessels",
+    "Lined by endothelium"
+   ],
+   "answer": 1,
+   "explanation": "Canaliculi drain to the canals of Hering and bile ductules at the portal tract.",
+   "links": []
+  },
+  {
+   "id": "H-glands-06",
+   "type": "sba",
+   "stem": "Zone 3 (centrilobular) hepatocytes of the liver acinus are most susceptible to:",
+   "options": [
+    "Portal hypertension",
+    "Ischaemia and paracetamol toxicity",
+    "Viral hepatitis only",
+    "Bile duct obstruction",
+    "Haemochromatosis"
+   ],
+   "answer": 1,
+   "explanation": "Zone 3 is furthest from incoming blood (lowest oxygen) and richest in cytochrome P450, so it suffers in shock and drug toxicity.",
+   "links": []
+  },
+  {
+   "id": "H-glands-07",
+   "type": "sba",
+   "stem": "The space of Disse lies between:",
+   "options": [
+    "Two hepatocytes",
+    "Sinusoidal endothelium and hepatocytes",
+    "Central vein and sinusoid",
+    "Bile duct and artery",
+    "Capsule and parenchyma"
+   ],
+   "answer": 1,
+   "explanation": "Hepatocyte microvilli project into this space, exchanging material with plasma that passes through endothelial fenestrae.",
+   "links": []
+  },
+  {
+   "id": "H-glands-08",
+   "type": "sba",
+   "stem": "The gallbladder epithelium is:",
+   "options": [
+    "Stratified squamous",
+    "Simple tall columnar with microvilli, and no muscularis mucosae or submucosa",
+    "Transitional",
+    "Pseudostratified",
+    "Simple cuboidal with goblet cells"
+   ],
+   "answer": 1,
+   "explanation": "It concentrates bile by absorbing water; Rokitansky-Aschoff sinuses are outpouchings of the mucosa.",
+   "links": [
+    "gallbladder"
+   ]
+  },
+  {
+   "id": "H-glands-09",
+   "type": "sba",
+   "stem": "Centroacinar cells of the pancreas are the beginning of the:",
+   "options": [
+    "Islets",
+    "Intercalated ducts, secreting bicarbonate",
+    "Blood supply",
+    "Lymphatics",
+    "Nerve supply"
+   ],
+   "answer": 1,
+   "explanation": "They extend into the acinar lumen and respond to secretin by secreting bicarbonate-rich fluid.",
+   "links": [
+    "pancreas"
+   ]
+  },
+  {
+   "id": "H-glands-10",
+   "type": "sba",
+   "stem": "Pancreatic acinar cells are stimulated to release enzymes mainly by:",
+   "options": [
+    "Secretin",
+    "Cholecystokinin and vagal acetylcholine",
+    "Gastrin only",
+    "Insulin",
+    "Somatostatin"
+   ],
+   "answer": 1,
+   "explanation": "CCK from duodenal I cells triggers zymogen release; secretin drives duct bicarbonate.",
+   "links": [
+    "pancreatic acinus"
+   ]
+  },
+  {
+   "id": "H-glands-11",
+   "type": "sba",
+   "stem": "In the islets of Langerhans, beta cells secrete:",
+   "options": [
+    "Glucagon",
+    "Insulin",
+    "Somatostatin",
+    "Pancreatic polypeptide",
+    "Gastrin"
+   ],
+   "answer": 1,
+   "explanation": "Beta cells are the majority (about 70 percent) and are central in the islet; alpha cells make glucagon, delta cells somatostatin.",
+   "links": [
+    "islets of Langerhans"
+   ]
+  },
+  {
+   "id": "H-glands-12",
+   "type": "sba",
+   "stem": "Type 1 diabetes results from:",
+   "options": [
+    "Insulin resistance in muscle",
+    "Autoimmune destruction of beta cells",
+    "Alpha cell tumour",
+    "Pancreatic duct obstruction",
+    "Excess somatostatin"
+   ],
+   "answer": 1,
+   "explanation": "Insulitis with T-cell infiltration destroys beta cells; type 2 diabetes involves insulin resistance with amyloid in islets.",
+   "links": []
+  },
+  {
+   "id": "H-glands-13",
+   "type": "sba",
+   "stem": "The submandibular gland is:",
+   "options": [
+    "Purely serous",
+    "Mixed, mainly serous, with serous demilunes on mucous acini",
+    "Purely mucous",
+    "Mainly mucous",
+    "Holocrine"
+   ],
+   "answer": 1,
+   "explanation": "It produces about 70 percent of resting saliva.",
+   "links": [
+    "submandibular gland"
+   ]
+  },
+  {
+   "id": "H-glands-14",
+   "type": "sba",
+   "stem": "Saliva becomes hypotonic because:",
+   "options": [
+    "Acini secrete hypotonic fluid",
+    "Striated ducts reabsorb Na+ and Cl- more than water",
+    "Myoepithelial cells add water",
+    "Plasma is hypotonic",
+    "Intercalated ducts add potassium only"
+   ],
+   "answer": 1,
+   "explanation": "Acini make an isotonic primary secretion; ducts modify it.",
+   "links": [
+    "striated duct"
+   ]
+  },
+  {
+   "id": "H-glands-15",
+   "type": "sba",
+   "stem": "Cirrhosis is characterised histologically by:",
+   "options": [
+    "Fatty change only",
+    "Diffuse fibrosis with regenerative nodules that disrupt the lobular architecture",
+    "Granulomas",
+    "Bile duct proliferation only",
+    "Hepatocyte ballooning only"
+   ],
+   "answer": 1,
+   "explanation": "Cirrhosis causes portal hypertension and liver failure.",
+   "links": []
+  },
+  {
+   "id": "H-glands-16",
+   "type": "sba",
+   "stem": "Mallory-Denk bodies seen in alcoholic hepatitis are:",
+   "options": [
+    "Lipid droplets",
+    "Clumps of damaged keratin intermediate filaments in hepatocytes",
+    "Bile plugs",
+    "Iron deposits",
+    "Viral inclusions"
+   ],
+   "answer": 1,
+   "explanation": "They are eosinophilic cytoplasmic inclusions, with neutrophils around ballooned hepatocytes.",
+   "links": []
+  },
+  {
+   "id": "H-glands-17",
+   "type": "sba",
+   "stem": "Hepatocytes are polygonal cells that often contain:",
+   "options": [
+    "No nucleus",
+    "One or two nuclei, often polyploid, abundant mitochondria and glycogen",
+    "Cilia",
+    "Keratin",
+    "Myofilaments"
+   ],
+   "answer": 1,
+   "explanation": "Hepatocytes perform metabolism, plasma protein synthesis and detoxification.",
+   "links": [
+    "hepatocytes"
+   ]
+  },
+  {
+   "id": "H-glands-18",
+   "type": "sba",
+   "stem": "The pancreas lacks which feature present in salivary glands?",
+   "options": [
+    "Serous acini",
+    "Striated ducts and myoepithelial cells",
+    "Intercalated ducts",
+    "Connective tissue septa",
+    "A duct system"
+   ],
+   "answer": 1,
+   "explanation": "The pancreas has centroacinar cells and islets but no striated ducts.",
+   "links": []
+  },
+  {
+   "id": "H-glands-19",
+   "type": "sba",
+   "stem": "In haemochromatosis, iron accumulates in hepatocytes and is stained by:",
+   "options": [
+    "PAS",
+    "Prussian blue (Perls)",
+    "Congo red",
+    "Sudan black",
+    "Masson trichrome"
+   ],
+   "answer": 1,
+   "explanation": "Perls stain shows haemosiderin blue; iron overload causes cirrhosis, diabetes and skin pigmentation.",
+   "links": []
+  },
+  {
+   "id": "H-glands-20",
+   "type": "sba",
+   "stem": "The liver's capsule is called:",
+   "options": [
+    "Glisson capsule",
+    "Bowman capsule",
+    "Tenon capsule",
+    "Gerota fascia",
+    "Buck fascia"
+   ],
+   "answer": 0,
+   "explanation": "Glisson capsule continues into the portal tracts with the vessels.",
+   "links": []
+  }
+ ]
+}

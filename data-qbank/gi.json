@@ -1,0 +1,328 @@
+{
+ "id": "gi",
+ "title": "Digestive tract",
+ "questions": [
+  {
+   "id": "H-gi-01",
+   "type": "sba",
+   "stem": "The four layers of the gut wall from the lumen outward are:",
+   "options": [
+    "Serosa, muscularis, submucosa, mucosa",
+    "Mucosa, submucosa, muscularis externa, serosa or adventitia",
+    "Epithelium, muscle, fat, serosa",
+    "Mucosa, muscularis, submucosa, adventitia",
+    "Submucosa, mucosa, muscularis, serosa"
+   ],
+   "answer": 1,
+   "explanation": "The mucosa itself has epithelium, lamina propria and muscularis mucosae.",
+   "links": []
+  },
+  {
+   "id": "H-gi-02",
+   "type": "sba",
+   "stem": "The submucosal (Meissner) plexus controls mainly:",
+   "options": [
+    "Peristalsis of the muscularis externa",
+    "Glandular secretion and local blood flow",
+    "Swallowing",
+    "Defecation reflexes via the spinal cord",
+    "Sphincter of Oddi"
+   ],
+   "answer": 1,
+   "explanation": "The myenteric (Auerbach) plexus between the muscle layers controls motility. Both are absent in Hirschsprung disease segments.",
+   "links": []
+  },
+  {
+   "id": "H-gi-03",
+   "type": "sba",
+   "stem": "Skeletal muscle is found in the muscularis externa of the:",
+   "options": [
+    "Lower third of the oesophagus",
+    "Upper third of the oesophagus",
+    "Stomach",
+    "Duodenum",
+    "Colon"
+   ],
+   "answer": 1,
+   "explanation": "The upper third is skeletal, the middle mixed and the lower third smooth muscle.",
+   "links": [
+    "esophagus"
+   ]
+  },
+  {
+   "id": "H-gi-04",
+   "type": "sba",
+   "stem": "Parietal cells of the gastric glands secrete:",
+   "options": [
+    "Pepsinogen",
+    "Hydrochloric acid and intrinsic factor",
+    "Gastrin",
+    "Mucus",
+    "Lipase only"
+   ],
+   "answer": 1,
+   "explanation": "Parietal (oxyntic) cells are eosinophilic with many mitochondria and intracellular canaliculi; they are lost in autoimmune gastritis, causing B12 deficiency.",
+   "links": [
+    "parietal cells"
+   ]
+  },
+  {
+   "id": "H-gi-05",
+   "type": "sba",
+   "stem": "Chief cells of the gastric body secrete:",
+   "options": [
+    "HCl",
+    "Pepsinogen",
+    "Intrinsic factor",
+    "Bicarbonate",
+    "Somatostatin"
+   ],
+   "answer": 1,
+   "explanation": "Chief cells are basophilic with apical zymogen granules and lie at the base of the glands.",
+   "links": [
+    "chief cells"
+   ]
+  },
+  {
+   "id": "H-gi-06",
+   "type": "sba",
+   "stem": "Gastrin is produced by G cells located mainly in the:",
+   "options": [
+    "Fundus",
+    "Pyloric antrum",
+    "Duodenum only",
+    "Cardia",
+    "Pancreas"
+   ],
+   "answer": 1,
+   "explanation": "G cells of the antral glands release gastrin, which stimulates acid secretion.",
+   "links": []
+  },
+  {
+   "id": "H-gi-07",
+   "type": "sba",
+   "stem": "Barrett oesophagus is the replacement of oesophageal epithelium by:",
+   "options": [
+    "Stratified squamous keratinised",
+    "Intestinal-type columnar epithelium with goblet cells",
+    "Transitional epithelium",
+    "Ciliated columnar",
+    "Gastric chief cells only"
+   ],
+   "answer": 1,
+   "explanation": "Chronic acid reflux causes this metaplasia, which predisposes to adenocarcinoma.",
+   "links": []
+  },
+  {
+   "id": "H-gi-08",
+   "type": "sba",
+   "stem": "Brunner glands in the submucosa are a feature of the:",
+   "options": [
+    "Stomach",
+    "Duodenum",
+    "Jejunum",
+    "Ileum",
+    "Colon"
+   ],
+   "answer": 1,
+   "explanation": "Brunner glands secrete alkaline mucus to neutralise gastric acid.",
+   "links": [
+    "duodenum"
+   ]
+  },
+  {
+   "id": "H-gi-09",
+   "type": "sba",
+   "stem": "Plicae circulares are most prominent in the:",
+   "options": [
+    "Stomach",
+    "Jejunum",
+    "Colon",
+    "Rectum",
+    "Oesophagus"
+   ],
+   "answer": 1,
+   "explanation": "Permanent circular folds of mucosa and submucosa are tall and numerous in the jejunum.",
+   "links": [
+    "jejunum"
+   ]
+  },
+  {
+   "id": "H-gi-10",
+   "type": "sba",
+   "stem": "Paneth cells at the base of intestinal crypts secrete:",
+   "options": [
+    "Mucus",
+    "Lysozyme and defensins",
+    "Secretin",
+    "Bicarbonate",
+    "Gastrin"
+   ],
+   "answer": 1,
+   "explanation": "Paneth cells have large eosinophilic granules and help regulate gut flora.",
+   "links": [
+    "Paneth cells"
+   ]
+  },
+  {
+   "id": "H-gi-11",
+   "type": "sba",
+   "stem": "Lacteals in the core of a villus carry:",
+   "options": [
+    "Amino acids",
+    "Chylomicrons (absorbed fat)",
+    "Glucose",
+    "Bile salts",
+    "Water only"
+   ],
+   "answer": 1,
+   "explanation": "Enterocytes package fat into chylomicrons, which are too large for blood capillaries and enter lymphatic lacteals.",
+   "links": [
+    "small intestine villi"
+   ]
+  },
+  {
+   "id": "H-gi-12",
+   "type": "sba",
+   "stem": "Coeliac disease causes:",
+   "options": [
+    "Hypertrophy of villi",
+    "Villous atrophy, crypt hyperplasia and intraepithelial lymphocytes",
+    "Loss of Paneth cells only",
+    "Granulomas",
+    "Transmural inflammation"
+   ],
+   "answer": 1,
+   "explanation": "An immune response to gluten flattens the mucosa, mainly in the duodenum and jejunum, causing malabsorption.",
+   "links": []
+  },
+  {
+   "id": "H-gi-13",
+   "type": "sba",
+   "stem": "The colon differs from the small intestine in having:",
+   "options": [
+    "Villi",
+    "No villi, straight crypts rich in goblet cells and taeniae coli",
+    "Paneth cells in abundance",
+    "Brunner glands",
+    "Plicae circulares"
+   ],
+   "answer": 1,
+   "explanation": "The colon absorbs water and salt; its outer longitudinal muscle forms three taeniae.",
+   "links": [
+    "colon"
+   ]
+  },
+  {
+   "id": "H-gi-14",
+   "type": "sba",
+   "stem": "The anal canal below the pectinate line is lined by:",
+   "options": [
+    "Simple columnar epithelium",
+    "Stratified squamous epithelium",
+    "Transitional epithelium",
+    "Pseudostratified epithelium",
+    "Ciliated epithelium"
+   ],
+   "answer": 1,
+   "explanation": "Above the line the epithelium is columnar (endoderm); below it is stratified squamous (ectoderm), becoming keratinised at the anal verge.",
+   "links": []
+  },
+  {
+   "id": "H-gi-15",
+   "type": "sba",
+   "stem": "Enteroendocrine cells that release cholecystokinin and secretin are found mainly in the:",
+   "options": [
+    "Stomach",
+    "Duodenum and upper jejunum",
+    "Colon",
+    "Oesophagus",
+    "Rectum"
+   ],
+   "answer": 1,
+   "explanation": "I cells (CCK) and S cells (secretin) respond to fat, protein and acid entering the duodenum.",
+   "links": []
+  },
+  {
+   "id": "H-gi-16",
+   "type": "sba",
+   "stem": "Crohn disease, unlike ulcerative colitis, is characterised by:",
+   "options": [
+    "Continuous mucosal disease from the rectum",
+    "Transmural inflammation, skip lesions and non-caseating granulomas",
+    "Crypt abscesses only in the colon",
+    "No fistulae",
+    "Involvement limited to mucosa"
+   ],
+   "answer": 1,
+   "explanation": "Ulcerative colitis is mucosal and continuous from the rectum; Crohn disease can affect any part of the tract.",
+   "links": []
+  },
+  {
+   "id": "H-gi-17",
+   "type": "sba",
+   "stem": "The muscularis externa of the stomach has an extra layer of:",
+   "options": [
+    "Longitudinal muscle",
+    "Inner oblique smooth muscle",
+    "Skeletal muscle",
+    "Elastic tissue",
+    "Cartilage"
+   ],
+   "answer": 1,
+   "explanation": "Oblique, circular and longitudinal layers allow churning.",
+   "links": [
+    "stomach"
+   ]
+  },
+  {
+   "id": "H-gi-18",
+   "type": "sba",
+   "stem": "Helicobacter pylori lives:",
+   "options": [
+    "In the gastric glands' base",
+    "In the mucus layer on the surface of the gastric epithelium",
+    "In the submucosa",
+    "In the duodenal lumen only",
+    "Inside parietal cells"
+   ],
+   "answer": 1,
+   "explanation": "It neutralises acid with urease and causes chronic gastritis, peptic ulcers, gastric adenocarcinoma and MALT lymphoma.",
+   "links": []
+  },
+  {
+   "id": "H-gi-19",
+   "type": "sba",
+   "stem": "The tongue's filiform papillae:",
+   "options": [
+    "Contain most taste buds",
+    "Are the most numerous, keratinised and have no taste buds",
+    "Lie in a V-shaped row",
+    "Are on the lateral margins only",
+    "Are mushroom-shaped"
+   ],
+   "answer": 1,
+   "explanation": "Circumvallate papillae have many taste buds and von Ebner serous glands; fungiform papillae carry a few taste buds.",
+   "links": [
+    "tongue"
+   ]
+  },
+  {
+   "id": "H-gi-20",
+   "type": "sba",
+   "stem": "Enamel of teeth is produced by:",
+   "options": [
+    "Odontoblasts",
+    "Ameloblasts",
+    "Cementoblasts",
+    "Osteoblasts",
+    "Fibroblasts of the pulp"
+   ],
+   "answer": 1,
+   "explanation": "Ameloblasts (ectoderm) make enamel and are lost after eruption, so enamel cannot be repaired; odontoblasts (neural crest) make dentine.",
+   "links": [
+    "tooth"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,328 @@
+{
+ "id": "skin",
+ "title": "Skin and appendages",
+ "questions": [
+  {
+   "id": "H-skin-01",
+   "type": "sba",
+   "stem": "The layer of the epidermis containing keratohyalin granules is the:",
+   "options": [
+    "Stratum basale",
+    "Stratum spinosum",
+    "Stratum granulosum",
+    "Stratum lucidum",
+    "Stratum corneum"
+   ],
+   "answer": 2,
+   "explanation": "Keratohyalin (filaggrin precursor) and lamellar bodies appear in the stratum granulosum.",
+   "links": [
+    "epidermis"
+   ]
+  },
+  {
+   "id": "H-skin-02",
+   "type": "sba",
+   "stem": "The stratum lucidum is present only in:",
+   "options": [
+    "Scalp",
+    "Thick skin of palms and soles",
+    "Lips",
+    "Eyelids",
+    "Axilla"
+   ],
+   "answer": 1,
+   "explanation": "Thick skin has a thick stratum corneum and a clear stratum lucidum; it lacks hair follicles.",
+   "links": [
+    "thick skin"
+   ]
+  },
+  {
+   "id": "H-skin-03",
+   "type": "sba",
+   "stem": "Melanocytes are derived from:",
+   "options": [
+    "Surface ectoderm",
+    "Neural crest",
+    "Mesoderm",
+    "Endoderm",
+    "Bone marrow"
+   ],
+   "answer": 1,
+   "explanation": "Melanocytes sit in the stratum basale and pass melanosomes to keratinocytes; skin colour depends on melanin, not melanocyte number.",
+   "links": [
+    "melanocytes"
+   ]
+  },
+  {
+   "id": "H-skin-04",
+   "type": "sba",
+   "stem": "Langerhans cells of the epidermis are:",
+   "options": [
+    "Mechanoreceptors",
+    "Antigen-presenting dendritic cells with Birbeck granules",
+    "Melanocytes",
+    "Stem cells",
+    "Mast cells"
+   ],
+   "answer": 1,
+   "explanation": "They originate in the marrow (or yolk sac), sit in the stratum spinosum and carry antigens to lymph nodes.",
+   "links": []
+  },
+  {
+   "id": "H-skin-05",
+   "type": "sba",
+   "stem": "Merkel cells function as:",
+   "options": [
+    "Pigment cells",
+    "Mechanoreceptors in the stratum basale associated with nerve endings",
+    "Antigen-presenting cells",
+    "Sweat glands",
+    "Stem cells for hair"
+   ],
+   "answer": 1,
+   "explanation": "Merkel cells detect light touch, especially in fingertips.",
+   "links": []
+  },
+  {
+   "id": "H-skin-06",
+   "type": "sba",
+   "stem": "Spines seen on cells of the stratum spinosum are:",
+   "options": [
+    "Microvilli",
+    "Desmosomes between cells, exaggerated by shrinkage",
+    "Cilia",
+    "Tight junctions",
+    "Gap junctions"
+   ],
+   "answer": 1,
+   "explanation": "Intercellular bridges are desmosomes anchoring tonofilaments.",
+   "links": [
+    "stratum spinosum"
+   ]
+  },
+  {
+   "id": "H-skin-07",
+   "type": "sba",
+   "stem": "Eccrine sweat glands are:",
+   "options": [
+    "Holocrine glands opening into hair follicles",
+    "Simple coiled tubular glands opening directly onto skin, innervated by cholinergic sympathetic fibres",
+    "Apocrine glands of the axilla",
+    "Sebaceous glands",
+    "Mammary glands"
+   ],
+   "answer": 1,
+   "explanation": "Eccrine glands produce watery sweat for cooling; the duct reabsorbs Na+ and Cl- (high sweat chloride in cystic fibrosis).",
+   "links": [
+    "sweat glands"
+   ]
+  },
+  {
+   "id": "H-skin-08",
+   "type": "sba",
+   "stem": "Apocrine sweat glands open into:",
+   "options": [
+    "The skin surface everywhere",
+    "Hair follicles in the axilla and anogenital region",
+    "The oral mucosa",
+    "The palms",
+    "Sebaceous glands"
+   ],
+   "answer": 1,
+   "explanation": "Apocrine glands become active at puberty; bacterial breakdown of their secretion causes body odour.",
+   "links": []
+  },
+  {
+   "id": "H-skin-09",
+   "type": "sba",
+   "stem": "Dermal papillae contain:",
+   "options": [
+    "Hair follicles",
+    "Capillary loops and Meissner corpuscles",
+    "Pacinian corpuscles",
+    "Sebaceous glands",
+    "Fat lobules"
+   ],
+   "answer": 1,
+   "explanation": "The papillary dermis is loose connective tissue interdigitating with epidermal ridges; Pacinian corpuscles lie deep in the dermis and hypodermis.",
+   "links": [
+    "Meissner corpuscle"
+   ]
+  },
+  {
+   "id": "H-skin-10",
+   "type": "sba",
+   "stem": "Pacinian corpuscles detect:",
+   "options": [
+    "Light touch",
+    "Vibration and deep pressure",
+    "Pain",
+    "Cold",
+    "Itch"
+   ],
+   "answer": 1,
+   "explanation": "Onion-like lamellae around a nerve ending adapt rapidly, sensing vibration.",
+   "links": [
+    "Pacinian corpuscle"
+   ]
+  },
+  {
+   "id": "H-skin-11",
+   "type": "sba",
+   "stem": "The arrector pili muscle is:",
+   "options": [
+    "Skeletal muscle",
+    "Smooth muscle attached to the hair follicle, innervated by sympathetic fibres",
+    "Cardiac muscle",
+    "Myoepithelium",
+    "A tendon"
+   ],
+   "answer": 1,
+   "explanation": "Contraction raises the hair (goose bumps) and helps empty sebaceous glands.",
+   "links": [
+    "hair follicle"
+   ]
+  },
+  {
+   "id": "H-skin-12",
+   "type": "sba",
+   "stem": "Epidermal stem cells that renew the epidermis reside in the:",
+   "options": [
+    "Stratum corneum",
+    "Stratum basale",
+    "Stratum granulosum",
+    "Dermis",
+    "Hypodermis"
+   ],
+   "answer": 1,
+   "explanation": "Basal keratinocytes divide; cells take about four weeks to reach the surface and shed.",
+   "links": [
+    "stratum basale"
+   ]
+  },
+  {
+   "id": "H-skin-13",
+   "type": "sba",
+   "stem": "Psoriasis shows:",
+   "options": [
+    "Thin epidermis",
+    "Epidermal thickening with retained nuclei in the stratum corneum (parakeratosis) and loss of stratum granulosum",
+    "Blistering beneath the epidermis",
+    "Loss of melanocytes",
+    "Dermal fibrosis only"
+   ],
+   "answer": 1,
+   "explanation": "Rapid keratinocyte turnover gives scaly plaques, elongated rete ridges and neutrophil microabscesses.",
+   "links": []
+  },
+  {
+   "id": "H-skin-14",
+   "type": "sba",
+   "stem": "Vitiligo is due to loss of:",
+   "options": [
+    "Keratinocytes",
+    "Melanocytes",
+    "Langerhans cells",
+    "Merkel cells",
+    "Fibroblasts"
+   ],
+   "answer": 1,
+   "explanation": "Autoimmune destruction of melanocytes gives depigmented patches; albinism has normal melanocytes that cannot make melanin.",
+   "links": []
+  },
+  {
+   "id": "H-skin-15",
+   "type": "sba",
+   "stem": "Basal cell carcinoma arises from:",
+   "options": [
+    "Melanocytes",
+    "Basal keratinocytes",
+    "Sweat gland cells",
+    "Fibroblasts",
+    "Langerhans cells"
+   ],
+   "answer": 1,
+   "explanation": "The commonest skin cancer, locally invasive and rarely metastasising, related to sun exposure.",
+   "links": []
+  },
+  {
+   "id": "H-skin-16",
+   "type": "sba",
+   "stem": "The hair shaft is produced by:",
+   "options": [
+    "The arrector pili",
+    "Matrix cells of the hair bulb over the dermal papilla",
+    "The sebaceous gland",
+    "The outer root sheath",
+    "Melanocytes only"
+   ],
+   "answer": 1,
+   "explanation": "Matrix cells proliferate and keratinise to form the hair; melanocytes in the bulb add pigment.",
+   "links": [
+    "hair follicle"
+   ]
+  },
+  {
+   "id": "H-skin-17",
+   "type": "sba",
+   "stem": "Nails grow from the:",
+   "options": [
+    "Nail bed",
+    "Nail matrix under the proximal nail fold",
+    "Hyponychium",
+    "Lunula only",
+    "Eponychium"
+   ],
+   "answer": 1,
+   "explanation": "The matrix produces hard keratin; the lunula is its visible distal part.",
+   "links": []
+  },
+  {
+   "id": "H-skin-18",
+   "type": "sba",
+   "stem": "Vitamin D synthesis in the skin starts with UV conversion of 7-dehydrocholesterol in the:",
+   "options": [
+    "Dermis",
+    "Epidermis, mainly stratum basale and spinosum",
+    "Hypodermis",
+    "Sweat glands",
+    "Hair"
+   ],
+   "answer": 1,
+   "explanation": "UVB converts 7-dehydrocholesterol to previtamin D3, later hydroxylated in liver and kidney.",
+   "links": []
+  },
+  {
+   "id": "H-skin-19",
+   "type": "sba",
+   "stem": "Thin skin differs from thick skin in having:",
+   "options": [
+    "A thick stratum corneum",
+    "Hair follicles and sebaceous glands",
+    "A stratum lucidum",
+    "No dermis",
+    "No sweat glands"
+   ],
+   "answer": 1,
+   "explanation": "Thin skin covers most of the body and has hair; thick skin of palms and soles lacks hair.",
+   "links": [
+    "thin skin"
+   ]
+  },
+  {
+   "id": "H-skin-20",
+   "type": "sba",
+   "stem": "Bullous pemphigoid blisters form:",
+   "options": [
+    "Within the stratum spinosum",
+    "Below the epidermis at the dermal-epidermal junction",
+    "In the stratum corneum",
+    "In the hypodermis",
+    "Inside hair follicles"
+   ],
+   "answer": 1,
+   "explanation": "Antibodies against hemidesmosome proteins (BP180, BP230) separate the epidermis from the dermis, giving tense blisters.",
+   "links": []
+  }
+ ]
+}

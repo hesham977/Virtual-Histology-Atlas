@@ -1,0 +1,316 @@
+{
+ "id": "cvs",
+ "title": "Cardiovascular system",
+ "questions": [
+  {
+   "id": "H-cvs-01",
+   "type": "sba",
+   "stem": "The tunica media of the aorta consists mainly of:",
+   "options": [
+    "Smooth muscle only",
+    "Fenestrated elastic laminae with smooth muscle",
+    "Skeletal muscle",
+    "Loose connective tissue",
+    "Adipose tissue"
+   ],
+   "answer": 1,
+   "explanation": "Elastic arteries have 40 to 70 concentric elastic lamellae, storing energy in systole and recoiling in diastole.",
+   "links": [
+    "elastic artery"
+   ]
+  },
+  {
+   "id": "H-cvs-02",
+   "type": "sba",
+   "stem": "Muscular (distributing) arteries are distinguished by:",
+   "options": [
+    "Thin wall and large lumen",
+    "A prominent internal elastic lamina and a thick smooth muscle media",
+    "Valves",
+    "No adventitia",
+    "Fenestrated endothelium"
+   ],
+   "answer": 1,
+   "explanation": "The internal elastic lamina appears wavy in sections; muscular arteries regulate distribution of blood.",
+   "links": [
+    "muscular artery"
+   ]
+  },
+  {
+   "id": "H-cvs-03",
+   "type": "sba",
+   "stem": "Compared with an artery of similar size, a vein has:",
+   "options": [
+    "A thicker media",
+    "A thinner wall, larger collapsed lumen and the adventitia as its thickest layer",
+    "No valves",
+    "More elastic laminae",
+    "A thicker intima"
+   ],
+   "answer": 1,
+   "explanation": "Large veins have a thick adventitia, sometimes with longitudinal smooth muscle; many limb veins have valves.",
+   "links": [
+    "vein"
+   ]
+  },
+  {
+   "id": "H-cvs-04",
+   "type": "sba",
+   "stem": "The main site of peripheral resistance and blood pressure control is the:",
+   "options": [
+    "Aorta",
+    "Arterioles",
+    "Capillaries",
+    "Venules",
+    "Large veins"
+   ],
+   "answer": 1,
+   "explanation": "Arterioles have one or two layers of smooth muscle and regulate flow into capillary beds.",
+   "links": [
+    "arteriole"
+   ]
+  },
+  {
+   "id": "H-cvs-05",
+   "type": "sba",
+   "stem": "Discontinuous (sinusoidal) capillaries with large gaps are found in the:",
+   "options": [
+    "Brain",
+    "Liver, spleen and bone marrow",
+    "Muscle",
+    "Lung",
+    "Kidney glomerulus"
+   ],
+   "answer": 1,
+   "explanation": "Sinusoids have wide lumens and gaps that let cells and large molecules pass.",
+   "links": [
+    "sinusoids"
+   ]
+  },
+  {
+   "id": "H-cvs-06",
+   "type": "sba",
+   "stem": "Fenestrated capillaries are typical of:",
+   "options": [
+    "Brain and muscle",
+    "Endocrine glands, intestinal villi and renal glomeruli",
+    "Liver sinusoids",
+    "Skin only",
+    "Tendon"
+   ],
+   "answer": 1,
+   "explanation": "Fenestrae allow rapid exchange; glomerular fenestrae lack diaphragms.",
+   "links": []
+  },
+  {
+   "id": "H-cvs-07",
+   "type": "sba",
+   "stem": "Leucocytes leave the circulation mainly through the walls of:",
+   "options": [
+    "Arterioles",
+    "Postcapillary venules",
+    "Elastic arteries",
+    "Lymphatic capillaries",
+    "Large veins"
+   ],
+   "answer": 1,
+   "explanation": "Postcapillary venules are the site of leucocyte diapedesis in inflammation; high endothelial venules in lymph nodes admit lymphocytes.",
+   "links": []
+  },
+  {
+   "id": "H-cvs-08",
+   "type": "sba",
+   "stem": "Pericytes are:",
+   "options": [
+    "Glial cells",
+    "Contractile cells that surround capillaries within their basal lamina",
+    "Macrophages",
+    "Endothelial cells",
+    "Fibroblasts outside the adventitia"
+   ],
+   "answer": 1,
+   "explanation": "Pericytes regulate capillary flow and can give rise to new vessel cells and fibroblasts.",
+   "links": []
+  },
+  {
+   "id": "H-cvs-09",
+   "type": "sba",
+   "stem": "Weibel-Palade bodies in endothelial cells store:",
+   "options": [
+    "Glycogen",
+    "Von Willebrand factor and P-selectin",
+    "Histamine",
+    "Renin",
+    "Lipid"
+   ],
+   "answer": 1,
+   "explanation": "These rod-shaped granules release vWF for platelet adhesion and P-selectin for leucocyte rolling.",
+   "links": []
+  },
+  {
+   "id": "H-cvs-10",
+   "type": "sba",
+   "stem": "The early lesion of atherosclerosis, the fatty streak, consists of:",
+   "options": [
+    "Calcium deposits",
+    "Lipid-laden macrophages (foam cells) in the intima",
+    "Thrombus",
+    "Fibrous scar",
+    "Elastic fibre loss in the media"
+   ],
+   "answer": 1,
+   "explanation": "LDL enters the intima, is oxidised and taken up by macrophages; smooth muscle cells later form a fibrous cap.",
+   "links": []
+  },
+  {
+   "id": "H-cvs-11",
+   "type": "sba",
+   "stem": "Vasa vasorum supply:",
+   "options": [
+    "The intima of all arteries",
+    "The outer media and adventitia of large vessels",
+    "Capillaries",
+    "The endocardium",
+    "The heart valves"
+   ],
+   "answer": 1,
+   "explanation": "Thick vessel walls cannot be nourished from the lumen; syphilitic aortitis affects the vasa vasorum.",
+   "links": []
+  },
+  {
+   "id": "H-cvs-12",
+   "type": "sba",
+   "stem": "Lymphatic capillaries differ from blood capillaries in being:",
+   "options": [
+    "Thick-walled",
+    "Blind-ended with discontinuous or absent basal lamina and anchoring filaments",
+    "Fenestrated with diaphragms",
+    "Lined by cuboidal cells",
+    "Surrounded by smooth muscle"
+   ],
+   "answer": 1,
+   "explanation": "Overlapping endothelial cells act as valves that let interstitial fluid enter; anchoring filaments hold them open.",
+   "links": []
+  },
+  {
+   "id": "H-cvs-13",
+   "type": "sba",
+   "stem": "The endocardium consists of:",
+   "options": [
+    "Myocardium and pericardium",
+    "Endothelium and subendothelial connective tissue, with Purkinje fibres in its deeper layer",
+    "Mesothelium",
+    "Elastic cartilage",
+    "Epicardial fat"
+   ],
+   "answer": 1,
+   "explanation": "The subendocardial layer carries the conduction system's Purkinje fibres.",
+   "links": []
+  },
+  {
+   "id": "H-cvs-14",
+   "type": "sba",
+   "stem": "Atrial myocytes differ from ventricular myocytes in containing:",
+   "options": [
+    "More myofibrils",
+    "Granules of atrial natriuretic peptide",
+    "T tubules in abundance",
+    "Intercalated discs",
+    "Satellite cells"
+   ],
+   "answer": 1,
+   "explanation": "Atrial stretch releases ANP, which promotes natriuresis and vasodilation.",
+   "links": []
+  },
+  {
+   "id": "H-cvs-15",
+   "type": "sba",
+   "stem": "Heart valves are composed of:",
+   "options": [
+    "Cardiac muscle",
+    "Dense connective tissue covered by endothelium",
+    "Hyaline cartilage",
+    "Smooth muscle",
+    "Elastic cartilage"
+   ],
+   "answer": 1,
+   "explanation": "Valves are avascular folds of endocardium with a fibrous core; rheumatic fever scars them.",
+   "links": []
+  },
+  {
+   "id": "H-cvs-16",
+   "type": "sba",
+   "stem": "The epicardium is the:",
+   "options": [
+    "Parietal pericardium",
+    "Visceral layer of serous pericardium with underlying fat and coronary vessels",
+    "Inner lining of the heart",
+    "Fibrous pericardium",
+    "Myocardium"
+   ],
+   "answer": 1,
+   "explanation": "Coronary arteries run in subepicardial fat.",
+   "links": []
+  },
+  {
+   "id": "H-cvs-17",
+   "type": "sba",
+   "stem": "Kaposi sarcoma and angiosarcoma are tumours of:",
+   "options": [
+    "Smooth muscle",
+    "Endothelium",
+    "Pericytes only",
+    "Fibroblasts",
+    "Myocytes"
+   ],
+   "answer": 1,
+   "explanation": "Endothelial tumours stain for CD31 and CD34; Kaposi sarcoma is linked to HHV-8.",
+   "links": []
+  },
+  {
+   "id": "H-cvs-18",
+   "type": "sba",
+   "stem": "A portal system is one in which:",
+   "options": [
+    "Arteries drain directly into veins",
+    "Capillaries drain into a vein that leads to a second capillary bed",
+    "Lymph enters veins",
+    "Two arteries join",
+    "Arterioles connect directly to venules"
+   ],
+   "answer": 1,
+   "explanation": "Examples are the hepatic portal and hypothalamo-hypophyseal portal systems.",
+   "links": []
+  },
+  {
+   "id": "H-cvs-19",
+   "type": "sba",
+   "stem": "Monckeberg medial calcific sclerosis affects:",
+   "options": [
+    "The intima of elastic arteries",
+    "The media of muscular arteries",
+    "Capillaries",
+    "Veins",
+    "Lymphatics"
+   ],
+   "answer": 1,
+   "explanation": "It causes calcium deposits in the media of medium-sized arteries in older people without narrowing the lumen.",
+   "links": []
+  },
+  {
+   "id": "H-cvs-20",
+   "type": "sba",
+   "stem": "Arteriovenous anastomoses in the skin of the fingers are important for:",
+   "options": [
+    "Gas exchange",
+    "Temperature regulation",
+    "Immune defence",
+    "Absorption",
+    "Hormone release"
+   ],
+   "answer": 1,
+   "explanation": "Glomus bodies shunt blood past capillaries to conserve or lose heat.",
+   "links": []
+  }
+ ]
+}

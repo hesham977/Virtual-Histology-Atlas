@@ -1,0 +1,324 @@
+{
+ "id": "bone",
+ "title": "Bone and ossification",
+ "questions": [
+  {
+   "id": "H-bone-01",
+   "type": "sba",
+   "stem": "Cells that secrete osteoid and become trapped in lacunae as osteocytes are:",
+   "options": [
+    "Osteoclasts",
+    "Osteoblasts",
+    "Chondroblasts",
+    "Fibroblasts",
+    "Bone-lining macrophages"
+   ],
+   "answer": 1,
+   "explanation": "Osteoblasts lay down osteoid (type I collagen) and alkaline phosphatase; once surrounded by matrix they become osteocytes linked by canaliculi.",
+   "links": [
+    "osteoblasts"
+   ]
+  },
+  {
+   "id": "H-bone-02",
+   "type": "sba",
+   "stem": "Osteoclasts are:",
+   "options": [
+    "Derived from mesenchymal stem cells",
+    "Multinucleated cells of monocyte-macrophage lineage that resorb bone",
+    "Mature osteoblasts",
+    "Found only in cartilage",
+    "Single-nucleated cells that lay down bone"
+   ],
+   "answer": 1,
+   "explanation": "Osteoclasts form by fusion of monocyte precursors under RANKL and M-CSF. Their ruffled border secretes acid and cathepsin K into Howship lacunae.",
+   "links": [
+    "osteoclast"
+   ]
+  },
+  {
+   "id": "H-bone-03",
+   "type": "sba",
+   "stem": "Osteoporosis treated with bisphosphonates works mainly by:",
+   "options": [
+    "Stimulating osteoblasts",
+    "Inhibiting osteoclast activity",
+    "Increasing vitamin D absorption",
+    "Calcifying cartilage",
+    "Increasing PTH"
+   ],
+   "answer": 1,
+   "explanation": "Bisphosphonates bind hydroxyapatite and are taken up by osteoclasts, inhibiting resorption. Denosumab blocks RANKL.",
+   "links": []
+  },
+  {
+   "id": "H-bone-04",
+   "type": "sba",
+   "stem": "The central canal of an osteon (Haversian system) contains:",
+   "options": [
+    "Osteoclasts only",
+    "Blood vessels and nerves",
+    "Cartilage",
+    "Marrow fat",
+    "Periosteum"
+   ],
+   "answer": 1,
+   "explanation": "Concentric lamellae surround a Haversian canal with vessels and nerves; Volkmann canals run transversely and link them.",
+   "links": [
+    "compact bone"
+   ]
+  },
+  {
+   "id": "H-bone-05",
+   "type": "sba",
+   "stem": "Canaliculi in bone contain:",
+   "options": [
+    "Collagen fibres",
+    "Processes of osteocytes linked by gap junctions",
+    "Capillaries",
+    "Osteoclasts",
+    "Sharpey fibres"
+   ],
+   "answer": 1,
+   "explanation": "Osteocyte processes in canaliculi exchange nutrients and sense mechanical load, signalling remodelling (e.g. sclerostin).",
+   "links": [
+    "osteocyte"
+   ]
+  },
+  {
+   "id": "H-bone-06",
+   "type": "sba",
+   "stem": "Bones of the skull vault and most of the clavicle form by:",
+   "options": [
+    "Endochondral ossification",
+    "Intramembranous ossification",
+    "Appositional cartilage growth",
+    "Interstitial cartilage growth",
+    "Metaplasia of tendon"
+   ],
+   "answer": 1,
+   "explanation": "In intramembranous ossification, mesenchyme differentiates directly into osteoblasts without a cartilage model.",
+   "links": [
+    "intramembranous ossification"
+   ]
+  },
+  {
+   "id": "H-bone-07",
+   "type": "sba",
+   "stem": "In the epiphyseal growth plate, the zone where chondrocytes are arranged in columns and divide is the:",
+   "options": [
+    "Zone of reserve cartilage",
+    "Zone of proliferation",
+    "Zone of hypertrophy",
+    "Zone of calcification",
+    "Zone of ossification"
+   ],
+   "answer": 1,
+   "explanation": "From epiphysis to diaphysis: reserve, proliferation (stacked columns), hypertrophy, calcified cartilage, then ossification. Achondroplasia (FGFR3) affects proliferation.",
+   "links": [
+    "epiphyseal plate"
+   ]
+  },
+  {
+   "id": "H-bone-08",
+   "type": "sba",
+   "stem": "Achondroplasia is caused by an activating mutation of:",
+   "options": [
+    "Type I collagen",
+    "FGFR3",
+    "Fibrillin",
+    "Dystrophin",
+    "Vitamin D receptor"
+   ],
+   "answer": 1,
+   "explanation": "Activated FGFR3 inhibits chondrocyte proliferation in growth plates, giving short limbs with a normal-sized trunk.",
+   "links": []
+  },
+  {
+   "id": "H-bone-09",
+   "type": "sba",
+   "stem": "Osteogenesis imperfecta, with brittle bones and blue sclerae, is due to defective:",
+   "options": [
+    "Type II collagen",
+    "Type I collagen",
+    "Fibrillin",
+    "Elastin",
+    "Osteocalcin"
+   ],
+   "answer": 1,
+   "explanation": "Mutations in COL1A1/COL1A2 weaken bone, sclera, dentine and ligaments.",
+   "links": []
+  },
+  {
+   "id": "H-bone-10",
+   "type": "sba",
+   "stem": "Fibres that anchor tendons and periosteum into bone are:",
+   "options": [
+    "Reticular fibres",
+    "Sharpey (perforating) fibres",
+    "Elastic fibres",
+    "Purkinje fibres",
+    "Tomes fibres"
+   ],
+   "answer": 1,
+   "explanation": "Sharpey fibres are collagen bundles from the periosteum or tendon that penetrate the outer circumferential lamellae.",
+   "links": []
+  },
+  {
+   "id": "H-bone-11",
+   "type": "sba",
+   "stem": "Woven (primary) bone differs from lamellar bone in having:",
+   "options": [
+    "Regular lamellae",
+    "Irregular collagen and more osteocytes; it is laid down first in development and fracture repair",
+    "No osteocytes",
+    "No mineral",
+    "Only in adults"
+   ],
+   "answer": 1,
+   "explanation": "Woven bone is formed quickly in the fetus, callus and some tumours, and is later remodelled into stronger lamellar bone.",
+   "links": []
+  },
+  {
+   "id": "H-bone-12",
+   "type": "sba",
+   "stem": "Rickets in children and osteomalacia in adults are characterised by:",
+   "options": [
+    "Excess bone resorption with normal mineralisation",
+    "Defective mineralisation of osteoid",
+    "Fusion of growth plates",
+    "Abnormal collagen",
+    "Bone infection"
+   ],
+   "answer": 1,
+   "explanation": "Vitamin D deficiency leaves excess unmineralised osteoid; in children the growth plates widen and bones bow.",
+   "links": []
+  },
+  {
+   "id": "H-bone-13",
+   "type": "sba",
+   "stem": "The hormone that increases osteoclast activity indirectly by acting on osteoblasts is:",
+   "options": [
+    "Calcitonin",
+    "Parathyroid hormone",
+    "Oestrogen",
+    "Insulin",
+    "Growth hormone"
+   ],
+   "answer": 1,
+   "explanation": "PTH binds osteoblasts, which raise RANKL and lower osteoprotegerin, so osteoclasts resorb bone and raise serum calcium. Calcitonin inhibits osteoclasts directly.",
+   "links": []
+  },
+  {
+   "id": "H-bone-14",
+   "type": "sba",
+   "stem": "Spongy (cancellous) bone consists of:",
+   "options": [
+    "Osteons arranged in parallel",
+    "Trabeculae of lamellar bone with marrow spaces",
+    "Calcified cartilage only",
+    "Dense fibrous tissue",
+    "Woven bone only"
+   ],
+   "answer": 1,
+   "explanation": "Trabeculae lack Haversian canals and are nourished from the marrow; they fill epiphyses and vertebral bodies.",
+   "links": [
+    "spongy bone"
+   ]
+  },
+  {
+   "id": "H-bone-15",
+   "type": "sba",
+   "stem": "After a fracture, the first tissue to bridge the gap within days is:",
+   "options": [
+    "Lamellar bone",
+    "A haematoma and granulation tissue followed by a soft callus of cartilage and fibrous tissue",
+    "Elastic cartilage",
+    "Woven bone without any cartilage",
+    "Periosteum only"
+   ],
+   "answer": 1,
+   "explanation": "Repair goes haematoma, inflammation, soft callus (fibrocartilage), hard callus (woven bone), then remodelling into lamellar bone.",
+   "links": []
+  },
+  {
+   "id": "H-bone-16",
+   "type": "sba",
+   "stem": "The primary ossification centre of a long bone appears in the:",
+   "options": [
+    "Epiphysis",
+    "Diaphysis",
+    "Articular cartilage",
+    "Metaphysis only after birth",
+    "Periosteum of the epiphysis"
+   ],
+   "answer": 1,
+   "explanation": "A bone collar forms around the diaphysis and the periosteal bud invades it. Secondary centres appear in the epiphyses, mostly after birth.",
+   "links": [
+    "endochondral ossification"
+   ]
+  },
+  {
+   "id": "H-bone-17",
+   "type": "sba",
+   "stem": "Osteopetrosis results from:",
+   "options": [
+    "Overactive osteoclasts",
+    "Failure of osteoclast function",
+    "Too little osteoid",
+    "Defective collagen",
+    "Vitamin D deficiency"
+   ],
+   "answer": 1,
+   "explanation": "Defective osteoclasts (e.g. carbonic anhydrase II deficiency) produce dense but brittle bone and fill the marrow cavity, causing anaemia.",
+   "links": []
+  },
+  {
+   "id": "H-bone-18",
+   "type": "sba",
+   "stem": "Bone grows in length by:",
+   "options": [
+    "Appositional growth beneath the periosteum",
+    "Interstitial growth of cartilage at the epiphyseal plate replaced by bone",
+    "Division of osteocytes",
+    "Resorption by osteoclasts only",
+    "Growth of articular cartilage"
+   ],
+   "answer": 1,
+   "explanation": "Length comes from the growth plate; width comes from appositional growth beneath the periosteum.",
+   "links": [
+    "epiphyseal plate"
+   ]
+  },
+  {
+   "id": "H-bone-19",
+   "type": "sba",
+   "stem": "The enzyme marker of osteoclasts is:",
+   "options": [
+    "Alkaline phosphatase",
+    "Tartrate-resistant acid phosphatase",
+    "Creatine kinase",
+    "Lactase",
+    "Myeloperoxidase"
+   ],
+   "answer": 1,
+   "explanation": "TRAP is characteristic of osteoclasts; alkaline phosphatase marks osteoblast activity.",
+   "links": []
+  },
+  {
+   "id": "H-bone-20",
+   "type": "sba",
+   "stem": "Periosteum's inner (cambium) layer contains:",
+   "options": [
+    "Dense collagen only",
+    "Osteoprogenitor cells",
+    "Hyaline cartilage",
+    "Adipocytes",
+    "Synovial cells"
+   ],
+   "answer": 1,
+   "explanation": "The inner layer has osteoprogenitor cells important in growth and fracture healing. The outer fibrous layer carries vessels and nerves.",
+   "links": []
+  }
+ ]
+}

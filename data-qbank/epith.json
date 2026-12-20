@@ -1,0 +1,330 @@
+{
+ "id": "epith",
+ "title": "Epithelium and glands",
+ "questions": [
+  {
+   "id": "H-epith-01",
+   "type": "sba",
+   "stem": "The epithelium lining the alveoli and blood vessels is:",
+   "options": [
+    "Simple cuboidal",
+    "Simple squamous",
+    "Stratified squamous",
+    "Transitional",
+    "Pseudostratified columnar"
+   ],
+   "answer": 1,
+   "explanation": "Simple squamous epithelium allows exchange and filtration: alveoli, endothelium (vessels), mesothelium (serous cavities) and Bowman capsule.",
+   "links": [
+    "simple squamous epithelium"
+   ]
+  },
+  {
+   "id": "H-epith-02",
+   "type": "sba",
+   "stem": "Simple cuboidal epithelium is typical of:",
+   "options": [
+    "Oesophagus",
+    "Thyroid follicles and kidney tubules",
+    "Trachea",
+    "Urinary bladder",
+    "Epidermis"
+   ],
+   "answer": 1,
+   "explanation": "Simple cuboidal epithelium lines thyroid follicles, renal tubules and small ducts.",
+   "links": [
+    "simple cuboidal epithelium"
+   ]
+  },
+  {
+   "id": "H-epith-03",
+   "type": "sba",
+   "stem": "Pseudostratified ciliated columnar epithelium with goblet cells lines the:",
+   "options": [
+    "Oesophagus",
+    "Trachea",
+    "Stomach",
+    "Ureter",
+    "Vagina"
+   ],
+   "answer": 1,
+   "explanation": "Respiratory epithelium is pseudostratified ciliated columnar with goblet cells: every cell touches the basement membrane, but nuclei lie at different levels.",
+   "links": [
+    "pseudostratified columnar epithelium"
+   ]
+  },
+  {
+   "id": "H-epith-04",
+   "type": "sba",
+   "stem": "Transitional epithelium (urothelium) is characterised by:",
+   "options": [
+    "Keratin layer",
+    "Dome-shaped umbrella cells that flatten when the organ is stretched",
+    "Cilia",
+    "Goblet cells",
+    "Microvilli forming a brush border"
+   ],
+   "answer": 1,
+   "explanation": "Urothelium lines the renal pelvis, ureter and bladder. Its umbrella cells have thick plaques of uroplakin that form a permeability barrier and flatten when stretched.",
+   "links": [
+    "transitional epithelium"
+   ]
+  },
+  {
+   "id": "H-epith-05",
+   "type": "sba",
+   "stem": "Non-keratinised stratified squamous epithelium lines the:",
+   "options": [
+    "Skin",
+    "Oesophagus and vagina",
+    "Small intestine",
+    "Trachea",
+    "Kidney tubules"
+   ],
+   "answer": 1,
+   "explanation": "Wet surfaces subject to abrasion (oral cavity, oesophagus, vagina, cornea) have non-keratinised stratified squamous epithelium; skin is keratinised.",
+   "links": [
+    "stratified squamous epithelium"
+   ]
+  },
+  {
+   "id": "H-epith-06",
+   "type": "sba",
+   "stem": "In a smoker, the bronchial epithelium changes into stratified squamous epithelium. This is:",
+   "options": [
+    "Hyperplasia",
+    "Squamous metaplasia",
+    "Dysplasia",
+    "Atrophy",
+    "Anaplasia"
+   ],
+   "answer": 1,
+   "explanation": "Metaplasia is the reversible replacement of one adult cell type by another better able to withstand stress; it loses ciliary clearance and may progress to dysplasia.",
+   "links": []
+  },
+  {
+   "id": "H-epith-07",
+   "type": "sba",
+   "stem": "Stratified columnar epithelium is found in:",
+   "options": [
+    "Large excretory ducts and the conjunctiva",
+    "Alveoli",
+    "Stomach",
+    "Bladder",
+    "Epidermis"
+   ],
+   "answer": 0,
+   "explanation": "Stratified cuboidal and columnar epithelia are rare: large ducts of exocrine glands, parts of the male urethra and the conjunctiva.",
+   "links": []
+  },
+  {
+   "id": "H-epith-08",
+   "type": "sba",
+   "stem": "A gland in which the whole cell disintegrates to form the secretion is:",
+   "options": [
+    "Merocrine",
+    "Apocrine",
+    "Holocrine",
+    "Endocrine",
+    "Serous"
+   ],
+   "answer": 2,
+   "explanation": "Sebaceous glands are holocrine. Most glands are merocrine (exocytosis); apocrine secretion (mammary lipid) loses apical cytoplasm.",
+   "links": [
+    "sebaceous gland"
+   ]
+  },
+  {
+   "id": "H-epith-09",
+   "type": "sba",
+   "stem": "Serous acini, compared with mucous acini, have:",
+   "options": [
+    "Pale, foamy cytoplasm and flattened basal nuclei",
+    "Basophilic basal cytoplasm, round central nuclei and apical zymogen granules",
+    "No lumen",
+    "Ciliated cells",
+    "Keratin"
+   ],
+   "answer": 1,
+   "explanation": "Serous cells make protein (enzymes) and stain darkly; mucous cells look pale and foamy with nuclei pushed to the base.",
+   "links": [
+    "serous acini"
+   ]
+  },
+  {
+   "id": "H-epith-10",
+   "type": "sba",
+   "stem": "Myoepithelial cells:",
+   "options": [
+    "Are derived from mesoderm and lie outside the basal lamina",
+    "Lie between the gland cells and the basal lamina and contract to expel secretion",
+    "Secrete mucus",
+    "Are found only in the skin",
+    "Form the duct lining"
+   ],
+   "answer": 1,
+   "explanation": "Myoepithelial cells are epithelial cells with actin and myosin that lie inside the basal lamina of salivary, sweat, lacrimal and mammary glands.",
+   "links": []
+  },
+  {
+   "id": "H-epith-11",
+   "type": "sba",
+   "stem": "Goblet cells are unicellular glands that secrete:",
+   "options": [
+    "Serous enzymes",
+    "Mucinogen",
+    "Hydrochloric acid",
+    "Steroids",
+    "Bile"
+   ],
+   "answer": 1,
+   "explanation": "Goblet cells release mucinogen that hydrates to mucus. They are stained by PAS.",
+   "links": [
+    "goblet cells"
+   ]
+  },
+  {
+   "id": "H-epith-12",
+   "type": "sba",
+   "stem": "Which junction anchors an epithelial cell to the basal lamina rather than to its neighbours?",
+   "options": [
+    "Zonula occludens",
+    "Zonula adherens",
+    "Macula adherens",
+    "Hemidesmosome",
+    "Gap junction"
+   ],
+   "answer": 3,
+   "explanation": "Hemidesmosomes link keratin filaments to laminin of the basal lamina through integrins. The junctional complex between neighbours is tight junction, adherens junction and desmosome.",
+   "links": [
+    "junctional complex"
+   ]
+  },
+  {
+   "id": "H-epith-13",
+   "type": "sba",
+   "stem": "Stereocilia found in the epididymis are actually:",
+   "options": [
+    "Motile cilia",
+    "Long microvilli",
+    "Flagella",
+    "Kinocilia",
+    "Microtubule bundles"
+   ],
+   "answer": 1,
+   "explanation": "Stereocilia are long, non-motile, branched microvilli with an actin core. They absorb fluid in the epididymis and are mechanoreceptors in the inner ear.",
+   "links": [
+    "epididymis"
+   ]
+  },
+  {
+   "id": "H-epith-14",
+   "type": "sba",
+   "stem": "The epithelium covering the free surface of the ovary is called germinal epithelium, but it is actually:",
+   "options": [
+    "Germ cells",
+    "Simple cuboidal modified mesothelium",
+    "Stratified squamous",
+    "Transitional",
+    "Pseudostratified"
+   ],
+   "answer": 1,
+   "explanation": "The ovarian surface epithelium is simple cuboidal mesothelium and does not produce germ cells, despite its old name.",
+   "links": []
+  },
+  {
+   "id": "H-epith-15",
+   "type": "sba",
+   "stem": "A tubulo-acinar gland whose ducts branch repeatedly is described as:",
+   "options": [
+    "Simple tubular",
+    "Compound",
+    "Simple coiled",
+    "Unicellular",
+    "Simple branched tubular"
+   ],
+   "answer": 1,
+   "explanation": "A compound gland has a branched duct system (salivary glands, pancreas); a simple gland has a single unbranched duct.",
+   "links": []
+  },
+  {
+   "id": "H-epith-16",
+   "type": "sba",
+   "stem": "Mesothelium lines the:",
+   "options": [
+    "Blood vessels",
+    "Pleural, pericardial and peritoneal cavities",
+    "Alveoli",
+    "Lymphatics",
+    "Skin"
+   ],
+   "answer": 1,
+   "explanation": "Mesothelium is the simple squamous epithelium of serous membranes; endothelium lines the vessels and heart.",
+   "links": []
+  },
+  {
+   "id": "H-epith-17",
+   "type": "sba",
+   "stem": "Epithelium is nourished by:",
+   "options": [
+    "Capillaries running between epithelial cells",
+    "Diffusion from capillaries in the underlying connective tissue",
+    "Its own lymphatics",
+    "Absorbed luminal content only",
+    "Nerve endings"
+   ],
+   "answer": 1,
+   "explanation": "Epithelia are avascular and receive nutrients by diffusion across the basement membrane from the lamina propria.",
+   "links": []
+  },
+  {
+   "id": "H-epith-18",
+   "type": "sba",
+   "stem": "Striated ducts of salivary glands have basal striations due to:",
+   "options": [
+    "Microvilli",
+    "Infoldings of the basal membrane with many mitochondria",
+    "Myoepithelial cells",
+    "Cilia",
+    "Keratin"
+   ],
+   "answer": 1,
+   "explanation": "Basal infoldings packed with mitochondria power ion transport that modifies saliva, as in the proximal tubule.",
+   "links": [
+    "striated duct"
+   ]
+  },
+  {
+   "id": "H-epith-19",
+   "type": "sba",
+   "stem": "Carcinoma refers to a malignant tumour of:",
+   "options": [
+    "Connective tissue",
+    "Epithelium",
+    "Lymphoid tissue",
+    "Glial cells",
+    "Muscle"
+   ],
+   "answer": 1,
+   "explanation": "Carcinomas arise from epithelium (adenocarcinoma from glands); sarcomas arise from mesenchymal tissues.",
+   "links": []
+  },
+  {
+   "id": "H-epith-20",
+   "type": "sba",
+   "stem": "The secretory units of the parotid gland are:",
+   "options": [
+    "Purely mucous",
+    "Purely serous",
+    "Mixed with serous demilunes",
+    "Holocrine",
+    "Endocrine"
+   ],
+   "answer": 1,
+   "explanation": "The parotid is purely serous; the submandibular is mixed, mainly serous; the sublingual is mixed, mainly mucous.",
+   "links": [
+    "parotid gland"
+   ]
+  }
+ ]
+}

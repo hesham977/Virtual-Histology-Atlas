@@ -1,7 +1,7 @@
 /* Histology atlas: labelled light and electron micrographs, by chapter, with on-demand labels.
    Images, labels and descriptions: Digital Histology (Virginia Commonwealth University; A. S. Pakurar and J. W. Bigbee),
    CC BY-NC-SA 4.0, adapted (resized, labels repacked). Website-only material (data-histo/): not part of the offline app. */
-import { t } from './i18n.js?v=ui13';
+import { t } from './i18n.js?v=ui14';
 
 const $ = (s) => document.querySelector(s);
 const DIR = 'data-histo/', VER = 'h1';

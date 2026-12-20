@@ -1,0 +1,320 @@
+{
+ "id": "muscle",
+ "title": "Muscle tissue",
+ "questions": [
+  {
+   "id": "H-muscle-01",
+   "type": "sba",
+   "stem": "The A band of skeletal muscle corresponds to the length of the:",
+   "options": [
+    "Thin filaments",
+    "Thick (myosin) filaments",
+    "Z disc",
+    "Titin molecule",
+    "Sarcomere"
+   ],
+   "answer": 1,
+   "explanation": "The A band equals the thick filaments and does not change during contraction. The I band and H zone shorten.",
+   "links": [
+    "skeletal muscle"
+   ]
+  },
+  {
+   "id": "H-muscle-02",
+   "type": "sba",
+   "stem": "During contraction, which band or zone of the sarcomere shortens?",
+   "options": [
+    "A band",
+    "I band and H zone",
+    "Only the M line",
+    "The thick filaments",
+    "The thin filaments"
+   ],
+   "answer": 1,
+   "explanation": "Filaments slide past each other: thin filaments move toward the M line, so the I band and H zone narrow while the A band stays the same.",
+   "links": []
+  },
+  {
+   "id": "H-muscle-03",
+   "type": "sba",
+   "stem": "The triad of skeletal muscle consists of:",
+   "options": [
+    "Two T tubules and one terminal cisterna",
+    "One T tubule flanked by two terminal cisternae of the sarcoplasmic reticulum",
+    "Three myofibrils",
+    "Two Z discs and an M line",
+    "Intercalated discs"
+   ],
+   "answer": 1,
+   "explanation": "In skeletal muscle triads lie at the A-I junction. Cardiac muscle has dyads at the Z line.",
+   "links": []
+  },
+  {
+   "id": "H-muscle-04",
+   "type": "sba",
+   "stem": "Calcium released from the sarcoplasmic reticulum starts contraction by binding to:",
+   "options": [
+    "Myosin",
+    "Troponin C",
+    "Tropomyosin",
+    "Actin",
+    "Titin"
+   ],
+   "answer": 1,
+   "explanation": "Ca2+ binds troponin C, moving tropomyosin off the myosin-binding sites on actin.",
+   "links": []
+  },
+  {
+   "id": "H-muscle-05",
+   "type": "sba",
+   "stem": "Duchenne muscular dystrophy is caused by absence of:",
+   "options": [
+    "Titin",
+    "Dystrophin",
+    "Desmin",
+    "Nebulin",
+    "Myoglobin"
+   ],
+   "answer": 1,
+   "explanation": "Dystrophin links actin to the dystroglycan complex and the basal lamina. Its X-linked absence causes muscle fibre degeneration in boys.",
+   "links": []
+  },
+  {
+   "id": "H-muscle-06",
+   "type": "sba",
+   "stem": "Skeletal muscle regeneration depends on:",
+   "options": [
+    "Pericytes",
+    "Satellite cells",
+    "Myoepithelial cells",
+    "Fibroblasts",
+    "Purkinje fibres"
+   ],
+   "answer": 1,
+   "explanation": "Satellite cells are stem cells between the sarcolemma and the basal lamina that proliferate after injury.",
+   "links": []
+  },
+  {
+   "id": "H-muscle-07",
+   "type": "sba",
+   "stem": "The connective tissue that surrounds each individual skeletal muscle fibre is the:",
+   "options": [
+    "Epimysium",
+    "Perimysium",
+    "Endomysium",
+    "Fascia",
+    "Periosteum"
+   ],
+   "answer": 2,
+   "explanation": "Endomysium surrounds each fibre, perimysium each fascicle and epimysium the whole muscle.",
+   "links": [
+    "skeletal muscle"
+   ]
+  },
+  {
+   "id": "H-muscle-08",
+   "type": "sba",
+   "stem": "Type I (slow-twitch, red) fibres are rich in:",
+   "options": [
+    "Glycogen and glycolytic enzymes",
+    "Mitochondria and myoglobin",
+    "Few capillaries",
+    "Large diameter and fast myosin",
+    "Fat droplets only"
+   ],
+   "answer": 1,
+   "explanation": "Slow oxidative fibres resist fatigue and dominate postural muscles; type IIb fibres are fast and glycolytic.",
+   "links": []
+  },
+  {
+   "id": "H-muscle-09",
+   "type": "sba",
+   "stem": "Cardiac muscle cells are joined end to end by:",
+   "options": [
+    "Triads",
+    "Intercalated discs containing gap junctions, desmosomes and fasciae adherentes",
+    "Dense bodies",
+    "Tight junctions",
+    "Neuromuscular junctions"
+   ],
+   "answer": 1,
+   "explanation": "Intercalated discs couple cardiac myocytes mechanically (desmosomes, fasciae adherentes) and electrically (gap junctions).",
+   "links": [
+    "intercalated disc"
+   ]
+  },
+  {
+   "id": "H-muscle-10",
+   "type": "sba",
+   "stem": "Cardiac myocytes differ from skeletal muscle fibres in having:",
+   "options": [
+    "Many peripheral nuclei",
+    "One or two central nuclei and branching cells",
+    "No striations",
+    "Satellite cells for repair",
+    "No T tubules"
+   ],
+   "answer": 1,
+   "explanation": "Cardiac cells are branched, with central nuclei and intercalated discs; they do not regenerate, so an infarct heals by scar.",
+   "links": [
+    "cardiac muscle"
+   ]
+  },
+  {
+   "id": "H-muscle-11",
+   "type": "sba",
+   "stem": "Smooth muscle actin filaments attach to:",
+   "options": [
+    "Z discs",
+    "Dense bodies",
+    "M lines",
+    "Intercalated discs",
+    "Triads"
+   ],
+   "answer": 1,
+   "explanation": "Dense bodies (alpha-actinin) are the smooth muscle equivalent of Z discs; there are no sarcomeres, so no striations.",
+   "links": [
+    "smooth muscle"
+   ]
+  },
+  {
+   "id": "H-muscle-12",
+   "type": "sba",
+   "stem": "Smooth muscle contraction is triggered when calcium binds:",
+   "options": [
+    "Troponin C",
+    "Calmodulin, which activates myosin light chain kinase",
+    "Tropomyosin",
+    "Titin",
+    "Dystrophin"
+   ],
+   "answer": 1,
+   "explanation": "Smooth muscle lacks troponin; Ca2+-calmodulin activates MLCK, which phosphorylates myosin.",
+   "links": []
+  },
+  {
+   "id": "H-muscle-13",
+   "type": "sba",
+   "stem": "Purkinje fibres of the heart conduction system are:",
+   "options": [
+    "Neurons",
+    "Modified cardiac muscle cells, large and pale with few myofibrils and much glycogen",
+    "Smooth muscle",
+    "Skeletal muscle",
+    "Fibroblasts"
+   ],
+   "answer": 1,
+   "explanation": "Purkinje fibres conduct quickly; they lie in the subendocardium and are rich in glycogen and gap junctions.",
+   "links": [
+    "Purkinje fibers"
+   ]
+  },
+  {
+   "id": "H-muscle-14",
+   "type": "sba",
+   "stem": "In myasthenia gravis, autoantibodies are directed against:",
+   "options": [
+    "Voltage-gated calcium channels",
+    "Postsynaptic acetylcholine receptors",
+    "Ryanodine receptors",
+    "Dystrophin",
+    "Myelin"
+   ],
+   "answer": 1,
+   "explanation": "Antibodies reduce nicotinic AChR at the motor end plate, causing fatigable weakness. Lambert-Eaton syndrome targets presynaptic calcium channels.",
+   "links": []
+  },
+  {
+   "id": "H-muscle-15",
+   "type": "sba",
+   "stem": "Muscle spindles are sensory receptors that detect:",
+   "options": [
+    "Tension in tendons",
+    "Changes in muscle length",
+    "Pain",
+    "Temperature",
+    "Joint position only"
+   ],
+   "answer": 1,
+   "explanation": "Intrafusal fibres within spindles sense stretch; Golgi tendon organs sense tension.",
+   "links": []
+  },
+  {
+   "id": "H-muscle-16",
+   "type": "sba",
+   "stem": "Hypertrophy of skeletal muscle with exercise is due to:",
+   "options": [
+    "Increase in the number of fibres",
+    "Increase in the size of fibres by adding myofibrils",
+    "Fat deposition",
+    "Satellite cells becoming fibroblasts",
+    "More nuclei only"
+   ],
+   "answer": 1,
+   "explanation": "Adult skeletal muscle enlarges mainly by hypertrophy of existing fibres.",
+   "links": []
+  },
+  {
+   "id": "H-muscle-17",
+   "type": "sba",
+   "stem": "Rigor mortis occurs because:",
+   "options": [
+    "Calcium is lacking",
+    "ATP is lacking, so myosin heads cannot detach from actin",
+    "Troponin is broken down",
+    "Nerves fire continuously",
+    "Lactic acid relaxes muscle"
+   ],
+   "answer": 1,
+   "explanation": "ATP is needed to release myosin from actin; after death ATP runs out and cross-bridges lock.",
+   "links": []
+  },
+  {
+   "id": "H-muscle-18",
+   "type": "sba",
+   "stem": "The protein that acts as a molecular spring and centres thick filaments is:",
+   "options": [
+    "Nebulin",
+    "Titin",
+    "Desmin",
+    "Tropomyosin",
+    "Alpha-actinin"
+   ],
+   "answer": 1,
+   "explanation": "Titin runs from the Z disc to the M line, giving passive elasticity. Nebulin sets the length of thin filaments.",
+   "links": []
+  },
+  {
+   "id": "H-muscle-19",
+   "type": "sba",
+   "stem": "Which muscle type can divide and regenerate most readily (e.g. in the uterus during pregnancy)?",
+   "options": [
+    "Skeletal",
+    "Cardiac",
+    "Smooth",
+    "All equally",
+    "None"
+   ],
+   "answer": 2,
+   "explanation": "Smooth muscle cells can undergo both hypertrophy and hyperplasia; the pregnant uterus shows both.",
+   "links": [
+    "smooth muscle"
+   ]
+  },
+  {
+   "id": "H-muscle-20",
+   "type": "sba",
+   "stem": "The T tubule system is an invagination of the:",
+   "options": [
+    "Sarcoplasmic reticulum",
+    "Sarcolemma",
+    "Nuclear envelope",
+    "Mitochondria",
+    "Golgi"
+   ],
+   "answer": 1,
+   "explanation": "T tubules carry the action potential deep into the fibre, where DHP receptors trigger ryanodine receptors of the SR.",
+   "links": []
+  }
+ ]
+}

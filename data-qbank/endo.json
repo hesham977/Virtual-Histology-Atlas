@@ -1,0 +1,324 @@
+{
+ "id": "endo",
+ "title": "Endocrine glands",
+ "questions": [
+  {
+   "id": "H-endo-01",
+   "type": "sba",
+   "stem": "Acidophils of the anterior pituitary secrete:",
+   "options": [
+    "ACTH and TSH",
+    "Growth hormone and prolactin",
+    "LH and FSH",
+    "Oxytocin",
+    "ADH"
+   ],
+   "answer": 1,
+   "explanation": "Somatotrophs and lactotrophs are acidophils; basophils make FSH, LH, TSH and ACTH (B-FLAT).",
+   "links": [
+    "pituitary gland"
+   ]
+  },
+  {
+   "id": "H-endo-02",
+   "type": "sba",
+   "stem": "Herring bodies in the posterior pituitary are:",
+   "options": [
+    "Pituicytes",
+    "Axon swellings storing oxytocin and ADH from hypothalamic neurons",
+    "Colloid cysts",
+    "Basophils",
+    "Capillaries"
+   ],
+   "answer": 1,
+   "explanation": "Neurosecretory axons from supraoptic and paraventricular nuclei store hormone in Herring bodies.",
+   "links": [
+    "posterior pituitary"
+   ]
+  },
+  {
+   "id": "H-endo-03",
+   "type": "sba",
+   "stem": "The posterior pituitary is derived from:",
+   "options": [
+    "Rathke pouch (oral ectoderm)",
+    "Diencephalon (neuroectoderm)",
+    "Endoderm",
+    "Mesoderm",
+    "Neural crest"
+   ],
+   "answer": 1,
+   "explanation": "The anterior pituitary comes from Rathke pouch; craniopharyngioma arises from its remnants.",
+   "links": []
+  },
+  {
+   "id": "H-endo-04",
+   "type": "sba",
+   "stem": "Thyroid follicles store thyroglobulin in:",
+   "options": [
+    "Parafollicular cells",
+    "The colloid within the follicle lumen",
+    "The stroma",
+    "Capillaries",
+    "Chief cells"
+   ],
+   "answer": 1,
+   "explanation": "Active follicles have tall cells, little colloid and resorption vacuoles; inactive ones are flat with abundant colloid.",
+   "links": [
+    "thyroid gland"
+   ]
+  },
+  {
+   "id": "H-endo-05",
+   "type": "sba",
+   "stem": "Parafollicular (C) cells of the thyroid secrete:",
+   "options": [
+    "T3",
+    "Calcitonin",
+    "Parathyroid hormone",
+    "Thyroglobulin",
+    "TSH"
+   ],
+   "answer": 1,
+   "explanation": "C cells are neural crest derived; medullary thyroid carcinoma arises from them (MEN 2).",
+   "links": [
+    "parafollicular cells"
+   ]
+  },
+  {
+   "id": "H-endo-06",
+   "type": "sba",
+   "stem": "Graves disease histology shows:",
+   "options": [
+    "Atrophic follicles with lymphoid follicles",
+    "Tall hyperplastic follicular cells with scalloped pale colloid",
+    "Granulomas",
+    "Fibrosis only",
+    "Psammoma bodies"
+   ],
+   "answer": 1,
+   "explanation": "TSH-receptor-stimulating antibodies drive hyperplasia; Hashimoto thyroiditis shows lymphoid follicles and Hürthle cells.",
+   "links": []
+  },
+  {
+   "id": "H-endo-07",
+   "type": "sba",
+   "stem": "Papillary thyroid carcinoma is recognised by:",
+   "options": [
+    "Amyloid stroma",
+    "Orphan Annie eye nuclei, nuclear grooves and psammoma bodies",
+    "Vascular invasion only",
+    "Anaplastic giant cells",
+    "Calcitonin"
+   ],
+   "answer": 1,
+   "explanation": "It is the commonest thyroid cancer, with good prognosis and lymphatic spread.",
+   "links": []
+  },
+  {
+   "id": "H-endo-08",
+   "type": "sba",
+   "stem": "The parathyroid chief cells secrete:",
+   "options": [
+    "Calcitonin",
+    "Parathyroid hormone",
+    "Aldosterone",
+    "Thyroxine",
+    "Vitamin D"
+   ],
+   "answer": 1,
+   "explanation": "Oxyphil cells increase with age; their function is uncertain.",
+   "links": [
+    "parathyroid gland"
+   ]
+  },
+  {
+   "id": "H-endo-09",
+   "type": "sba",
+   "stem": "The zona glomerulosa of the adrenal cortex secretes:",
+   "options": [
+    "Cortisol",
+    "Aldosterone",
+    "Androgens",
+    "Adrenaline",
+    "Noradrenaline"
+   ],
+   "answer": 1,
+   "explanation": "Salt (glomerulosa), sugar (fasciculata), sex (reticularis): the deeper the zone, the sweeter.",
+   "links": [
+    "adrenal cortex"
+   ]
+  },
+  {
+   "id": "H-endo-10",
+   "type": "sba",
+   "stem": "Cells of the zona fasciculata appear pale and foamy because they contain:",
+   "options": [
+    "Glycogen",
+    "Many lipid droplets",
+    "Secretory granules of protein",
+    "Mucus",
+    "Melanin"
+   ],
+   "answer": 1,
+   "explanation": "Spongiocytes store cholesterol esters for cortisol synthesis.",
+   "links": [
+    "zona fasciculata"
+   ]
+  },
+  {
+   "id": "H-endo-11",
+   "type": "sba",
+   "stem": "Chromaffin cells of the adrenal medulla derive from:",
+   "options": [
+    "Mesoderm",
+    "Neural crest",
+    "Endoderm",
+    "Surface ectoderm",
+    "Intermediate mesoderm"
+   ],
+   "answer": 1,
+   "explanation": "They are modified postganglionic sympathetic neurons innervated by preganglionic fibres; phaeochromocytoma arises from them.",
+   "links": [
+    "adrenal medulla"
+   ]
+  },
+  {
+   "id": "H-endo-12",
+   "type": "sba",
+   "stem": "The adrenal medulla receives blood rich in cortisol, which:",
+   "options": [
+    "Inhibits catecholamines",
+    "Induces PNMT to convert noradrenaline to adrenaline",
+    "Has no effect",
+    "Destroys chromaffin cells",
+    "Stimulates aldosterone"
+   ],
+   "answer": 1,
+   "explanation": "Corticomedullary portal flow carries cortisol that induces phenylethanolamine N-methyltransferase.",
+   "links": []
+  },
+  {
+   "id": "H-endo-13",
+   "type": "sba",
+   "stem": "Pinealocytes secrete:",
+   "options": [
+    "Melatonin",
+    "Serotonin only",
+    "Oxytocin",
+    "Calcitonin",
+    "Prolactin"
+   ],
+   "answer": 0,
+   "explanation": "Melatonin release is high in darkness; corpora arenacea (brain sand) calcify with age.",
+   "links": [
+    "pineal gland"
+   ]
+  },
+  {
+   "id": "H-endo-14",
+   "type": "sba",
+   "stem": "A pituitary adenoma pressing on the optic chiasm classically causes:",
+   "options": [
+    "Monocular blindness",
+    "Bitemporal hemianopia",
+    "Homonymous hemianopia",
+    "Central scotoma",
+    "Diplopia only"
+   ],
+   "answer": 1,
+   "explanation": "Crossing nasal retinal fibres in the chiasm carry temporal field vision.",
+   "links": []
+  },
+  {
+   "id": "H-endo-15",
+   "type": "sba",
+   "stem": "Cushing syndrome from long-term steroid therapy causes the adrenal cortex to:",
+   "options": [
+    "Hypertrophy",
+    "Atrophy of fasciculata and reticularis",
+    "Become fibrotic in the medulla",
+    "Develop tumours",
+    "Stay unchanged"
+   ],
+   "answer": 1,
+   "explanation": "Exogenous steroids suppress ACTH, so the ACTH-dependent zones atrophy; glomerulosa (renin-angiotensin) is spared.",
+   "links": []
+  },
+  {
+   "id": "H-endo-16",
+   "type": "sba",
+   "stem": "Hypophyseal portal vessels carry releasing hormones from the:",
+   "options": [
+    "Posterior pituitary to the anterior pituitary",
+    "Median eminence of the hypothalamus to the anterior pituitary",
+    "Anterior pituitary to the hypothalamus",
+    "Pineal gland to the pituitary",
+    "Thyroid to the pituitary"
+   ],
+   "answer": 1,
+   "explanation": "Primary capillaries in the median eminence collect releasing hormones and drain to secondary capillaries of the pars distalis.",
+   "links": []
+  },
+  {
+   "id": "H-endo-17",
+   "type": "sba",
+   "stem": "Thyroid hormone synthesis involves iodination of tyrosine residues on thyroglobulin:",
+   "options": [
+    "Inside the cell nucleus",
+    "At the apical surface of follicular cells in the colloid by thyroid peroxidase",
+    "In the bloodstream",
+    "In the C cells",
+    "In the liver"
+   ],
+   "answer": 1,
+   "explanation": "Thyroglobulin is then endocytosed and digested in lysosomes to release T4 and T3.",
+   "links": []
+  },
+  {
+   "id": "H-endo-18",
+   "type": "sba",
+   "stem": "Addison disease (primary adrenal insufficiency) causes skin hyperpigmentation because:",
+   "options": [
+    "Melanocytes multiply",
+    "Raised ACTH (from POMC) stimulates melanocytes",
+    "Cortisol stimulates melanin",
+    "Aldosterone excess",
+    "Iron deposition"
+   ],
+   "answer": 1,
+   "explanation": "POMC cleavage produces both ACTH and MSH.",
+   "links": []
+  },
+  {
+   "id": "H-endo-19",
+   "type": "sba",
+   "stem": "Pituicytes are:",
+   "options": [
+    "Hormone-secreting cells",
+    "Glial cells of the posterior pituitary",
+    "Acidophils",
+    "Chromophobes",
+    "Folliculostellate cells"
+   ],
+   "answer": 1,
+   "explanation": "The neurohypophysis contains unmyelinated axons, pituicytes and fenestrated capillaries.",
+   "links": []
+  },
+  {
+   "id": "H-endo-20",
+   "type": "sba",
+   "stem": "The thyroid develops from:",
+   "options": [
+    "Third pharyngeal pouch",
+    "An endodermal diverticulum at the foramen caecum of the tongue",
+    "Rathke pouch",
+    "Neural crest only",
+    "Fourth pharyngeal arch"
+   ],
+   "answer": 1,
+   "explanation": "It descends along the thyroglossal duct; remnants form thyroglossal cysts in the midline.",
+   "links": []
+  }
+ ]
+}

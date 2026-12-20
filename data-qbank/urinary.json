@@ -1,0 +1,326 @@
+{
+ "id": "urinary",
+ "title": "Urinary system",
+ "questions": [
+  {
+   "id": "H-urinary-01",
+   "type": "sba",
+   "stem": "The glomerular filtration barrier consists of:",
+   "options": [
+    "Endothelium only",
+    "Fenestrated endothelium, glomerular basement membrane and podocyte slit diaphragms",
+    "Mesangial cells and macula densa",
+    "Proximal tubule cells",
+    "Parietal Bowman capsule"
+   ],
+   "answer": 1,
+   "explanation": "The negatively charged GBM and nephrin-containing slit diaphragms limit passage of albumin.",
+   "links": [
+    "glomerulus"
+   ]
+  },
+  {
+   "id": "H-urinary-02",
+   "type": "sba",
+   "stem": "Podocytes are the:",
+   "options": [
+    "Parietal cells of Bowman capsule",
+    "Visceral epithelial cells of Bowman capsule with interdigitating foot processes",
+    "Mesangial cells",
+    "Juxtaglomerular cells",
+    "Macula densa cells"
+   ],
+   "answer": 1,
+   "explanation": "Effacement of foot processes is the key change of minimal change disease, causing nephrotic syndrome.",
+   "links": [
+    "podocytes"
+   ]
+  },
+  {
+   "id": "H-urinary-03",
+   "type": "sba",
+   "stem": "The proximal convoluted tubule is recognised by:",
+   "options": [
+    "Clear cells with few organelles",
+    "Eosinophilic cuboidal cells with a brush border and a small irregular lumen",
+    "Thin squamous cells",
+    "Ciliated cells",
+    "Transitional epithelium"
+   ],
+   "answer": 1,
+   "explanation": "It reabsorbs about two thirds of filtered sodium and water, all glucose and amino acids; microvilli and basal mitochondria fill the cells.",
+   "links": [
+    "proximal convoluted tubule"
+   ]
+  },
+  {
+   "id": "H-urinary-04",
+   "type": "sba",
+   "stem": "The macula densa is a group of specialised cells in the wall of the:",
+   "options": [
+    "Proximal tubule",
+    "Distal tubule where it touches its own glomerulus",
+    "Afferent arteriole",
+    "Collecting duct",
+    "Loop of Henle thin limb"
+   ],
+   "answer": 1,
+   "explanation": "Macula densa cells sense tubular NaCl and signal renin release and tubuloglomerular feedback.",
+   "links": [
+    "juxtaglomerular apparatus"
+   ]
+  },
+  {
+   "id": "H-urinary-05",
+   "type": "sba",
+   "stem": "Renin is secreted by:",
+   "options": [
+    "Macula densa cells",
+    "Juxtaglomerular cells, modified smooth muscle of the afferent arteriole",
+    "Podocytes",
+    "Mesangial cells",
+    "Proximal tubule cells"
+   ],
+   "answer": 1,
+   "explanation": "JG cells contain renin granules and respond to low perfusion pressure and sympathetic stimulation.",
+   "links": [
+    "juxtaglomerular apparatus"
+   ]
+  },
+  {
+   "id": "H-urinary-06",
+   "type": "sba",
+   "stem": "Mesangial cells:",
+   "options": [
+    "Form the filtration slits",
+    "Support capillary loops, phagocytose trapped proteins and can contract",
+    "Secrete renin",
+    "Line Bowman space",
+    "Reabsorb glucose"
+   ],
+   "answer": 1,
+   "explanation": "IgA nephropathy deposits IgA in the mesangium.",
+   "links": []
+  },
+  {
+   "id": "H-urinary-07",
+   "type": "sba",
+   "stem": "Aquaporin-2 channels inserted under ADH control are located in the:",
+   "options": [
+    "Proximal tubule",
+    "Collecting duct principal cells",
+    "Thin descending limb",
+    "Macula densa",
+    "Podocytes"
+   ],
+   "answer": 1,
+   "explanation": "ADH (vasopressin) drives AQP2 into the apical membrane, concentrating urine.",
+   "links": [
+    "collecting duct"
+   ]
+  },
+  {
+   "id": "H-urinary-08",
+   "type": "sba",
+   "stem": "Intercalated cells of the collecting duct mainly:",
+   "options": [
+    "Reabsorb sodium",
+    "Regulate acid-base balance by secreting H+ or bicarbonate",
+    "Secrete renin",
+    "Make erythropoietin",
+    "Filter blood"
+   ],
+   "answer": 1,
+   "explanation": "Type A cells secrete acid; type B cells secrete bicarbonate.",
+   "links": []
+  },
+  {
+   "id": "H-urinary-09",
+   "type": "sba",
+   "stem": "The thin limb of the loop of Henle is lined by:",
+   "options": [
+    "Cuboidal cells with brush border",
+    "Simple squamous epithelium",
+    "Transitional epithelium",
+    "Columnar epithelium",
+    "Ciliated cells"
+   ],
+   "answer": 1,
+   "explanation": "Thin limbs look like capillaries but lack blood cells; they help create the medullary gradient.",
+   "links": [
+    "loop of Henle"
+   ]
+  },
+  {
+   "id": "H-urinary-10",
+   "type": "sba",
+   "stem": "The renal corpuscle consists of:",
+   "options": [
+    "Glomerulus and Bowman capsule",
+    "Proximal and distal tubules",
+    "Collecting duct and papilla",
+    "Medullary rays",
+    "Arcuate vessels"
+   ],
+   "answer": 0,
+   "explanation": "Renal corpuscles lie only in the cortex.",
+   "links": [
+    "renal corpuscle"
+   ]
+  },
+  {
+   "id": "H-urinary-11",
+   "type": "sba",
+   "stem": "Medullary rays in the cortex contain:",
+   "options": [
+    "Glomeruli",
+    "Straight tubules and collecting ducts",
+    "Arcuate arteries",
+    "Calyces",
+    "Fat"
+   ],
+   "answer": 1,
+   "explanation": "Medullary rays extend from the medulla into the cortex and form the centre of a renal lobule.",
+   "links": []
+  },
+  {
+   "id": "H-urinary-12",
+   "type": "sba",
+   "stem": "The ureter wall has a muscle coat arranged in its upper part as:",
+   "options": [
+    "Outer circular, inner longitudinal",
+    "Inner longitudinal and outer circular, with a third outer longitudinal layer in the lower third",
+    "Skeletal muscle",
+    "Single oblique layer",
+    "No muscle"
+   ],
+   "answer": 1,
+   "explanation": "Peristalsis carries urine to the bladder; the lumen is star-shaped and lined by urothelium.",
+   "links": [
+    "ureter"
+   ]
+  },
+  {
+   "id": "H-urinary-13",
+   "type": "sba",
+   "stem": "The urinary bladder trigone differs in that its mucosa is:",
+   "options": [
+    "Rugose when empty",
+    "Smooth whether full or empty",
+    "Keratinised",
+    "Columnar",
+    "Ciliated"
+   ],
+   "answer": 1,
+   "explanation": "The trigone derives from the mesonephric ducts and is firmly attached to the muscle.",
+   "links": []
+  },
+  {
+   "id": "H-urinary-14",
+   "type": "sba",
+   "stem": "Erythropoietin is produced by:",
+   "options": [
+    "Podocytes",
+    "Peritubular interstitial fibroblast-like cells in the cortex",
+    "Proximal tubule cells",
+    "Juxtaglomerular cells",
+    "Macula densa"
+   ],
+   "answer": 1,
+   "explanation": "Hypoxia sensed in the cortex increases EPO; it is lost in chronic kidney disease.",
+   "links": []
+  },
+  {
+   "id": "H-urinary-15",
+   "type": "sba",
+   "stem": "Acute tubular necrosis most often damages the:",
+   "options": [
+    "Glomeruli",
+    "Proximal tubule and thick ascending limb",
+    "Collecting ducts only",
+    "Renal pelvis",
+    "Ureters"
+   ],
+   "answer": 1,
+   "explanation": "These metabolically active segments are vulnerable to ischaemia and toxins such as aminoglycosides.",
+   "links": []
+  },
+  {
+   "id": "H-urinary-16",
+   "type": "sba",
+   "stem": "The kidney hormone calcitriol is produced by 1-alpha-hydroxylase in the:",
+   "options": [
+    "Glomerulus",
+    "Proximal tubule",
+    "Collecting duct",
+    "Macula densa",
+    "Medullary interstitium"
+   ],
+   "answer": 1,
+   "explanation": "PTH stimulates 1-alpha-hydroxylase in proximal tubule cells.",
+   "links": []
+  },
+  {
+   "id": "H-urinary-17",
+   "type": "sba",
+   "stem": "The female urethra is lined near the bladder by:",
+   "options": [
+    "Keratinised epithelium",
+    "Urothelium, changing to stratified squamous near the external orifice",
+    "Simple columnar only",
+    "Ciliated epithelium",
+    "Simple squamous"
+   ],
+   "answer": 1,
+   "explanation": "Urethral epithelium changes along its length in both sexes.",
+   "links": []
+  },
+  {
+   "id": "H-urinary-18",
+   "type": "sba",
+   "stem": "Diabetic nephropathy shows nodular glomerulosclerosis known as:",
+   "options": [
+    "Crescents",
+    "Kimmelstiel-Wilson nodules",
+    "Spike and dome",
+    "Wire loops",
+    "Tram-tracks"
+   ],
+   "answer": 1,
+   "explanation": "Nodules of mesangial matrix and thickened GBM cause proteinuria.",
+   "links": []
+  },
+  {
+   "id": "H-urinary-19",
+   "type": "sba",
+   "stem": "Crescents in Bowman space are seen in:",
+   "options": [
+    "Minimal change disease",
+    "Rapidly progressive glomerulonephritis",
+    "Membranous nephropathy",
+    "Diabetic nephropathy",
+    "IgA nephropathy always"
+   ],
+   "answer": 1,
+   "explanation": "Crescents are proliferating parietal cells and macrophages with fibrin, signalling severe glomerular injury.",
+   "links": []
+  },
+  {
+   "id": "H-urinary-20",
+   "type": "sba",
+   "stem": "Distal convoluted tubule cells compared with proximal ones are:",
+   "options": [
+    "Taller with a brush border",
+    "Smaller, paler, with more nuclei per section and no brush border, giving a wider clear lumen",
+    "Squamous",
+    "Ciliated",
+    "Transitional"
+   ],
+   "answer": 1,
+   "explanation": "The DCT reabsorbs NaCl (thiazide target) and calcium under PTH.",
+   "links": [
+    "distal convoluted tubule"
+   ]
+  }
+ ]
+}

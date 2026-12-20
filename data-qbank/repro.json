@@ -1,0 +1,338 @@
+{
+ "id": "repro",
+ "title": "Reproductive systems",
+ "questions": [
+  {
+   "id": "H-repro-01",
+   "type": "sba",
+   "stem": "Sertoli cells:",
+   "options": [
+    "Secrete testosterone",
+    "Support spermatogenesis, form the blood-testis barrier and secrete androgen-binding protein and inhibin",
+    "Are germ cells",
+    "Lie in the interstitium",
+    "Secrete LH"
+   ],
+   "answer": 1,
+   "explanation": "Tight junctions between Sertoli cells divide the epithelium into basal and adluminal compartments.",
+   "links": [
+    "Sertoli cells"
+   ]
+  },
+  {
+   "id": "H-repro-02",
+   "type": "sba",
+   "stem": "Leydig cells:",
+   "options": [
+    "Are in the seminiferous tubules",
+    "Lie in the interstitium and secrete testosterone in response to LH",
+    "Make sperm",
+    "Respond to FSH",
+    "Secrete inhibin"
+   ],
+   "answer": 1,
+   "explanation": "They are eosinophilic steroid-secreting cells, sometimes with Reinke crystals.",
+   "links": [
+    "Leydig cells"
+   ]
+  },
+  {
+   "id": "H-repro-03",
+   "type": "sba",
+   "stem": "Spermiogenesis is:",
+   "options": [
+    "Mitosis of spermatogonia",
+    "The transformation of spermatids into spermatozoa without division",
+    "Meiosis I",
+    "Release of sperm into the lumen",
+    "Maturation in the epididymis"
+   ],
+   "answer": 1,
+   "explanation": "Acrosome formation, nuclear condensation, flagellum growth and loss of cytoplasm.",
+   "links": []
+  },
+  {
+   "id": "H-repro-04",
+   "type": "sba",
+   "stem": "Spermatozoa gain motility and the ability to fertilise during:",
+   "options": [
+    "Spermiogenesis",
+    "Passage through the epididymis (maturation) and capacitation in the female tract",
+    "Meiosis",
+    "Mixing with seminal vesicle fluid only",
+    "Storage in the vas deferens"
+   ],
+   "answer": 1,
+   "explanation": "Sperm mature in the epididymis; capacitation occurs in the female tract.",
+   "links": [
+    "epididymis"
+   ]
+  },
+  {
+   "id": "H-repro-05",
+   "type": "sba",
+   "stem": "The seminal vesicle secretion is rich in:",
+   "options": [
+    "Acid phosphatase and PSA",
+    "Fructose",
+    "Mucus only",
+    "Testosterone",
+    "Zinc"
+   ],
+   "answer": 1,
+   "explanation": "Fructose fuels sperm; the prostate adds PSA, acid phosphatase and citrate.",
+   "links": [
+    "seminal vesicle"
+   ]
+  },
+  {
+   "id": "H-repro-06",
+   "type": "sba",
+   "stem": "Corpora amylacea are typical of the:",
+   "options": [
+    "Seminal vesicle",
+    "Prostate",
+    "Testis",
+    "Epididymis",
+    "Bulbourethral gland"
+   ],
+   "answer": 1,
+   "explanation": "Concentric glycoprotein concretions in prostatic glands increase with age.",
+   "links": [
+    "prostate"
+   ]
+  },
+  {
+   "id": "H-repro-07",
+   "type": "sba",
+   "stem": "Benign prostatic hyperplasia arises mainly in the:",
+   "options": [
+    "Peripheral zone",
+    "Transition zone around the urethra",
+    "Central zone",
+    "Anterior fibromuscular stroma",
+    "Seminal vesicles"
+   ],
+   "answer": 1,
+   "explanation": "Carcinoma arises mostly in the peripheral zone, felt on rectal examination.",
+   "links": []
+  },
+  {
+   "id": "H-repro-08",
+   "type": "sba",
+   "stem": "Primordial follicles consist of:",
+   "options": [
+    "Oocyte with multiple layers of granulosa",
+    "Primary oocyte surrounded by a single layer of flat follicular cells",
+    "Antrum and corona radiata",
+    "Corpus luteum",
+    "Theca cells only"
+   ],
+   "answer": 1,
+   "explanation": "Primary oocytes are arrested in prophase of meiosis I from before birth.",
+   "links": [
+    "primordial follicle"
+   ]
+  },
+  {
+   "id": "H-repro-09",
+   "type": "sba",
+   "stem": "The zona pellucida is:",
+   "options": [
+    "Granulosa cells",
+    "A glycoprotein layer between the oocyte and granulosa cells",
+    "The theca",
+    "The antrum",
+    "Cumulus oophorus"
+   ],
+   "answer": 1,
+   "explanation": "ZP3 binds sperm and triggers the acrosome reaction.",
+   "links": [
+    "zona pellucida"
+   ]
+  },
+  {
+   "id": "H-repro-10",
+   "type": "sba",
+   "stem": "Theca interna cells produce:",
+   "options": [
+    "Oestrogen directly",
+    "Androgens that granulosa cells convert to oestrogen by aromatase",
+    "Progesterone only",
+    "Inhibin",
+    "FSH"
+   ],
+   "answer": 1,
+   "explanation": "This is the two-cell model: LH stimulates theca, FSH stimulates granulosa aromatase.",
+   "links": [
+    "theca"
+   ]
+  },
+  {
+   "id": "H-repro-11",
+   "type": "sba",
+   "stem": "The corpus luteum secretes mainly:",
+   "options": [
+    "Oestrogen only",
+    "Progesterone and oestrogen",
+    "FSH",
+    "LH",
+    "Prolactin"
+   ],
+   "answer": 1,
+   "explanation": "It forms from granulosa lutein and theca lutein cells after ovulation; hCG maintains it in pregnancy.",
+   "links": [
+    "corpus luteum"
+   ]
+  },
+  {
+   "id": "H-repro-12",
+   "type": "sba",
+   "stem": "The endometrium in the secretory phase shows:",
+   "options": [
+    "Straight narrow glands",
+    "Coiled glands with secretions and oedematous stroma",
+    "Shedding of the basal layer",
+    "Squamous metaplasia",
+    "Keratin"
+   ],
+   "answer": 1,
+   "explanation": "Progesterone after ovulation makes glands tortuous with subnuclear then luminal secretion.",
+   "links": [
+    "endometrium"
+   ]
+  },
+  {
+   "id": "H-repro-13",
+   "type": "sba",
+   "stem": "The layer of endometrium that is shed at menstruation is the:",
+   "options": [
+    "Stratum basalis",
+    "Stratum functionalis",
+    "Myometrium",
+    "Perimetrium",
+    "Basal lamina"
+   ],
+   "answer": 1,
+   "explanation": "Spiral arteries constrict when progesterone falls; the basalis regenerates the functionalis.",
+   "links": [
+    "endometrium"
+   ]
+  },
+  {
+   "id": "H-repro-14",
+   "type": "sba",
+   "stem": "The uterine tube epithelium contains:",
+   "options": [
+    "Stratified squamous cells",
+    "Ciliated and secretory (peg) cells",
+    "Goblet cells",
+    "Transitional cells",
+    "Keratinised cells"
+   ],
+   "answer": 1,
+   "explanation": "Cilia beat towards the uterus; damage after salpingitis predisposes to ectopic pregnancy.",
+   "links": [
+    "uterine tube"
+   ]
+  },
+  {
+   "id": "H-repro-15",
+   "type": "sba",
+   "stem": "The ectocervix is covered by:",
+   "options": [
+    "Simple columnar mucinous epithelium",
+    "Non-keratinised stratified squamous epithelium",
+    "Transitional epithelium",
+    "Ciliated epithelium",
+    "Simple cuboidal"
+   ],
+   "answer": 1,
+   "explanation": "The transformation zone, where columnar meets squamous epithelium, is where HPV-related neoplasia arises.",
+   "links": [
+    "cervix"
+   ]
+  },
+  {
+   "id": "H-repro-16",
+   "type": "sba",
+   "stem": "The vagina has no glands; it is lubricated by:",
+   "options": [
+    "Vaginal glands",
+    "Cervical mucus and transudate, plus Bartholin glands at the vestibule",
+    "Sebaceous glands",
+    "Sweat glands",
+    "Bulbourethral glands"
+   ],
+   "answer": 1,
+   "explanation": "The vaginal epithelium stores glycogen, fermented by lactobacilli to lactic acid.",
+   "links": [
+    "vagina"
+   ]
+  },
+  {
+   "id": "H-repro-17",
+   "type": "sba",
+   "stem": "In the lactating breast, milk lipid is released by:",
+   "options": [
+    "Holocrine secretion",
+    "Apocrine secretion",
+    "Merocrine secretion only",
+    "Diffusion",
+    "Myoepithelial cells"
+   ],
+   "answer": 1,
+   "explanation": "Fat droplets leave with a thin rim of cytoplasm; proteins leave by exocytosis.",
+   "links": [
+    "mammary gland"
+   ]
+  },
+  {
+   "id": "H-repro-18",
+   "type": "sba",
+   "stem": "Placental chorionic villi in late pregnancy are covered mainly by:",
+   "options": [
+    "Cytotrophoblast only",
+    "Syncytiotrophoblast, with sparse cytotrophoblast",
+    "Amnion",
+    "Decidua",
+    "Endometrial glands"
+   ],
+   "answer": 1,
+   "explanation": "The syncytiotrophoblast secretes hCG and other hormones and forms the barrier between maternal and fetal blood.",
+   "links": [
+    "placenta"
+   ]
+  },
+  {
+   "id": "H-repro-19",
+   "type": "sba",
+   "stem": "Atretic follicles are:",
+   "options": [
+    "Follicles about to ovulate",
+    "Degenerating follicles",
+    "Corpora albicantia",
+    "Primary follicles",
+    "Cysts"
+   ],
+   "answer": 1,
+   "explanation": "Most follicles undergo atresia; only about 400 ovulate in a lifetime.",
+   "links": []
+  },
+  {
+   "id": "H-repro-20",
+   "type": "sba",
+   "stem": "The penis erectile tissue consists of:",
+   "options": [
+    "Skeletal muscle",
+    "Vascular spaces lined by endothelium and surrounded by smooth muscle trabeculae",
+    "Cartilage",
+    "Bone",
+    "Adipose tissue"
+   ],
+   "answer": 1,
+   "explanation": "Nitric oxide relaxes the trabecular smooth muscle, filling the spaces with blood; sildenafil prolongs this.",
+   "links": []
+  }
+ ]
+}

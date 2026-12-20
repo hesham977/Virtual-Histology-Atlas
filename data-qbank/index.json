@@ -1,0 +1,84 @@
+{
+ "sets": [
+  {
+   "id": "cell",
+   "file": "cell.json",
+   "n": 20
+  },
+  {
+   "id": "epith",
+   "file": "epith.json",
+   "n": 20
+  },
+  {
+   "id": "conn",
+   "file": "conn.json",
+   "n": 20
+  },
+  {
+   "id": "bone",
+   "file": "bone.json",
+   "n": 20
+  },
+  {
+   "id": "muscle",
+   "file": "muscle.json",
+   "n": 20
+  },
+  {
+   "id": "nerve",
+   "file": "nerve.json",
+   "n": 20
+  },
+  {
+   "id": "blood",
+   "file": "blood.json",
+   "n": 20
+  },
+  {
+   "id": "cvs",
+   "file": "cvs.json",
+   "n": 20
+  },
+  {
+   "id": "lymph",
+   "file": "lymph.json",
+   "n": 20
+  },
+  {
+   "id": "skin",
+   "file": "skin.json",
+   "n": 20
+  },
+  {
+   "id": "resp",
+   "file": "resp.json",
+   "n": 20
+  },
+  {
+   "id": "gi",
+   "file": "gi.json",
+   "n": 20
+  },
+  {
+   "id": "glands",
+   "file": "glands.json",
+   "n": 20
+  },
+  {
+   "id": "urinary",
+   "file": "urinary.json",
+   "n": 20
+  },
+  {
+   "id": "endo",
+   "file": "endo.json",
+   "n": 20
+  },
+  {
+   "id": "repro",
+   "file": "repro.json",
+   "n": 20
+  }
+ ]
+}

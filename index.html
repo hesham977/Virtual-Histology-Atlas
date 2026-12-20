@@ -6,8 +6,8 @@
 <title>Virtual Histology Atlas</title>
 <meta name="description" content="Free virtual histology atlas: 1,117 labelled light and electron micrographs of cells, tissues and organ systems, with on-demand labels, zoom and self-tests, in 10 languages.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23161719'/%3E%3Cpath d='M9 23 23 9' stroke='%23e7c98f' stroke-width='3.2' stroke-linecap='round'/%3E%3Ccircle cx='8' cy='21' r='2.6' fill='%23e7c98f'/%3E%3Ccircle cx='11' cy='24' r='2.6' fill='%23e7c98f'/%3E%3Ccircle cx='21' cy='8' r='2.6' fill='%23e7c98f'/%3E%3Ccircle cx='24' cy='11' r='2.6' fill='%23e7c98f'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=ui13">
-<link rel="stylesheet" href="site.css?v=ui13">
+<link rel="stylesheet" href="style.css?v=ui14">
+<link rel="stylesheet" href="site.css?v=ui14">
 <script>try{var th=localStorage.getItem('atlas.theme');if(th)document.documentElement.dataset.theme=th}catch(e){}</script>
 </head>
 <body class="rad histoSite">
@@ -41,6 +41,16 @@
     <h3><span data-i18n="h_test">Test yourself</span></h3>
     <button id="hQuiz" data-i18n="h_quiz">Name the highlighted structure</button>
     <div id="hQ"></div>
+    <h3><span data-i18n="mode_mcq">Question bank</span></h3>
+    <p class="hint" data-i18n="qb_intro_h"></p>
+    <div class="chips" id="quizMode"><button data-m="mcq" class="on" data-i18n="mode_mcq">Question bank</button><button data-m="case" data-i18n="mode_case">Clinical cases</button></div>
+    <h4 id="qbSetsH" data-i18n="qb_sets">Question sets</h4>
+    <div class="chips multi" id="qbSets"></div>
+    <h4 id="csListH" data-i18n="cs_pick" hidden>Choose a case</h4>
+    <div id="csList" hidden></div>
+    <h4 id="quizLenH" data-i18n="questions">Questions</h4>
+    <div class="chips" id="quizLen"><button data-n="10" class="on">10</button><button data-n="20">20</button><button data-n="30">30</button></div>
+    <button id="quizStart" class="gold big" data-i18n="start_quiz">Start quiz</button>
     <h3><span data-i18n="h_chapters">Chapters</span></h3>
     <div id="hNav"></div>
     <details class="fold"><summary><span data-i18n="h_about">About these images</span><svg class="chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
@@ -49,7 +59,7 @@
   <div id="stats" hidden></div>
   <footer>
     <p>&copy; 2026 Prof. Hesham N. Mustafa. Interface, software, chapter layout and translations. Underlying images, labels and descriptions remain the property of their owners under the licences below.</p>
-    <p>Images, labels and descriptions: <a href="https://digitalhistology.org" target="_blank" rel="noopener">Digital Histology</a>, Virginia Commonwealth University (A. S. Pakurar, J. W. Bigbee), licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>, adapted (see <a href="ATTRIBUTION.md">ATTRIBUTION</a>); some images from the University of Michigan Histology collection under the same licence. This site and its data are shared under the same licence. Code: MIT. Part of a set with the <a href="https://hesham977.github.io/Anatomy-Atlas/">3D Anatomy Atlas</a> and the <a href="https://hesham977.github.io/Virtual-Embryology-Atlas/">Virtual Embryology Atlas</a>. Free, non-commercial educational use; not a diagnostic tool.</p>
+    <p>Images, labels and descriptions: <a href="https://digitalhistology.org" target="_blank" rel="noopener">Digital Histology</a>, Virginia Commonwealth University (A. S. Pakurar, J. W. Bigbee), licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>, adapted (see <a href="ATTRIBUTION.md">ATTRIBUTION</a>); some images from the University of Michigan Histology collection under the same licence. This site and its data are shared under the same licence. Code: MIT. Part of a set with the <a href="https://hesham977.github.io/Anatomy-Atlas/">3D Anatomy Atlas</a> and the <a href="https://hesham977.github.io/Virtual-Embryology-Atlas/">Virtual Embryology Atlas</a>. Question bank and clinical cases: original material written for this atlas. Free, non-commercial educational use; not a diagnostic tool.</p>
   </footer>
 </aside>
 
@@ -66,7 +76,25 @@
   <div id="hBusy" hidden><div class="spin"></div></div>
 </section>
 
-<script type="module" src="site.js?v=ui13"></script>
-<script type="module" src="stats.js?v=ui13"></script>
+<section id="qbCard" hidden>
+  <div class="qtop"><span id="qbProg"></span><span id="qbScore"></span><button id="qbExit" class="link" data-i18n="exit">Exit</button></div>
+  <div id="qbCase" hidden><b id="qbCaseT"></b><p id="qbCaseS"></p></div>
+  <p id="qbStem"></p>
+  <div id="qbOpts"></div>
+  <div id="qbFb" hidden></div>
+  <button id="qbNext" class="gold" hidden></button>
+</section>
+<section id="qbEnd" hidden>
+  <div class="card">
+    <h2 id="qbEndTitle"></h2>
+    <div id="qbKey" hidden><b data-i18n="cs_key">Key points</b><p id="qbKeyT"></p></div>
+    <ul id="qbMissed"></ul>
+    <div class="row"><button id="qbRetry" class="gold" data-i18n="qb_retry">Retry the missed questions</button><button id="qbNextCase" class="gold" data-i18n="cs_next" hidden>Next case</button><button id="qbEndClose" data-i18n="close">Close</button></div>
+  </div>
+</section>
+
+<script type="module" src="site.js?v=ui14"></script>
+<script type="module" src="qbank.js?v=ui14"></script>
+<script type="module" src="stats.js?v=ui14"></script>
 </body>
 </html>

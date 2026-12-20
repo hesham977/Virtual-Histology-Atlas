@@ -1,0 +1,2205 @@
+{
+ "cases": [
+  {
+   "region": "cell",
+   "title": "Chronic cough and infertility",
+   "scenario": "A 28-year-old man has had sinusitis and a productive cough since childhood. He and his wife have been unable to conceive. Chest X-ray shows the heart on the right side. Semen analysis shows normal sperm count but no motile sperm.",
+   "questions": [
+    {
+     "stem": "Which structure is most likely defective?",
+     "options": [
+      "Microvilli",
+      "Dynein arms of the ciliary axoneme",
+      "Tight junctions",
+      "Desmosomes",
+      "Basal lamina"
+     ],
+     "answer": 1,
+     "explanation": "Axonemal dynein drives ciliary and flagellar beating; its absence stops both.",
+     "links": [
+      "cilia"
+     ],
+     "id": "C01a"
+    },
+    {
+     "stem": "The normal ciliary axoneme has which arrangement of microtubules?",
+     "options": [
+      "9 triplets",
+      "9 doublets around 2 central singlets",
+      "13 protofilaments only",
+      "9 doublets with no centre",
+      "Actin core"
+     ],
+     "answer": 1,
+     "explanation": "Cilia have a 9+2 axoneme; basal bodies and centrioles have nine triplets.",
+     "links": [],
+     "id": "C01b"
+    },
+    {
+     "stem": "Why is the heart on the right?",
+     "options": [
+      "Lung collapse",
+      "Nodal cilia that set left-right asymmetry in the embryo do not beat",
+      "Pericardial effusion",
+      "Diaphragmatic hernia",
+      "Pulmonary fibrosis"
+     ],
+     "answer": 1,
+     "explanation": "Without nodal flow, laterality is random, so about half have situs inversus (Kartagener syndrome).",
+     "links": [],
+     "id": "C01c"
+    }
+   ],
+   "key": "Primary ciliary dyskinesia: immotile cilia cause poor mucociliary clearance, bronchiectasis and sinusitis, immotile sperm and, in half, situs inversus.",
+   "id": "C01"
+  },
+  {
+   "region": "cell",
+   "title": "A child who cannot walk well",
+   "scenario": "A 5-year-old boy has difficulty climbing stairs and pushes on his thighs to stand up (Gowers sign). His calves look enlarged. Serum creatine kinase is very high.",
+   "questions": [
+    {
+     "stem": "Which protein is most likely absent?",
+     "options": [
+      "Titin",
+      "Dystrophin",
+      "Desmin",
+      "Myosin",
+      "Actin"
+     ],
+     "answer": 1,
+     "explanation": "Dystrophin links the actin cytoskeleton to the dystroglycan complex and extracellular matrix.",
+     "links": [],
+     "id": "C02a"
+    },
+    {
+     "stem": "What explains the large calves?",
+     "options": [
+      "True muscle hypertrophy",
+      "Replacement of muscle by fat and fibrous tissue (pseudohypertrophy)",
+      "Oedema",
+      "Tumour",
+      "Haematoma"
+     ],
+     "answer": 1,
+     "explanation": "Degenerated fibres are replaced by fat and connective tissue.",
+     "links": [],
+     "id": "C02b"
+    },
+    {
+     "stem": "Inheritance of this disease is:",
+     "options": [
+      "Autosomal dominant",
+      "X-linked recessive",
+      "Mitochondrial",
+      "Autosomal recessive",
+      "Y-linked"
+     ],
+     "answer": 1,
+     "explanation": "The DMD gene is on the X chromosome, so it affects boys.",
+     "links": [],
+     "id": "C02c"
+    }
+   ],
+   "key": "Duchenne dystrophy: loss of dystrophin makes the sarcolemma fragile; fibres die and are replaced by fat and fibrosis. Creatine kinase is very high.",
+   "id": "C02"
+  },
+  {
+   "region": "cell",
+   "title": "Coarse face and claw hands in an infant",
+   "scenario": "An infant has coarse facial features, stiff joints and developmental delay. Fibroblasts contain large inclusions. Lysosomal enzyme levels are high in plasma but low inside cells.",
+   "questions": [
+    {
+     "stem": "Which step in protein targeting is faulty?",
+     "options": [
+      "Signal peptide recognition",
+      "Adding mannose-6-phosphate in the Golgi",
+      "Ubiquitination",
+      "Nuclear import",
+      "Peroxisome import"
+     ],
+     "answer": 1,
+     "explanation": "Without M6P tags, lysosomal enzymes are secreted instead of being delivered to lysosomes.",
+     "links": [
+      "Golgi apparatus"
+     ],
+     "id": "C03a"
+    },
+    {
+     "stem": "The inclusions are:",
+     "options": [
+      "Mitochondria",
+      "Lysosomes filled with undigested material",
+      "Glycogen",
+      "Lipid droplets",
+      "Nuclei"
+     ],
+     "answer": 1,
+     "explanation": "Undegraded substrates accumulate, giving inclusion cells.",
+     "links": [],
+     "id": "C03b"
+    },
+    {
+     "stem": "The disease is named:",
+     "options": [
+      "Tay-Sachs disease",
+      "I-cell disease (mucolipidosis II)",
+      "Zellweger syndrome",
+      "Pompe disease",
+      "Gaucher disease"
+     ],
+     "answer": 1,
+     "explanation": "I-cell disease is caused by deficient N-acetylglucosamine phosphotransferase.",
+     "links": [],
+     "id": "C03c"
+    }
+   ],
+   "key": "Mannose-6-phosphate targets enzymes to lysosomes; when it is missing the enzymes are secreted and cells fill with inclusions (I-cell disease).",
+   "id": "C03"
+  },
+  {
+   "region": "epith",
+   "title": "Heartburn for many years",
+   "scenario": "A 55-year-old man with 15 years of reflux symptoms has endoscopy. The lower oesophagus shows salmon-pink mucosa above the gastro-oesophageal junction. Biopsy shows columnar epithelium with goblet cells.",
+   "questions": [
+    {
+     "stem": "What is the normal epithelium of the oesophagus?",
+     "options": [
+      "Simple columnar",
+      "Non-keratinised stratified squamous",
+      "Keratinised stratified squamous",
+      "Transitional",
+      "Pseudostratified"
+     ],
+     "answer": 1,
+     "explanation": "The oesophagus is lined by non-keratinised stratified squamous epithelium.",
+     "links": [
+      "esophagus"
+     ],
+     "id": "C04a"
+    },
+    {
+     "stem": "This change is an example of:",
+     "options": [
+      "Hyperplasia",
+      "Metaplasia",
+      "Dysplasia",
+      "Atrophy",
+      "Carcinoma in situ"
+     ],
+     "answer": 1,
+     "explanation": "Replacement of one differentiated epithelium by another is metaplasia (Barrett oesophagus).",
+     "links": [],
+     "id": "C04b"
+    },
+    {
+     "stem": "Which cancer is he at increased risk of?",
+     "options": [
+      "Squamous cell carcinoma of the upper oesophagus",
+      "Adenocarcinoma of the lower oesophagus",
+      "Gastric lymphoma",
+      "Leiomyoma",
+      "Small cell carcinoma"
+     ],
+     "answer": 1,
+     "explanation": "Barrett metaplasia can progress through dysplasia to adenocarcinoma.",
+     "links": [],
+     "id": "C04c"
+    }
+   ],
+   "key": "Barrett oesophagus is intestinal metaplasia of the lower oesophagus caused by reflux; it requires surveillance because it predisposes to adenocarcinoma.",
+   "id": "C04"
+  },
+  {
+   "region": "epith",
+   "title": "Blisters in the mouth and on the skin",
+   "scenario": "A 50-year-old woman has painful oral erosions and flaccid skin blisters that rupture easily. Rubbing normal skin separates the epidermis (Nikolsky sign). Biopsy shows separation of keratinocytes above the basal layer.",
+   "questions": [
+    {
+     "stem": "Antibodies are directed against:",
+     "options": [
+      "Hemidesmosomes",
+      "Desmoglein in desmosomes",
+      "Tight junctions",
+      "Type VII collagen",
+      "Gap junctions"
+     ],
+     "answer": 1,
+     "explanation": "Pemphigus vulgaris antibodies target desmoglein 3 (and 1).",
+     "links": [],
+     "id": "C05a"
+    },
+    {
+     "stem": "Immunofluorescence shows:",
+     "options": [
+      "Linear staining at the basement membrane",
+      "Net-like intercellular staining around keratinocytes",
+      "Granular deposits in dermal papillae",
+      "No staining",
+      "Staining of melanocytes"
+     ],
+     "answer": 1,
+     "explanation": "IgG coats keratinocyte surfaces in a fishnet pattern.",
+     "links": [],
+     "id": "C05b"
+    },
+    {
+     "stem": "Bullous pemphigoid differs because its blisters are:",
+     "options": [
+      "Intraepidermal and flaccid",
+      "Subepidermal and tense",
+      "Only in the mouth",
+      "Caused by viruses",
+      "Always fatal"
+     ],
+     "answer": 1,
+     "explanation": "Pemphigoid antibodies target hemidesmosomes, splitting the epidermis from the dermis.",
+     "links": [],
+     "id": "C05c"
+    }
+   ],
+   "key": "Desmosomes hold keratinocytes together: autoantibodies to desmoglein cause intraepidermal, flaccid blisters (pemphigus). Hemidesmosome antibodies cause subepidermal, tense blisters (pemphigoid).",
+   "id": "C05"
+  },
+  {
+   "region": "epith",
+   "title": "Smoker with a hoarse voice",
+   "scenario": "A 62-year-old heavy smoker has a cough. Bronchial biopsy shows the normal lining replaced in places by stratified squamous epithelium, with some atypical cells in the lower third.",
+   "questions": [
+    {
+     "stem": "The normal bronchial epithelium is:",
+     "options": [
+      "Stratified squamous",
+      "Pseudostratified ciliated columnar with goblet cells",
+      "Simple squamous",
+      "Transitional",
+      "Simple cuboidal"
+     ],
+     "answer": 1,
+     "explanation": "Respiratory epithelium clears mucus by ciliary action.",
+     "links": [
+      "pseudostratified columnar epithelium"
+     ],
+     "id": "C06a"
+    },
+    {
+     "stem": "The atypical cells in the lower third of the epithelium indicate:",
+     "options": [
+      "Metaplasia",
+      "Low-grade dysplasia",
+      "Invasive carcinoma",
+      "Hyperplasia",
+      "Normal regeneration"
+     ],
+     "answer": 1,
+     "explanation": "Dysplasia is disordered growth with atypical cells, graded by how much of the thickness is involved.",
+     "links": [],
+     "id": "C06b"
+    },
+    {
+     "stem": "If not stopped, this sequence may lead to:",
+     "options": [
+      "Adenocarcinoma of the stomach",
+      "Squamous cell carcinoma of the bronchus",
+      "Mesothelioma",
+      "Lymphoma",
+      "Sarcoma"
+     ],
+     "answer": 1,
+     "explanation": "Squamous metaplasia, dysplasia, carcinoma in situ and invasion form a stepwise sequence.",
+     "links": [],
+     "id": "C06c"
+    }
+   ],
+   "key": "Smoking converts respiratory epithelium to squamous epithelium (metaplasia); dysplasia may follow and precede squamous carcinoma. Stopping smoking can reverse metaplasia.",
+   "id": "C06"
+  },
+  {
+   "region": "conn",
+   "title": "Bleeding gums on a sailing trip",
+   "scenario": "A 40-year-old man who has eaten only tinned food for months has bleeding swollen gums, bruising, corkscrew hairs and a wound that will not heal.",
+   "questions": [
+    {
+     "stem": "Which vitamin is lacking?",
+     "options": [
+      "Vitamin A",
+      "Vitamin C",
+      "Vitamin D",
+      "Vitamin K",
+      "Vitamin B12"
+     ],
+     "answer": 1,
+     "explanation": "Vitamin C deficiency causes scurvy.",
+     "links": [],
+     "id": "C07a"
+    },
+    {
+     "stem": "The vitamin is a cofactor for:",
+     "options": [
+      "Lysyl oxidase",
+      "Prolyl and lysyl hydroxylase",
+      "Procollagen peptidase",
+      "Collagenase",
+      "Glycosyl transferase"
+     ],
+     "answer": 1,
+     "explanation": "Hydroxylation stabilises the collagen triple helix.",
+     "links": [],
+     "id": "C07b"
+    },
+    {
+     "stem": "Why do vessels bleed easily?",
+     "options": [
+      "Platelets are absent",
+      "Weak collagen in vessel walls and perivascular tissue",
+      "Clotting factors are missing",
+      "Endothelium is absent",
+      "Hypertension"
+     ],
+     "answer": 1,
+     "explanation": "Poorly hydroxylated collagen is weak, so capillaries break.",
+     "links": [],
+     "id": "C07c"
+    }
+   ],
+   "key": "Scurvy: without ascorbate, collagen hydroxylation fails, so collagen is weak; bleeding gums, bruising, poor wound healing and perifollicular haemorrhages follow.",
+   "id": "C07"
+  },
+  {
+   "region": "conn",
+   "title": "Tall young man with chest pain",
+   "scenario": "A tall 22-year-old with long fingers, a high-arched palate and lens dislocation develops sudden tearing chest pain radiating to the back.",
+   "questions": [
+    {
+     "stem": "Which protein is abnormal?",
+     "options": [
+      "Elastin",
+      "Fibrillin-1",
+      "Type I collagen",
+      "Type III collagen",
+      "Laminin"
+     ],
+     "answer": 1,
+     "explanation": "Fibrillin-1 forms the scaffolding of elastic fibres and regulates TGF-beta.",
+     "links": [],
+     "id": "C08a"
+    },
+    {
+     "stem": "The chest pain is most likely due to:",
+     "options": [
+      "Myocardial infarction",
+      "Aortic dissection",
+      "Pneumothorax only",
+      "Pericarditis",
+      "Oesophageal rupture"
+     ],
+     "answer": 1,
+     "explanation": "Cystic medial degeneration of the aorta predisposes to aneurysm and dissection.",
+     "links": [
+      "elastic artery"
+     ],
+     "id": "C08b"
+    },
+    {
+     "stem": "The lens dislocates because the suspensory ligament is made of:",
+     "options": [
+      "Collagen",
+      "Fibrillin microfibrils",
+      "Keratin",
+      "Actin",
+      "Elastin alone"
+     ],
+     "answer": 1,
+     "explanation": "Ciliary zonules are fibrillin microfibrils.",
+     "links": [],
+     "id": "C08c"
+    }
+   ],
+   "key": "Marfan syndrome (FBN1): weak elastic tissue gives aortic root dilatation and dissection, lens dislocation and skeletal overgrowth.",
+   "id": "C08"
+  },
+  {
+   "region": "conn",
+   "title": "Knee pain in an older woman",
+   "scenario": "A 68-year-old woman has knee pain worse after walking and stiffness after rest. X-ray shows narrowed joint space, subchondral sclerosis and osteophytes.",
+   "questions": [
+    {
+     "stem": "Articular cartilage is:",
+     "options": [
+      "Elastic cartilage",
+      "Hyaline cartilage without perichondrium",
+      "Fibrocartilage with perichondrium",
+      "Bone",
+      "Dense connective tissue"
+     ],
+     "answer": 1,
+     "explanation": "Articular cartilage is hyaline and lacks perichondrium.",
+     "links": [
+      "hyaline cartilage"
+     ],
+     "id": "C09a"
+    },
+    {
+     "stem": "Why does damaged cartilage heal poorly?",
+     "options": [
+      "Too many blood vessels",
+      "It is avascular and chondrocytes divide little",
+      "It is calcified",
+      "It has nerves",
+      "It lacks collagen"
+     ],
+     "answer": 1,
+     "explanation": "Nutrients diffuse from synovial fluid; repair produces fibrocartilage.",
+     "links": [],
+     "id": "C09b"
+    },
+    {
+     "stem": "Which matrix component is lost early, reducing resistance to compression?",
+     "options": [
+      "Type I collagen",
+      "Aggrecan proteoglycan",
+      "Elastin",
+      "Fibrillin",
+      "Keratin"
+     ],
+     "answer": 1,
+     "explanation": "Proteoglycans hold water that resists compression.",
+     "links": [],
+     "id": "C09c"
+    }
+   ],
+   "key": "Osteoarthritis is wear of avascular articular cartilage: proteoglycan loss, fibrillation, subchondral sclerosis and osteophytes.",
+   "id": "C09"
+  },
+  {
+   "region": "bone",
+   "title": "A fracture after a minor fall",
+   "scenario": "A 72-year-old woman fractures her wrist after a minor fall. Bone density scan shows a T-score of -3.0.",
+   "questions": [
+    {
+     "stem": "What is the main change in bone?",
+     "options": [
+      "Defective mineralisation",
+      "Reduced bone mass with thin trabeculae but normal mineralisation",
+      "Abnormal collagen",
+      "Dense brittle bone",
+      "Woven bone"
+     ],
+     "answer": 1,
+     "explanation": "Osteoporosis reduces the quantity of normally mineralised bone.",
+     "links": [
+      "spongy bone"
+     ],
+     "id": "C10a"
+    },
+    {
+     "stem": "Loss of oestrogen after menopause increases:",
+     "options": [
+      "Osteoblast activity",
+      "Osteoclast formation through more RANKL",
+      "Calcitonin",
+      "Bone collagen",
+      "Vitamin D"
+     ],
+     "answer": 1,
+     "explanation": "Oestrogen normally restrains osteoclasts.",
+     "links": [],
+     "id": "C10b"
+    },
+    {
+     "stem": "Which bone type is lost fastest?",
+     "options": [
+      "Compact bone of long bone shafts",
+      "Trabecular (spongy) bone, as in vertebrae and the distal radius",
+      "Skull bones",
+      "Ear ossicles",
+      "Teeth"
+     ],
+     "answer": 1,
+     "explanation": "Trabecular bone has a larger surface for remodelling.",
+     "links": [],
+     "id": "C10c"
+    }
+   ],
+   "key": "Postmenopausal osteoporosis: oestrogen loss increases osteoclast activity; trabecular bone thins, causing fractures of the wrist, vertebrae and hip.",
+   "id": "C10"
+  },
+  {
+   "region": "bone",
+   "title": "Bowed legs in a toddler",
+   "scenario": "A 2-year-old with dark skin, exclusively breastfed and rarely outdoors, has bowed legs and thickened wrists. X-ray shows widened, frayed growth plates.",
+   "questions": [
+    {
+     "stem": "What is the underlying defect?",
+     "options": [
+      "Too little collagen",
+      "Failure to mineralise osteoid and cartilage due to vitamin D deficiency",
+      "Overactive osteoclasts",
+      "Defective FGFR3",
+      "Infection"
+     ],
+     "answer": 1,
+     "explanation": "This is rickets.",
+     "links": [],
+     "id": "C11a"
+    },
+    {
+     "stem": "Which zone of the growth plate is expanded?",
+     "options": [
+      "Reserve zone",
+      "Zone of hypertrophy, because cartilage does not calcify",
+      "Ossification zone",
+      "Periosteum",
+      "Articular cartilage"
+     ],
+     "answer": 1,
+     "explanation": "Unmineralised hypertrophic cartilage accumulates and the plate widens.",
+     "links": [
+      "epiphyseal plate"
+     ],
+     "id": "C11b"
+    },
+    {
+     "stem": "The equivalent disease in adults is:",
+     "options": [
+      "Osteoporosis",
+      "Osteomalacia",
+      "Paget disease",
+      "Osteopetrosis",
+      "Osteogenesis imperfecta"
+     ],
+     "answer": 1,
+     "explanation": "Adults have no growth plates, so only osteoid mineralisation is affected.",
+     "links": [],
+     "id": "C11c"
+    }
+   ],
+   "key": "Vitamin D deficiency prevents mineralisation: rickets in children (wide growth plates, bowing), osteomalacia in adults.",
+   "id": "C11"
+  },
+  {
+   "region": "bone",
+   "title": "Blue sclerae and many fractures",
+   "scenario": "A 6-year-old has had seven fractures with minimal trauma. Her sclerae are blue and her teeth are discoloured.",
+   "questions": [
+    {
+     "stem": "Which protein is defective?",
+     "options": [
+      "Type II collagen",
+      "Type I collagen",
+      "Fibrillin",
+      "Dystrophin",
+      "Osteocalcin"
+     ],
+     "answer": 1,
+     "explanation": "Osteogenesis imperfecta is due to COL1A1/COL1A2 mutations.",
+     "links": [],
+     "id": "C12a"
+    },
+    {
+     "stem": "Why are the sclerae blue?",
+     "options": [
+      "Jaundice",
+      "Thin sclera lets the underlying choroid show through",
+      "Melanin",
+      "Haemorrhage",
+      "Inflammation"
+     ],
+     "answer": 1,
+     "explanation": "The sclera is made largely of type I collagen.",
+     "links": [],
+     "id": "C12b"
+    },
+    {
+     "stem": "Which other tissue may be affected?",
+     "options": [
+      "Cartilage of the ear",
+      "Dentine (dentinogenesis imperfecta) and hearing",
+      "Liver",
+      "Kidney",
+      "Skeletal muscle"
+     ],
+     "answer": 1,
+     "explanation": "Dentine and the ossicles are rich in type I collagen.",
+     "links": [],
+     "id": "C12c"
+    }
+   ],
+   "key": "Osteogenesis imperfecta: defective type I collagen causes fragile bones, blue sclerae, abnormal teeth and hearing loss; non-accidental injury must be distinguished.",
+   "id": "C12"
+  },
+  {
+   "region": "muscle",
+   "title": "Drooping eyelids by evening",
+   "scenario": "A 30-year-old woman has drooping eyelids and double vision that worsen through the day and improve with rest. Repeated nerve stimulation shows a decrementing response.",
+   "questions": [
+    {
+     "stem": "The autoantibodies target:",
+     "options": [
+      "Presynaptic calcium channels",
+      "Postsynaptic nicotinic acetylcholine receptors",
+      "Dystrophin",
+      "Myelin",
+      "Ryanodine receptors"
+     ],
+     "answer": 1,
+     "explanation": "Myasthenia gravis reduces functional AChR.",
+     "links": [],
+     "id": "C13a"
+    },
+    {
+     "stem": "Which organ is often abnormal and may be removed as treatment?",
+     "options": [
+      "Spleen",
+      "Thymus",
+      "Thyroid",
+      "Adrenal",
+      "Liver"
+     ],
+     "answer": 1,
+     "explanation": "Thymic hyperplasia or thymoma is common; thymectomy helps.",
+     "links": [
+      "thymus"
+     ],
+     "id": "C13b"
+    },
+    {
+     "stem": "Drugs that help symptoms work by inhibiting:",
+     "options": [
+      "Acetylcholine release",
+      "Acetylcholinesterase",
+      "Calcium channels",
+      "Myosin",
+      "Sodium channels"
+     ],
+     "answer": 1,
+     "explanation": "Pyridostigmine increases acetylcholine at the junction.",
+     "links": [],
+     "id": "C13c"
+    }
+   ],
+   "key": "Myasthenia gravis: antibodies against acetylcholine receptors cause fatigable weakness, often ocular first; thymus abnormalities are common.",
+   "id": "C13"
+  },
+  {
+   "region": "muscle",
+   "title": "Chest pain and a damaged heart",
+   "scenario": "A 60-year-old man had a myocardial infarction 6 weeks ago. Echocardiography shows a thin, non-contracting segment of the left ventricular wall.",
+   "questions": [
+    {
+     "stem": "The infarcted area is now replaced by:",
+     "options": [
+      "New cardiac muscle",
+      "Fibrous scar",
+      "Smooth muscle",
+      "Fat",
+      "Skeletal muscle"
+     ],
+     "answer": 1,
+     "explanation": "Adult cardiac myocytes cannot regenerate effectively.",
+     "links": [
+      "cardiac muscle"
+     ],
+     "id": "C14a"
+    },
+    {
+     "stem": "Why can't cardiac muscle regenerate like skeletal muscle?",
+     "options": [
+      "It has too many nuclei",
+      "It lacks a significant satellite cell population",
+      "It has no blood supply",
+      "It has no mitochondria",
+      "It is not striated"
+     ],
+     "answer": 1,
+     "explanation": "Skeletal muscle has satellite cells; cardiac myocytes rarely divide.",
+     "links": [],
+     "id": "C14b"
+    },
+    {
+     "stem": "Which junctions conduct the action potential between healthy cardiac cells?",
+     "options": [
+      "Desmosomes",
+      "Gap junctions in intercalated discs",
+      "Tight junctions",
+      "Hemidesmosomes",
+      "Triads"
+     ],
+     "answer": 1,
+     "explanation": "Gap junctions couple myocytes into a functional syncytium.",
+     "links": [
+      "intercalated disc"
+     ],
+     "id": "C14c"
+    }
+   ],
+   "key": "Infarcted myocardium heals by scar because cardiac myocytes have little regenerative capacity; scars can cause aneurysm and arrhythmias.",
+   "id": "C14"
+  },
+  {
+   "region": "nerve",
+   "title": "Episodes of blurred vision and weakness",
+   "scenario": "A 29-year-old woman had blurred vision in one eye last year that recovered. Now she has leg weakness and tingling. MRI shows several white matter plaques around the ventricles; CSF shows oligoclonal bands.",
+   "questions": [
+    {
+     "stem": "Which cells form the myelin that is damaged?",
+     "options": [
+      "Schwann cells",
+      "Oligodendrocytes",
+      "Astrocytes",
+      "Microglia",
+      "Ependymal cells"
+     ],
+     "answer": 1,
+     "explanation": "MS affects CNS myelin.",
+     "links": [
+      "oligodendrocytes"
+     ],
+     "id": "C15a"
+    },
+    {
+     "stem": "Why does conduction slow or fail in demyelinated axons?",
+     "options": [
+      "Axons are cut",
+      "Loss of saltatory conduction between nodes of Ranvier",
+      "Too many sodium channels",
+      "Neurotransmitter loss",
+      "Synapse destruction"
+     ],
+     "answer": 1,
+     "explanation": "Demyelinated segments cannot conduct impulses quickly.",
+     "links": [
+      "node of Ranvier"
+     ],
+     "id": "C15b"
+    },
+    {
+     "stem": "Old plaques become gliotic due to scarring by:",
+     "options": [
+      "Fibroblasts",
+      "Astrocytes",
+      "Schwann cells",
+      "Neurons",
+      "Microglia only"
+     ],
+     "answer": 1,
+     "explanation": "Astrocytes form the glial scar in the CNS.",
+     "links": [
+      "astrocytes"
+     ],
+     "id": "C15c"
+    }
+   ],
+   "key": "Multiple sclerosis: immune attack on CNS myelin made by oligodendrocytes, giving plaques separated in time and space; astrocytes scar old plaques.",
+   "id": "C15"
+  },
+  {
+   "region": "nerve",
+   "title": "Hand weakness after a glass cut",
+   "scenario": "A 25-year-old cut his wrist on glass. The median nerve was divided and repaired surgically. He is told recovery may take months.",
+   "questions": [
+    {
+     "stem": "What happens to the axon distal to the cut?",
+     "options": [
+      "It survives",
+      "Wallerian degeneration",
+      "It regenerates immediately",
+      "It becomes myelinated by oligodendrocytes",
+      "It forms a neuroma at the end organ"
+     ],
+     "answer": 1,
+     "explanation": "Without the cell body, the distal axon and myelin break down.",
+     "links": [
+      "peripheral nerve"
+     ],
+     "id": "C16a"
+    },
+    {
+     "stem": "Which cells guide regenerating axons?",
+     "options": [
+      "Oligodendrocytes",
+      "Schwann cells within the endoneurial tubes",
+      "Astrocytes",
+      "Microglia",
+      "Osteoblasts"
+     ],
+     "answer": 1,
+     "explanation": "Schwann cells form bands of Büngner.",
+     "links": [],
+     "id": "C16b"
+    },
+    {
+     "stem": "In the cell body of the injured neuron, Nissl bodies disperse. This is called:",
+     "options": [
+      "Gliosis",
+      "Chromatolysis",
+      "Necrosis",
+      "Apoptosis",
+      "Atrophy"
+     ],
+     "answer": 1,
+     "explanation": "Chromatolysis reflects increased protein synthesis for repair.",
+     "links": [
+      "Nissl bodies"
+     ],
+     "id": "C16c"
+    }
+   ],
+   "key": "Peripheral axons regenerate at about 1 mm a day guided by Schwann cells; CNS axons regenerate poorly.",
+   "id": "C16"
+  },
+  {
+   "region": "blood",
+   "title": "Painful crises in a child",
+   "scenario": "A 10-year-old with episodes of severe bone pain and a past splenic infarct has anaemia. Blood film shows crescent-shaped red cells and Howell-Jolly bodies.",
+   "questions": [
+    {
+     "stem": "The disease is caused by:",
+     "options": [
+      "Spectrin defect",
+      "Beta-globin mutation producing HbS",
+      "Iron deficiency",
+      "B12 deficiency",
+      "G6PD deficiency"
+     ],
+     "answer": 1,
+     "explanation": "Sickle cell disease.",
+     "links": [],
+     "id": "C17a"
+    },
+    {
+     "stem": "Howell-Jolly bodies indicate:",
+     "options": [
+      "Iron overload",
+      "Loss of splenic function (autosplenectomy)",
+      "Lead poisoning",
+      "Liver disease",
+      "Leukaemia"
+     ],
+     "answer": 1,
+     "explanation": "They are nuclear remnants normally removed by the spleen.",
+     "links": [],
+     "id": "C17b"
+    },
+    {
+     "stem": "Which infections is she at risk of?",
+     "options": [
+      "Viral warts",
+      "Encapsulated bacteria such as pneumococcus and Salmonella osteomyelitis",
+      "Fungal nail infection",
+      "Malaria",
+      "Tuberculosis only"
+     ],
+     "answer": 1,
+     "explanation": "Asplenia predisposes to encapsulated organisms.",
+     "links": [],
+     "id": "C17c"
+    }
+   ],
+   "key": "Sickle cell disease: HbS polymerises when deoxygenated, causing vaso-occlusion and haemolysis; repeated splenic infarcts cause functional asplenia.",
+   "id": "C17"
+  },
+  {
+   "region": "blood",
+   "title": "Tiredness and tingling feet",
+   "scenario": "A 60-year-old woman has fatigue, glossitis and numb feet. Blood film shows large oval red cells and neutrophils with six nuclear lobes. Anti-intrinsic factor antibodies are positive.",
+   "questions": [
+    {
+     "stem": "Which cells are destroyed in her stomach?",
+     "options": [
+      "Chief cells",
+      "Parietal cells",
+      "G cells",
+      "Mucous neck cells",
+      "ECL cells"
+     ],
+     "answer": 1,
+     "explanation": "Autoimmune gastritis destroys parietal cells in the body and fundus.",
+     "links": [
+      "parietal cells"
+     ],
+     "id": "C18a"
+    },
+    {
+     "stem": "Where is vitamin B12 absorbed?",
+     "options": [
+      "Duodenum",
+      "Terminal ileum",
+      "Jejunum",
+      "Colon",
+      "Stomach"
+     ],
+     "answer": 1,
+     "explanation": "The B12-intrinsic factor complex binds receptors in the terminal ileum.",
+     "links": [
+      "ileum"
+     ],
+     "id": "C18b"
+    },
+    {
+     "stem": "The anaemia is called:",
+     "options": [
+      "Iron deficiency anaemia",
+      "Pernicious (megaloblastic) anaemia",
+      "Haemolytic anaemia",
+      "Aplastic anaemia",
+      "Sideroblastic anaemia"
+     ],
+     "answer": 1,
+     "explanation": "B12 deficiency also damages the spinal cord (subacute combined degeneration).",
+     "links": [],
+     "id": "C18c"
+    }
+   ],
+   "key": "Pernicious anaemia: autoimmune destruction of parietal cells removes intrinsic factor, causing B12 deficiency with megaloblastic anaemia and neuropathy.",
+   "id": "C18"
+  },
+  {
+   "region": "blood",
+   "title": "Allergy and a high blood count",
+   "scenario": "A 35-year-old with asthma and hay fever has a raised count of white cells with bilobed nuclei and bright orange granules.",
+   "questions": [
+    {
+     "stem": "Which cell is increased?",
+     "options": [
+      "Neutrophil",
+      "Eosinophil",
+      "Basophil",
+      "Monocyte",
+      "Lymphocyte"
+     ],
+     "answer": 1,
+     "explanation": "Eosinophilia is common in allergy and parasitic infection.",
+     "links": [
+      "eosinophil"
+     ],
+     "id": "C19a"
+    },
+    {
+     "stem": "Their granules contain:",
+     "options": [
+      "Myeloperoxidase only",
+      "Major basic protein and eosinophil cationic protein",
+      "Histamine and heparin",
+      "Lysozyme only",
+      "Perforin"
+     ],
+     "answer": 1,
+     "explanation": "These proteins are toxic to helminths and damage airway epithelium.",
+     "links": [],
+     "id": "C19b"
+    },
+    {
+     "stem": "Which crystals in sputum come from eosinophils?",
+     "options": [
+      "Calcium oxalate",
+      "Charcot-Leyden crystals",
+      "Urate",
+      "Cholesterol",
+      "Psammoma bodies"
+     ],
+     "answer": 1,
+     "explanation": "Charcot-Leyden crystals derive from eosinophil galectin-10.",
+     "links": [],
+     "id": "C19c"
+    }
+   ],
+   "key": "Eosinophils increase in allergic disease and parasitic infection; their granule proteins kill parasites and damage tissue.",
+   "id": "C19"
+  },
+  {
+   "region": "cvs",
+   "title": "Sudden collapse in a smoker",
+   "scenario": "A 58-year-old smoker with high cholesterol dies suddenly. Autopsy shows a coronary artery with a lipid-rich plaque whose fibrous cap has ruptured, with a thrombus on top.",
+   "questions": [
+    {
+     "stem": "Atherosclerotic plaques develop in which layer of the artery?",
+     "options": [
+      "Adventitia",
+      "Intima",
+      "Media only",
+      "Vasa vasorum",
+      "Perivascular fat"
+     ],
+     "answer": 1,
+     "explanation": "Plaques form in the intima beneath the endothelium.",
+     "links": [
+      "muscular artery"
+     ],
+     "id": "C20a"
+    },
+    {
+     "stem": "The foam cells in the plaque are mainly:",
+     "options": [
+      "Neutrophils",
+      "Lipid-laden macrophages and smooth muscle cells",
+      "Fibroblasts",
+      "Endothelial cells",
+      "Lymphocytes"
+     ],
+     "answer": 1,
+     "explanation": "Macrophages take up oxidised LDL.",
+     "links": [],
+     "id": "C20b"
+    },
+    {
+     "stem": "Thrombus formed after rupture because:",
+     "options": [
+      "Collagen and tissue factor were exposed to blood",
+      "Blood flow stopped",
+      "The vessel dilated",
+      "Endothelium increased",
+      "Elastic laminae broke"
+     ],
+     "answer": 0,
+     "explanation": "Exposure of subendothelial collagen and lipid core activates platelets and coagulation.",
+     "links": [],
+     "id": "C20c"
+    }
+   ],
+   "key": "Atherosclerosis is an intimal disease: LDL, foam cells and smooth muscle form a fibrous cap over a lipid core; cap rupture causes thrombosis and infarction.",
+   "id": "C20"
+  },
+  {
+   "region": "cvs",
+   "title": "Fragile vessels in a young woman",
+   "scenario": "A 24-year-old woman with translucent skin, easy bruising and thin lips has a spontaneous rupture of a medium-sized artery.",
+   "questions": [
+    {
+     "stem": "This vascular disorder involves defective:",
+     "options": [
+      "Fibrillin",
+      "Type III collagen",
+      "Elastin",
+      "Type II collagen",
+      "Keratin"
+     ],
+     "answer": 1,
+     "explanation": "Vascular Ehlers-Danlos syndrome is due to COL3A1 mutations.",
+     "links": [],
+     "id": "C21a"
+    },
+    {
+     "stem": "Type III collagen forms:",
+     "options": [
+      "Basement membranes",
+      "Reticular fibres in vessel walls and hollow organs",
+      "Cartilage",
+      "Bone matrix",
+      "Tendons"
+     ],
+     "answer": 1,
+     "explanation": "Vessels, intestines and uterus depend on type III collagen.",
+     "links": [
+      "reticular fibers"
+     ],
+     "id": "C21b"
+    },
+    {
+     "stem": "Which other complication is common?",
+     "options": [
+      "Lens dislocation",
+      "Rupture of the intestine or pregnant uterus",
+      "Fractures",
+      "Blue sclera",
+      "Achondroplasia"
+     ],
+     "answer": 1,
+     "explanation": "Hollow organs containing type III collagen may rupture.",
+     "links": [],
+     "id": "C21c"
+    }
+   ],
+   "key": "Vascular Ehlers-Danlos syndrome: defective type III collagen causes rupture of arteries, bowel and uterus.",
+   "id": "C21"
+  },
+  {
+   "region": "lymph",
+   "title": "Recurrent infections and low calcium",
+   "scenario": "A newborn has seizures from low calcium, a heart defect and later recurrent viral and fungal infections. Chest imaging shows no thymic shadow.",
+   "questions": [
+    {
+     "stem": "Which embryonic structures failed to develop?",
+     "options": [
+      "First pharyngeal arch",
+      "Third and fourth pharyngeal pouches",
+      "Rathke pouch",
+      "Neural tube",
+      "Mesonephros"
+     ],
+     "answer": 1,
+     "explanation": "DiGeorge syndrome (22q11 deletion).",
+     "links": [],
+     "id": "C22a"
+    },
+    {
+     "stem": "Which area of the lymph nodes is depleted?",
+     "options": [
+      "Germinal centres",
+      "Paracortex (T cell zone)",
+      "Medullary cords",
+      "Capsule",
+      "Subcapsular sinus"
+     ],
+     "answer": 1,
+     "explanation": "Without a thymus, T cells do not mature.",
+     "links": [
+      "lymph node"
+     ],
+     "id": "C22b"
+    },
+    {
+     "stem": "Low calcium results from absence of the:",
+     "options": [
+      "Thyroid",
+      "Parathyroid glands",
+      "Adrenal glands",
+      "Kidneys",
+      "Liver"
+     ],
+     "answer": 1,
+     "explanation": "Inferior parathyroids (3rd pouch) and superior (4th pouch) are missing.",
+     "links": [
+      "parathyroid gland"
+     ],
+     "id": "C22c"
+    }
+   ],
+   "key": "DiGeorge syndrome: third and fourth pharyngeal pouches fail, so the thymus and parathyroids are absent; T-cell deficiency and hypocalcaemia result.",
+   "id": "C22"
+  },
+  {
+   "region": "lymph",
+   "title": "Painless neck lumps in a young man",
+   "scenario": "A 24-year-old has painless enlarged cervical lymph nodes, night sweats and weight loss. Node biopsy shows large binucleate cells with prominent nucleoli in a background of lymphocytes and eosinophils.",
+   "questions": [
+    {
+     "stem": "The characteristic cells are:",
+     "options": [
+      "Reed-Sternberg cells",
+      "Plasma cells",
+      "Langerhans cells",
+      "Foam cells",
+      "Hairy cells"
+     ],
+     "answer": 0,
+     "explanation": "Owl-eye Reed-Sternberg cells define Hodgkin lymphoma.",
+     "links": [],
+     "id": "C23a"
+    },
+    {
+     "stem": "Reed-Sternberg cells originate from:",
+     "options": [
+      "T cells",
+      "Germinal centre B cells",
+      "Macrophages",
+      "Neutrophils",
+      "Endothelium"
+     ],
+     "answer": 1,
+     "explanation": "They are crippled germinal centre B cells.",
+     "links": [
+      "lymphoid follicle"
+     ],
+     "id": "C23b"
+    },
+    {
+     "stem": "Normal lymph flow enters the node through:",
+     "options": [
+      "Hilum",
+      "Afferent lymphatics into the subcapsular sinus",
+      "High endothelial venules",
+      "Medullary cords",
+      "Arteries"
+     ],
+     "answer": 1,
+     "explanation": "Lymph flows from cortex to medulla and out at the hilum.",
+     "links": [
+      "lymph node"
+     ],
+     "id": "C23c"
+    }
+   ],
+   "key": "Hodgkin lymphoma: Reed-Sternberg cells among reactive inflammatory cells; B symptoms include fever, night sweats and weight loss.",
+   "id": "C23"
+  },
+  {
+   "region": "lymph",
+   "title": "Splenectomy after a car crash",
+   "scenario": "A 30-year-old had his spleen removed after a traffic accident. Two years later he develops fever and rapid collapse with pneumococcal sepsis.",
+   "questions": [
+    {
+     "stem": "Which splenic region normally filters bacteria from blood?",
+     "options": [
+      "Capsule",
+      "Red pulp and marginal zone macrophages",
+      "Trabecular veins",
+      "Hilum",
+      "Central artery"
+     ],
+     "answer": 1,
+     "explanation": "Marginal zone and red pulp macrophages remove opsonised bacteria.",
+     "links": [
+      "spleen"
+     ],
+     "id": "C24a"
+    },
+    {
+     "stem": "Which blood film finding is expected after splenectomy?",
+     "options": [
+      "Spherocytes",
+      "Howell-Jolly bodies and target cells",
+      "Schistocytes",
+      "Blasts",
+      "Sickle cells"
+     ],
+     "answer": 1,
+     "explanation": "The spleen normally removes these inclusions.",
+     "links": [],
+     "id": "C24b"
+    },
+    {
+     "stem": "Prevention includes:",
+     "options": [
+      "Iron tablets",
+      "Vaccination against encapsulated bacteria and antibiotic prophylaxis",
+      "Steroids",
+      "B12 injections",
+      "Blood transfusion"
+     ],
+     "answer": 1,
+     "explanation": "Pneumococcal, meningococcal and Haemophilus vaccines.",
+     "links": [],
+     "id": "C24c"
+    }
+   ],
+   "key": "The spleen clears encapsulated bacteria and old red cells; asplenic patients risk overwhelming post-splenectomy infection.",
+   "id": "C24"
+  },
+  {
+   "region": "skin",
+   "title": "A changing mole",
+   "scenario": "A 45-year-old fair-skinned woman notices a mole on her leg growing, with irregular borders and colour. Biopsy shows atypical pigmented cells spreading in the epidermis and invading the dermis.",
+   "questions": [
+    {
+     "stem": "The cell of origin is the:",
+     "options": [
+      "Keratinocyte",
+      "Melanocyte",
+      "Langerhans cell",
+      "Merkel cell",
+      "Fibroblast"
+     ],
+     "answer": 1,
+     "explanation": "Melanoma arises from melanocytes.",
+     "links": [
+      "melanocytes"
+     ],
+     "id": "C25a"
+    },
+    {
+     "stem": "Melanocytes normally lie in the:",
+     "options": [
+      "Stratum corneum",
+      "Stratum basale",
+      "Dermis only",
+      "Hypodermis",
+      "Stratum lucidum"
+     ],
+     "answer": 1,
+     "explanation": "They sit among basal keratinocytes.",
+     "links": [
+      "stratum basale"
+     ],
+     "id": "C25b"
+    },
+    {
+     "stem": "The most important prognostic factor is:",
+     "options": [
+      "Colour",
+      "Depth of invasion (Breslow thickness)",
+      "Size of the patient",
+      "Location",
+      "Patient age"
+     ],
+     "answer": 1,
+     "explanation": "Thicker melanomas metastasise more.",
+     "links": [],
+     "id": "C25c"
+    }
+   ],
+   "key": "Melanoma arises from basal melanocytes of neural crest origin; Breslow thickness predicts prognosis.",
+   "id": "C25"
+  },
+  {
+   "region": "skin",
+   "title": "Scaly plaques on the elbows",
+   "scenario": "A 30-year-old man has well-demarcated red plaques with silvery scales on his elbows and knees. Removing a scale causes pinpoint bleeding.",
+   "questions": [
+    {
+     "stem": "Histology shows retained nuclei in the stratum corneum. This is called:",
+     "options": [
+      "Hyperkeratosis",
+      "Parakeratosis",
+      "Acantholysis",
+      "Spongiosis",
+      "Dyskeratosis"
+     ],
+     "answer": 1,
+     "explanation": "Rapid turnover leaves nuclei in the keratin layer.",
+     "links": [
+      "epidermis"
+     ],
+     "id": "C26a"
+    },
+    {
+     "stem": "Which epidermal layer is thinned or absent?",
+     "options": [
+      "Stratum basale",
+      "Stratum granulosum",
+      "Stratum spinosum",
+      "Dermis",
+      "Stratum lucidum"
+     ],
+     "answer": 1,
+     "explanation": "Keratinocytes skip normal maturation.",
+     "links": [],
+     "id": "C26b"
+    },
+    {
+     "stem": "The pinpoint bleeding (Auspitz sign) is due to:",
+     "options": [
+      "Melanocyte loss",
+      "Dilated capillaries in elongated dermal papillae close to the surface",
+      "Vasculitis",
+      "Clotting defect",
+      "Thin dermis"
+     ],
+     "answer": 1,
+     "explanation": "Suprapapillary epidermis is thin over dilated vessels.",
+     "links": [],
+     "id": "C26c"
+    }
+   ],
+   "key": "Psoriasis: rapid keratinocyte turnover, parakeratosis, loss of the granular layer and dilated papillary vessels.",
+   "id": "C26"
+  },
+  {
+   "region": "resp",
+   "title": "A premature baby who cannot breathe",
+   "scenario": "A baby born at 29 weeks develops grunting and rising oxygen needs soon after birth. X-ray shows ground-glass lungs.",
+   "questions": [
+    {
+     "stem": "Which cells normally make surfactant?",
+     "options": [
+      "Type I pneumocytes",
+      "Type II pneumocytes",
+      "Club cells",
+      "Macrophages",
+      "Goblet cells"
+     ],
+     "answer": 1,
+     "explanation": "Type II cells store surfactant in lamellar bodies.",
+     "links": [
+      "type II pneumocytes"
+     ],
+     "id": "C27a"
+    },
+    {
+     "stem": "Histology of the lungs at death would show:",
+     "options": [
+      "Emphysema",
+      "Collapsed alveoli and hyaline membranes",
+      "Granulomas",
+      "Fibrosis",
+      "Pus"
+     ],
+     "answer": 1,
+     "explanation": "Hyaline membranes of fibrin and necrotic cells line the alveoli.",
+     "links": [],
+     "id": "C27b"
+    },
+    {
+     "stem": "Which drug given to the mother before delivery helps prevent this?",
+     "options": [
+      "Insulin",
+      "Corticosteroids",
+      "Antibiotics",
+      "Diuretics",
+      "Oxytocin"
+     ],
+     "answer": 1,
+     "explanation": "Steroids accelerate type II cell maturation.",
+     "links": [],
+     "id": "C27c"
+    }
+   ],
+   "key": "Neonatal respiratory distress syndrome: immature type II cells make too little surfactant, alveoli collapse and hyaline membranes form.",
+   "id": "C27"
+  },
+  {
+   "region": "resp",
+   "title": "Breathlessness in a young non-smoker",
+   "scenario": "A 38-year-old non-smoker has progressive breathlessness. CT shows emphysema in the lower lobes. His liver tests are abnormal.",
+   "questions": [
+    {
+     "stem": "Which inherited deficiency is likely?",
+     "options": [
+      "CFTR",
+      "Alpha-1 antitrypsin",
+      "Fibrillin",
+      "Surfactant protein B",
+      "Dynein"
+     ],
+     "answer": 1,
+     "explanation": "Unopposed neutrophil elastase destroys alveolar walls.",
+     "links": [],
+     "id": "C28a"
+    },
+    {
+     "stem": "The pattern of emphysema is:",
+     "options": [
+      "Centriacinar, upper lobes",
+      "Panacinar, lower lobes",
+      "Paraseptal only",
+      "Bullous upper lobes",
+      "Irregular scar-related"
+     ],
+     "answer": 1,
+     "explanation": "Panacinar emphysema affects the whole acinus.",
+     "links": [
+      "alveoli"
+     ],
+     "id": "C28b"
+    },
+    {
+     "stem": "Why is the liver affected?",
+     "options": [
+      "Viral infection",
+      "Misfolded protein accumulates in hepatocyte ER",
+      "Iron overload",
+      "Copper overload",
+      "Alcohol"
+     ],
+     "answer": 1,
+     "explanation": "PAS-positive globules in hepatocytes; cirrhosis may develop.",
+     "links": [],
+     "id": "C28c"
+    }
+   ],
+   "key": "Alpha-1 antitrypsin deficiency: lung destruction by unopposed elastase (panacinar emphysema) and liver injury from retained abnormal protein.",
+   "id": "C28"
+  },
+  {
+   "region": "gi",
+   "title": "Diarrhoea and weight loss with bread",
+   "scenario": "A 25-year-old woman has bloating, diarrhoea and iron deficiency. Anti-tissue transglutaminase antibodies are high. Duodenal biopsy is taken.",
+   "questions": [
+    {
+     "stem": "The expected biopsy finding is:",
+     "options": [
+      "Normal villi",
+      "Villous atrophy, crypt hyperplasia and increased intraepithelial lymphocytes",
+      "Granulomas",
+      "Transmural inflammation",
+      "Paneth cell metaplasia"
+     ],
+     "answer": 1,
+     "explanation": "Coeliac disease flattens the mucosa.",
+     "links": [
+      "small intestine villi"
+     ],
+     "id": "C29a"
+    },
+    {
+     "stem": "Iron deficiency occurs because iron is absorbed mainly in the:",
+     "options": [
+      "Stomach",
+      "Duodenum",
+      "Ileum",
+      "Colon",
+      "Jejunum only"
+     ],
+     "answer": 1,
+     "explanation": "The duodenum is most affected in coeliac disease.",
+     "links": [
+      "duodenum"
+     ],
+     "id": "C29b"
+    },
+    {
+     "stem": "Treatment is:",
+     "options": [
+      "Antibiotics",
+      "Lifelong gluten-free diet",
+      "Steroids for life",
+      "Surgery",
+      "Antacids"
+     ],
+     "answer": 1,
+     "explanation": "Villi recover on a gluten-free diet.",
+     "links": [],
+     "id": "C29c"
+    }
+   ],
+   "key": "Coeliac disease: gluten triggers immune damage of the proximal small intestine with villous atrophy and malabsorption.",
+   "id": "C29"
+  },
+  {
+   "region": "gi",
+   "title": "Bloody diarrhoea in a young man",
+   "scenario": "A 22-year-old has bloody diarrhoea for 3 months. Colonoscopy shows continuous inflammation from the rectum to the splenic flexure. Biopsy shows crypt abscesses limited to the mucosa.",
+   "questions": [
+    {
+     "stem": "The diagnosis is:",
+     "options": [
+      "Crohn disease",
+      "Ulcerative colitis",
+      "Coeliac disease",
+      "Infectious colitis",
+      "Diverticulitis"
+     ],
+     "answer": 1,
+     "explanation": "Continuous rectal disease limited to mucosa is ulcerative colitis.",
+     "links": [
+      "colon"
+     ],
+     "id": "C30a"
+    },
+    {
+     "stem": "Normal colonic mucosa has:",
+     "options": [
+      "Villi",
+      "Straight crypts with many goblet cells and no villi",
+      "Brunner glands",
+      "Paneth cells throughout",
+      "Plicae circulares"
+     ],
+     "answer": 1,
+     "explanation": "The colon absorbs water and secretes mucus.",
+     "links": [
+      "colon"
+     ],
+     "id": "C30b"
+    },
+    {
+     "stem": "Long-standing disease increases the risk of:",
+     "options": [
+      "Lymphoma",
+      "Colorectal adenocarcinoma",
+      "Gastric cancer",
+      "Carcinoid",
+      "Leiomyosarcoma"
+     ],
+     "answer": 1,
+     "explanation": "Surveillance colonoscopy is recommended.",
+     "links": [],
+     "id": "C30c"
+    }
+   ],
+   "key": "Ulcerative colitis: continuous mucosal inflammation from the rectum with crypt abscesses; cancer risk rises with extent and duration.",
+   "id": "C30"
+  },
+  {
+   "region": "gi",
+   "title": "Epigastric pain relieved by food",
+   "scenario": "A 45-year-old has epigastric pain that improves with meals. Endoscopy shows a duodenal ulcer; biopsy of the gastric antrum shows curved bacteria on the surface mucus.",
+   "questions": [
+    {
+     "stem": "The organism is:",
+     "options": [
+      "E. coli",
+      "Helicobacter pylori",
+      "Candida",
+      "Giardia",
+      "Clostridium"
+     ],
+     "answer": 1,
+     "explanation": "H. pylori causes antral gastritis and most duodenal ulcers.",
+     "links": [],
+     "id": "C31a"
+    },
+    {
+     "stem": "Which duodenal glands normally protect against acid?",
+     "options": [
+      "Paneth cells",
+      "Brunner glands secreting alkaline mucus",
+      "Crypts of Lieberkühn only",
+      "Goblet cells only",
+      "Parietal cells"
+     ],
+     "answer": 1,
+     "explanation": "Brunner glands lie in the duodenal submucosa.",
+     "links": [
+      "duodenum"
+     ],
+     "id": "C31b"
+    },
+    {
+     "stem": "Antral gastritis increases acid by affecting:",
+     "options": [
+      "Chief cells",
+      "Somatostatin-secreting D cells, so gastrin rises",
+      "Parietal cell number only",
+      "Mucous cells",
+      "ECL cells directly"
+     ],
+     "answer": 1,
+     "explanation": "Less somatostatin removes the brake on gastrin.",
+     "links": [],
+     "id": "C31c"
+    }
+   ],
+   "key": "H. pylori antral gastritis raises gastrin and acid, causing duodenal ulcers; eradication treats the ulcer.",
+   "id": "C31"
+  },
+  {
+   "region": "glands",
+   "title": "Yellow eyes in a heavy drinker",
+   "scenario": "A 52-year-old with years of heavy alcohol use has jaundice, ascites and a small nodular liver.",
+   "questions": [
+    {
+     "stem": "Histology would show:",
+     "options": [
+      "Normal lobules",
+      "Fibrous septa surrounding regenerative nodules",
+      "Granulomas",
+      "Normal portal tracts",
+      "Bile duct atresia"
+     ],
+     "answer": 1,
+     "explanation": "Cirrhosis.",
+     "links": [
+      "liver lobule"
+     ],
+     "id": "C32a"
+    },
+    {
+     "stem": "Which cells produce the collagen in fibrosis?",
+     "options": [
+      "Kupffer cells",
+      "Activated hepatic stellate (Ito) cells",
+      "Hepatocytes",
+      "Cholangiocytes",
+      "Endothelial cells"
+     ],
+     "answer": 1,
+     "explanation": "Stellate cells in the space of Disse become myofibroblasts.",
+     "links": [],
+     "id": "C32b"
+    },
+    {
+     "stem": "Ascites results partly from portal hypertension and reduced synthesis of:",
+     "options": [
+      "Insulin",
+      "Albumin by hepatocytes",
+      "Bile",
+      "Glycogen",
+      "Urea"
+     ],
+     "answer": 1,
+     "explanation": "Low albumin reduces oncotic pressure.",
+     "links": [
+      "hepatocytes"
+     ],
+     "id": "C32c"
+    }
+   ],
+   "key": "Alcoholic cirrhosis: stellate cell fibrosis and regenerative nodules distort the liver, causing portal hypertension and liver failure.",
+   "id": "C32"
+  },
+  {
+   "region": "glands",
+   "title": "Thirst and weight loss in a teenager",
+   "scenario": "A 14-year-old has thirst, polyuria, weight loss and ketoacidosis. Antibodies against islet cells are positive.",
+   "questions": [
+    {
+     "stem": "Which islet cells are destroyed?",
+     "options": [
+      "Alpha cells",
+      "Beta cells",
+      "Delta cells",
+      "PP cells",
+      "Acinar cells"
+     ],
+     "answer": 1,
+     "explanation": "Type 1 diabetes destroys insulin-producing beta cells.",
+     "links": [
+      "islets of Langerhans"
+     ],
+     "id": "C33a"
+    },
+    {
+     "stem": "Early islet histology shows:",
+     "options": [
+      "Amyloid",
+      "Lymphocytic infiltration (insulitis)",
+      "Granulomas",
+      "Hyperplasia",
+      "Fibrosis only"
+     ],
+     "answer": 1,
+     "explanation": "T cells infiltrate the islets.",
+     "links": [],
+     "id": "C33b"
+    },
+    {
+     "stem": "In type 2 diabetes, islets typically contain:",
+     "options": [
+      "Insulitis",
+      "Amyloid deposits (amylin)",
+      "Viral inclusions",
+      "Abscesses",
+      "Calcification"
+     ],
+     "answer": 1,
+     "explanation": "Islet amyloid polypeptide deposits in type 2 diabetes.",
+     "links": [],
+     "id": "C33c"
+    }
+   ],
+   "key": "Type 1 diabetes is autoimmune beta-cell destruction with insulitis; type 2 involves insulin resistance and islet amyloid.",
+   "id": "C33"
+  },
+  {
+   "region": "urinary",
+   "title": "Swollen child with frothy urine",
+   "scenario": "A 4-year-old has facial and leg swelling and heavy proteinuria. Light microscopy of the kidney is normal. Electron microscopy shows effacement of podocyte foot processes.",
+   "questions": [
+    {
+     "stem": "The diagnosis is:",
+     "options": [
+      "IgA nephropathy",
+      "Minimal change disease",
+      "Post-streptococcal glomerulonephritis",
+      "Membranous nephropathy",
+      "Diabetic nephropathy"
+     ],
+     "answer": 1,
+     "explanation": "Minimal change disease is the commonest cause of nephrotic syndrome in children.",
+     "links": [
+      "podocytes"
+     ],
+     "id": "C34a"
+    },
+    {
+     "stem": "Podocytes are:",
+     "options": [
+      "Endothelial cells",
+      "Visceral epithelial cells of Bowman capsule",
+      "Mesangial cells",
+      "Tubular cells",
+      "JG cells"
+     ],
+     "answer": 1,
+     "explanation": "Their foot processes and slit diaphragms form the last filtration barrier.",
+     "links": [
+      "podocytes"
+     ],
+     "id": "C34b"
+    },
+    {
+     "stem": "Treatment that usually works is:",
+     "options": [
+      "Dialysis",
+      "Corticosteroids",
+      "Surgery",
+      "Antibiotics",
+      "Insulin"
+     ],
+     "answer": 1,
+     "explanation": "Most children respond quickly to steroids.",
+     "links": [],
+     "id": "C34c"
+    }
+   ],
+   "key": "Minimal change disease: podocyte foot process effacement on EM, normal light microscopy, steroid-responsive nephrotic syndrome in children.",
+   "id": "C34"
+  },
+  {
+   "region": "urinary",
+   "title": "Low blood pressure after surgery",
+   "scenario": "After major bleeding during surgery, a 60-year-old's urine output falls and creatinine rises. Urine shows muddy brown granular casts.",
+   "questions": [
+    {
+     "stem": "Which tubule segments are most damaged by ischaemia?",
+     "options": [
+      "Collecting ducts",
+      "Proximal straight tubule and thick ascending limb",
+      "Thin limbs",
+      "Glomeruli",
+      "Ureter"
+     ],
+     "answer": 1,
+     "explanation": "These segments use much oxygen and lie in the poorly oxygenated outer medulla.",
+     "links": [
+      "proximal convoluted tubule"
+     ],
+     "id": "C35a"
+    },
+    {
+     "stem": "Proximal tubule cells are recognised by:",
+     "options": [
+      "Clear cytoplasm and no brush border",
+      "Eosinophilic cytoplasm with a brush border",
+      "Squamous shape",
+      "Cilia",
+      "Transitional epithelium"
+     ],
+     "answer": 1,
+     "explanation": "Microvilli and mitochondria serve reabsorption.",
+     "links": [
+      "proximal convoluted tubule"
+     ],
+     "id": "C35b"
+    },
+    {
+     "stem": "Recovery is possible because:",
+     "options": [
+      "Glomeruli regenerate",
+      "Surviving tubular epithelial cells can proliferate and re-line the basement membrane",
+      "Nephrons grow anew",
+      "Collecting ducts take over",
+      "Fibrosis restores function"
+     ],
+     "answer": 1,
+     "explanation": "If the basement membrane is intact, tubules can regenerate.",
+     "links": [],
+     "id": "C35c"
+    }
+   ],
+   "key": "Acute tubular necrosis: ischaemic or toxic damage to proximal tubule and thick ascending limb; tubules can regenerate if the patient is supported.",
+   "id": "C35"
+  },
+  {
+   "region": "endo",
+   "title": "Weight gain and a moon face",
+   "scenario": "A 40-year-old woman has central obesity, purple striae, a round face and high blood pressure. Cortisol is high and ACTH is suppressed. CT shows a left adrenal mass.",
+   "questions": [
+    {
+     "stem": "Which zone of the cortex makes cortisol?",
+     "options": [
+      "Zona glomerulosa",
+      "Zona fasciculata",
+      "Zona reticularis",
+      "Medulla",
+      "Capsule"
+     ],
+     "answer": 1,
+     "explanation": "The fasciculata makes glucocorticoids.",
+     "links": [
+      "zona fasciculata"
+     ],
+     "id": "C36a"
+    },
+    {
+     "stem": "The opposite (right) adrenal gland will show:",
+     "options": [
+      "Hyperplasia",
+      "Atrophy of the fasciculata and reticularis",
+      "A tumour",
+      "Normal size",
+      "Medullary hyperplasia"
+     ],
+     "answer": 1,
+     "explanation": "Low ACTH causes atrophy of ACTH-dependent zones.",
+     "links": [],
+     "id": "C36b"
+    },
+    {
+     "stem": "Fasciculata cells look:",
+     "options": [
+      "Dark with secretory granules",
+      "Pale and foamy with lipid droplets",
+      "Ciliated",
+      "Like neurons",
+      "Squamous"
+     ],
+     "answer": 1,
+     "explanation": "Lipid droplets store cholesterol esters.",
+     "links": [
+      "adrenal cortex"
+     ],
+     "id": "C36c"
+    }
+   ],
+   "key": "Cushing syndrome from an adrenal adenoma: high cortisol suppresses ACTH, so the rest of the cortex atrophies.",
+   "id": "C36"
+  },
+  {
+   "region": "endo",
+   "title": "Palpitations and a lump in the neck",
+   "scenario": "A 35-year-old woman has weight loss, tremor, heat intolerance, bulging eyes and a diffusely enlarged thyroid.",
+   "questions": [
+    {
+     "stem": "The antibodies stimulate:",
+     "options": [
+      "Thyroid peroxidase",
+      "The TSH receptor",
+      "Thyroglobulin",
+      "Calcitonin receptor",
+      "PTH receptor"
+     ],
+     "answer": 1,
+     "explanation": "Graves disease.",
+     "links": [
+      "thyroid gland"
+     ],
+     "id": "C37a"
+    },
+    {
+     "stem": "Thyroid histology shows:",
+     "options": [
+      "Flat cells and abundant dense colloid",
+      "Tall columnar hyperplastic follicular cells with scalloped colloid",
+      "Granulomas",
+      "Lymphoid follicles only",
+      "Amyloid"
+     ],
+     "answer": 1,
+     "explanation": "Active follicles resorb colloid quickly.",
+     "links": [
+      "thyroid gland"
+     ],
+     "id": "C37b"
+    },
+    {
+     "stem": "Which thyroid cells would be unaffected?",
+     "options": [
+      "Follicular cells",
+      "Parafollicular C cells",
+      "Colloid",
+      "All cells",
+      "Stromal cells only"
+     ],
+     "answer": 1,
+     "explanation": "C cells secrete calcitonin and are not TSH-dependent.",
+     "links": [
+      "parafollicular cells"
+     ],
+     "id": "C37c"
+    }
+   ],
+   "key": "Graves disease: TSH-receptor antibodies drive hyperplastic follicles and hyperthyroidism; eye disease reflects orbital inflammation.",
+   "id": "C37"
+  },
+  {
+   "region": "endo",
+   "title": "Headaches and sweating attacks",
+   "scenario": "A 45-year-old has episodes of headache, palpitations and sweating with very high blood pressure. Urine metanephrines are raised. A tumour is found in the adrenal medulla.",
+   "questions": [
+    {
+     "stem": "The tumour arises from:",
+     "options": [
+      "Zona glomerulosa",
+      "Chromaffin cells",
+      "Fasciculata cells",
+      "Capsule",
+      "Lymphocytes"
+     ],
+     "answer": 1,
+     "explanation": "Phaeochromocytoma.",
+     "links": [
+      "adrenal medulla"
+     ],
+     "id": "C38a"
+    },
+    {
+     "stem": "Chromaffin cells are derived from:",
+     "options": [
+      "Mesoderm",
+      "Neural crest",
+      "Endoderm",
+      "Surface ectoderm",
+      "Yolk sac"
+     ],
+     "answer": 1,
+     "explanation": "They are modified sympathetic postganglionic neurons.",
+     "links": [],
+     "id": "C38b"
+    },
+    {
+     "stem": "Before surgery, patients are first given:",
+     "options": [
+      "Beta blockers alone",
+      "Alpha blockers",
+      "Steroids",
+      "Insulin",
+      "Diuretics"
+     ],
+     "answer": 1,
+     "explanation": "Alpha blockade first prevents unopposed alpha-mediated hypertensive crisis.",
+     "links": [],
+     "id": "C38c"
+    }
+   ],
+   "key": "Phaeochromocytoma: neural crest chromaffin cell tumour secreting catecholamines; may be part of MEN 2.",
+   "id": "C38"
+  },
+  {
+   "region": "repro",
+   "title": "Abnormal smear",
+   "scenario": "A 32-year-old has a routine cervical smear showing dyskaryotic cells. HPV type 16 is detected. Colposcopy biopsy shows atypical cells in the lower two thirds of the squamous epithelium.",
+   "questions": [
+    {
+     "stem": "Where does cervical neoplasia usually begin?",
+     "options": [
+      "Endocervical glands deep in the stroma",
+      "The transformation zone where columnar and squamous epithelium meet",
+      "The uterine body",
+      "The vagina",
+      "The ovary"
+     ],
+     "answer": 1,
+     "explanation": "Metaplastic cells in the transformation zone are vulnerable to HPV.",
+     "links": [
+      "cervix"
+     ],
+     "id": "C39a"
+    },
+    {
+     "stem": "The finding is graded as:",
+     "options": [
+      "CIN 1",
+      "CIN 2",
+      "Invasive carcinoma",
+      "Normal",
+      "Metaplasia only"
+     ],
+     "answer": 1,
+     "explanation": "CIN 1 is the lower third, CIN 2 two thirds, CIN 3 full thickness.",
+     "links": [],
+     "id": "C39b"
+    },
+    {
+     "stem": "HPV E6 and E7 proteins inactivate:",
+     "options": [
+      "Collagen and elastin",
+      "p53 and Rb tumour suppressors",
+      "Keratin",
+      "Desmosomes",
+      "Oestrogen receptors"
+     ],
+     "answer": 1,
+     "explanation": "This drives uncontrolled proliferation.",
+     "links": [],
+     "id": "C39c"
+    }
+   ],
+   "key": "Cervical intraepithelial neoplasia arises at the transformation zone from HPV infection; screening detects it before invasion.",
+   "id": "C39"
+  },
+  {
+   "region": "repro",
+   "title": "Difficulty passing urine in an older man",
+   "scenario": "A 70-year-old has a weak stream, hesitancy and nocturia. Rectal examination finds a smooth, enlarged prostate. PSA is mildly raised.",
+   "questions": [
+    {
+     "stem": "Benign prostatic hyperplasia arises in the:",
+     "options": [
+      "Peripheral zone",
+      "Transition zone",
+      "Central zone",
+      "Seminal vesicles",
+      "Ejaculatory ducts"
+     ],
+     "answer": 1,
+     "explanation": "The transition zone surrounds the urethra, so enlargement obstructs it.",
+     "links": [
+      "prostate"
+     ],
+     "id": "C40a"
+    },
+    {
+     "stem": "Prostatic glands may contain concentric concretions called:",
+     "options": [
+      "Psammoma bodies",
+      "Corpora amylacea",
+      "Hassall corpuscles",
+      "Mallory bodies",
+      "Russell bodies"
+     ],
+     "answer": 1,
+     "explanation": "They increase with age.",
+     "links": [
+      "prostate"
+     ],
+     "id": "C40b"
+    },
+    {
+     "stem": "Prostate carcinoma usually arises in the:",
+     "options": [
+      "Transition zone",
+      "Peripheral zone, palpable on rectal examination",
+      "Urethra",
+      "Bladder neck",
+      "Central zone only"
+     ],
+     "answer": 1,
+     "explanation": "This is why digital rectal examination can detect it.",
+     "links": [],
+     "id": "C40c"
+    }
+   ],
+   "key": "BPH is nodular hyperplasia of the transition zone that obstructs the urethra; carcinoma arises mainly in the peripheral zone.",
+   "id": "C40"
+  },
+  {
+   "region": "repro",
+   "title": "Infertility in a man with small testes",
+   "scenario": "A tall 25-year-old man with small firm testes and gynaecomastia is infertile. Karyotype is 47,XXY.",
+   "questions": [
+    {
+     "stem": "Testicular biopsy shows:",
+     "options": [
+      "Normal spermatogenesis",
+      "Hyalinised seminiferous tubules with few germ cells and clumps of Leydig cells",
+      "Seminoma",
+      "Orchitis",
+      "Normal Sertoli cells only with full spermatogenesis"
+     ],
+     "answer": 1,
+     "explanation": "Klinefelter syndrome causes tubular fibrosis.",
+     "links": [
+      "seminiferous tubules"
+     ],
+     "id": "C41a"
+    },
+    {
+     "stem": "FSH is high because damaged Sertoli cells produce less:",
+     "options": [
+      "Testosterone",
+      "Inhibin",
+      "Oestrogen",
+      "LH",
+      "ABP"
+     ],
+     "answer": 1,
+     "explanation": "Inhibin normally suppresses FSH.",
+     "links": [
+      "Sertoli cells"
+     ],
+     "id": "C41b"
+    },
+    {
+     "stem": "Which cells normally make testosterone?",
+     "options": [
+      "Sertoli cells",
+      "Leydig cells",
+      "Spermatogonia",
+      "Myoid cells",
+      "Epididymal cells"
+     ],
+     "answer": 1,
+     "explanation": "Leydig cells in the interstitium respond to LH.",
+     "links": [
+      "Leydig cells"
+     ],
+     "id": "C41c"
+    }
+   ],
+   "key": "Klinefelter syndrome: tubular hyalinisation with loss of germ cells; low inhibin raises FSH and low testosterone raises LH.",
+   "id": "C41"
+  }
+ ]
+}
