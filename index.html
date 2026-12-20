@@ -6,8 +6,8 @@
 <title>Virtual Histology Atlas</title>
 <meta name="description" content="Free virtual histology atlas: 1,117 labelled light and electron micrographs of cells, tissues and organ systems, with on-demand labels, zoom and self-tests, in 10 languages.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23161719'/%3E%3Cpath d='M9 23 23 9' stroke='%23e7c98f' stroke-width='3.2' stroke-linecap='round'/%3E%3Ccircle cx='8' cy='21' r='2.6' fill='%23e7c98f'/%3E%3Ccircle cx='11' cy='24' r='2.6' fill='%23e7c98f'/%3E%3Ccircle cx='21' cy='8' r='2.6' fill='%23e7c98f'/%3E%3Ccircle cx='24' cy='11' r='2.6' fill='%23e7c98f'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=ui14">
-<link rel="stylesheet" href="site.css?v=ui14">
+<link rel="stylesheet" href="style.css?v=ui15">
+<link rel="stylesheet" href="site.css?v=ui15">
 <script>try{var th=localStorage.getItem('atlas.theme');if(th)document.documentElement.dataset.theme=th}catch(e){}</script>
 </head>
 <body class="rad histoSite">
@@ -32,6 +32,7 @@
 <aside id="side">
   <section id="histoPanel">
     <input id="hSearch" type="search" autocomplete="off" spellcheck="false" data-i18n-ph="h_search_ph" placeholder="Search tissues, organs, structures">
+    <button id="qbJump" class="gold"><span data-i18n="mode_mcq">Question bank</span> · <span data-i18n="mode_case">Clinical cases</span> ↓</button>
     <div id="hLabsBox" hidden>
       <h3><span data-i18n="h_labels">Labels in this image</span></h3>
       <label class="tog"><input id="hAll" type="checkbox" class="sw"><span data-i18n="h_all">Show all labels</span></label>
@@ -41,6 +42,11 @@
     <h3><span data-i18n="h_test">Test yourself</span></h3>
     <button id="hQuiz" data-i18n="h_quiz">Name the highlighted structure</button>
     <div id="hQ"></div>
+    <h3><span data-i18n="h_chapters">Chapters</span></h3>
+    <div id="hNav"></div>
+    <details class="fold"><summary><span data-i18n="h_about">About these images</span><svg class="chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <p class="hint" data-i18n="h_about_t"></p></details>
+    <div id="qbSec">
     <h3><span data-i18n="mode_mcq">Question bank</span></h3>
     <p class="hint" data-i18n="qb_intro_h"></p>
     <div class="chips" id="quizMode"><button data-m="mcq" class="on" data-i18n="mode_mcq">Question bank</button><button data-m="case" data-i18n="mode_case">Clinical cases</button></div>
@@ -51,10 +57,7 @@
     <h4 id="quizLenH" data-i18n="questions">Questions</h4>
     <div class="chips" id="quizLen"><button data-n="10" class="on">10</button><button data-n="20">20</button><button data-n="30">30</button></div>
     <button id="quizStart" class="gold big" data-i18n="start_quiz">Start quiz</button>
-    <h3><span data-i18n="h_chapters">Chapters</span></h3>
-    <div id="hNav"></div>
-    <details class="fold"><summary><span data-i18n="h_about">About these images</span><svg class="chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
-      <p class="hint" data-i18n="h_about_t"></p></details>
+    </div>
   </section>
   <div id="stats" hidden></div>
   <footer>
@@ -93,8 +96,8 @@
   </div>
 </section>
 
-<script type="module" src="site.js?v=ui14"></script>
-<script type="module" src="qbank.js?v=ui14"></script>
-<script type="module" src="stats.js?v=ui14"></script>
+<script type="module" src="site.js?v=ui15"></script>
+<script type="module" src="qbank.js?v=ui15"></script>
+<script type="module" src="stats.js?v=ui15"></script>
 </body>
 </html>
