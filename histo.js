@@ -1,10 +1,10 @@
 /* Histology atlas: labelled light and electron micrographs, by chapter, with on-demand labels.
    Images, labels and descriptions: Digital Histology (Virginia Commonwealth University; A. S. Pakurar and J. W. Bigbee),
    CC BY-NC-SA 4.0, adapted (resized, labels repacked); plus Michigan SecondLook Histology (M. Hortsch, University of Michigan), CC BY-NC-SA 4.0, adapted. Website-only material (data-histo/): not part of the offline app. */
-import { t } from './i18n.js?v=ui18';
+import { t } from './i18n.js?v=ui19';
 
 const $ = (s) => document.querySelector(s);
-const DIR = 'data-histo/', VER = 'h4';
+const DIR = 'data-histo/', VER = 'h5';
 const esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const SECS = ['basics', 'cells', 'tissues', 'organs'];
 let IDX = null;
@@ -108,8 +108,8 @@ async function openImage(cid, n, keepQuiz) {
   const c = IDX.chapters.find(x => x.id === cid);
   $('#hTitle').innerHTML = `<small>${esc(c.name)} › ${esc(it.topic)}${it.sub ? ' › ' + esc(it.sub) : ''}</small><b>${esc(it.t)}</b>`;
   $('#hPos').textContent = `${n + 1} / ${C.items.length}`;
-  const credit = it.src === 'commons' ? `${it.by} · Wikimedia Commons` : it.src === 'umsl' ? t('h_cred_sl') : it.src === 'michigan' ? t('h_cred_um') : t('h_cred_vcu');
-  $('#hDesc').innerHTML = `<p>${esc(it.desc)}</p><small>${esc(credit)} · ${it.src !== 'commons' ? '<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>' : it.lu ? `<a href="${esc(it.lu)}" target="_blank" rel="noopener">${esc(it.lic)}</a>` : esc(it.lic)} · <a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(t('h_source'))}</a></small>`;
+  const credit = it.src === 'hpa' ? `${it.by}, ${t('h_adapted')}` : it.src === 'commons' ? `${it.by} · Wikimedia Commons` : it.src === 'umsl' ? t('h_cred_sl') : it.src === 'michigan' ? t('h_cred_um') : t('h_cred_vcu');
+  $('#hDesc').innerHTML = `<p>${esc(it.desc)}</p><small>${esc(credit)} · ${!it.lic ? '<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>' : it.lu ? `<a href="${esc(it.lu)}" target="_blank" rel="noopener">${esc(it.lic)}</a>` : esc(it.lic)} · <a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(t('h_source'))}</a></small>`;
   labelsPanel(it);
   try {
     const [im, sp] = await Promise.all([loadImg(`${DIR}img/${it.id}.webp?v=${VER}`), it.labels.length ? loadImg(`${DIR}lab/${it.id}.webp?v=${VER}`) : null]);
@@ -166,6 +166,15 @@ function draw() {
       g.drawImage(spr, L.sx, L.sy, L.sw, L.sh, B.x + L.x * B.s, B.y + L.y * B.s, L.w * B.s, L.h * B.s);
     });
     g.globalAlpha = 1;
+    if (S.quiz && !S.quiz.done) return;   // names on the image would give the answer away
+    const dpr = cv.width / cv.getBoundingClientRect().width, fs = Math.round(13 * dpr);
+    g.font = `600 ${fs}px Inter, system-ui, sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; g.lineWidth = 4 * dpr;
+    it.labels.forEach((L, k) => {
+      if (!L.p || !show(k)) return;
+      const hw = g.measureText(L.t).width / 2 + 4 * dpr, x0 = B.x + L.p[0] * B.s, y = B.y + L.p[1] * B.s;
+      const x = S.zoom === 1 ? Math.max(hw, Math.min(cv.width - hw, x0)) : x0;
+      g.strokeStyle = 'rgba(255,255,255,.95)'; g.strokeText(L.t, x, y); g.fillStyle = '#10131c'; g.fillText(L.t, x, y);
+    });
   });
 }
 function hit(ev) {   // which label's arrow or outline is under the pointer (only labels currently shown)
@@ -236,10 +245,11 @@ function stopQuiz(silent) {
 async function nextQ() {
   const pool = IDX.chapters.filter(c => !S.ch || c.id === S.ch);
   const c = pool[Math.floor(Math.random() * pool.length)], C = await chap(c.id);
-  const cand = C.items.map((it, n) => [it, n]).filter(([it]) => it.labels.length >= 2 && it.src !== 'umsl');
+  const fair = (it) => it.labels.map((l, k) => k).filter(k => !it.t.toLowerCase().includes(it.labels[k].t.toLowerCase()));   // the title must not name the answer
+  const cand = C.items.map((it, n) => [it, n]).filter(([it]) => it.labels.length >= 2 && it.src !== 'umsl' && fair(it).length);
   if (!cand.length) return;
   const [it, n] = cand[Math.floor(Math.random() * cand.length)];
-  const k = Math.floor(Math.random() * it.labels.length), ans = it.labels[k].t;
+  const F = fair(it), k = F[Math.floor(Math.random() * F.length)], ans = it.labels[k].t;
   const names = [...new Set(C.items.filter(x => x.src !== 'umsl').flatMap(x => x.labels.map(l => l.t)))].filter(x => x.toLowerCase() !== ans.toLowerCase());
   const opts = [ans]; while (opts.length < 4 && names.length) opts.push(names.splice(Math.floor(Math.random() * names.length), 1)[0]);
   opts.sort(() => Math.random() - 0.5);
@@ -254,7 +264,7 @@ async function nextQ() {
       const ok = o === ans; if (ok) S.score[0]++;
       for (const x of box.querySelectorAll('.qopts button')) { x.disabled = true; if (x.textContent === ans) x.classList.add('ok'); else if (x === b) x.classList.add('bad'); }
       box.querySelector('.qfb').textContent = `${ok ? t('correct') : t('qb_wrong', ans)} · ${t('score', `${S.score[0]}/${S.score[1]}`)}`;
-      $('#hLabs').classList.remove('hide');
+      $('#hLabs').classList.remove('hide'); draw();
       const nb = document.createElement('button'); nb.className = 'gold'; nb.textContent = t('next'); nb.onclick = nextQ; box.appendChild(nb);
     };
     box.querySelector('.qopts').appendChild(b);

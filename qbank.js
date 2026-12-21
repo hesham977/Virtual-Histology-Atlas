@@ -1,6 +1,6 @@
 /* Question bank: single-best-answer MCQs and clinical cases with explanations, by topic.
    Questions are original, written for this atlas (data-qbank/, English). Self-contained: wires its own panel. */
-import { t } from './i18n.js?v=ui18';
+import { t } from './i18n.js?v=ui19';
 
 const $ = (s) => document.querySelector(s);
 const DIR = 'data-qbank/', VER = 'q1';

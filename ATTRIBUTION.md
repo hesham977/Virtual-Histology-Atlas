@@ -31,7 +31,16 @@ images that the slides credit to other people or institutions ("Image courtesy o
 covered by the CC BY-NC-SA 4.0 terms above. Author, licence and source page are shown under each image and listed in `COMMONS-CREDITS.md`.
 Changes made: resized to at most 1280 px and re-encoded as WebP; titles written or translated into English.
 
+### Human Protein Atlas
+
+549 labelled images (H&E sections and cell immunofluorescence) are from the Dictionary of the **Human Protein Atlas** (https://www.proteinatlas.org),
+licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Image credit: Human Protein Atlas.
+Reference: Uhlén M et al. Tissue-based map of the human proteome. *Science* 2015;347:1260419. Each image links to its dictionary page.
+
+Changes made: regions cropped from the slides and re-encoded as WebP; annotation outlines and arrows redrawn at the published positions, arrows sometimes
+turned around their tip so that names do not overlap; a few label spellings standardised (for example "seminiferous tubules" for "seminiferous ducts").
+
 This material is non-commercial. It is served only on the free website and is **not** part of the paid offline app.
-Everything in `data-histo/` is shared under CC BY-NC-SA 4.0, except the Wikimedia Commons images, which keep their own licences.
+Everything in `data-histo/` is shared under CC BY-NC-SA 4.0, except the Wikimedia Commons and Human Protein Atlas images, which keep their own licences.
 Build scripts: `tools/histo/`.
 
