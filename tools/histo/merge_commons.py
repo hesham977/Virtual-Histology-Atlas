@@ -1,6 +1,6 @@
 """Append curated Wikimedia Commons micrographs (no labels) to the histology chapters.
 Usage: python3 merge_commons.py FINAL_JSON SRC_IMG_DIR DATA_DIR"""
-import json, sys, shutil, urllib.parse
+import json, re, sys, shutil, urllib.parse
 from PIL import Image
 F, SRC, D = sys.argv[1:4]
 X = json.load(open(F)); IDX = json.load(open(f'{D}/index.json')); T = IDX['thumb']; TW, TH, COLS = T['w'], T['h'], T['cols']
@@ -34,7 +34,13 @@ for c in IDX['chapters']:
     new = [x for x in X if x['ch'] == c['id']]
     if not new: continue
     p = f'{D}/{c["id"]}.json'; C = json.load(open(p)); old = C['items']
-    if any(i['src'] == 'commons' for i in old): raise SystemExit('already merged')
+    have = {i['id'] for i in old}; new = [x for x in new if f'c{x["k"]:04d}' not in have]
+    if not new: continue
+    # a later batch joins the topics of the earlier ones; numbering continues
+    prev = {}
+    for i in old:
+        if i['src'] == 'commons':
+            m = re.fullmatch(r'(.*?)(?: (\d+))?', i['t']); prev[m[1]] = max(prev.get(m[1], 0), int(m[2] or 1))
     items = old[:]; sheet0 = Image.open(f'{D}/thumb/{c["id"]}.webp').convert('RGB')
     N = len(old) + len(new); sheet = Image.new('RGB', (COLS * TW, (N + COLS - 1) // COLS * TH), (16, 17, 20)); sheet.paste(sheet0, (0, 0))
     seen = {}
@@ -42,7 +48,7 @@ for c in IDX['chapters']:
     cnt = {}
     for n, x in enumerate(new, len(old)):
         ti = x['title']; t = RET.get(x['k'], ti)
-        if seen[ti] > 1: cnt[ti] = cnt.get(ti, 0) + 1; t = f'{ti} {cnt[ti]}'
+        if seen[ti] > 1 or ti in prev: cnt[ti] = cnt.get(ti, prev.get(ti, 0)) + 1; t = f'{ti} {cnt[ti]}'
         fid = f'c{x["k"]:04d}'; shutil.copy(f'{SRC}/{x["k"]}.webp', f'{D}/img/{fid}.webp')
         art = ' '.join(x['art'].replace('Unknown authorUnknown author', 'Unknown author').split()) or 'Author: see the source page'
         items.append({'id': fid, 't': t, 'topic': 'More micrographs: ' + x['topic'].replace('More micrographs', c['name']), 'sub': '', 'desc': DESC.get(x['k'], t + '.'), 'src': 'commons',
@@ -54,8 +60,9 @@ for c in IDX['chapters']:
     json.dump({'id': c['id'], 'items': items}, open(p, 'w'), separators=(',', ':'), ensure_ascii=False)
     for n in range(len(old), N):
         i = items[n]
-        if c['topics'][-1]['name'] != i['topic']: c['topics'].append({'name': i['topic'], 'items': []})
-        c['topics'][-1]['items'].append(n); c['titles'].append(i['t']); c['subs'].append(''); c['words'].append(f'{i["t"]} {i["topic"]} {i["desc"]}'.lower())
+        tp = next((q for q in c['topics'] if q['name'] == i['topic']), None)
+        if not tp: tp = {'name': i['topic'], 'items': []}; c['topics'].append(tp)
+        tp['items'].append(n); c['titles'].append(i['t']); c['subs'].append(''); c['words'].append(f'{i["t"]} {i["topic"]} {i["desc"]}'.lower())
     c['n'] = N
 json.dump(IDX, open(f'{D}/index.json', 'w'), separators=(',', ':'), ensure_ascii=False)
 print(len(X), sum(c['n'] for c in IDX['chapters']))

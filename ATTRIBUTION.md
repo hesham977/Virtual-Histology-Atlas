@@ -27,7 +27,7 @@ images that the slides credit to other people or institutions ("Image courtesy o
 
 ### Wikimedia Commons micrographs
 
-683 further micrographs come from Wikimedia Commons. Each keeps its own licence (CC0, public domain, CC BY or CC BY-SA) and is **not**
+931 further micrographs come from Wikimedia Commons. Each keeps its own licence (CC0, public domain, CC BY or CC BY-SA) and is **not**
 covered by the CC BY-NC-SA 4.0 terms above. Author, licence and source page are shown under each image and listed in `COMMONS-CREDITS.md`.
 Changes made: resized to at most 1280 px and re-encoded as WebP; titles written or translated into English.
 
