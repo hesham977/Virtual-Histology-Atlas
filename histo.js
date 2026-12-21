@@ -1,10 +1,10 @@
 /* Histology atlas: labelled light and electron micrographs, by chapter, with on-demand labels.
    Images, labels and descriptions: Digital Histology (Virginia Commonwealth University; A. S. Pakurar and J. W. Bigbee),
-   CC BY-NC-SA 4.0, adapted (resized, labels repacked). Website-only material (data-histo/): not part of the offline app. */
-import { t } from './i18n.js?v=ui15';
+   CC BY-NC-SA 4.0, adapted (resized, labels repacked); plus Michigan SecondLook Histology (M. Hortsch, University of Michigan), CC BY-NC-SA 4.0, adapted. Website-only material (data-histo/): not part of the offline app. */
+import { t } from './i18n.js?v=ui16';
 
 const $ = (s) => document.querySelector(s);
-const DIR = 'data-histo/', VER = 'h1';
+const DIR = 'data-histo/', VER = 'h2';
 const esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const SECS = ['basics', 'cells', 'tissues', 'organs'];
 let IDX = null;
@@ -108,9 +108,7 @@ async function openImage(cid, n, keepQuiz) {
   const c = IDX.chapters.find(x => x.id === cid);
   $('#hTitle').innerHTML = `<small>${esc(c.name)} › ${esc(it.topic)}${it.sub ? ' › ' + esc(it.sub) : ''}</small><b>${esc(it.t)}</b>`;
   $('#hPos').textContent = `${n + 1} / ${C.items.length}`;
-  const credit = it.src === 'michigan'
-    ? t('h_cred_um')
-    : t('h_cred_vcu');
+  const credit = it.src === 'umsl' ? t('h_cred_sl') : it.src === 'michigan' ? t('h_cred_um') : t('h_cred_vcu');
   $('#hDesc').innerHTML = `<p>${esc(it.desc)}</p><small>${esc(credit)} · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a> · <a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(t('h_source'))}</a></small>`;
   labelsPanel(it);
   try {
@@ -238,11 +236,11 @@ function stopQuiz(silent) {
 async function nextQ() {
   const pool = IDX.chapters.filter(c => !S.ch || c.id === S.ch);
   const c = pool[Math.floor(Math.random() * pool.length)], C = await chap(c.id);
-  const cand = C.items.map((it, n) => [it, n]).filter(([it]) => it.labels.length >= 2);
+  const cand = C.items.map((it, n) => [it, n]).filter(([it]) => it.labels.length >= 2 && it.src !== 'umsl');
   if (!cand.length) return;
   const [it, n] = cand[Math.floor(Math.random() * cand.length)];
   const k = Math.floor(Math.random() * it.labels.length), ans = it.labels[k].t;
-  const names = [...new Set(C.items.flatMap(x => x.labels.map(l => l.t)))].filter(x => x.toLowerCase() !== ans.toLowerCase());
+  const names = [...new Set(C.items.filter(x => x.src !== 'umsl').flatMap(x => x.labels.map(l => l.t)))].filter(x => x.toLowerCase() !== ans.toLowerCase());
   const opts = [ans]; while (opts.length < 4 && names.length) opts.push(names.splice(Math.floor(Math.random() * names.length), 1)[0]);
   opts.sort(() => Math.random() - 0.5);
   S.quiz = { k: -1, ans, done: false };

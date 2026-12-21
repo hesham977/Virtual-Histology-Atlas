@@ -13,6 +13,18 @@ sheet; thumbnails generated; text unchanged except whitespace. Each image in the
 Images that Digital Histology credits to other institutions are **not** included, because their copyright stays with those owners,
 except images from the University of Michigan Histology collection, which is itself licensed CC BY-NC-SA 4.0.
 
+### Michigan SecondLook Histology
+
+Also in the Histology tab: review slides from **Michigan SecondLook™ Histology** (Michael Hortsch, Ph.D., University of Michigan Medical School;
+https://sites.google.com/umich.edu/secondlook-anki/home). Light micrographs are from the Michigan Virtual Microscopy Slide Collection
+(Learning Resource Center – Office of Medical Education and the Department of Cell and Developmental Biology, University of Michigan Medical School),
+and images and content by Dr. Michael Hortsch are licensed under the
+[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+Changes made: each slide's first frame is shown as the image, and the colored marks and answers of each later frame are cut out as
+separate label layers; label and description text was read from the slides by OCR. Electron micrographs, grey-scale images and
+images that the slides credit to other people or institutions ("Image courtesy of …", ©) are **not** included.
+
 This material is non-commercial. It is served only on the free website and is **not** part of the paid offline app.
 The `data-histo/` folder and everything in it are shared under the same licence, CC BY-NC-SA 4.0.
 Build scripts: `tools/histo/`.
