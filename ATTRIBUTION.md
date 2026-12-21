@@ -25,7 +25,13 @@ Changes made: each slide's first frame is shown as the image, and the colored ma
 separate label layers; label and description text was read from the slides by OCR. Electron micrographs, grey-scale images and
 images that the slides credit to other people or institutions ("Image courtesy of …", ©) are **not** included.
 
+### Wikimedia Commons micrographs
+
+683 further micrographs come from Wikimedia Commons. Each keeps its own licence (CC0, public domain, CC BY or CC BY-SA) and is **not**
+covered by the CC BY-NC-SA 4.0 terms above. Author, licence and source page are shown under each image and listed in `COMMONS-CREDITS.md`.
+Changes made: resized to at most 1280 px and re-encoded as WebP; titles written or translated into English.
+
 This material is non-commercial. It is served only on the free website and is **not** part of the paid offline app.
-The `data-histo/` folder and everything in it are shared under the same licence, CC BY-NC-SA 4.0.
+Everything in `data-histo/` is shared under CC BY-NC-SA 4.0, except the Wikimedia Commons images, which keep their own licences.
 Build scripts: `tools/histo/`.
 

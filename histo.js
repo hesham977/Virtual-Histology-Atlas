@@ -1,10 +1,10 @@
 /* Histology atlas: labelled light and electron micrographs, by chapter, with on-demand labels.
    Images, labels and descriptions: Digital Histology (Virginia Commonwealth University; A. S. Pakurar and J. W. Bigbee),
    CC BY-NC-SA 4.0, adapted (resized, labels repacked); plus Michigan SecondLook Histology (M. Hortsch, University of Michigan), CC BY-NC-SA 4.0, adapted. Website-only material (data-histo/): not part of the offline app. */
-import { t } from './i18n.js?v=ui16';
+import { t } from './i18n.js?v=ui17';
 
 const $ = (s) => document.querySelector(s);
-const DIR = 'data-histo/', VER = 'h2';
+const DIR = 'data-histo/', VER = 'h3';
 const esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const SECS = ['basics', 'cells', 'tissues', 'organs'];
 let IDX = null;
@@ -108,8 +108,8 @@ async function openImage(cid, n, keepQuiz) {
   const c = IDX.chapters.find(x => x.id === cid);
   $('#hTitle').innerHTML = `<small>${esc(c.name)} › ${esc(it.topic)}${it.sub ? ' › ' + esc(it.sub) : ''}</small><b>${esc(it.t)}</b>`;
   $('#hPos').textContent = `${n + 1} / ${C.items.length}`;
-  const credit = it.src === 'umsl' ? t('h_cred_sl') : it.src === 'michigan' ? t('h_cred_um') : t('h_cred_vcu');
-  $('#hDesc').innerHTML = `<p>${esc(it.desc)}</p><small>${esc(credit)} · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a> · <a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(t('h_source'))}</a></small>`;
+  const credit = it.src === 'commons' ? `${it.by} · Wikimedia Commons` : it.src === 'umsl' ? t('h_cred_sl') : it.src === 'michigan' ? t('h_cred_um') : t('h_cred_vcu');
+  $('#hDesc').innerHTML = `<p>${esc(it.desc)}</p><small>${esc(credit)} · ${it.src !== 'commons' ? '<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>' : it.lu ? `<a href="${esc(it.lu)}" target="_blank" rel="noopener">${esc(it.lic)}</a>` : esc(it.lic)} · <a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(t('h_source'))}</a></small>`;
   labelsPanel(it);
   try {
     const [im, sp] = await Promise.all([loadImg(`${DIR}img/${it.id}.webp?v=${VER}`), it.labels.length ? loadImg(`${DIR}lab/${it.id}.webp?v=${VER}`) : null]);
