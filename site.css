@@ -5,5 +5,24 @@ body.histoSite{overflow:hidden}
 .seg a.tab.on{color:var(--goldTxt);background:linear-gradient(180deg,#f3d79f,var(--gold) 45%,var(--gold2));box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 2px 0 #7a5420,0 6px 14px rgba(201,154,78,.3)}
 @media (max-width:760px){ .seg a.tab{padding:6px 10px;font-size:13px} }
 
-#qbJump{width:100%;margin:10px 0 4px;padding:10px 12px;font-size:13.5px;font-weight:700}
-#qbSec{margin-top:18px;padding-top:6px;border-top:1px solid var(--line)}
+
+/* top bar: question bank and clinical cases, raised 3D buttons */
+.top3d{display:flex;gap:10px;margin-inline-start:4px}
+button.b3d{--c1:#5fd0c5;--c2:#1f9a90;--c3:#0f5a54;display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 14px;border:0;border-radius:14px;font-weight:800;font-size:14.5px;white-space:nowrap;color:#04211f;
+  background:linear-gradient(180deg,#a9efe7 0,var(--c1) 12%,var(--c2) 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.75),inset 0 -2px 4px rgba(0,0,0,.18),0 5px 0 var(--c3),0 10px 18px rgba(0,0,0,.45);transform:translateY(-3px);transition:transform .09s,box-shadow .09s,filter .15s}
+button.b3d.cs{--c1:#ff9d86;--c2:#e2583f;--c3:#8c2917;color:#2f0a03;background:linear-gradient(180deg,#ffd0c4 0,var(--c1) 12%,var(--c2) 100%)}
+button.b3d:hover{filter:brightness(1.08)}
+button.b3d:active,button.b3d.on{transform:translateY(1px);box-shadow:inset 0 2px 5px rgba(0,0,0,.35),0 1px 0 var(--c3),0 3px 8px rgba(0,0,0,.4)}
+button.b3d.on{outline:2px solid #fff;outline-offset:2px}
+:root[data-theme=light] button.b3d.on{outline-color:#1d1f24}
+button.b3d svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round;flex:none}
+button.b3d i{font-style:normal;font-size:12px;font-weight:800;padding:2px 7px;border-radius:999px;background:rgba(255,255,255,.5)}
+#qbSec{display:none} body.qbMode #qbSec{display:block}
+body.qbMode #histoPanel>*:not(#qbSec),body.qbMode #stats{display:none}
+#qbBack{width:100%;display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:4px} #qbBack svg{width:16px;height:16px}
+@media (max-width:1240px){ .top3d{gap:8px} button.b3d{padding:0 11px;font-size:13.5px} button.b3d i{display:none} }
+@media (max-width:980px){ .top3d{order:9;flex-basis:100%;margin:2px 0 4px} button.b3d{flex:1;justify-content:center} }
+@media (max-width:400px){ button.b3d{font-size:12.5px;padding:0 6px;gap:5px} }
+@media (prefers-reduced-motion:reduce){ button.b3d{transition:none} }
+@media (max-width:980px){ #top .tabs{order:8} }
+@media (max-width:760px){ #top .tabs{flex-basis:100%} #top .tabs .tab{flex:1;justify-content:center} }

@@ -1,6 +1,6 @@
 /* Question bank: single-best-answer MCQs and clinical cases with explanations, by topic.
    Questions are original, written for this atlas (data-qbank/, English). Self-contained: wires its own panel. */
-import { t } from './i18n.js?v=ui21';
+import { t } from './i18n.js?v=ui22';
 
 const $ = (s) => document.querySelector(s);
 const DIR = 'data-qbank/', VER = 'q1';
@@ -154,4 +154,17 @@ load();
 new MutationObserver(() => { if (INDEX) qbLang(); else if (!$('#quizMode .on') || $('#quizMode .on').dataset.m !== 'case') $('#quizStart').textContent = t('start_quiz'); })
   .observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
 
-$('#qbJump').onclick = () => $('#qbSec').scrollIntoView({ behavior: 'smooth', block: 'start' });
+/* top-bar buttons: the side panel shows only the question bank or the cases until the reader goes back to the chapters */
+function focusQb(m) {
+  const on = !!m; document.body.classList.toggle('qbMode', on);
+  $('#goQb').classList.toggle('on', m === 'mcq'); $('#goCs').classList.toggle('on', m === 'case');
+  if (!on) return;
+  mode(m); $('#side').classList.remove('closed'); $('#side').scrollTop = 0; qbClose();
+}
+const pressed = (m) => document.body.classList.contains('qbMode') && $('#quizMode .on').dataset.m === m && !$('#side').classList.contains('closed') && $('#qbCard').hidden;
+$('#goQb').onclick = () => focusQb(pressed('mcq') ? null : 'mcq');
+$('#goCs').onclick = () => focusQb(pressed('case') ? null : 'case');
+$('#qbBack').onclick = () => { qbClose(); focusQb(null); };
+$('#quizMode').addEventListener('click', (e) => { const m = e.target.closest('button')?.dataset.m; if (m) focusQb(m); });
+// on a phone the panel covers the page: put it away once a question is open
+new MutationObserver(() => { if (!$('#qbCard').hidden && innerWidth < 760) $('#side').classList.add('closed'); }).observe($('#qbCard'), { attributes: true, attributeFilter: ['hidden'] });

@@ -6,7 +6,7 @@ import json, sys, glob, os, re, math
 import numpy as np, cairocffi as cairo
 from PIL import Image
 S, D = sys.argv[1:3]; IDX = json.load(open(f'{D}/index.json')); T = IDX['thumb']; TW, TH, COLS = T['w'], T['h'], T['cols']
-R = {os.path.basename(f)[:-5]: json.load(open(f)) for f in glob.glob(f'{S}/c*.json')}; GONE = [k for k, v in R.items() if v['status'] == 'removed']; R = {k: v for k, v in R.items() if v['status'] == 'approved'}
+R = {os.path.basename(f)[:-5]: json.load(open(f)) for f in glob.glob(f'{S}/*.json')}; GONE = [k for k, v in R.items() if v['status'] == 'removed']; R = {k: v for k, v in R.items() if v['status'] == 'approved'}
 CH = {c['id']: c for c in IDX['chapters']}; IT = {k: json.load(open(f'{D}/{k}.json'))['items'] for k in CH}
 OLDW = {i['id']: w for k, v in IT.items() for i, w in zip(v, CH[k]['words'])}
 WHERE = {i['id']: k for k, v in IT.items() for i in v}
