@@ -1,10 +1,10 @@
 /* Histology atlas: labelled light and electron micrographs, by chapter, with on-demand labels.
    Images, labels and descriptions: Digital Histology (Virginia Commonwealth University; A. S. Pakurar and J. W. Bigbee),
    CC BY-NC-SA 4.0, adapted (resized, labels repacked); plus Michigan SecondLook Histology (M. Hortsch, University of Michigan), CC BY-NC-SA 4.0, adapted. Website-only material (data-histo/): not part of the offline app. */
-import { t } from './i18n.js?v=ui31';
+import { t } from './i18n.js?v=ui32';
 
 const $ = (s) => document.querySelector(s);
-const DIR = 'data-histo/', VER = 'h17';
+const DIR = 'data-histo/', VER = 'h18';
 const esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const SECS = ['basics', 'cells', 'tissues', 'organs'];
 let IDX = null;
@@ -176,7 +176,7 @@ function labelsPanel(it) {
 }
 // labels marked m dim the rest of the picture, so "show all" leaves them out; they still work one at a time
 const shown = (L, k) => (S.all && !L.m) || S.on.has(k);
-function paintList() { for (const li of $('#hLabs').children) li.classList.toggle('on', shown(CH[S.ch].items[S.i].labels[+li.dataset.k], +li.dataset.k)); }
+function paintList() { if (!CH[S.ch]?.items[S.i]) return; for (const li of $('#hLabs').children) li.classList.toggle('on', shown(CH[S.ch]?.items[S.i].labels[+li.dataset.k], +li.dataset.k)); }
 function step(d) {
   if (S.i < 0) return;
   const c = IDX.chapters.find(x => x.id === S.ch); let k = S.i + d;
@@ -201,7 +201,7 @@ function draw() {
     g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, cv.width, cv.height);
     const B = base(); g.imageSmoothingQuality = 'high';
     g.drawImage(img, B.x, B.y, img.width * B.s, img.height * B.s);
-    const it = CH[S.ch].items[S.i]; if (!spr || !it) return;
+    const it = CH[S.ch]?.items[S.i]; if (!spr || !it) return;
     const show = (k) => shown(it.labels[k], k) || S.hover === k || (S.quiz && S.quiz.k === k);
     it.labels.forEach((L, k) => {
       if (!show(k)) return;
@@ -221,8 +221,8 @@ function draw() {
   });
 }
 function hit(ev) {   // which label's arrow or outline is under the pointer (only labels currently shown)
-  if (!sprData || S.quiz) return -1;
-  const it = CH[S.ch].items[S.i], r = cv.getBoundingClientRect(), dpr = cv.width / r.width, B = base();
+  if (!sprData || S.quiz || !CH[S.ch]?.items[S.i]) return -1;
+  const it = CH[S.ch]?.items[S.i], r = cv.getBoundingClientRect(), dpr = cv.width / r.width, B = base();
   const ix = ((ev.clientX - r.left) * dpr - B.x) / B.s, iy = ((ev.clientY - r.top) * dpr - B.y) / B.s;
   for (let k = it.labels.length - 1; k >= 0; k--) {
     const L = it.labels[k]; if (!shown(L, k)) continue;
@@ -244,7 +244,7 @@ function wire() {
     if (pinch && pts.size === 2) { const [a, b] = [...pts.values()]; S.zoom = Math.max(1, Math.min(12, pinch.z * Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY) / pinch.d)); draw(); return; }
     if (drag) { S.px = drag.px + (e.clientX - drag.x) * dpr; S.py = drag.py + (e.clientY - drag.y) * dpr; cv.style.cursor = 'grabbing'; draw(); return; }
     const k = hit(e), tip = $('#hTip');
-    if (k >= 0) { const L = CH[S.ch].items[S.i].labels[k]; tip.textContent = L.t; tip.hidden = false; const r = $('#histoView').getBoundingClientRect(); tip.style.left = `${e.clientX - r.left + 14}px`; tip.style.top = `${e.clientY - r.top + 14}px`; cv.style.cursor = 'help'; }
+    if (k >= 0) { const L = CH[S.ch]?.items[S.i].labels[k]; tip.textContent = L.t; tip.hidden = false; const r = $('#histoView').getBoundingClientRect(); tip.style.left = `${e.clientX - r.left + 14}px`; tip.style.top = `${e.clientY - r.top + 14}px`; cv.style.cursor = 'help'; }
     else { tip.hidden = true; cv.style.cursor = 'grab'; }
   });
   const up = (e) => { pts.delete(e.pointerId); if (pts.size < 2) pinch = null; if (!pts.size) { drag = null; cv.style.cursor = 'grab'; } };
@@ -286,6 +286,11 @@ function stopQuiz(silent) {
   $('#hLabs').classList.remove('hide');
   if (!silent) draw();
 }
+const SYN = [/erythrocyte|red blood cell|red cell|\brbcs?\b/i, /leu[ck]ocyte|white blood cell|\bwbcs?\b|lymphocyte|monocyte|neutrophil|eosinophil|basophil|granulocyte/i, /platelet|thrombocyte/i, /vestibular membrane|reissner/i, /organ of corti|spiral organ|hair cell|pillar|phalangeal/i,
+  /cochlear duct|scala media/i, /tarsal gland|meibomian/i, /trabecular meshwork|spaces of fontana/i, /nucle|chromat|lobe of the/i, /vessel|arter|vein|venule|capillar|sinusoid|lumen/i, /adipo|\bfat\b/i, /goblet|mucous cell/i, /epitheli|mucosa|epidermis/i];
+const twin = (a, b) => SYN.slice(0, 1).concat(SYN.slice(2, 4), SYN.slice(5, 8), /^(epithelium|mucosa|enterocytes?|simple columnar epithelium|columnar epithelium)$/i).some(r => r.test(a) && r.test(b));   // two names of one structure
+const stems = (x) => x.toLowerCase().split(/[^a-z0-9]+/).filter(w => w.length > 3 && !/^(cells?|layers?|with|from)$/.test(w)).map(w => w.slice(0, 5));
+const alike = (a, b) => { const B = stems(b); return stems(a).some(w => B.includes(w)) || SYN.some(r => r.test(a) && r.test(b)); };
 async function nextQ() {
   const pool = IDX.chapters.filter(c => !S.ch || c.id === S.ch);
   const c = pool[Math.floor(Math.random() * pool.length)], C = await chap(c.id);
@@ -295,8 +300,11 @@ async function nextQ() {
   if (!cand.length) return;
   const [it, n] = cand[Math.floor(Math.random() * cand.length)];
   const F = fair(it), k = F[Math.floor(Math.random() * F.length)], ans = it.labels[k].t;
-  const names = [...new Set(C.items.filter(x => x.src !== 'umsl').flatMap(x => x.labels.map(l => l.t)))].filter(x => x.toLowerCase() !== ans.toLowerCase() && !NOQ.test(x));
-  const opts = [ans]; while (opts.length < 4 && names.length) opts.push(names.splice(Math.floor(Math.random() * names.length), 1)[0]);
+  // wrong answers: first the other structures of the same image, then names of the chapter that share no word or synonym with the answer
+  const low = ans.toLowerCase(), ok1 = (x) => x.toLowerCase() !== low && !NOQ.test(x) && !twin(x, ans), pick = (a) => a.splice(Math.floor(Math.random() * a.length), 1)[0];
+  const near = [...new Set(it.labels.map(l => l.t))].filter(x => ok1(x) && !low.includes(x.toLowerCase()) && !x.toLowerCase().includes(low));
+  const far = [...new Set(C.items.filter(x => x.src !== 'umsl').flatMap(x => x.labels.map(l => l.t)))].filter(x => ok1(x) && !alike(x, ans) && !near.includes(x));
+  const opts = [ans]; while (opts.length < 4 && (near.length || far.length)) { const x = pick(near.length ? near : far); if (!opts.some(o => o.toLowerCase() === x.toLowerCase() || twin(o, x))) opts.push(x); }
   opts.sort(() => Math.random() - 0.5);
   S.quiz = { k: -1, ans, done: false };
   await openImage(c.id, n, true);
