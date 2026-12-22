@@ -8,6 +8,7 @@ Q={
 'H-lymph-03':{'explanation':'The paracortex is the T-cell zone with high endothelial venules; it is poorly developed in DiGeorge syndrome, where the thymus fails to form.'},
 'H-urinary-13':{'explanation':'The mucosa of the trigone is firmly attached to the muscle beneath it, so it does not fold when the bladder empties. The region is classically traced to the mesonephric ducts taken into the bladder wall; its lining is later replaced by endodermal epithelium.'},
 'H-repro-09':{'explanation':'It is secreted around the growing oocyte. Its ZP glycoproteins (ZP3 in the classical description) bind sperm and take part in triggering the acrosome reaction.'},
+'H-skin-04':{'explanation':'They arise mainly from yolk-sac and fetal liver precursors that settle in the epidermis before birth. They sit in the stratum spinosum and carry antigens to lymph nodes.'},
 'H-resp-04':{'explanation':'Adequate surfactant is usually present only from about 34 to 35 weeks; antenatal corticosteroids speed lung maturation.'},
 }
 C={'C06':{'title':'Smoker with a chronic cough','scenario':('has a cough.','has had a cough for months.')},
