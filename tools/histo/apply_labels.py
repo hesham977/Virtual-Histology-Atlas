@@ -1,12 +1,12 @@
 """Put reviewed arrows and names on Wikimedia Commons images, retitle them, and move misfiled ones.
 Usage: python3 apply_labels.py DECISIONS_DIR DATA_DIR
 DECISIONS_DIR holds one <image id>.json per image: {status, title, labels:[{n,x,y}] in percent, chapter?, topic?}.
-Only status "approved" is applied. Safe to run again: an image's arrows are rebuilt from its decision."""
+"approved" is applied (without a labels key the arrows stay as they are); "removed" takes the image out of the atlas. Safe to run again: an image's arrows are rebuilt from its decision."""
 import json, sys, glob, os, re, math
 import numpy as np, cairocffi as cairo
 from PIL import Image
 S, D = sys.argv[1:3]; IDX = json.load(open(f'{D}/index.json')); T = IDX['thumb']; TW, TH, COLS = T['w'], T['h'], T['cols']
-R = {os.path.basename(f)[:-5]: json.load(open(f)) for f in glob.glob(f'{S}/c*.json')}; R = {k: v for k, v in R.items() if v['status'] == 'approved'}
+R = {os.path.basename(f)[:-5]: json.load(open(f)) for f in glob.glob(f'{S}/c*.json')}; GONE = [k for k, v in R.items() if v['status'] == 'removed']; R = {k: v for k, v in R.items() if v['status'] == 'approved'}
 CH = {c['id']: c for c in IDX['chapters']}; IT = {k: json.load(open(f'{D}/{k}.json'))['items'] for k in CH}
 OLDW = {i['id']: w for k, v in IT.items() for i, w in zip(v, CH[k]['words'])}
 WHERE = {i['id']: k for k, v in IT.items() for i in v}
@@ -48,12 +48,17 @@ def tiles_of(k):
 for k, r in R.items():
     c = WHERE[k]; it = next(i for i in IT[c] if i['id'] == k); old = it['t']; it['t'] = r['title']
     if it['desc'] == old + '.': it['desc'] = r['title'] + '.'
-    it['labels'] = build(it, r['labels']) if r['labels'] else []; touched.add(c)
+    touched.add(c)
+    if 'labels' in r: it['labels'] = build(it, r['labels']) if r['labels'] else []
+    if r.get('desc'): it['desc'] = r['desc']
     if r.get('topic'): it['topic'] = r['topic']
     to = r.get('chapter', c)
     if to != c:
         a = tiles_of(c); b = tiles_of(to); n = IT[c].index(it); b.append(a.pop(n)); IT[to].append(IT[c].pop(n)); touched.add(to); moved.append(k)
         cv = CH[c].get('cover', 0); CH[c]['cover'] = cv - (n < cv)
+for g in GONE:
+    if g not in WHERE: continue
+    c = WHERE[g]; a = tiles_of(c); n = next(n for n, i in enumerate(IT[c]) if i['id'] == g); a.pop(n); IT[c].pop(n); touched.add(c); cv = CH[c].get('cover', 0); CH[c]['cover'] = cv - (n < cv)
 for k in touched:
     c = CH[k]; I = IT[k]; names = [t['name'] for t in c['topics']]
     for i in I:
@@ -74,5 +79,6 @@ if os.path.exists(cr):
     for n, l in enumerate(L):
         m = re.match(r'\| (c\d+) \| (.*?) \| ', l)
         if m and m[1] in R: L[n] = f'| {m[1]} | {R[m[1]]["title"]} | ' + l[m.end():]
+    L = [l for l in L if not any(l.startswith(f'| {g} |') for g in GONE)]
     open(cr, 'w').write('\n'.join(L))
 print('labelled', len(R), 'moved', moved, 'touched', sorted(touched), 'total', sum(c['n'] for c in IDX['chapters']))

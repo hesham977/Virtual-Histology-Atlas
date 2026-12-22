@@ -1,10 +1,10 @@
 /* Histology atlas: labelled light and electron micrographs, by chapter, with on-demand labels.
    Images, labels and descriptions: Digital Histology (Virginia Commonwealth University; A. S. Pakurar and J. W. Bigbee),
    CC BY-NC-SA 4.0, adapted (resized, labels repacked); plus Michigan SecondLook Histology (M. Hortsch, University of Michigan), CC BY-NC-SA 4.0, adapted. Website-only material (data-histo/): not part of the offline app. */
-import { t } from './i18n.js?v=ui20';
+import { t } from './i18n.js?v=ui21';
 
 const $ = (s) => document.querySelector(s);
-const DIR = 'data-histo/', VER = 'h6';
+const DIR = 'data-histo/', VER = 'h7';
 const esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const SECS = ['basics', 'cells', 'tissues', 'organs'];
 let IDX = null;
@@ -134,7 +134,9 @@ function labelsPanel(it) {
   });
   paintList();
 }
-function paintList() { for (const li of $('#hLabs').children) li.classList.toggle('on', S.all || S.on.has(+li.dataset.k)); }
+// labels marked m dim the rest of the picture, so "show all" leaves them out; they still work one at a time
+const shown = (L, k) => (S.all && !L.m) || S.on.has(k);
+function paintList() { for (const li of $('#hLabs').children) li.classList.toggle('on', shown(CH[S.ch].items[S.i].labels[+li.dataset.k], +li.dataset.k)); }
 function step(d) {
   if (S.i < 0) return;
   const n = IDX.chapters.find(c => c.id === S.ch).n, k = S.i + d;
@@ -159,10 +161,10 @@ function draw() {
     const B = base(); g.imageSmoothingQuality = 'high';
     g.drawImage(img, B.x, B.y, img.width * B.s, img.height * B.s);
     const it = CH[S.ch].items[S.i]; if (!spr || !it) return;
-    const show = (k) => S.all || S.on.has(k) || S.hover === k || (S.quiz && S.quiz.k === k);
+    const show = (k) => shown(it.labels[k], k) || S.hover === k || (S.quiz && S.quiz.k === k);
     it.labels.forEach((L, k) => {
       if (!show(k)) return;
-      g.globalAlpha = S.hover === k && !S.on.has(k) && !S.all ? 0.85 : 1;
+      g.globalAlpha = S.hover === k && !shown(it.labels[k], k) ? 0.85 : 1;
       g.drawImage(spr, L.sx, L.sy, L.sw, L.sh, B.x + L.x * B.s, B.y + L.y * B.s, L.w * B.s, L.h * B.s);
     });
     g.globalAlpha = 1;
@@ -182,7 +184,7 @@ function hit(ev) {   // which label's arrow or outline is under the pointer (onl
   const it = CH[S.ch].items[S.i], r = cv.getBoundingClientRect(), dpr = cv.width / r.width, B = base();
   const ix = ((ev.clientX - r.left) * dpr - B.x) / B.s, iy = ((ev.clientY - r.top) * dpr - B.y) / B.s;
   for (let k = it.labels.length - 1; k >= 0; k--) {
-    const L = it.labels[k]; if (!(S.all || S.on.has(k))) continue;
+    const L = it.labels[k]; if (!shown(L, k)) continue;
     for (let dy = -3; dy <= 3; dy += 3) for (let dx = -3; dx <= 3; dx += 3) {
       const x = Math.round((ix + dx - L.x) * L.sw / L.w), y = Math.round((iy + dy - L.y) * L.sh / L.h);
       if (x < 0 || y < 0 || x >= L.sw || y >= L.sh) continue;
@@ -245,12 +247,13 @@ function stopQuiz(silent) {
 async function nextQ() {
   const pool = IDX.chapters.filter(c => !S.ch || c.id === S.ch);
   const c = pool[Math.floor(Math.random() * pool.length)], C = await chap(c.id);
-  const fair = (it) => it.labels.map((l, k) => k).filter(k => !it.t.toLowerCase().includes(it.labels[k].t.toLowerCase()));   // the title must not name the answer
+  const NOQ = /\bnext image|shown? (in|on) |^(illustration|overlay|image source|section location|stages?|enlargement|classify|light microscopy|electron microscopy|magnification|resolution|non-resolved structures|resolved structures|sections?|sectioning|days .*|graphic: .*|sarcomere overlay|inset .*)$|^illustration /i;   // notes, not structures
+  const fair = (it) => it.labels.map((l, k) => k).filter(k => !NOQ.test(it.labels[k].t) && !it.t.toLowerCase().includes(it.labels[k].t.toLowerCase()));   // the title must not name the answer
   const cand = C.items.map((it, n) => [it, n]).filter(([it]) => it.labels.length >= 2 && it.src !== 'umsl' && fair(it).length);
   if (!cand.length) return;
   const [it, n] = cand[Math.floor(Math.random() * cand.length)];
   const F = fair(it), k = F[Math.floor(Math.random() * F.length)], ans = it.labels[k].t;
-  const names = [...new Set(C.items.filter(x => x.src !== 'umsl').flatMap(x => x.labels.map(l => l.t)))].filter(x => x.toLowerCase() !== ans.toLowerCase());
+  const names = [...new Set(C.items.filter(x => x.src !== 'umsl').flatMap(x => x.labels.map(l => l.t)))].filter(x => x.toLowerCase() !== ans.toLowerCase() && !NOQ.test(x));
   const opts = [ans]; while (opts.length < 4 && names.length) opts.push(names.splice(Math.floor(Math.random() * names.length), 1)[0]);
   opts.sort(() => Math.random() - 0.5);
   S.quiz = { k: -1, ans, done: false };
