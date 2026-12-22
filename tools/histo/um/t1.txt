@@ -163,7 +163,7 @@
 168|ly|Intraepithelial lymphocytes in the small intestine|Small, dark round nuclei lie between the columnar epithelial cells. H&E.
 169|ly|Macrophages in a germinal center of the tonsil|Pale spots are macrophages that take up apoptotic lymphocytes. H&E.
 170|ly|Germinal center of the appendix: tingible body macrophage|A pale macrophage with ingested fragments among B lymphocytes. H&E.
-171|ly|Palatine tonsil: capsule|Dense connective tissue separates the lymphatic tissue from its surroundings. H&E.
+171|ly|Palatine tonsil: capsule|Dense connective tissue covers only the deep side of the tonsil (incomplete capsule). The free surface and the crypts are lined by epithelium. H&E.
 172|ly|Spleen: capsule|Dense connective tissue capsule over the red pulp. H&E.
 173|ly|Spleen: trabecula|A branching band of dense connective tissue that carries blood vessels. H&E.
 174|ly|Spleen: periarteriolar lymphatic sheath|Lymphocytes, mainly T cells, surround the central arteries. H&E.

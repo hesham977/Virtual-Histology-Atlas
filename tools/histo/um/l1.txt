@@ -69,7 +69,7 @@
 88|ea|Cochlea and vestibule: whole section (H&E, slide 80a)|The cochlear canal is cut several times around the central modiolus. Guinea pig.
 90|ea|Inner ear: cochlea and vestibule (H&E, slide EAR-1)|Turns of the cochlea at the top, and the vestibule with the utricle and saccule below.
 91|ea|Inner ear: cochlea, vestibule and ampulla (H&E, slide EAR-2)|Each turn of the cochlea contains three spaces: scala vestibuli, cochlear duct and scala tympani. Guinea pig.
-93|ey|Back of the eye: retina, choroid and sclera (H&E)|The thin retina lines the inside, followed by the dark choroid and the white fibrous sclera, with eye muscle outside.
+93|ey|Back of the eye: retina, choroid and sclera (H&E)|The thin retina lines the inside, followed by the dark choroid and the dense, fibrous sclera, with eye muscle outside.
 94|ey|Whole eyeball (H&E)|Cornea and lens on the right, retina around the vitreous space, and the optic nerve on the left.
 95|ea|Cochlea with cochlear nerve (dark nerve stain)|Nerve fibers in the modiolus are black. They come from the spiral ganglion. Guinea pig.
 96|di|Ileum: whole section (PAS, slide 165)|Long villi project into the lumen; mucus of the goblet cells reacts with PAS.

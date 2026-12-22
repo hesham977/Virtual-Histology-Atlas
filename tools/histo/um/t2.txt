@@ -97,7 +97,7 @@
 287|di|Stomach: fundic mucosa|Short gastric pits and long, closely packed glands. H&E.
 288|di|Gastric glands: chief and parietal cells|Bluish chief cells near the base and pink parietal cells. H&E.
 289|di|Gastric glands: chief and parietal cells, labeled|Arrows mark a parietal cell and a chief cell. H&E.
-290|di|Base of the gastric glands|Pink parietal cells and a few bluish chief cells next to the muscularis mucosae. H&E.
+290|di|Base of the gastric glands|Pink parietal cells and a few bluish chief cells next to the muscularis mucosae. Usually chief cells are the more numerous cells at the base. H&E.
 291|di|Base of the gastric glands, labeled|Arrows mark chief cells and parietal cells. H&E.
 292|di|Gastric glands: zymogen granules|Red granules in the chief cells; the parietal cells are large and paler. H&E.
 293|di|Gastric glands: zymogen granules, labeled|Arrows mark a parietal cell, chief cells and zymogen granules. H&E.

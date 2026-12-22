@@ -91,7 +91,7 @@
 426|re|Theca interna and its capillaries|A rich network of vessels outside the granulosa layer, which itself has none. H&E.
 427|re|Atretic follicle, PAS|Degenerating granulosa cells fall into the antrum.
 428|re|Atresia: pyknotic granulosa cells, PAS|Small, dark, shrunken nuclei in the antrum.
-429|re|Atretic follicle with glassy membrane, H&E|A thick pink layer replaces the basement membrane.
+429|re|Atretic follicle with glassy membrane, H&E|The basement membrane between the granulosa and theca cells has become a thick, wavy pink layer. H&E.
 430|re|Atretic follicle with glassy membrane, trichrome|The thickened layer stains blue around the old antrum.
 431|re|Corpus luteum|The folded wall of the ruptured follicle surrounds a center with old clot. H&E.
 432|re|Granulosa lutein cells|Large pale cells with lipid vacuoles; they secrete progesterone. H&E.
@@ -113,7 +113,7 @@
 448|re|Vagina: smooth muscle, H&E|Poorly separated inner circular and outer longitudinal layers.
 449|re|Vagina: smooth muscle, trichrome|Muscle is red and connective tissue blue, so the bundles are easy to see.
 450|re|Vagina: parasympathetic ganglion, H&E|Large pale neurons among nerve fibers in the adventitia.
-451|re|Vagina: parasympathetic ganglion, trichrome|Neurons inside a thin capsule. They supply the erectile tissue.
+451|re|Vagina: parasympathetic ganglion, trichrome|Large neurons inside a thin connective tissue capsule, among nerve fibers. The collagen is blue.
 452|re|Nipple: lactiferous ducts|Folded ducts run through dense connective tissue and smooth muscle to the summit. H&E.
 453|re|Nipple and areola: sebaceous glands|Pale glands open at the surface, without hair. H&E.
 454|re|Nipple: smooth muscle in the dermis|Bundles of smooth muscle between the sebaceous glands. H&E.

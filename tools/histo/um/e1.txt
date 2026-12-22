@@ -127,7 +127,7 @@
 126|ly|Lymph node: high endothelial venule (EM)|Lymphocytes pass between tall endothelial cells from the blood into the node.
 127|ly|Lymph node: medullary sinus (EM)|Reticular cells cross the sinus and wrap the reticular fibrils (blue); lymphocytes, a monocyte and a leukocyte lie free.
 128|ly|Splenic nodule (light micrograph with labels)|Central artery, germinal center, marginal zone and red pulp.
-129|ly|Spleen: marginal zone (EM)|A cell-rich border between white pulp and red pulp, without sinuses. An arterial capillary opens into it.
+129|ly|Spleen: marginal zone (EM)|A cell-rich border between white pulp and red pulp. In this micrograph it has no venous sinuses, and an arterial capillary opens into it.
 130|ly|Spleen: venous sinuses of the red pulp (EM)|Long rod-shaped lining cells; erythrocytes pass through the slits between them. Macrophages lie outside.
 131|ly|Thymus: cortex and medulla (EM)|Small thymocytes crowd the cortex. Epithelial reticular cells are yellow, large thymocytes blue and endothelial nuclei green.
 132|ly|Thymus: medulla with Hassall's body (EM)|Epithelial reticular cells, thymocytes, a macrophage and a Hassall's corpuscle.
