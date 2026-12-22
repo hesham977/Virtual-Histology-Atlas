@@ -34,9 +34,9 @@ Dartmouth College Electron Microscope Facility, D. Casellas/Montpellier, and the
 
 ### Michigan Histology and Virtual Microscopy
 
-885 images come directly from the **Michigan Histology and Virtual Microscopy Learning Resources** (https://histology.medicine.umich.edu/), © The Regents of the University of Michigan,
+1104 images come directly from the **Michigan Histology and Virtual Microscopy Learning Resources** (https://histology.medicine.umich.edu/), © The Regents of the University of Michigan,
 used under CC BY-NC-SA 4.0 with the permission of Dr. Michael Hortsch (e-mail of 22 December 2026): light micrographs of the laboratory manual, 140 plates of electron and light micrographs by
-Dr. Johannes A. G. Rhodin, overviews of whole virtual slides, and 81 close-ups cut from the high-resolution slides. Slides from UCSF are credited to Dr. S. Rosen. The owner is named and the source page linked under each image.
+Dr. Johannes A. G. Rhodin, overviews of whole virtual slides, and 300 close-ups cut from the high-resolution slides. Slides from UCSF are credited to Dr. S. Rosen. The owner is named and the source page linked under each image.
 Changes: images were resized, slides cropped to the section or to a detail, arrows and names were added to the close-ups, and titles and descriptions were written for this atlas.
 Slides of Drexel University, Duke University and Western University are **not** included.
 

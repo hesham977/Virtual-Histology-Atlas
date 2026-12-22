@@ -6,11 +6,11 @@ from PIL import Image
 spec, CR, UM, D = sys.argv[1:5]; HERE = os.path.dirname(os.path.abspath(__file__)); src = open(f'{HERE}/apply_labels.py').read(); exec(src[src.index('def arrow'):src.index('sheets, moved')])
 CH = dict(cs='cells_structures', ep='tissues_epithelium', ct='tissues_connective', mu='tissues_muscle', ne='tissues_nervous', cv='organs_cardiovascular', di='organs_digestive', ea='organs_ear', en='organs_endocrine',
           ey='organs_eye', ly='organs_lymphoid', re='organs_reproductive', rs='organs_respiratory', sk='organs_skin', ur='organs_urinary')
-UCSF = {254, 255}; order = json.load(open(f'{UM}/lm_order.json')); slide = {l.split()[0]: int(l.split()[1]) for l in open(f'{HERE}/zoom/crops.txt') if l.strip()}
+UCSF = set(range(250, 262)); order = json.load(open(f'{UM}/lm_order.json')); slide = {l.split()[0]: int(l.split()[1]) for l in open(f'{HERE}/zoom/crops.txt') if l.strip()}
 IDX = json.load(open(f'{D}/index.json')); TW, TH, COLS = (IDX['thumb'][x] for x in ('w', 'h', 'cols')); new, tile = {}, {}
 for l in open(f'{HERE}/zoom/{spec}.txt'):
     if not l.strip(): continue
-    i, c, tr, t, de, la = l.rstrip('\n').split('|'); m = Image.open(f'{CR}/{i}.png').convert('RGB'); W, H = m.size; x0, y0, x1, y1 = map(float, tr.split()) if tr else (0, 0, 100, 100)
+    i, c, tr, t, de, la = l.rstrip('\n').split('|');  assert not os.path.exists(f'{D}/img/uz{i}.webp'), i; m = Image.open(f'{CR}/{i}.png').convert('RGB'); W, H = m.size; x0, y0, x1, y1 = map(float, tr.split()) if tr else (0, 0, 100, 100)
     m = m.crop((int(W * x0 / 100), int(H * y0 / 100), int(W * x1 / 100), int(H * y1 / 100))); s = 1400 / max(m.size) if max(m.size) > 1400 else max(1, min(1000 / max(m.size), 1.7)); m = m.resize((round(m.width * s), round(m.height * s)), Image.LANCZOS)
     L = []
     for q in la.split(';'):
