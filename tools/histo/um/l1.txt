@@ -1,0 +1,210 @@
+2|ct|Hyaline cartilage plate: whole section (H&E)|A thick plate of hyaline cartilage with perichondrium on both surfaces. The matrix stains purple because it is rich in proteoglycans.
+3|ct|Epiglottis: whole section (H&E)|A central plate of elastic cartilage with stratified epithelium on its surfaces and glands beside it.
+4|ct|External ear (pinna): whole section (aldehyde fuchsin and Masson)|Elastic cartilage runs through the middle as a dark band, because its elastic fibers take up aldehyde fuchsin. Thin skin covers both sides.
+5|ct|Intervertebral disk between two vertebrae (H&E)|The annulus fibrosus surrounds the pale nucleus pulposus. Spongy bone with marrow lies on both sides.
+6|ct|Fetal face: frontal section (H&E)|Nasal septum, conchae and palate above the tongue. The bone of the maxilla forms by intramembranous ossification.
+7|ct|Fetal lower face with tongue (blue-stained bone)|New bone (dark blue) forms beside rods of cartilage on both sides of the tongue, by intramembranous ossification.
+8|ct|Knee of a sheep embryo (H&E)|Cartilage models of the bones meet at the joint cavity. In the shaft, bone is replacing cartilage.
+9|ct|Fetal leg: cross-section (H&E)|Tibia and fibula are young spongy bone with marrow, surrounded by muscles and skin.
+10|ct|Fetal leg: cross-section (Masson)|Bone matrix is blue-green because of its collagen; the muscles are reddish.
+11|ct|Developing humerus: epiphysis and growth plate (H&E)|Hyaline cartilage forms the rounded epiphysis. Below the growth plate, spongy bone fills the metaphysis.
+13|ct|Shaft of a long bone: cross-section (decalcified, H&E)|A ring of compact bone surrounds the marrow cavity, with skeletal muscle outside.
+14|ct|Ground compact bone: longitudinal section|Haversian canals run along the bone as dark lines, joined by oblique Volkmann's canals. Small dark spots are lacunae.
+16|ct|Ground compact bone: overview of osteons|Many osteons with their central canals. Air or debris in the spaces makes them look dark.
+18|ct|Ground compact bone: osteons in cross-section|Rings of lamellae around Haversian canals; dark lacunae lie between the lamellae. A Volkmann's canal joins two canals.
+19|ct|Ground compact bone: lacunae in longitudinal section|Rows of dark lacunae follow the lamellae along the length of the bone.
+20|ct|Fetal finger: longitudinal section (H&E)|Endochondral ossification in the phalanges: bone in the shafts and cartilage at the ends, with joints between them.
+21|ct|Finger with phalanges and joints (H&E)|Bone and marrow in the shaft of a phalanx, cartilage at its ends, and thick skin on the palmar side.
+24|ct|Head of an embryo: section through eyes, nose and mouth (H&E)|Eyes on both sides, nasal cavity with septum and conchae in the middle, and the tongue above in this orientation.
+25|ct|Fetal head: frontal section (H&E)|Eyes, nasal cavities with septum, palate, tongue and lower jaw can all be found on one section.
+26|ct|Embryonic face: jaws and tongue (Masson)|New bone of the upper and lower jaw is blue. The tongue lies between them, and tooth germs are present in the lower jaw.
+27|ur|Kidney cortex: whole section (H&E, slide 9)|Glomeruli and convoluted tubules lined by simple cuboidal epithelium.
+28|ur|Distended ureter with fat (H&E)|When the ureter is stretched, its lumen is round and the transitional epithelium becomes thin. Rat.
+29|rs|Trachea: cartilage and mucosa (H&E, slide 20)|From outside to inside: hyaline cartilage, submucosa with glands, and pseudostratified ciliated epithelium.
+30|ly|Lymph nodes in connective tissue (H&E, slide 26)|Several nodes, each with its own capsule.
+31|ly|Lymph node: whole section with hilum (H&E, slide 27)|Dark cortex outside, paler medulla inside, and vessels that enter and leave at the hilum.
+32|ly|Lymph node: reticular fibers (silver stain)|Silver stains the reticular fibers black. They form the framework of the node and are made by reticular cells.
+33|di|Small intestine: cross-section (H&E, slide 29)|Folded mucosa, wide submucosa and thick muscularis externa, with mesentery attached. Monkey.
+34|ly|Mesentery with lymph nodes and vessels (H&E, slide 30)|Purple lymph nodes and lymphoid tissue beside muscular arteries and veins.
+35|sk|Thin skin: elastic fibers of the dermis (Verhoeff)|Elastic fibers stain black between the collagen bundles of the thick dermis.
+36|rs|Trachea: cartilage ring and glands (H&E, slide 40)|Hyaline cartilage at both ends, with submucosal glands between them under the ciliated epithelium.
+37|sk|Thick skin of the sole: all layers (H&E, slide 106)|Epidermis with a thick stratum corneum (below in this view), dermis, fat lobules, and dense connective tissue at the top.
+38|mu|Heart ventricle: cardiac muscle (H&E, slide 57)|Bundles of cardiac muscle run in several directions.
+39|mu|Skeletal muscle: longitudinal section (H&E, slide 58L)|Long parallel fibers; at higher power they show cross-striations.
+41|mu|Skeletal muscle: cross-section (H&E, slide 58T)|Bundles of fibers (fascicles) separated by perimysium.
+43|mu|Fetal forearm: muscle groups in cross-section (H&E)|Each muscle has its own epimysium and is divided into fascicles. Skin covers the lower edge.
+44|mu|Fetal forearm: muscle groups in cross-section (Masson)|Collagen of the epimysium and perimysium is blue, and muscle is reddish.
+46|ne|Spinal cord with dorsal root ganglion (Masson)|Gray matter forms the H in the center, with white matter around it. The dorsal root ganglion lies on the right.
+47|ne|Spinal cord with ganglion and meninges (H&E)|The dura surrounds the cord. A spinal (dorsal root) ganglion lies at the lower right.
+48|ne|Peripheral nerve: longitudinal section (H&E)|Parallel myelinated nerve fibers with connective tissue along the nerve.
+49|ne|Peripheral nerve: fascicles in cross-section (H&E)|Two large and several small fascicles, each surrounded by perineurium. The epineurium holds them together.
+50|mu|Muscle with muscle spindles: cross-section (H&E)|Fascicles separated by connective tissue. Muscle spindles are found among them at higher power.
+52|ne|Muscle fibers with motor end plates (gold stain)|Separated muscle fibers. Gold staining shows the nerve endings at higher power.
+53|ne|Sympathetic ganglion: whole section (blue stain)|A group of large nerve cell bodies with nerve fibers that leave to the right.
+54|re|Seminal vesicle: many sections of one coiled tube (H&E)|One coiled tube is cut many times; its mucosa is highly folded.
+56|cv|Aorta: elastic wall (aldehyde fuchsin)|The wall is dark purple because the media is full of elastic lamellae.
+57|cv|Mesentery: arteries, veins and lymph nodes (H&E, slide 42)|Round arteries with thick walls lie beside flattened veins with thin walls.
+61|cv|Aorta: whole wall (H&E, slide 88)|A thick media with a thin intima inside; the loose adventitia contains small vessels.
+62|cv|Muscular artery and vein (Masson)|The artery keeps a round lumen and a thick muscular media. The vein has a thinner, collagen-rich wall and collapses.
+63|cv|Muscular artery and vein (H&E, slide 92)|Compare the thick wall of the artery (right) with the thin, irregular wall of the vein (left).
+64|cv|Mesentery: small vessels in a thin sheet (H&E, slide 93)|Mesothelium covers both surfaces; the vessels run in fat and loose connective tissue.
+65|cv|Small arteries and veins (Masson, slide 95M)|Vessels, nerves and connective tissue of the mesentery, with collagen in blue.
+66|cv|Small arteries and veins (H&E, slide 95)|Pairs of small arteries and veins in loose connective tissue.
+68|cv|Right heart wall with valve (Masson)|Myocardium of ventricle and atrium, the atrioventricular valve in blue, and a coronary artery in the fat.
+69|cv|Right heart wall with valve (H&E)|Epicardium with fat above, thick myocardium, and an atrioventricular valve below. A coronary artery lies in the groove.
+71|cv|Interventricular septum with valves (Mallory)|Septal muscle on the left; the blue fibrous skeleton and valves are on the right.
+72|cv|Interventricular septum with valves (H&E)|The septum joins the fibrous skeleton, where the aortic and atrioventricular valves are attached.
+73|cv|Ventricle, aortic valve and aorta (elastin stain)|The wall of the aorta is dark because of elastin; the valve cusp hangs from the fibrous ring.
+74|cv|Ventricle, aortic valve and aorta (H&E, slide 100)|Thick ventricular myocardium, a valve cusp and the first part of the aorta.
+75|cv|Ventricle, aortic valve and aorta (Masson)|Collagen of the valve, fibrous ring and aorta is blue, and cardiac muscle is red.
+76|cv|Ventricle and aortic valve (H&E, slide 102)|Myocardium with epicardial fat and coronary vessels; the thin valve cusp projects upward.
+77|cv|Artery and vein (Verhoeff)|Elastic fibers are black. The artery (above) has a clear, dense elastic layer around its lumen.
+78|cv|Femoral artery and vein (Van Gieson)|A round artery with a thick media beside a wide, thin-walled vein. Dog.
+79|cv|Ventricle with trabeculae carneae (H&E, slide 305)|The inner surface is uneven because muscular ridges project into the cavity.
+82|ne|Thoracic spinal cord (Luxol blue)|Myelin is blue, so the white matter is dark and the H-shaped gray matter is pale.
+83|ne|Cerebral cortex and white matter (myelin in blue)|Myelinated white matter is dark blue under the pale cortex of the folded gyri.
+84|ne|Cerebrum: gyri and sulci (TB&E stain)|The cortex forms the outer layer of the folds, with white matter in the center.
+85|ne|Cerebellum: folia and white matter (H&E)|Pale molecular layer outside, dark granular layer inside, and Purkinje cells between them.
+87|ne|Cerebellum: arbor vitae (Luxol blue)|Myelin in the branching white matter is blue and forms a tree-like pattern.
+88|ea|Cochlea and vestibule: whole section (H&E, slide 80a)|The cochlear canal is cut several times around the central modiolus. Guinea pig.
+90|ea|Inner ear: cochlea and vestibule (H&E, slide EAR-1)|Turns of the cochlea at the top, and the vestibule with the utricle and saccule below.
+91|ea|Inner ear: cochlea, vestibule and ampulla (H&E, slide EAR-2)|Each turn of the cochlea contains three spaces: scala vestibuli, cochlear duct and scala tympani. Guinea pig.
+93|ey|Back of the eye: retina, choroid and sclera (H&E)|The thin retina lines the inside, followed by the dark choroid and the white fibrous sclera, with eye muscle outside.
+94|ey|Whole eyeball (H&E)|Cornea and lens on the right, retina around the vitreous space, and the optic nerve on the left.
+95|ea|Cochlea with cochlear nerve (dark nerve stain)|Nerve fibers in the modiolus are black. They come from the spiral ganglion. Guinea pig.
+96|di|Ileum: whole section (PAS, slide 165)|Long villi project into the lumen; mucus of the goblet cells reacts with PAS.
+97|di|Small intestine: circular folds with villi (H&E, slide 168)|The folds (plicae circulares) have a core of submucosa and are covered by villi.
+98|di|Small intestine: folds and muscle layers (H&E, slide 169)|Tall folds of mucosa and submucosa inside the two layers of the muscularis externa.
+99|di|Ileum: villi and crypts (H&E, slide 170)|A strip of the wall; Paneth cells are found at the base of the crypts at higher power.
+100|di|Small intestine: cross-section with long villi (H&E, slide 171)|Villi nearly fill the lumen. The blood vessels were injected with dye.
+101|di|Appendix: whole cross-section (H&E, slide 175)|Large lymphoid nodules form a ring around the lumen. The glands are straight and there are no villi.
+102|di|Colon: whole wall with taenia coli (H&E, slide 176)|A smooth mucosa with straight crypts and no villi. The longitudinal muscle is thickened as a taenia.
+103|di|Rectoanal junction (Masson)|Rectal mucosa on the left; the anal canal with skin, glands and sphincter muscle is on the right.
+104|di|Rectoanal junction: anal canal and sphincter (H&E)|Stratified squamous epithelium covers the lower surface, with thick sphincter muscle above it.
+105|di|Rectoanal junction (H&E, monkey)|The columnar epithelium of the rectum changes to the stratified epithelium of the anal canal.
+106|di|Liver: whole section (H&E, slide 1)|A uniform tissue of hepatocytes with small round central veins and portal triads.
+107|di|Pancreas: lobules and islets (H&E, slide 188)|Dark exocrine lobules separated by thin connective tissue; small pale islets lie inside them.
+110|di|Pancreas: stain for islet cells (chrome alum hematoxylin and phloxine)|At higher power, alpha cells are reddish and beta cells pale blue-green.
+111|di|Liver and gallbladder (H&E, slide 194)|The gallbladder with its folded mucosa lies in the liver tissue.
+112|di|Liver and gallbladder (Masson)|Collagen is blue in the wall of the gallbladder and around the portal triads.
+115|di|Lip: skin and oral mucosa (H&E, slide 114M)|Thin skin with hair follicles below, thick oral epithelium above, and skeletal muscle between them.
+116|di|Lip: muscle and labial glands (H&E, slide 114R)|Orbicularis oris muscle in the center, small salivary glands under the oral mucosa, and hair follicles on the skin side.
+117|di|Lip: whole section (trichrome)|Oral epithelium with glands above; skin with many hair follicles below. Collagen is blue.
+119|di|Fetal palate with lip and tooth germ (Masson)|The same region with collagen in blue-green and muscle in red.
+120|di|Tongue: upper surface with papillae (H&E, slide 116)|Many small papillae on the upper surface; bundles of skeletal muscle cross in different directions.
+121|di|Circumvallate papilla with trench (H&E, rabbit)|A broad papilla surrounded by a deep trench, with serous glands of von Ebner between the muscle bundles.
+122|di|Tongue: papillae, glands and muscle (H&E, slide 117)|Papillae on the surface, serous and mucous glands below them, and crossing skeletal muscle.
+124|di|Teeth in the jaw (H&E)|Roots of two teeth in their bony sockets, with dark bone marrow between them and gingiva around the necks.
+125|di|Tooth and gingiva (PAS)|Dentin around the pulp canal, periodontal ligament, alveolar bone and gingiva on both sides.
+126|di|Tooth and gingiva (Masson)|Dentin and bone are deep red; the periodontal ligament and gingiva are blue-green.
+127|di|Developing tooth in the jaw (H&E, pig)|A wide pulp cavity inside a layer of dentin, surrounded by the bone of the jaw.
+128|di|Parotid gland: lobules with fat cells (H&E, slide 180-1)|Dark serous acini, pale fat cells, and ducts in the connective tissue between the lobules.
+129|di|Parotid gland: whole section (H&E, slide 180-2)|Serous gland with many fat cells, which appear as empty round spaces.
+130|di|Submandibular gland: lobules and ducts (H&E, slide 183-1)|A mixed gland in which serous acini are more numerous than mucous acini.
+131|di|Submandibular gland (mucicarmine)|Mucous cells appear as small red spots, because mucicarmine stains mucin.
+132|di|Submandibular gland: whole section (H&E, slide 184)|Mostly serous acini with some mucous tubules and many striated ducts.
+133|di|Sublingual gland (H&E, slide 185-1)|Mostly mucous acini, so the lobules look pale. Oral mucosa is seen on the right.
+136|di|Pharynx: whole wall (trichrome)|Folded mucosa above with collagen in blue, and thick skeletal muscle in red.
+137|di|Pharynx: whole wall (H&E, slide 152)|Non-keratinized stratified squamous epithelium on a layer of connective tissue and skeletal muscle.
+138|di|Esophagus: whole wall (H&E, slide 153)|The epithelium is at the lower edge, followed by the muscularis mucosae, submucosa and two muscle layers. Muscle here is all smooth.
+139|di|Junction of esophagus and stomach (H&E, slide 155)|Esophagus with thick stratified epithelium on the right, and glandular gastric mucosa on the left.
+140|di|Stomach: folds (rugae) of the fundus (H&E, slide 156)|Each fold contains a core of submucosa. The mucosa is thick because of the long gastric glands.
+142|di|Stomach: mucosa, submucosa and muscle (H&E, slide 157)|Folded mucosa above a loose submucosa with vessels and a thick muscularis externa.
+144|di|Stomach: fundus with tall folds (H&E, slide 157b)|Long glands with short pits; small groups of lymphocytes appear as dark spots at the base of the mucosa.
+145|di|Junction of esophagus and stomach (PAS and azure blue)|The stratified epithelium of the esophagus ends at the glandular mucosa of the stomach. Monkey.
+146|di|Pylorus, duodenum and pancreas (H&E, slide 161)|Stomach on the left passes into the duodenum. The dark lobulated tissue is pancreas.
+148|di|Junction of pylorus and duodenum (H&E, slide 162)|The thick muscle of the pyloric sphincter ends where the duodenum begins on the right; submucosal glands mark the duodenum.
+150|en|Thyroid gland: hyperactive (Masson, rat)|Stimulated follicles have tall cells and little colloid, so the gland looks dense.
+151|en|Parathyroid gland in fat (H&E, slide 220)|The dark oval body is the parathyroid. An artery lies above it.
+152|en|Pituitary gland: sagittal section (H&E, human)|Pars nervosa is pale (left); pars distalis is dark (right).
+155|en|Pituitary gland with infundibular stalk (H&E, slide 229)|Pars distalis on the left and the pale stalk on the right. The hypophyseal portal vessels run along the stalk.
+156|en|Thyroid gland: hypoactive (Masson, rat)|Large follicles full of colloid, lined by flat cells.
+157|en|Thyroid gland: normal activity (Masson, rat)|Follicles of medium size with cuboidal cells; compare with the hypoactive and hyperactive glands.
+158|en|Parathyroid gland with fat cells (H&E, slide 221)|Densely packed cells; fat cells replace part of the gland, which is common with age.
+159|en|Pituitary gland: pars distalis (trichrome, human)|Cross-section: acidophils are more numerous in the red lateral parts.
+160|en|Pituitary gland: cross-section (H&E, human)|The lateral parts of the pars distalis are darker because they contain many acidophils.
+161|en|Pituitary gland: cross-section (H&E, monkey)|The pale pars nervosa fits into the darker pars distalis.
+162|en|Pituitary gland: cross-section (Masson, monkey)|The pars nervosa is pale blue and the pars distalis reddish-brown.
+164|en|Adrenal gland: whole section (H&E, monkey)|Capsule, three cortical zones, and the central medulla with branches of the central vein.
+166|re|Ovary with corpora lutea (Masson, slide 234)|Collagen-rich scars of old corpora lutea (corpora albicantia) are bright blue.
+167|re|Ovary with corpus luteum (H&E, slide 234)|Cortex with a corpus luteum and pale pink scars of older ones.
+168|re|Ovary with follicles of different sizes (H&E, slide 235)|Several antral follicles lie in the dark, cell-rich cortex.
+169|re|Ovary with large corpus luteum (H&E, slide 236a)|A folded corpus luteum lies among antral follicles.
+170|re|Ovary: follicles at all stages (H&E, monkey)|Primordial follicles under the surface and larger follicles with an antrum deeper in the cortex.
+171|re|Uterine tube: infundibulum with fimbriae (H&E)|The mucosa has many thin, branching folds.
+172|re|Uterine tube: ampulla (H&E)|Highly branched mucosal folds nearly fill the wide lumen.
+173|re|Uterine tube: isthmus (H&E)|A narrow lumen with few folds and a thick muscular wall.
+174|re|Uterine tube: uterine (intramural) part (H&E)|The lumen is very narrow and lies inside the smooth muscle of the uterus.
+175|re|Uterus: whole wall, end of proliferative phase (H&E)|Endometrium with glands on the right, thick myometrium in the middle, and perimetrium on the left.
+176|re|Uterus: proliferative phase (H&E)|Straight glands in the purple endometrium on both sides of the cavity; the red tissue is myometrium.
+177|re|Uterus: secretory phase (H&E)|Wide, irregular glands filled with secretion in the endometrium (below).
+178|re|Uterus: menstrual phase (H&E)|The upper layer of the endometrium has been shed and its surface is ragged (below).
+179|re|Cervix with cervical glands (H&E)|Mucous glands open on the lower surface. The end at the right projects into the vagina.
+180|re|Vagina: whole wall (H&E, slide 250)|Non-keratinized stratified squamous epithelium (below), connective tissue without glands, smooth muscle and many vessels.
+181|re|Vagina: whole wall (Masson)|Collagen is blue and smooth muscle reddish.
+182|re|Placenta: early pregnancy (H&E)|Large villi with loose connective tissue; the chorionic plate is at the top.
+183|re|Placenta: late pregnancy (H&E)|Many small terminal villi between red areas of maternal blood.
+185|re|Mammary gland: inactive (H&E)|A few small groups of ducts in much connective tissue.
+186|re|Mammary gland: lactating (H&E)|Lobules full of secreting alveoli, with little connective tissue between them.
+187|re|Nipple and areola (H&E)|Lactiferous ducts run towards the tip between strands of smooth muscle.
+188|re|Ovary: many antral follicles (PAS, monkey)|Follicles with a wide antrum fill the center, and small follicles lie near the surface.
+190|sk|Thin skin (H&E, slide 104-1)|A thin epidermis, a thick dermis and fat below.
+191|sk|Thin skin with hair follicles and sweat glands (H&E, slide 104-2)|Sweat glands lie at the border of dermis and subcutaneous fat.
+192|sk|Thin skin with a hair follicle (H&E, slide 105-1)|One hair follicle is cut along its whole length down to the hair bulb.
+193|sk|Thin skin: thick dermis (H&E, slide 105-2)|The epidermis is at the lower edge; collagen bundles fill the dermis, with fat above.
+194|sk|Scalp (H&E, slide 107)|Long hair follicles reach down into the subcutaneous fat, with sebaceous glands beside them.
+195|sk|Fetal finger (Masson)|Thick skin around the phalanges. Cartilage is blue, and Pacinian corpuscles can be found in the fingertip.
+196|sk|Perianal skin with apocrine glands (Masson)|Red apocrine glands lie deep in the blue dermis.
+198|sk|Sweat glands of the axilla (Masson)|Groups of coiled glands in subcutaneous tissue, with collagen in blue.
+199|sk|Thick skin with subcutaneous fat (H&E, slide 112N)|Epidermis at the top, dermis, and fat divided into lobules by connective tissue.
+200|sk|Thick skin of the sole (H&E, slide 112)|Epidermis at the lower edge, then dermis, fat lobules and dense connective tissue at the top.
+201|re|Mammary gland: pregnancy (H&E)|Alveoli develop and fill the lobules; ducts lie between them.
+202|ly|Lymph node with medullary sinuses (H&E, slide 26)|One elongated node with pale sinuses between the darker cords.
+203|ly|Palatine tonsil with crypts (H&E, slide 138L)|Deep crypts lined by stratified squamous epithelium, with lymphoid nodules around them.
+204|ly|Palatine tonsil: many nodules (H&E, slide 138)|Large round germinal centers lie beside the crypts.
+206|ly|Thymus of a child (H&E, slide 140)|Each lobule has a dark cortex and a paler medulla.
+207|ly|Thymus of an adult (H&E, slide 141)|After involution, islands of thymic tissue remain in fat and connective tissue.
+208|ly|Lymph node: cortex and medulla (H&E, slide 142)|Nodules in the dark cortex; pale sinuses and dark cords in the medulla.
+209|ly|Spleen: whole section (H&E, slide 147B)|White pulp appears as purple islands in the red pulp; trabeculae enter from the capsule.
+212|ly|Spleen: white and red pulp (H&E, slide 301)|Purple white pulp with germinal centers in the pink red pulp.
+213|re|Testis and epididymis (H&E, slide 270)|Seminiferous tubules on the upper left, the rete testis region on the upper right, and epididymis below.
+214|re|Immature testis (H&E, slide 273)|Lobules of small tubules that contain only early germ cells and Sertoli cells, inside a thick tunica albuginea.
+216|re|Seminal vesicle (H&E, slide 279)|The coiled tube is cut several times; the mucosa forms complex folds inside a muscular wall.
+218|re|Prostate glands (H&E, slide 282)|Glands of irregular shape in a stroma of smooth muscle. Some contain concretions (corpora amylacea).
+219|re|Spermatic cord (H&E)|Ductus deferens at the top with a thick muscular wall and a small lumen; testicular vessels lie below.
+222|re|Prostate (Masson)|Prostatic glands in a stroma of smooth muscle (red) and collagen (blue).
+223|rs|Posterior nasal cavity with conchae (H&E, monkey)|Thin scrolls of bone covered by mucosa. Olfactory epithelium lines the roof.
+224|rs|Fetal nose: vestibule and septum (H&E)|Cartilage of the nasal septum in the middle; two large tooth germs lie below.
+226|rs|Fetal nasal cavity: frontal section (H&E, slide 124)|Septum and conchae with nasal mucosa above the palate, and tooth germs in the jaw.
+227|rs|Larynx: vocal folds (H&E, slide 125-1)|Sagittal section: folds project to the upper side, with cartilage and muscle below them.
+228|rs|Larynx (H&E, slide 125-2)|Sagittal section with a vocal fold and pieces of laryngeal cartilage.
+229|rs|Larynx (H&E, slide 125-3)|Sagittal section: the fold in the middle, cartilage on the left and below, and lymphoid tissue on the right.
+231|rs|Trachea and esophagus (Masson, slide 127)|The long plate is hyaline cartilage. Muscle is dark red and collagen blue-green.
+232|rs|Lung: bronchi and alveoli (H&E, slide 129)|Bronchi and vessels near the hilum; most of the section consists of alveoli.
+233|rs|Lung with hilum (H&E, slide 130-1)|Bronchi and large vessels enter on the left; alveoli fill the lobe.
+234|rs|Lung: alveoli and vessels (H&E, slide 130-2)|Thin-walled air spaces with a few bronchioles and vessels.
+235|rs|Lung: bronchioles and vessels (H&E, slide 130)|Bronchioles run together with branches of the pulmonary artery.
+236|rs|Lung: whole section (H&E, slide 132)|Air spaces with thin walls and larger airways in the center.
+239|ur|Contracted ureter (H&E, rat)|The lumen is star-shaped, with thick transitional epithelium and muscle around it.
+240|ur|Kidney cortex (H&E, human)|Round glomeruli between proximal and distal tubules, with arteries and veins.
+241|ur|Kidney: cortex and medullary pyramid (H&E, human)|Straight tubules and vessels converge towards the papilla.
+242|ur|Kidney: injected blood vessels (monkey)|Red gelatin fills the vessels and shows the glomeruli in the cortex.
+243|ur|Fetal kidney with lobes (H&E)|The surface is still divided into lobes. These disappear after birth.
+244|ur|Kidney with renal pelvis (H&E, monkey)|Cortex and one large medullary pyramid that opens into the pelvis.
+245|ur|Kidney (PAS and hematoxylin, monkey)|PAS stains the basement membranes and the brush border of the proximal tubules.
+246|ur|Kidney: cortex, medulla and papilla (H&E, monkey)|Cortical labyrinth and medullary rays outside, medulla inside.
+247|ur|Ureter: human (H&E)|A star-shaped lumen with transitional epithelium, a thick smooth muscle wall and fatty adventitia.
+248|ur|Urinary bladder: whole section (H&E)|A folded mucosa with transitional epithelium inside a thick smooth muscle wall.
+249|ne|Hippocampus: coronal section (Luxol blue)|The hippocampus is rolled up beside the ventricle. Myelinated white matter is blue.
+250|ct|External ear: elastic cartilage (Van Gieson)|A dark band of elastic cartilage follows the folds of the pinna.|ros
+251|ct|Fetal vertebrae and disks (trichrome)|Red centers of ossification lie inside the pale cartilage of the vertebral bodies, with disks between them.|ros
+252|ct|Fetal knee joint (trichrome)|Cartilage ends of femur and tibia meet at the joint, and ossification has reached the shafts.|ros
+253|ct|Healing fracture of the tibia (trichrome, rat)|The gap between the two ends of the shaft is filled with repair tissue (callus).|ros
+254|ey|Whole eye (Masson)|Blue sclera and cornea around the eye, with the lens behind the cornea on the right.|ros
+255|ey|Eyelid (H&E)|Skin on one side and conjunctiva on the other. Tarsal (Meibomian) glands and eyelashes near the margin.|ros
+256|sk|Skin of the fingertip (H&E)|Thick skin with a wide stratum corneum and many sweat glands in the dermis.|ros
+257|di|Jejunum: tall circular folds (H&E)|Folds with a core of submucosa, all covered by long villi.|ros
+258|di|Jejunum: folds and villi (H&E and silver)|The same kind of folds in a paler stain, with wide vessels in the submucosa.|ros
+259|di|Appendix: row of lymphoid nodules (H&E)|Large nodules with germinal centers lie side by side under the mucosa.|ros
+260|re|Testis (Regaud hematoxylin and Van Gieson)|Many seminiferous tubules inside the curved tunica albuginea.|ros
+261|re|Cervix (trichrome)|Dense blue collagen forms most of the wall. Wide, pale mucous glands lie near the surface.|ros

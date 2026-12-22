@@ -1,0 +1,140 @@
+0|cs|Nuclear envelope with nuclear pores (EM)|Double membrane around the nucleus, interrupted by pores. Labels: mitochondrion, cell membrane, nuclear pore, vesicle.
+1|cs|Rough endoplasmic reticulum, pancreas (EM)|Flat cisternae studded with ribosomes in two neighboring acinar cells.
+2|cs|Golgi apparatus, pancreas (EM)|Golgi stacks with enlarged vacuoles, transfer vesicles, pre-zymogen and zymogen granules.
+3|cs|Centrioles (EM)|Two centrioles at right angles, one in cross-section with nine triplets, and microtubules nearby.
+4|cs|Desmosome and tonofilaments, tracheal basal cell (EM)|Intermediate filaments fill the cytoplasm, and some run to a desmosome at the upper right.
+5|ct|Loose connective tissue, tracheal mucosa (EM)|Fibroblasts, macrophage, monocyte, lymphocytes, part of a plasma cell and collagen are labeled.
+6|ct|Mast cell (EM)|Many granules, some with scroll-like bodies. They store histamine and heparin.
+7|ct|Plasma cell (EM)|Abundant rough ER, a Golgi complex and an eccentric nucleus: a cell that secretes antibodies.
+8|ct|Mature fat cells (EM)|One large lipid droplet fills each cell and leaves only a thin rim of cytoplasm. Compare the size with the venule.
+9|ct|Fibroblast (EM)|An elongated cell with much rough ER between collagen fibrils.
+10|ct|Dense irregular connective tissue (EM)|Fibroblasts alternate with bundles of collagen cut lengthwise and across. Wall of the urinary bladder.
+11|ct|Elastic connective tissue in an artery (EM)|Elastic membranes and fibers at the junction of the media and adventitia, with collagen fibrils.
+12|ct|Collagen and elastin, chorda tendinea (EM)|Cross-section: collagen fibrils as dots, elastic fibers with an amorphous part and microfibrils, and processes of a fibroblast.
+13|ct|Tendon (EM)|A fibroblast lies between tightly packed parallel collagen fibrils.
+14|mu|Skeletal muscle: sarcomere, triads and glycogen (EM)|A band, I band, thick and thin filaments, T-tubules and sarcoplasmic reticulum are labeled.
+15|mu|Skeletal muscle in cross-section (EM)|Muscle fibers with peripheral nuclei and many capillaries. Dark areas are cut through A bands, light areas through I bands.
+16|mu|Skeletal muscle in longitudinal section (EM)|A bands, I bands and Z lines, peripheral nuclei, and capillaries between the fibers.
+17|mu|Cardiac muscle: intercalated disk (EM)|The disk crosses the cell in steps; lipid droplets, mitochondria and glycogen are labeled.
+18|mu|Cardiac muscle at low power (EM)|Central nuclei, rows of mitochondria between the myofibrils, an intercalated disk and capillaries.
+19|mu|Smooth muscle in cross-section, ureter (EM)|Myofilaments, dense areas, caveolae, basal lamina and an axon close to the muscle cell.
+20|ne|White matter of the spinal cord (EM)|Myelinated axons of different sizes and the oligodendrocytes that make their myelin.
+21|ne|Motor neuron of the ventral horn (EM)|A multipolar neuron with nucleus, nucleolus, Nissl bodies and dendrites; an axosomatic synapse is labeled. Rabbit.
+22|ne|Node of Ranvier (EM)|The myelin layers end as small loops of Schwann cell cytoplasm on the axon at each side of the bare node.
+23|ne|Myelinated nerve fibers in longitudinal section (EM)|Axons, myelin sheaths, a Schwann cell nucleus and a Schmidt–Lanterman cleft. Numbers mark single axons.
+24|ne|Schwann cell with a myelinated axon (EM)|Cross-section: one Schwann cell forms the myelin sheath of one axon.
+25|ne|Unmyelinated nerve fibers (EM)|Several small axons lie in grooves of one Schwann cell, without myelin.
+26|ne|Celiac ganglion (EM)|Large multipolar autonomic neurons with satellite cells. Rabbit.
+27|ne|Nerve and vessel bundle in skeletal muscle (EM)|Perineurium, endoneurium and myelinated fibers beside an arteriole, venules and a small arteriole. Rat.
+28|ne|Neuromuscular junction (EM)|The axon loses its myelin and ends in a trough of the muscle cell. The terminal contains mitochondria and synaptic vesicles.
+29|ne|Muscle spindle (EM)|Intrafusal fibers with sensory nerve endings inside an inner and an outer capsule.
+30|ct|Macrophage (EM)|Primary and secondary lysosomes and an autophagosome show its phagocytic activity.
+31|sk|Epidermis: all layers (EM)|Stratum basale, spinosum, granulosum with dark keratohyalin, and corneum.
+32|sk|Stratum spinosum in detail (EM)|Desmosomes with bundles of tonofibrils join four cells.
+33|sk|Stratum granulosum and stratum corneum in detail (EM)|Keratohyalin merges with tonofibrils; the cells of the stratum corneum have lost their nuclei and organelles.
+34|ct|Hyaline cartilage of a bronchus (EM)|From the perichondrium inwards: fibroblasts, chondroblasts (B) and chondrocytes. This is appositional growth.
+35|ct|Chondrocyte of hyaline cartilage (EM)|An active cell with a Golgi apparatus, mitochondria and glycogen. The fine collagen fibrils show little periodicity.
+36|ct|Fibrocartilage of an intervertebral disk (EM)|Rounded chondrocytes between thick bundles of collagen in the annulus fibrosus.
+37|ct|Chondrocyte of fibrocartilage (EM)|An oval cell with a little territorial matrix, which distinguishes it from a fibroblast.
+38|ct|Elastic cartilage (EM)|Dark elastic fibers in the matrix beside a chondrocyte.
+39|ct|Growth plate: proliferation and hypertrophy (EM)|Flat, dividing chondrocytes become large, and the matrix between them begins to calcify.
+40|ct|Intramembranous bone formation (EM)|From the periosteum to the bone: fibroblasts, osteoprogenitor cells, osteoblasts, osteoid, calcified matrix and an osteocyte. Rat.
+41|ct|Endochondral ossification: hypertrophy and calcification (EM)|Capillaries grow into the spaces of dying chondrocytes, and bone is laid down on calcified cartilage.
+42|ct|Osteocyte in its lacuna (EM)|Thin processes enter the canaliculi of the bone matrix. Decalcified specimen.
+43|ct|Osteoclast (EM)|Several nuclei, many lysosomes and a ruffled border facing the Howship's lacuna.
+44|ct|Haversian canal (EM)|A venous capillary, a macrophage, resting osteoblasts and osteoprogenitor cells inside bone matrix.
+45|cv|Elastic artery (EM)|Elastic membranes alternate with smooth muscle cells, two of them shaded in blue.
+46|cv|Muscular (renal) artery (EM)|Inner elastic lamina and many circular layers of smooth muscle, with little elastic tissue.
+47|cv|Small vein (EM)|Endothelium, a few layers of smooth muscle with elastic sheets, and a collagenous adventitia.
+48|cv|Arterioles (EM)|One or two layers of smooth muscle around the endothelium; a small nerve and a mast cell lie nearby.
+49|cv|Postcapillary venule (EM)|A thin endothelium with pericytes around red blood cells. Leukocytes leave the blood in this segment.
+50|cv|Continuous capillary of skeletal muscle (EM)|Endothelium without fenestrae but with many small vesicles, on a basal lamina.
+51|rs|Lung alveoli at low power (EM)|Thin septa full of capillaries between the air spaces; one type II pneumocyte is labeled.
+52|cv|Capillary of the cerebral cortex (EM)|Continuous endothelium without vesicles, surrounded by glial processes: part of the blood–brain barrier.
+53|cv|Fenestrated capillary of the kidney (EM)|Thin peritubular endothelium whose fenestrae are closed by diaphragms.
+54|cv|Left atrioventricular (mitral) valve (EM)|Endocardium on both sides of a plate of dense connective tissue.
+55|ct|Red blood cells, platelets and lymphocyte (EM)|The ring shape appears when a biconcave red cell is cut in the plane of its disk. Rabbit.
+56|ct|Platelet (EM)|A cell fragment without a nucleus, with alpha granules, a mitochondrion and smooth membranes. Mouse.
+57|ct|Neutrophil (EM)|A segmented nucleus with azurophilic (primary) and specific (secondary) granules.
+58|ct|Monocyte (EM)|An indented nucleus with a nucleolus, mitochondria and azurophilic granules.
+59|ct|Small lymphocyte (EM)|A round nucleus with a thin rim of cytoplasm, few organelles and many ribosomes. Mouse.
+60|ct|Eosinophil (EM)|A bilobed nucleus and large specific granules, some with crystalloids.
+61|ct|Basophil (EM)|Large granules of different density. This is a slightly immature cell from bone marrow.
+62|ct|Leukocytes leaving a venule (EM)|An eosinophil and a neutrophil cross the endothelium (diapedesis), and a monocyte sticks to it. Rabbit.
+63|ct|Erythroblast losing its nucleus (EM)|Above, the nucleus is about to leave the cell; below, it is separated and the cell is now a reticulocyte.
+64|rs|Olfactory epithelium (EM)|Bipolar olfactory neurons end in vesicles with cilia; supporting cells carry microvilli.
+65|rs|Trachea: pseudostratified ciliated epithelium (EM)|Ciliated, goblet, intermediate and basal cells all rest on the basement membrane.
+66|rs|Trachea: surface cut through the cilia (EM)|Goblet cells between hundreds of cilia. The yellow area shows the cilia of one cell.
+67|cs|Cilia in cross-section at low power (EM)|Cilia and microvilli of several cells beside a goblet cell.
+68|cs|Structure of the cilium (EM and drawing)|Shaft with the 9 + 2 pattern, neck, and basal body with nine triplets and no central pair.
+69|rs|Small bronchus with its vessels (EM)|Epithelium, lamina propria and smooth muscle, with branches of the pulmonary artery and vein.
+70|rs|Type II pneumocyte and blood–air barrier (EM)|The barrier consists of endothelium, fused basal lamina and epithelium. The lamellar bodies are not well preserved.
+71|ur|Glomerulus with vascular pole (EM)|Capillary loops, podocytes and mesangial cells; below, afferent and efferent arterioles, juxtaglomerular cells and macula densa.
+72|ur|Glomerular filtration barrier (EM)|Fenestrated endothelium, basal lamina and foot processes of a podocyte; mesangial matrix is at the upper left.
+73|ur|Proximal tubule cell (EM)|A tall brush border, many mitochondria and folds of the basal membrane.
+74|ur|Distal tubule (EM)|Long mitochondria and only short microvilli, without a brush border.
+75|ur|Loop of Henle: thin and thick segments (EM)|The flat epithelium of the thin segment changes suddenly into the thick ascending limb near the hairpin turn.
+76|ur|Papillary duct (of Bellini) (EM)|Tall, clear cells with distinct borders; thin segments and capillaries lie around the duct.
+77|ur|Wall of the urinary bladder (EM)|Transitional epithelium, lamina propria with venules, and smooth muscle layers.
+78|di|Filiform papilla of the tongue (EM)|A thick cone of keratin on a connective tissue core. There are no taste buds.
+79|di|Taste bud (EM)|Light, dark and basal cells open to the taste pore; sensory nerve endings are labeled. Rat.
+80|di|Mucous gland of the tongue (EM)|Large secretory granules around the small lumen of an acinus.
+81|di|Esophageal epithelium (EM)|Non-keratinized stratified squamous epithelium: even the flat surface cells keep their nuclei.
+82|di|Gastric pits and glands (light micrograph with labels)|Surface mucous cells line the pits, which lead into the branching glands of the fundus.
+83|di|Surface mucous cell of the stomach (EM)|Mucous granules collect at the top of the cell before release.
+84|di|Chief cell of the stomach (EM)|Zymogen granules, a Golgi apparatus and basal rough ER.
+85|di|Parietal cell of the stomach (EM)|Many large mitochondria, tubulovesicles and an intracellular canaliculus filled with microvilli.
+86|di|Enteroendocrine cell of the stomach (EM)|Small dark granules lie on the basal and lateral sides of the cell, away from the lumen. Mouse.
+87|di|Muscularis externa of the small intestine (EM)|Outer longitudinal muscle is cut across (left) and inner circular muscle lengthwise (right).
+88|di|Tip of an intestinal villus (EM)|Epithelial cells are shed at the tip; the core contains capillaries, lacteals and smooth muscle cells.
+89|di|Base of a villus in the jejunum (EM)|Columnar cells with microvilli, young mucous cells and intraepithelial lymphocytes. Rat.
+90|di|Microvilli of the small intestine (EM)|Regular finger-like projections with bundles of actin filaments, at very high magnification.
+91|di|Crypts of Lieberkühn (EM)|Paneth cells with dark granules at the base, and undifferentiated crypt cells.
+92|di|Crypt of the colon (EM)|Many goblet cells empty mucus into the crypt.
+93|di|Liver: central vein region (light micrograph with labels)|Plates of hepatocytes and sinusoids run towards the central vein; Kupffer cells are marked.
+94|di|Liver: sinusoids, space of Disse and Kupffer cell (EM)|Blood flows through the sinusoids towards the central vein. A bile canaliculus is labeled.
+95|di|Liver: small portal triad (EM)|Portal vein, hepatic arteriole, bile ductule and a lymphatic vessel beside the liver cells.
+96|di|Epithelium of the gallbladder (EM)|Simple columnar epithelium with short microvilli and lateral folds, which absorb water and concentrate the bile.
+97|di|Exocrine pancreas at low power (EM)|Acini with many zymogen granules, centroacinar cells and interlobular ducts.
+98|di|Pancreatic acinar cell (EM)|Rough ER, Golgi and zymogen granules on the way to the lumen; centroacinar cells are above.
+99|di|Border between islet and exocrine pancreas (EM)|Endocrine cells with small granules (lower left) and an acinar cell with large granules (upper right).
+100|en|Adenohypophysis: cell types (EM)|Letters mark somatotrophs (ST), mammotrophs (MT), gonadotrophs (GT), thyrotrophs (TT), corticotrophs (AC) and precursor cells (PC).
+101|en|Adenohypophysis: somatotrophs and gonadotrophs (EM)|Rough ER, Golgi apparatus and secretory granules of two cell types.
+102|en|Adenohypophysis: release of granules (EM)|Granules leave a somatotroph by exocytosis next to a fenestrated capillary.
+103|en|Neurohypophysis (EM)|Axons with neurosecretory granules, Herring bodies, pituicytes and capillaries. The hormones are oxytocin and ADH.
+104|en|Thyroid follicles (EM)|Follicles filled with colloid, lined by flat to cuboidal cells, with many capillaries.
+105|en|Thyroid follicular cell (EM)|Microvilli face the colloid; lysosomes, rough ER and Golgi take part in making and releasing the hormones.
+106|en|Parafollicular (C) cell of the thyroid (EM)|Many small dense granules with calcitonin. The cell lies inside the basal lamina of the follicle and does not reach the colloid. Mouse.
+107|en|Parathyroid gland (EM)|Chief (principal) cells and larger oxyphil cells packed with mitochondria.
+108|en|Adrenal cortex: zona glomerulosa and fasciculata (EM)|Capsule, rounded groups of cells, then columns of cells with sinusoids and many lipid droplets. Rat.
+109|en|Zona reticularis cell: lipid droplet and mitochondria (EM)|Mitochondria with tubular cristae and smooth ER lie close to a lipid droplet, as in cells that make steroids.
+110|en|Adrenal medulla: chromaffin cells (EM)|Epinephrine and norepinephrine cells with granules, and nerve endings that touch them. Rat.
+111|re|Seminiferous tubule (EM)|Sertoli cells, spermatogonia, primary spermatocytes and early spermatids; Leydig cells lie outside. Rat.
+112|re|Seminiferous epithelium (EM)|From the basal lamina: spermatogonium, primary spermatocyte, early spermatids and late spermatids held by Sertoli cells.
+113|re|Interstitial tissue of the testis (EM)|Leydig cells with a postcapillary venule, a capillary and lymphatic spaces.
+114|re|Epididymis (EM)|Pseudostratified epithelium with tall columnar and small basal cells; stereocilia are cut across in the lumen.
+115|re|Primordial follicle (EM)|A resting oocyte with an incomplete layer of flat granulosa cells.
+116|re|Primary follicle (EM)|One layer of cuboidal granulosa cells around a growing primary oocyte.
+117|re|Secondary follicle (EM)|Antrum, granulosa cells, corona radiata, zona pellucida, oocyte and theca.
+118|re|Zona pellucida of a secondary follicle (EM)|Microvilli of the oocyte and processes of the corona radiata cells enter the zona pellucida.
+119|re|Wall of a secondary follicle (EM)|Granulosa cells, basal lamina, theca interna with capillaries and theca externa.
+120|re|Corpus luteum (EM)|Granulosa lutein cells with lipid, theca lutein cells and capillaries.
+121|re|Epithelium of the uterine tube (EM)|Ciliated cells with basal bodies, and secretory cells with short microvilli.
+122|re|Placental villus in mid-pregnancy (EM)|Fetal capillaries in the core, a few cytotrophoblast cells and an outer syncytiotrophoblast that faces maternal blood.
+123|re|Secreting mammary gland (EM)|Lipid droplets leave with a coat of membrane and cytoplasm (apocrine); protein granules leave by exocytosis.
+124|ly|Lymph node: subcapsular sinus and cortex (EM)|Capsule, lining cells, reticular cells, macrophages and lymphocytes of different sizes.
+125|ly|Lymph node: medullary cord (EM)|Many plasma cells and lymphocytes; bundles of reticular fibrils are colored blue.
+126|ly|Lymph node: high endothelial venule (EM)|Lymphocytes pass between tall endothelial cells from the blood into the node.
+127|ly|Lymph node: medullary sinus (EM)|Reticular cells cross the sinus and wrap the reticular fibrils (blue); lymphocytes, a monocyte and a leukocyte lie free.
+128|ly|Splenic nodule (light micrograph with labels)|Central artery, germinal center, marginal zone and red pulp.
+129|ly|Spleen: marginal zone (EM)|A cell-rich border between white pulp and red pulp, without sinuses. An arterial capillary opens into it.
+130|ly|Spleen: venous sinuses of the red pulp (EM)|Long rod-shaped lining cells; erythrocytes pass through the slits between them. Macrophages lie outside.
+131|ly|Thymus: cortex and medulla (EM)|Small thymocytes crowd the cortex. Epithelial reticular cells are yellow, large thymocytes blue and endothelial nuclei green.
+132|ly|Thymus: medulla with Hassall's body (EM)|Epithelial reticular cells, thymocytes, a macrophage and a Hassall's corpuscle.
+133|ly|Thymus: vessel and barrier (EM)|Endothelium, perivascular connective tissue and epithelial reticular cells around a venule that contains a thymocyte.
+134|ey|Human cornea (light micrograph with labels)|Epithelium, Bowman's membrane, stroma, Descemet's membrane and endothelium.
+135|ey|Human iris (light and electron micrograph)|Sphincter and dilator muscles and pigment epithelium above; below, the front surface without a continuous cell layer.
+136|ey|Human ciliary process (EM)|Two epithelial layers, the outer one full of pigment, above the basement membrane and the vascular layer.
+137|ey|Human retina (light micrograph with labels)|All layers from the pigment epithelium to the internal limiting membrane.
+138|ea|Organ of Corti (light micrograph with labels)|Inner and outer hair cells, pillar cells, tectorial and basilar membranes, and Reissner's membrane.
+139|cv|Chorda tendinea (EM)|Cross-section: a core of collagen like a tendon, with elastic fibers and an endocardial covering.

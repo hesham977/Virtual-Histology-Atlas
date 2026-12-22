@@ -1,6 +1,6 @@
 # Virtual Histology Atlas
 
-Free, non-commercial histology atlas by Prof. Hesham N. Mustafa: **3,123 light and electron micrographs, most of them labelled,** in 21 chapters,
+Free, non-commercial histology atlas by Prof. Hesham N. Mustafa: **3,927 light and electron micrographs, most of them labelled,** in 21 chapters,
 from cells and basic tissues to every organ system. Labels appear on demand, images zoom and pan, and a self-test asks you to name
 the highlighted structure. Interface in 10 languages.
 

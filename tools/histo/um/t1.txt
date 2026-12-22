@@ -1,0 +1,182 @@
+0|ur|Kidney cortex, PAS stain|PAS colors the basement membranes of the tubules and the glomerulus magenta. The inset shows the whole section.
+1|cs|Nuclei of oocytes in the ovary|Large, pale (euchromatic) nuclei with a prominent nucleolus in primordial oocytes. The small dark nuclei around them belong to stromal cells.
+2|cs|Nuclei of dorsal root ganglion cells|Large round neuron cell bodies with a central pale nucleus and a dark nucleolus. Small satellite cells surround each neuron. Trichrome stain.
+3|cs|Nissl substance in motor neurons|Purple neuron cell bodies: the basophilia comes from Nissl substance, which is rough ER with ribosomes. Myelin is blue (Luxol blue).
+4|cs|Paneth cells: secretory granules|At the base of the intestinal crypts, Paneth cells carry bright red granules on the side of the lumen. H&E.
+5|cs|Liver: macrophages in the sinusoids|Plates of hepatocytes with sinusoids between them. Kupffer cells, the macrophages of the liver, lie in the sinusoids and may contain granular material. H&E.
+6|cs|Alveolar macrophages in the lung|Large rounded macrophages with brown and black particles lie in the alveoli, and carbon dust is seen in the septa. H&E.
+7|cs|Brush border of the small intestine|A thin, even pink line at the top of the columnar epithelium is the brush border. Single microvilli cannot be seen with the light microscope. H&E.
+8|ep|Simple cuboidal epithelium: kidney tubules, longitudinal|Parallel, wavy rows of tubules lined by a single layer of cuboidal cells. H&E.
+9|ep|Simple cuboidal epithelium: kidney medulla|Tubules cut lengthwise and obliquely. Rows of cuboidal cells of neighboring tubules lie back to back. H&E.
+10|ep|Simple cuboidal epithelium: kidney tubules, cross-section|Each lumen is surrounded by a ring of cuboidal cells with round, central nuclei. H&E.
+11|ep|Simple cuboidal epithelium: tubules at higher power|Rings of cuboidal cells around open lumens in the kidney. H&E.
+12|ep|Simple squamous epithelium: mesentery|Flat dark nuclei on the free surface belong to the mesothelium. The inset shows the section. H&E.
+13|ep|Simple squamous epithelium: endothelium|A vessel in the submucosa of the small intestine, lined by a very thin endothelium with flat nuclei. H&E.
+14|ep|Keratinized stratified squamous epithelium: stratum corneum|Thick skin. The thick surface layer consists of dead cells filled with keratin and has no nuclei. H&E.
+15|ep|Keratinized stratified squamous epithelium: spinous layer|Thin lines ("spines") between the cells mark the desmosomes that join them. H&E.
+16|ep|Trachea and esophagus side by side|Two epithelia compared: pseudostratified ciliated columnar epithelium in the trachea (top) and non-keratinized stratified squamous epithelium in the esophagus (bottom). H&E.
+17|ct|Loose connective tissue: submucosa of the small intestine|Wavy collagen fibers, wide spaces and many blood and lymph vessels between the glands (upper left) and the muscle layer (right). H&E.
+18|ct|Fibroblasts in loose connective tissue|Elongated dark nuclei lie along the collagen bundles, next to a small vessel. H&E.
+19|ct|Lamina propria of an intestinal villus|A very cellular loose connective tissue in the core of the villus, with many plasma cells and lymphocytes, under a simple columnar epithelium. H&E.
+22|ct|Plasma cells among tracheal glands|Oval cells with an eccentric round nucleus and coarse chromatin clumps lie in the connective tissue between the glands. H&E.
+23|ct|White (unilocular) adipose tissue|Large empty circles are fat cells whose lipid was dissolved during processing. The thin nuclei are pushed to the edge. Pharynx, H&E.
+25|ct|Mast cells|Ovoid cells filled with very dark granules, which can hide the nucleus. Submucosa of the stomach, PAS and azure stain.
+26|ct|Dense irregular connective tissue: reticular dermis|Thick collagen bundles (orange-red) run in all directions; the elastic fibers are black. Verhoeff stain.
+27|ct|Elastic fibers in the papillary dermis|Fine black elastic fibers form a delicate net directly under the epidermis. Verhoeff stain.
+28|ct|Elastic lamellae of the aorta|Wavy, glassy red elastic lamellae alternate with smooth muscle and collagen. The aorta is one of the few places where elastin is easy to see with H&E.
+29|ct|Elastic fibers in the wall of the pharynx|Bright red elastic fibers cut in different directions, with fat cells below. H&E.
+30|ct|Elastic fibers in the lamina propria of the trachea|Small red dots and lines deep to the ciliated epithelium are elastic fibers, many cut across. H&E.
+31|ct|Blood smear: platelets|Small basophilic fragments, single or in clumps (circled in red), between the erythrocytes. Giemsa stain.
+32|ct|Blood smear: neutrophil|Leukocyte with a segmented nucleus and pale cytoplasm; neutrophils are the most numerous leukocytes. Giemsa stain.
+33|ct|Blood smear: lymphocyte|Small cell with a round, dense nucleus and only a thin rim of cytoplasm. Giemsa stain.
+34|ct|Blood smear: monocyte|The largest leukocyte in the blood, with an indented nucleus and gray-blue cytoplasm. Giemsa stain.
+35|ct|Blood smear: eosinophil|Leukocyte with a bilobed nucleus and large red-orange granules. Giemsa stain.
+36|ct|Blood smear: two basophils|Large, dark blue-purple granules cover the nucleus. Basophils are less than 1% of leukocytes. Giemsa stain.
+37|ct|Bone marrow: sinusoids and cords|Hemopoietic cords and sinusoids between trabeculae of bone in a fetal leg. The very large cells are megakaryocytes. H&E.
+38|ct|Bone marrow in a vertebra|Marrow with fat cells and megakaryocytes in the spaces of spongy bone. H&E.
+39|ct|Bone marrow in fetal spongy bone (trichrome)|Blood-forming cells fill the space between trabeculae of bone (blue and red). Knee joint, 4.5-month fetus.|ros
+40|mu|Skeletal muscle: cross-striations|Longitudinal section at high power. Dark A bands and light I bands cross the fibers, and the nuclei lie at the edge.
+41|mu|Skeletal muscle: connective tissue layers (trichrome)|Epimysium around the muscle (left), perimysium between fascicles and endomysium around single fibers. Collagen is blue-green.
+42|mu|Cardiac muscle: longitudinal section|Branching fibers with central nuclei. Intercalated disks appear as dark lines across the fibers. Heart ventricle, H&E.
+43|mu|Cardiac muscle: intercalated disks, H&E|Longitudinal fibers of the right heart wall. Thin dark cross-lines are the intercalated disks.
+44|mu|Cardiac muscle: intercalated disks, trichrome|The same tissue as in the H&E slide. Muscle is purple-red and the endomysium blue.
+45|mu|Smooth muscle: two layers of the muscularis externa|One layer is cut across (top) and the other lengthwise (bottom). Small intestine, H&E.
+46|mu|Smooth muscle of the colon|Longitudinal (left) and cross-sectioned (right) smooth muscle, with a pale group of nerve cells of the myenteric plexus between them. H&E.
+47|mu|Smooth muscle of the esophagus|Two layers cut in different planes: lengthwise above and across below. H&E.
+48|mu|Smooth muscle of the stomach|Bundles of the thick middle circular layer cut across. Only some cells show a nucleus, because the cells are cut at different levels. H&E.
+49|mu|Smooth muscle and collagen, trichrome|Muscle bundles are red and collagen is blue. Wall of the vagina.
+50|mu|Smooth muscle and collagen, H&E|Smooth muscle in the middle has long, oval nuclei and even cytoplasm; the collagen above and below is wavy and brighter pink. Vagina.
+51|ne|Spinal cord: motor neurons of the ventral horn|Large multipolar cell bodies, slightly shrunken, in the gray matter. H&E.
+52|ne|Motor neuron: nucleus, nucleolus and Nissl substance|A large cell body with a pale nucleus, a dark nucleolus, basophilic Nissl substance and one long process. Trichrome stain.
+53|ne|Dorsal root ganglion: satellite cells, H&E|Round neuron cell bodies with central nuclei, each surrounded by a capsule of small satellite cells.
+54|ne|Dorsal root ganglion, trichrome|Groups of neuron cell bodies on both sides of a bundle of nerve fibers.
+55|ne|Dorsal root ganglion with capsule, trichrome|Neurons with satellite cells; the collagen of the capsule is blue.
+56|ne|Parasympathetic ganglion, H&E|Neurons with pale nuclei lie among nerve fibers. Satellite cells are fewer than in a dorsal root ganglion. Wall of the vagina.
+57|ne|Parasympathetic ganglion, trichrome|A round ganglion with pale neuron cell bodies inside a thin capsule, in blue-stained connective tissue. Wall of the vagina.
+58|ne|Nerves and ganglion near the seminal vesicle|Pale bundles of nerve tissue in dense connective tissue. H&E.
+59|ne|Peripheral nerve in longitudinal section|Wavy myelinated axons. Nodes of Ranvier are gaps in the clear myelin space. H&E.
+60|ne|Nerve root beside a dorsal root ganglion|Left, a bundle of myelinated axons; right, the ganglion with its neuron cell bodies. H&E.
+61|ne|Myenteric (Auerbach's) plexus|A pale group of neurons and nerve fibers between the two smooth muscle layers of the small intestine. H&E.
+62|ne|Submucosal (Meissner's) plexus|A small group of large ganglion cells in the loose connective tissue of the submucosa, next to the muscle layer. H&E.
+63|ne|Motor end plates on skeletal muscle fibers|A dark axon branches and ends on the muscle fibers as small round networks. Gold stain, whole fibers.
+64|ne|Muscle spindle in cross-section|Small intrafusal fibers inside a round capsule, next to much larger extrafusal fibers. H&E.
+65|ne|Finding a muscle spindle between the fascicles|The arrow points to a muscle spindle in the perimysium; a nerve is seen at the lower right. H&E.
+66|ne|How the muscle spindle stays sensitive to stretch (diagram)|When the muscle shortens, the intrafusal fibers contract too. They stay taut and can still detect stretch.
+67|ne|Ventral horn of the spinal cord|Butterfly-shaped gray matter with large motor neurons, surrounded by paler white matter. H&E.
+68|ne|Dorsal nucleus of Clarke, thoracic spinal cord|A group of large neurons at the medial side of the base of the dorsal horn. Myelin is blue (Luxol blue).
+70|ne|Cerebellum: molecular layer|Outer layer of the cortex, with few nuclei. Part of the granular layer and a Purkinje cell are seen at the lower left. H&E.
+71|ne|Cerebellum: granular layer|Densely packed small, dark nuclei of granule cells. The pink areas between them are glomeruli (synaptic areas). H&E.
+72|ne|Cerebellum: white matter|Nerve fibers and glial nuclei between two granular layers; there are no neuron cell bodies. H&E.
+73|ne|Cerebellum: Purkinje cells|A single row of large, flask-shaped cell bodies between the molecular and granular layers. Dendrites start on the side of the molecular layer. H&E.
+74|ne|Cerebral cortex: six layers, Luxol blue|Layers I–VI are marked from the pia mater to the white matter.
+75|ne|Cerebral cortex: six layers, toluidine blue and eosin|Layers I–VI are marked from the pia mater to the white matter. The nuclei and rough ER are blue.
+76|ne|Cerebral cortex: outer pyramidal layer (III), Luxol blue|Medium-sized pyramidal cells with their apex towards the surface of the brain.
+77|ne|Cerebral cortex: outer pyramidal layer (III), toluidine blue and eosin|Medium-sized pyramidal neurons among glial cells.
+78|ne|Cerebral cortex: inner pyramidal layer (V), Luxol blue|Large pyramidal cells; blue myelinated fibers cross the layer.
+79|ne|Cerebral cortex: inner pyramidal layer (V), toluidine blue and eosin|Large pyramidal neurons with dark Nissl substance.
+80|ne|Cerebral white matter, Luxol blue|Myelin is stained deep blue. Next to the white matter, the cortex is paler.
+81|ne|Cerebral white matter, toluidine blue and eosin|Nerve fibers and small glial nuclei; no neuron cell bodies.
+82|ne|Hippocampal region: guide to the section|Coronal section with labels for the hippocampus, dentate gyrus, tail of the caudate, choroid plexus and lateral geniculate nucleus.
+83|ne|Choroid plexus|Folded villi with many vessels, covered by a single layer of modified ependymal cells. The dark blue spots are deposits. Luxol blue.
+84|ne|Hippocampus: pyramidal cell layer|Pyramidal neurons, the main cells of the hippocampus. Luxol blue.
+85|ne|Hippocampus and dentate gyrus: layers|Numbers: 1 polymorphic, 2 pyramidal and 3 molecular layer of the hippocampus; 4 polymorphic, 5 granule cell and 6 molecular layer of the dentate gyrus. Luxol blue.
+86|ne|Dentate gyrus: granule cell layer|A dense band of small, round granule cell bodies. Luxol blue.
+87|ne|Hilus of the dentate gyrus: mossy cells|Multipolar neurons that receive input from the mossy fibers of the granule cells. Luxol blue.
+88|ey|Cornea: epithelium and Bowman's layer|Non-keratinized stratified squamous epithelium on the thin, clear Bowman's layer, with the stroma behind it. H&E.
+89|ey|Corneal epithelium at high power|About five or six layers of cells with a smooth surface. Bowman's layer is the cell-free band under it. H&E.
+90|ey|Corneal stroma|Regular collagen lamellae with thin, flat keratocytes between them, and no blood vessels. H&E.
+91|ey|Posterior cornea: Descemet's membrane and endothelium|A single layer of low cells lines the anterior chamber and rests on Descemet's membrane. H&E.
+92|ey|Corneal endothelium at high power|One layer of flat to cuboidal cells on Descemet's membrane. H&E.
+93|ey|Trabecular meshwork and canal of Schlemm|At the corneoscleral junction (limbus). Aqueous humor passes the meshwork into the canal, a narrow space beside the sclera. H&E.
+94|ey|Anterior chamber of the eye|The space between the cornea (right) and the iris (left), filled with aqueous humor in life. H&E.
+95|ey|Posterior chamber of the eye|The space between the back of the iris (right, black pigment) and the lens (left). H&E.
+96|ey|Eyeball, general view|Cornea and lens on the right, optic nerve on the left, and the large space of the vitreous body between them. H&E.
+97|ey|Lens: capsule and epithelium|A single layer of cuboidal cells lies under the clear anterior capsule; lens fibers are behind it. H&E.
+98|ey|Lens equator: formation of lens fibers|Epithelial cells lengthen into fibers and later lose their nuclei. H&E.
+99|ey|Iris and suspensory ligament of the lens|The black pigment epithelium covers the back of the iris. Fine zonular fibers run to the lens (upper left). H&E.
+100|ey|Iris: pupillary margin and sphincter pupillae|Smooth muscle of the sphincter lies near the pupil, in front of the black pigment epithelium. The lens is on the left. H&E.
+101|ey|Iris: pigment epithelium and dilator pupillae|The pink line beside the black epithelium is the dilator muscle, formed by the bases of the anterior epithelial cells. H&E.
+102|ey|Ciliary body|Ciliary muscle beside the sclera, and folded ciliary processes with pigmented epithelium. H&E.
+103|ey|Ciliary processes|Folds covered by two layers of epithelium, the outer one pigmented. They produce the aqueous humor. H&E.
+104|ey|Ciliary muscle|Smooth muscle in the ciliary body, next to the denser sclera. Its contraction relaxes the zonule for near vision. H&E.
+105|ey|Ciliary body: vascular layer|Vessels between the ciliary muscle and the pigmented epithelium. This layer continues into the choroid. H&E.
+106|ey|Choroid and retina|From left: sclera, pigmented choroid with vessels, retinal pigment epithelium, rods and cones, and the nuclear layers. H&E.
+107|ey|Ora serrata|The layered retina ends and continues as the simple two-layered epithelium over the ciliary body. H&E.
+108|ey|Layers of the retina|From left: pigment epithelium, rods and cones, outer nuclear, outer plexiform, inner nuclear, inner plexiform, ganglion cell and nerve fiber layers. H&E.
+110|ey|Optic disc|Axons of the ganglion cells leave the eye as the optic nerve. There are no photoreceptors here, so this is the blind spot. H&E.
+111|ey|Fovea|A small pit in the retina where the inner layers are pushed aside, so light reaches the cones directly. Monkey, H&E.
+112|ea|Stapes in the oval window|The footplate of the stapes closes the opening between the middle ear and the vestibule. H&E.
+113|ea|Turn of the cochlea|Bony wall of the cochlea with the triangular cochlear duct between the scala vestibuli and scala tympani. H&E.
+114|ea|Vestibular (Scarpa's) ganglion|Bipolar sensory neurons among the fibers of the vestibular nerve. H&E.
+115|ea|Vestibulocochlear nerve in the internal acoustic meatus|Labels show the cochlear nerve, the vestibular nerve with Scarpa's ganglion, and cranial nerve VIII. H&E.
+116|ea|Stapedius muscle|A small skeletal muscle in a bony canal, cut across. It damps the movement of the stapes. H&E.
+117|ea|Geniculate ganglion of the facial nerve|Sensory neuron cell bodies between bundles of nerve fibers. H&E.
+119|ea|Macula of the utricle|A thickened patch of sensory epithelium with hair cells; it detects linear acceleration and gravity. H&E.
+120|ea|Crista ampullaris|A ridge of sensory epithelium in the ampulla of a semicircular duct; it detects rotation. H&E.
+121|ea|Cochlear duct (scala media)|Bounded by the vestibular membrane above, the stria vascularis on the left and the basilar membrane with the organ of Corti below. H&E.
+122|ea|Cochlea with labels|Scala vestibuli, scala media and scala tympani, vestibular membrane, stria vascularis, organ of Corti, basilar membrane and spiral ganglion.
+123|ea|Stria vascularis|An epithelium that contains capillaries (at left). It produces and maintains the endolymph.
+124|ea|Organ of Corti and basilar membrane|Hair cells and supporting cells around the tunnel of Corti stand on the basilar membrane. H&E.
+125|ea|Organ of Corti, general view|The organ of Corti between the spiral ligament (left) and the nerve fibers in the spiral lamina (right). H&E.
+126|sk|Thick skin: epidermal ridges and papillary dermis|Dermal papillae with fine collagen fibers project between the epidermal ridges. H&E.
+127|sk|Reticular dermis|Thick, coarse collagen bundles run in all directions. H&E.
+128|sk|Elastic fibers of the dermis|Black elastic fibers are fine near the epidermis and thicker in the deep dermis. Verhoeff stain.
+129|sk|Melanocytes in the basal layer|Rounded cells with a clear halo and pale cytoplasm lie among the basal keratinocytes. H&E.
+130|sk|Meissner's corpuscle in the fingertip|An oval touch receptor in a dermal papilla. H&E.|ros
+131|sk|Pacinian corpuscles, trichrome|Large receptors for pressure and vibration, with onion-like layers around a central axon.
+132|sk|Scalp: hair follicle|A long follicle runs from the epidermis into the subcutaneous fat and ends in the hair bulb. H&E.
+133|sk|Sebaceous gland beside a hair follicle|Pale, lipid-filled cells open into the follicle. Arrector pili muscle is seen on the right. H&E.
+134|sk|Arrector pili muscle|A curved band of smooth muscle beside the hair follicle and its sebaceous gland. H&E.
+135|sk|Apocrine and eccrine sweat glands|Wide apocrine tubules on the left; smaller, darker eccrine glands and ducts on the right. H&E.
+136|sk|Myoepithelial cells of apocrine glands|Thin pink strands with small dark nuclei at the base of the secretory cells. H&E.
+137|ct|Fibrocartilage of an intervertebral disc|Rows of chondrocytes in lacunae between thick bundles of type I collagen. H&E.
+138|ct|Intramembranous ossification: osteoid|Osteoblasts line a young bone spicule. The paler edge is newly laid osteoid. Fetal face, H&E.
+139|ct|Intramembranous ossification: osteoblasts and osteocytes|Dark osteoblasts cover the surface and osteocytes lie in lacunae inside the bone. H&E.
+140|ct|Bone spicule with osteoblasts and osteoclasts|Growing bone in mesenchyme: osteoblasts build on one side while osteoclasts remove bone on the other. H&E.
+141|ct|Forming osteons, H&E|Bone grows around spaces that contain vessels; these become Haversian canals. Fetal face.
+142|ct|Forming osteons, trichrome|Bone is deep blue and surrounds vascular spaces; hyaline cartilage is seen at the upper right.
+143|ct|Immature (woven) and mature bone in the palate|Rapidly formed woven bone stains more blue and has more cells than lamellar bone. H&E.
+144|ct|Periosteum and Sharpey's fibers, H&E|Collagen fibers cross the inner cellular layer of the periosteum and enter the bone.
+145|ct|Periosteum and Sharpey's fibers, trichrome|The blue-green collagen fibers of the periosteum continue into the bone.
+146|ct|Growing shaft of a fetal long bone, H&E|Osteoblasts add bone under the periosteum and close spaces around vessels to form osteons.
+147|ct|Growing shaft of a fetal long bone, trichrome|Bone is green; its outer edge grows under the periosteum on the right.
+148|ct|Osteoblasts and periosteal fibers, trichrome|A row of large osteoblasts covers the bone, and collagen fibers run from the periosteum into it.
+149|ct|Epiphysis of the humerus|Cartilage head with cartilage canals and the first signs of a secondary ossification center; the growth plate is on the left. H&E.
+150|ct|Secondary ossification center and growth plate|Bone and marrow in the epiphysis (left) are separated from the shaft (right) by the cartilage growth plate.|ros
+151|ct|Endochondral ossification in a finger|From left: resting, proliferating and hypertrophic cartilage, then bone trabeculae and marrow. H&E.
+152|ct|Phalanx: epiphysis and shaft|The cartilage end passes into the bony shaft with its marrow cavity. H&E.
+153|ct|Growth plate of a developing knee|Regular columns of chondrocytes (right) are replaced by trabeculae with dark calcified cartilage (left). H&E.
+154|ly|Lymph node: capsule and subcapsular sinus|The sinus is the pale, loose space directly under the capsule. H&E.
+155|ly|Subcapsular sinus with labels|Capsule, reticular cells, endothelial cells, a macrophage and a lymphocyte are marked. H&E.
+156|ly|Lymph node: capsule, trabecula and sinuses|A trabecula runs in from the capsule with pale sinuses on both sides. H&E.
+157|ly|Lymphatic vessels at a lymph node|Thin-walled vessels containing lymphocytes lie in the connective tissue near the capsule. H&E.
+158|ly|Lymph node: cortex at low power|Outer cortex with follicles under a thin capsule. H&E.
+159|ly|Lymph node: follicle with a germinal center|A pale germinal center is surrounded by a darker mantle of small lymphocytes. H&E.
+160|ly|Lymph node: high endothelial venule|A venule with tall endothelial cells in the deep cortex, where lymphocytes enter from the blood. H&E.
+161|ly|Lymph node: high endothelial venule, higher power|Cuboidal endothelium with lymphocytes crossing the wall. H&E.
+162|ly|Lymph node: medullary cords and sinuses|Dark cords of lymphocytes and plasma cells between pale sinuses with macrophages. H&E.
+163|ly|Lymph node: medullary sinus|Reticular cells, macrophages and lymphocytes in the open sinus. H&E.
+164|ly|Lymph node: efferent lymphatic vessels at the hilum|Wide, thin-walled vessels filled with pale lymph. H&E.
+165|ly|Lymphatic nodules in the duodenum|Dark follicles in the mucosa and among the submucosal (Brunner's) glands. H&E.
+166|ly|Lymphatic nodules in the stomach|Two follicles, one with a pale germinal center, at the base of the gastric mucosa. H&E.
+167|ly|Lymphatic nodule in the appendix|A large follicle with a pale germinal center below the crypts. H&E.
+168|ly|Intraepithelial lymphocytes in the small intestine|Small, dark round nuclei lie between the columnar epithelial cells. H&E.
+169|ly|Macrophages in a germinal center of the tonsil|Pale spots are macrophages that take up apoptotic lymphocytes. H&E.
+170|ly|Germinal center of the appendix: tingible body macrophage|A pale macrophage with ingested fragments among B lymphocytes. H&E.
+171|ly|Palatine tonsil: capsule|Dense connective tissue separates the lymphatic tissue from its surroundings. H&E.
+172|ly|Spleen: capsule|Dense connective tissue capsule over the red pulp. H&E.
+173|ly|Spleen: trabecula|A branching band of dense connective tissue that carries blood vessels. H&E.
+174|ly|Spleen: periarteriolar lymphatic sheath|Lymphocytes, mainly T cells, surround the central arteries. H&E.
+175|ly|Spleen: lymphatic follicle of the white pulp|Follicle with a germinal center (B cells) and a central artery beside it. H&E.
+176|ly|Spleen: central artery in longitudinal section|The lymphatic sheath follows the artery along its length. A follicle is seen at the upper left. H&E.
+177|ly|Spleen: marginal zone|The paler border between white pulp and red pulp, where antigens from the blood are first met. H&E.
+178|ly|Spleen: red pulp under the capsule|Splenic cords and venous sinuses. H&E.
+179|ly|Spleen: cords and sinuses of the red pulp|Sinuses filled with erythrocytes lie between the cellular cords. H&E.
+180|ly|Thymus: Hassall's corpuscle|Concentric layers of flattened epithelial reticular cells in the medulla. H&E.
+181|ly|Thymus: epithelial reticular cells|Larger, paler nuclei scattered among the small dark thymocytes. H&E.
+182|ly|Thymus: macrophages|Large pink cells among the thymocytes, beside a small vessel. H&E.
+183|ly|Involuted thymus: large Hassall's corpuscle|In the older thymus the corpuscles are large, while fat replaces much of the lymphatic tissue. H&E.
+184|cv|Muscular artery in the mesentery|Thick tunica media around the lumen, in fat beside a lymph node. H&E.
+185|cv|Muscular artery: internal elastic lamina and three tunics|A wavy internal elastic lamina lies at the lumen; then come the media of smooth muscle and the red adventitia. H&E.
+186|cv|Muscular artery with elastin stain|Purple internal elastic lamina at the lumen and external elastic laminae at the outer edge of the media; collagen is green.
+187|cv|Vasa vasorum|Two small vessels containing blood in the adventitia of a larger vessel. They supply the outer wall. Trichrome.

@@ -32,6 +32,14 @@ Copyright of the Michigan material: The Regents of the University of Michigan.
 Slides with images owned by other people or institutions (for example A. Forge/UCL Ear Institute, R. C. Wagner/University of Delaware, T. Fujita/Niigata University,
 Dartmouth College Electron Microscope Facility, D. Casellas/Montpellier, and the Universities of Tasmania, Iowa and Drexel) are **not** included.
 
+### Michigan Histology and Virtual Microscopy
+
+804 images come directly from the **Michigan Histology and Virtual Microscopy Learning Resources** (https://histology.medicine.umich.edu/), © The Regents of the University of Michigan,
+used under CC BY-NC-SA 4.0 with the permission of Dr. Michael Hortsch (e-mail of 22 December 2026): light micrographs of the laboratory manual, 140 plates of electron and light micrographs by
+Dr. Johannes A. G. Rhodin, and overviews of whole virtual slides. Slides from UCSF are credited to Dr. S. Rosen. The owner is named and the source page linked under each image.
+Changes: images were resized, whole slides cropped to the section, and titles and descriptions were written for this atlas.
+Slides of Drexel University, Duke University and Western University are **not** included.
+
 ### Wikimedia Commons micrographs
 
 924 further micrographs come from Wikimedia Commons. Each keeps its own licence (CC0, public domain, CC BY or CC BY-SA) and is **not**

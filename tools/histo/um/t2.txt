@@ -1,0 +1,145 @@
+188|cv|Companion vein in the mesentery|A vein beside the muscular artery: wider lumen for a thinner media, and a thick adventitia. H&E.
+189|cv|Medium-sized vein in fat|An irregular lumen, a thin media and a thick red adventitia with bundles of muscle. H&E.
+190|cv|Vein with trichrome and elastin stain|Muscle of the media is gray-purple; the wide adventitia is blue-green with bundles of longitudinal smooth muscle.
+191|cv|Longitudinal smooth muscle in the adventitia of a vein|Bundles of smooth muscle cut across lie in the red collagen of the adventitia. H&E.
+192|cv|Vasa vasorum in the wall of a vein|Two very small vessels in the adventitia. H&E.
+193|cv|Medium-sized artery, Verhoeff stain|Purple-black elastic fibers in the media; the right side of the intima is thickened.
+194|cv|Medium-sized vein, Verhoeff stain|Irregular shape and a thin wall next to its companion artery (top).
+195|cv|Muscular artery: elastic laminae|Black, wavy internal elastic lamina at the lumen, thin elastic sheets in the media, and many elastic fibers at the outer border.
+196|cv|Valve of the femoral vein|Two thin leaflets project into the lumen where a branch joins the vein. They are folds of the intima.
+197|cv|Arteriole and venule|Side by side in fat. The arteriole (upper) has a thicker wall for its lumen; the venule (lower) contains blood cells. H&E.
+198|cv|Large lymphatic vessels|Irregular vessels that contain lymphocytes but no red cells. Mesentery, H&E.
+199|cv|Arteriole and venules in the trachea|A small arteriole with a ring of smooth muscle, and thin-walled venules, near the glands. H&E.
+200|cv|Small artery in longitudinal section|The oblique cut shows the thick muscular media around a lumen filled with blood. H&E.
+201|cv|Small vein in longitudinal section|A thin wall runs along a wide lumen in fat. H&E.
+202|cv|Capillaries of the heart muscle|Many capillaries, some with a single red blood cell, lie between the cardiac muscle fibers. H&E.
+203|cv|Lymphatic vessels in the wall of the small intestine|Wide, very thin-walled spaces without red blood cells in the submucosa. H&E.
+204|cv|Aorta: intima and media, trichrome and elastin|Purple elastic lamellae fill the media. The paler intima is at the lower left.
+205|cv|Aorta: intima and media, H&E|Lumen at the top. The border between the intima and the elastic media is not sharp.
+206|cv|Aorta: media and adventitia, trichrome and elastin|The purple elastic media ends at the blue-green collagen of the adventitia.
+207|cv|Aorta: media and adventitia, H&E|The regular lamellae of the media (below) give way to the looser collagen of the adventitia (above).
+209|cv|Aorta: vasa vasorum|Small vessels with red blood cells at the border of the media and adventitia. Trichrome and elastin.
+210|cv|Purkinje fibers under the endocardium, H&E|Large, pale fibers beneath the endocardium, next to the darker ordinary cardiac muscle.
+211|cv|Purkinje fibers under the endocardium, trichrome|The conducting fibers are larger and paler than the working muscle above them.
+212|cv|Atrioventricular bundle (of His), trichrome|A thin group of muscle fibers passes through the blue dense connective tissue of the cardiac skeleton.
+213|cv|Atrioventricular bundle (of His), H&E|Conducting fibers, cut across, inside the pink fibrous tissue of the septum.
+214|cv|Aortic valve leaflet, trichrome|A thin leaflet with a blue collagen core, attached to the fibrous root.
+215|cv|Atrioventricular valve, trichrome|The thin valve is attached to the fibrous ring below the ventricular muscle; pieces of chordae tendineae are at the left.
+216|cv|Valve leaflet with an attached chorda tendinea, H&E|The collagen cord joins the free side of the leaflet.
+217|cv|Valve leaflet and chorda tendinea, trichrome|Collagen is blue. The cord lies free in the lumen because its attachment is outside the section.
+218|cv|Aortic root and semilunar valve|Aortic wall (upper left), valve leaflet in the middle and ventricular muscle on the right.
+219|rs|Nasal vestibule|Stratified squamous epithelium of the vestibule, with hyaline cartilage and wide veins beneath. H&E.
+220|rs|Nasal conchae and mucosa|Respiratory epithelium covers a connective tissue rich in wide venous spaces, which warm the air. H&E.
+221|rs|Olfactory mucosa|Very thick pseudostratified epithelium with olfactory (Bowman's) glands in the lamina propria, above bone. H&E.
+222|rs|Nasal septum near the roof|Mucosa on both sides of a thin bony plate. H&E.
+223|rs|Nasal mucosa: respiratory epithelium|Ciliated pseudostratified epithelium with glands and wide vessels in the lamina propria. H&E.
+224|rs|Nasal surface of the palate|Folded respiratory epithelium above the skeletal muscle of the soft palate. H&E.
+225|rs|True vocal fold|Stratified squamous epithelium covers the vocal ligament and the vocalis muscle. H&E.
+226|rs|False (vestibular) vocal fold|Respiratory epithelium with seromucous glands beneath it. H&E.
+227|rs|False vocal fold: glands|Many mucous and serous glands with fat cells in the core of the fold. H&E.
+228|rs|True vocal fold: elastic fibers and vocalis muscle|Elastic fibers cut across appear as fine dots (right); skeletal muscle fibers are at the lower left. H&E.
+229|rs|Trachea: respiratory epithelium|Ciliated pseudostratified columnar epithelium with goblet cells on a thick basement membrane. H&E.
+230|rs|Trachea: submucosal glands|Seromucous glands lie between the mucosa and the hyaline cartilage. H&E.
+231|rs|Trachea: lamina propria with elastic fibers|Elastic fibers cut across look like glassy red dots under the epithelium. H&E.
+232|rs|Trachea: hyaline cartilage ring|Purple cartilage with chondrocytes in lacunae, bounded by perichondrium on both sides. H&E.
+233|rs|Trachea: trachealis muscle, H&E|Smooth muscle joins the ends of the C-shaped cartilage at the back of the trachea.
+234|rs|Trachea: trachealis muscle, trichrome|Muscle bundles are purple-gray and collagen is blue-green; the folded mucosa is at the lower right.
+235|rs|Bronchus|Plates (not rings) of cartilage in the wall, with alveoli all around. H&E.
+236|rs|Bronchiole|No cartilage and no glands: a columnar epithelium and a layer of smooth muscle. H&E.
+237|rs|Bronchiole cut tangentially|The grazing cut shows the smooth muscle of the wall as a broad band in the lung. H&E.
+238|rs|Terminal bronchiole|Low cuboidal epithelium of club cells and a few ciliated cells, without goblet cells. H&E.
+239|rs|Respiratory bronchiole|Single alveoli open from its cuboidal wall. H&E.
+240|rs|Alveolar duct|A passage whose wall consists only of openings of alveoli, with small knobs of smooth muscle between them. H&E.
+241|rs|Type II pneumocytes|Rounded cells with a large round nucleus bulge into the alveolus. They secrete surfactant. H&E.
+242|rs|Alveolar macrophages (dust cells) at high power|Large cells with brown and black particles in the lumen of an alveolus. H&E.
+243|rs|Lung in congestive heart failure (pathology)|Septal capillaries are filled with blood, and brown macrophages (heart failure cells) lie in the alveoli. H&E.
+245|rs|Pulmonary vein branches|Thin-walled veins run alone through the lung, away from the airways. H&E.
+246|di|Lip: outer surface|Thin skin with hair follicles and sebaceous glands. H&E.
+247|di|Lip: orbicularis oris|Bundles of skeletal muscle cut across form the core of the lip. H&E.
+248|di|Lip: inner surface|Thick non-keratinized stratified squamous epithelium of the oral mucosa. H&E.
+249|di|Lip: labial salivary glands|Mostly mucous acini with a central duct in the submucosa. H&E.
+250|di|Lip: vermilion zone|Long connective tissue papillae bring capillaries close to the thin surface, which gives the red color. H&E.
+251|di|Palate and lip: guide to the section|Labels show the lip, tooth, oral mucosa, hard palate and soft palate. Term fetus, H&E.
+252|di|Developing tooth in the jaw|The dental papilla is covered by dentin and enamel, inside a bony crypt. H&E.
+253|di|Skeletal muscle of the lip|Bundles of muscle fibers in the fetal lip. H&E.
+254|di|Oral mucosa of the lip and gum|Thick, pale stratified squamous epithelium with vessels and glands beneath. H&E.
+255|di|Mucous glands of the palate|Lobules of pale mucous acini in the submucosa of the soft palate. H&E.
+256|di|Tongue: papillae of the dorsal surface|Many pointed filiform papillae with keratin at their tips. H&E.
+257|di|Tongue: skeletal muscle|Bundles of muscle fibers cross each other at right angles. H&E.
+258|di|Tongue: ventral surface with ducts|Ducts of glands run through the lamina propria; there are no papillae here. H&E.
+259|di|Tongue: filiform papillae|Conical papillae with a connective tissue core and a keratinized tip. They have no taste buds. H&E.
+260|di|Tongue: fungiform papilla|Mushroom-shaped, with a broad connective tissue core, among filiform papillae. H&E.
+261|di|Tongue: circumvallate papilla|A wide papilla surrounded by a deep trench; serous glands of von Ebner open into it. H&E.
+262|di|Taste buds|Pale, barrel-shaped groups of cells in the epithelium at the side of the trench. H&E.
+263|di|Serous glands of von Ebner|Dark serous acini between the muscle fibers of the tongue. H&E.
+264|di|Periodontal ligament, trichrome|Blue-green collagen with vessels joins the alveolar bone (left) to the cementum and dentin (right).
+265|di|Neck of the tooth, trichrome|Gingival connective tissue meets the root near the cementoenamel junction. The enamel was lost in processing.
+266|di|Cementum and periodontal ligament, trichrome|Alveolar bone, periodontal ligament, cementum and dentin, from left to right.
+267|di|Cellular and acellular cementum with labels|Cellular cementum contains cementocytes and covers the part nearer the apex; acellular cementum covers the part nearer the neck.
+268|di|Dentin and pulp, trichrome|Fine parallel dentinal tubules run to the pulp, which is lined by odontoblasts.
+269|di|Gingival attachment to the tooth|The gum epithelium lies beside the space left by the lost enamel; dentin is on the right. H&E.
+270|di|Parotid gland: interlobular duct|A large duct with tall epithelium in the connective tissue between the lobules. H&E.
+271|di|Parotid gland: lobule|Dark serous acini, scattered fat cells and small ducts. H&E.
+272|di|Parotid gland: striated ducts|Tall pink cells with central nuclei and fine basal striations. H&E.
+273|di|Parotid gland: intercalated duct|A slender duct of low cells joins the acini to the striated ducts. H&E.
+274|di|Mucous acinus with serous demilunes|Pale mucous cells are capped by serous cells filled with red granules. H&E.
+275|di|Excretory duct of a salivary gland|A wide duct with stratified-looking columnar epithelium between the lobules. H&E.
+276|di|Esophagus: epithelium|Thick non-keratinized stratified squamous epithelium. H&E.
+277|di|Esophagus: lymphoid nodule|A group of lymphocytes in the lamina propria under the epithelium. H&E.
+278|di|Esophagus: muscularis mucosae|A thick band of longitudinal smooth muscle deep to the lamina propria. H&E.
+279|di|Esophagus: submucosal gland and duct|Pale mucous acini with a duct surrounded by lymphocytes. H&E.
+280|di|Esophagus: submucosal glands|Mucous acini in the connective tissue of the submucosa. H&E.
+281|di|Middle esophagus: mixed muscle|Skeletal muscle fibers and smooth muscle lie together in the muscularis externa. H&E.
+282|di|Lower esophagus: smooth muscle|Two layers of smooth muscle, without skeletal muscle. H&E.
+283|di|Esophagus: myenteric plexus|Ganglion cells between the two layers of the muscularis externa. H&E.
+284|di|Gastroesophageal junction|The stratified squamous epithelium of the esophagus (right) changes abruptly to the simple columnar epithelium of the stomach (left). H&E.
+286|di|Stomach: surface mucous cells, PAS|Mucus in the cells of the surface and pits stains deep purple with PAS and azure blue.
+287|di|Stomach: fundic mucosa|Short gastric pits and long, closely packed glands. H&E.
+288|di|Gastric glands: chief and parietal cells|Bluish chief cells near the base and pink parietal cells. H&E.
+289|di|Gastric glands: chief and parietal cells, labeled|Arrows mark a parietal cell and a chief cell. H&E.
+290|di|Base of the gastric glands|Pink parietal cells and a few bluish chief cells next to the muscularis mucosae. H&E.
+291|di|Base of the gastric glands, labeled|Arrows mark chief cells and parietal cells. H&E.
+292|di|Gastric glands: zymogen granules|Red granules in the chief cells; the parietal cells are large and paler. H&E.
+293|di|Gastric glands: zymogen granules, labeled|Arrows mark a parietal cell, chief cells and zymogen granules. H&E.
+294|di|Stomach: lymphoid nodule|A follicle with a pale center between the glands and the muscularis mucosae. H&E.
+295|di|Pyloric sphincter|The circular muscle is much thicker at the pylorus than in the duodenum (right). H&E.
+296|di|Pyloric mucosa|Deep gastric pits and short, pale mucous glands. H&E.
+297|di|Pyloric mucosa with labels|The gastric pits take up more than half of the mucosa; the pyloric glands lie below them. H&E.
+298|di|Mitosis in an intestinal crypt|A dark mitotic figure in the wall of the crypt, where new cells are formed. H&E.
+299|di|Enteroendocrine cell in an intestinal crypt|A round nucleus with clear cytoplasm near the base of the epithelium. H&E.
+300|di|Enteroendocrine cells|Pale, wedge-shaped cells with a round nucleus between the crypt cells.|ros
+301|di|Argentaffin (enteroendocrine) cell, silver stain|Black granules lie on the basal side of the cell.|ros
+302|di|Paneth cells|Bright red granules point towards the lumen at the base of the crypt. H&E.
+303|di|Small intestine: submucosal plexus|A small group of ganglion cells in the submucosa, next to the muscularis mucosae. H&E.
+304|di|Small intestine: myenteric plexus|Ganglion cells and nerve fibers between the circular and longitudinal muscle. H&E.
+305|di|Anal canal: submucosal veins|Wide veins in the submucosa. When enlarged, they form hemorrhoids. H&E.
+306|di|Anal region: skin with sebaceous glands, trichrome|Hair follicles with large pale sebaceous glands in blue collagen.
+307|di|Internal anal sphincter|A thick mass of smooth muscle, the end of the circular layer. H&E.
+308|di|External anal sphincter|Bundles of skeletal muscle in connective tissue and fat. H&E.
+309|di|Liver: central vein|Plates of hepatocytes and sinusoids run towards the thin-walled central vein. H&E.
+310|di|Liver: portal triad|A large branch of the portal vein with blood; beside it a bile duct and a small hepatic artery. H&E.
+311|di|Liver: branch of the hepatic artery|A small lumen with a ring of smooth muscle. H&E.
+312|di|Liver: sinusoids and Kupffer cells|Pink cells with dark nuclei in the sinusoids between the plates of hepatocytes. H&E.
+313|di|Liver: canal of Hering|A line of small cuboidal cells at the edge of a portal area. Bile passes from the canaliculi through it to the bile duct. H&E.
+314|di|Pancreas: centroacinar cells|Pale nuclei in the middle of the acinus, among acinar cells with red zymogen granules. H&E.
+315|di|Pancreas: intercalated duct|Rows of small pale nuclei form a slender duct between the acini. H&E.
+316|di|Pancreas: interlobular duct|A columnar epithelium surrounded by a thick coat of collagen. H&E.
+317|di|Islet of Langerhans|A pale islet among acini with red zymogen granules.
+318|di|Islet of Langerhans, H&E|Pale cords of endocrine cells with capillaries between them.
+319|di|Capillaries of a pancreatic islet|Vessels filled with red dye show the rich blood supply of the islet compared with the acini around it.
+320|di|Pancreas and lymph nodes: guide to the section|Two lymph nodes are outlined beside the lobules of the pancreas.
+321|ur|Kidney: capsule and cortex|A thin capsule (lower right) covers the cortex with its renal corpuscles and tubules. H&E.
+322|ur|Kidney: medullary pyramid|Tubules and vessels converge towards the papilla. H&E.
+323|ur|Renal papilla|The tip of the pyramid projects into a minor calyx. H&E.
+324|ur|Kidney: cortical labyrinth and medullary rays|Renal corpuscles with convoluted tubules between stripes of straight tubules. H&E.
+325|ur|Kidney cortex|Renal corpuscles surrounded by proximal and distal tubules. H&E.
+326|ur|Proximal convoluted tubules, H&E|Pink cuboidal cells with a ragged brush border and few nuclei per section.
+327|ur|Proximal tubules at high power|Tall, dark cells with a fuzzy brush border fill much of the lumen.
+328|ur|Proximal straight tubules|Pink tubules with narrow lumens, cut lengthwise in a medullary ray. H&E.
+329|ur|Renal corpuscles|The glomerulus of capillaries lies in Bowman's capsule; the clear ring is the urinary space. H&E.
+330|ur|Distal tubules|Smaller, paler cells, a clear lumen and no brush border. H&E.
+331|ur|Proximal and distal tubules compared|Dark proximal tubules with a brush border; pale distal or collecting tubules with open lumens.
+332|ur|Straight tubules in a medullary ray|A pink proximal straight tubule between paler tubules with wide lumens. H&E.
+333|ur|Medullary ray, H&E|Straight tubules run in parallel between areas of cortex with renal corpuscles.
+334|ur|Medullary ray at low power|Parallel straight tubules and collecting ducts between the cortical labyrinths.
+335|ur|Collecting ducts in a medullary ray|Wide, pale ducts with clear cell borders, cut lengthwise.

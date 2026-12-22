@@ -1,0 +1,127 @@
+336|ur|Peritubular capillaries of the kidney cortex|Red blood cells outline the small capillaries between the proximal tubules. H&E.
+337|ur|Renal corpuscle at high power|Capillary loops of the glomerulus, the urinary space and the thin parietal layer of Bowman's capsule.
+338|ur|Urinary pole of a renal corpuscle|Bowman's capsule opens directly into a proximal convoluted tubule (below).
+339|ur|Vascular pole of a renal corpuscle, H&E|The arteriole enters the glomerulus; a distal tubule lies close to it on the left.
+340|ur|Vascular pole with macula densa|Crowded, dark nuclei on one side of the distal tubule (left) form the macula densa.
+341|ur|Juxtaglomerular region|Macula densa of the distal tubule beside the vascular pole and the arteriole.
+342|ur|Kidney medulla|Straight tubules, collecting ducts and thin limbs with interstitial tissue, cut lengthwise.
+343|ur|Medulla: vasa recta and thin limbs|Capillaries full of red blood cells beside thin-walled tubules. H&E.
+344|ur|Papillary ducts (of Bellini)|Large collecting ducts converge at the tip of the papilla and open into the minor calyx.
+345|ur|Minor calyx: transitional epithelium|Several layers of cells with rounded surface cells line the calyx.
+346|ur|Wall of a minor calyx|The epithelium is partly damaged; dense connective tissue lies beneath. H&E.
+347|ur|Arcuate vessels at the corticomedullary border|A large vein filled with blood and arteries between the cortex (above) and medulla (below). H&E.
+348|ur|Interlobular vessels|A straight vessel with blood runs through the cortical labyrinth towards the capsule. H&E.
+349|ur|Afferent arteriole entering a glomerulus|A small arteriole branches from an interlobular artery (left) and reaches the glomerulus (right).
+350|ur|Medullary ray in cross-section|A group of straight tubules cut across, in the middle, with renal corpuscles around it. H&E.
+351|ur|Vasa recta in an injected kidney|Vessels filled with red dye run in bundles from the arcuate vessels into the medulla.
+352|ur|Medulla in cross-section|Collecting ducts with clear cell borders, thick and thin limbs of Henle's loop, and vasa recta with blood.
+353|ur|Interlobar and arcuate arteries|The artery follows the border between medulla and cortex.
+354|ur|Ureter in cross-section|A star-shaped lumen with transitional epithelium and bundles of smooth muscle around it. H&E.
+355|ur|Transitional epithelium of the ureter|Several cell layers; the large surface cells are rounded or umbrella-shaped. H&E.
+356|en|Pituitary gland: cross-section with labels, trichrome|Adenohypophysis with the infundibulum in the upper middle.
+357|en|Pituitary gland: sagittal section with labels, H&E|Pars nervosa, pars distalis and, at the star, the region of the pars intermedia.
+358|en|Pituitary gland: sagittal section with labels, trichrome|The pale pars nervosa on the left and the cellular pars distalis on the right.
+359|en|Pars distalis: acidophils, basophils and chromophobes|Red-orange acidophils, blue basophils and pale chromophobes in small groups. Trichrome.
+360|en|Pars distalis: sinusoidal capillaries|Wide capillaries packed with red blood cells between cords of cells. Trichrome.
+361|en|Monkey pituitary gland with labels, trichrome|Pars distalis, pars nervosa and, at the stars, pars intermedia.
+362|en|Monkey pituitary gland with labels, H&E|The pale pars nervosa is surrounded by the pars distalis; stars mark the pars intermedia.
+363|en|Cyst of the pars intermedia, trichrome|A fluid-filled cyst, a remnant of Rathke's pouch, between the pars distalis and pars nervosa.
+364|en|Cyst of the pars intermedia, H&E|A follicle-like cyst filled with colloid-like material beside the pars distalis.
+365|en|Infundibular stalk and pars distalis with labels|The arrow marks a portal vessel along the stalk. H&E.
+366|en|Hypophyseal portal vessels|Long vessels filled with plasma run along the infundibular stalk. They carry releasing hormones to the pars distalis. H&E.
+367|en|Pars distalis: sinusoids and cell cords, H&E|Wide vessels between cords of endocrine cells.
+368|en|Thyroid gland: follicles and C cells|Follicles with pink colloid. Paler C cells lie between the follicles and in their wall. H&E.
+369|en|Normal thyroid (rodent), trichrome|Follicles of medium size with cuboidal cells and blue-gray to red colloid.
+370|en|Hypoactive thyroid (rodent)|After removal of the pituitary the follicles are large, full of colloid and lined by flat cells.
+371|en|Hyperactive thyroid (rodent)|After thiouracil treatment the cells are tall and almost no colloid is left.
+372|en|Hypoactive thyroid (rodent) at higher power|Flat follicular cells around stored colloid; groups of C cells are easier to see between the follicles.
+373|en|Thyroid and parathyroid glands with labels|The small parathyroid gland lies at the edge of the thyroid. H&E.
+374|en|Parathyroid gland at low power|Dense cords of small cells with scattered fat cells. H&E.
+375|en|Parathyroid: chief and oxyphil cells|A group of large pink oxyphil cells among small chief cells with round nuclei. H&E.
+376|en|Parathyroid: chief cells and capillaries|Small cells with round nuclei beside capillaries that contain red blood cells. H&E.
+377|en|Parathyroid: single oxyphil cells|A few larger, pinker cells among many chief cells. H&E.
+378|en|Human adrenal gland: guide to the section|Cortex and medulla are labeled. Parts of the gland contain cortex only. H&E.
+379|en|Monkey adrenal gland: guide to the section|A red cortex surrounds the bluish medulla. H&E.
+380|en|Adrenal cortex and capsule|Capsule, zona glomerulosa and the beginning of the zona fasciculata. H&E.
+381|en|Zona fasciculata|Long straight cords of pale, foamy cells with capillaries between them. The lipid was dissolved in processing. H&E.
+382|en|Zona reticularis|Irregular network of darker cords at the inner border of the cortex; medulla is at the lower left. H&E.
+383|en|Zona glomerulosa|Rounded groups of cells directly under the capsule. H&E.
+384|en|Monkey adrenal: zona fasciculata|Straight cords of cells with capillaries. H&E.
+385|en|Monkey adrenal: zona reticularis|Branching cords of dark pink cells with wide capillaries. H&E.
+386|en|Monkey adrenal: medulla|Groups of bluish chromaffin cells around wide veins. H&E.
+387|en|Human adrenal medulla|Chromaffin cells in cords and groups with many vessels. H&E.
+388|en|Adrenal medulla: medullary vein|A large vein with bundles of smooth muscle in its wall. H&E.
+389|re|Testis and epididymis: guide to section 270|Seminiferous tubules, mediastinum with the rete testis, efferent ducts and epididymis. H&E.
+390|re|Testis and epididymis: second guide|The epididymis and efferent ducts lie beside the testis. H&E.
+391|re|Testis and epididymis: guide to section 275|Rete testis, efferent ducts and epididymis are labeled. H&E.
+392|re|Leydig (interstitial) cells|A group of large pink cells with round nuclei between the seminiferous tubules. H&E.
+393|re|Leydig cells beside a seminiferous tubule|Pink cells in the loose connective tissue; they produce testosterone. H&E.
+394|re|Seminiferous tubule|Germ cells become smaller and more mature from the base to the lumen. H&E.
+395|re|Seminiferous tubule with labels|Spermatogonia, primary spermatocytes, early and late spermatids and the nuclei of Sertoli cells. H&E.
+396|re|Testis before puberty|The tubules contain Sertoli cells and spermatogonia, without later stages or sperm. H&E.
+397|re|Rete testis|A network of channels with a low cuboidal lining in the mediastinum; tubules are on the left. H&E.
+398|re|Rete testis in dense connective tissue|Narrow, irregular channels in the mediastinum testis. H&E.
+399|re|Epididymis at low power|Many profiles of one long coiled duct with a smooth, even lumen. H&E.
+400|re|Epididymis: pseudostratified epithelium|Tall columnar cells with long stereocilia and a thin coat of smooth muscle. H&E.
+401|re|Efferent ducts|The lumen is uneven because groups of tall and low cells alternate. H&E.
+402|re|Efferent ducts at higher power|Scalloped lumen, ciliated and non-ciliated cells, and a thin muscle layer. H&E.
+403|re|Ductus (vas) deferens|A narrow lumen and a very thick wall of smooth muscle. H&E.
+404|re|Spermatic cord: testicular artery and pampiniform plexus|A round artery is surrounded by many flattened veins. H&E.
+405|re|Dartos muscle|Small bundles of smooth muscle at the edge of the section. H&E.
+406|re|Cremaster muscle|A bundle of skeletal muscle fibers in the covering of the spermatic cord. H&E.
+407|re|Prostate: guide to the zones|Prostatic urethra, utricle, ejaculatory ducts, peripheral zone and anterior fibromuscular stroma. H&E.
+408|re|Prostate: fibromuscular stroma, trichrome|Smooth muscle is red and collagen is blue between the glands.
+409|re|Prostatic concretions (corpora amylacea)|Pink layered bodies fill the lumen of many glands in an older prostate. H&E.
+410|re|Prostatic urethra|A crescent-shaped lumen with small mucosal glands around it. H&E.
+411|re|Prostatic utricle and ejaculatory ducts|The utricle lies in the middle, with an ejaculatory duct on each side. H&E.
+412|re|Prostate: peripheral zone|The main glands, where most carcinomas start. H&E.
+413|re|Prostate: central zone|Glands around the utricle and ejaculatory ducts. H&E.
+414|re|Prostate: transitional and periurethral zones|Glands around the urethra. Benign hyperplasia begins here. H&E.
+415|re|Prostate: anterior fibromuscular stroma|Smooth muscle and collagen without glands. H&E.
+416|re|Penis: cross-section with labels|Two corpora cavernosa and the corpus spongiosum with the urethra. H&E.
+417|re|Penis: corpora cavernosa|Blood spaces with trabeculae, surrounded by the dense tunica albuginea. H&E.
+418|re|Helicine arteriole of the penis|A small, thick-walled vessel in a trabecula. H&E.
+419|re|Deep artery of the penis|A small artery in the middle of the corpus cavernosum. H&E.
+420|re|Ovary: surface epithelium and tunica albuginea|A simple epithelium, mostly cuboidal, covers the dense connective tissue of the tunica albuginea. H&E.
+421|re|Ovary: primordial follicles|Each oocyte is surrounded by one layer of flat follicular cells. H&E.
+422|re|Ovary: primary follicles|The follicular cells are now cuboidal, in one or more layers. H&E.
+423|re|Zona pellucida, PAS|A magenta layer of glycoprotein between the oocyte and the granulosa cells.
+424|re|Ovary: secondary follicle|A fluid-filled antrum has appeared among the granulosa cells. H&E.
+425|re|Ovary: large antral follicle, PAS|The oocyte lies in a mound of cells, the cumulus oophorus, at the edge of the antrum.
+426|re|Theca interna and its capillaries|A rich network of vessels outside the granulosa layer, which itself has none. H&E.
+427|re|Atretic follicle, PAS|Degenerating granulosa cells fall into the antrum.
+428|re|Atresia: pyknotic granulosa cells, PAS|Small, dark, shrunken nuclei in the antrum.
+429|re|Atretic follicle with glassy membrane, H&E|A thick pink layer replaces the basement membrane.
+430|re|Atretic follicle with glassy membrane, trichrome|The thickened layer stains blue around the old antrum.
+431|re|Corpus luteum|The folded wall of the ruptured follicle surrounds a center with old clot. H&E.
+432|re|Granulosa lutein cells|Large pale cells with lipid vacuoles; they secrete progesterone. H&E.
+433|re|Theca lutein cells|Smaller, darker cells in the folds at the edge of the corpus luteum. H&E.
+434|re|Corpus albicans, H&E|A pale pink scar of collagen that replaces the corpus luteum.
+435|re|Corpus albicans, trichrome|The collagen of the scar is deep blue.
+436|re|Uterine tube: infundibulum|Fimbriae at the open, funnel-shaped end near the ovary. H&E.
+437|re|Uterine tube: ampulla|Many tall, branching folds fill the lumen. Fertilization usually takes place here. H&E.
+438|re|Uterine tube: isthmus|Fewer folds and a thicker muscle coat. H&E.
+439|re|Uterine tube: intramural part|A small lumen with low folds inside the muscle of the uterus. H&E.
+440|re|Uterus: myometrium|Interwoven bundles of smooth muscle with vessels. H&E.
+441|re|Uterus: endometrium with glands|Many glands in a cellular stroma, between the proliferative and secretory phases. H&E.
+442|re|Endometrium: proliferative phase|Straight glands with tall epithelium in a dense stroma. H&E.
+443|re|Endometrium: late secretory phase|Glands have a saw-toothed outline and contain secretion. H&E.
+444|re|Cervix: squamocolumnar junction, H&E|Columnar epithelium of the canal (left) changes to stratified squamous epithelium (right).
+445|re|Cervix: squamocolumnar junction, trichrome|The sudden change of epithelium is a common site of precancerous lesions.|ros
+446|re|Cervix: Nabothian cysts, trichrome|Blocked cervical glands swollen with mucus; they are usually harmless.|ros
+447|re|Vagina: lamina propria|Dense connective tissue with elastic fibers and many small veins. H&E.
+448|re|Vagina: smooth muscle, H&E|Poorly separated inner circular and outer longitudinal layers.
+449|re|Vagina: smooth muscle, trichrome|Muscle is red and connective tissue blue, so the bundles are easy to see.
+450|re|Vagina: parasympathetic ganglion, H&E|Large pale neurons among nerve fibers in the adventitia.
+451|re|Vagina: parasympathetic ganglion, trichrome|Neurons inside a thin capsule. They supply the erectile tissue.
+452|re|Nipple: lactiferous ducts|Folded ducts run through dense connective tissue and smooth muscle to the summit. H&E.
+453|re|Nipple and areola: sebaceous glands|Pale glands open at the surface, without hair. H&E.
+454|re|Nipple: smooth muscle in the dermis|Bundles of smooth muscle between the sebaceous glands. H&E.
+455|re|Mammary gland in pregnancy: alveoli|Many new alveoli, some with secretion, in a lobule. H&E.
+456|re|Mammary gland: lactiferous duct|A large duct with two layers of cells and secretion in the lumen. H&E.
+457|re|Mammary gland: plasma cells|Plasma cells between the alveoli produce the IgA secreted into milk. H&E.
+458|re|Placenta: early chorionic villi|Loose mesenchyme covered by cytotrophoblast (inside) and syncytiotrophoblast (outside). H&E.
+459|re|Placenta: late chorionic villi|Small villi with a thin cover of syncytiotrophoblast and only a few cytotrophoblast cells. H&E.
+460|re|Placenta: syncytial knots|Dark clumps of syncytiotrophoblast nuclei on the villi. H&E.
+461|re|Placenta: Hofbauer cells|Large, rounded macrophages in the mesenchyme of the villus. H&E.
+462|re|Placenta: fibrinoid|Bright pink material without cells between the villi. H&E.
