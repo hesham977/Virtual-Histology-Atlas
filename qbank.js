@@ -1,6 +1,6 @@
 /* Question bank: single-best-answer MCQs and clinical cases with explanations, by topic.
    Questions are original, written for this atlas (data-qbank/, English). Self-contained: wires its own panel. */
-import { t } from './i18n.js?v=ui22';
+import { t } from './i18n.js?v=ui24';
 
 const $ = (s) => document.querySelector(s);
 const DIR = 'data-qbank/', VER = 'q1';
@@ -158,6 +158,8 @@ new MutationObserver(() => { if (INDEX) qbLang(); else if (!$('#quizMode .on') |
 function focusQb(m) {
   const on = !!m; document.body.classList.toggle('qbMode', on);
   $('#goQb').classList.toggle('on', m === 'mcq'); $('#goCs').classList.toggle('on', m === 'case');
+  if (on) { for (const b of document.querySelectorAll('.b3d.go.on')) { b.classList.remove('on'); b.dataset.was = 1; } }
+  else for (const b of document.querySelectorAll('.b3d.go[data-was]')) { delete b.dataset.was; if (!document.querySelector('.b3d.on')) b.classList.add('on'); }
   if (!on) return;
   mode(m); $('#side').classList.remove('closed'); $('#side').scrollTop = 0; qbClose();
 }
@@ -168,3 +170,6 @@ $('#qbBack').onclick = () => { qbClose(); focusQb(null); };
 $('#quizMode').addEventListener('click', (e) => { const m = e.target.closest('button')?.dataset.m; if (m) focusQb(m); });
 // on a phone the panel covers the page: put it away once a question is open
 new MutationObserver(() => { if (!$('#qbCard').hidden && innerWidth < 760) $('#side').classList.add('closed'); }).observe($('#qbCard'), { attributes: true, attributeFilter: ['hidden'] });
+
+// the other top-bar buttons leave the question bank; the atlas script opens the page itself
+for (const b of document.querySelectorAll('.b3d.go')) b.addEventListener('click', () => { qbClose(); focusQb(null); if (innerWidth < 760) $('#side').classList.add('closed'); });

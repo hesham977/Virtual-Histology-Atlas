@@ -6,8 +6,8 @@
 <title>Virtual Histology Atlas</title>
 <meta name="description" content="Free virtual histology atlas: 3,000 light and electron micrographs of cells, tissues and organ systems, with on-demand labels, zoom and self-tests, in 10 languages.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23161719'/%3E%3Cpath d='M9 23 23 9' stroke='%23e7c98f' stroke-width='3.2' stroke-linecap='round'/%3E%3Ccircle cx='8' cy='21' r='2.6' fill='%23e7c98f'/%3E%3Ccircle cx='11' cy='24' r='2.6' fill='%23e7c98f'/%3E%3Ccircle cx='21' cy='8' r='2.6' fill='%23e7c98f'/%3E%3Ccircle cx='24' cy='11' r='2.6' fill='%23e7c98f'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=ui22">
-<link rel="stylesheet" href="site.css?v=ui22">
+<link rel="stylesheet" href="style.css?v=ui24">
+<link rel="stylesheet" href="site.css?v=ui24">
 <script>try{var th=localStorage.getItem('atlas.theme');if(th)document.documentElement.dataset.theme=th}catch(e){}</script>
 </head>
 <body class="rad histoSite">
@@ -23,8 +23,13 @@
     <a class="tab" href="https://hesham977.github.io/Virtual-Embryology-Atlas/" data-i18n="embryo">Embryology</a>
   </nav>
   <div class="top3d">
-    <button id="goQb" class="b3d"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.2 9.3a2.9 2.9 0 1 1 4.2 2.6c-.9.5-1.4 1-1.4 2M12 17.2v.1"/></svg><span data-i18n="mode_mcq">Question bank</span><i>320</i></button>
-    <button id="goCs" class="b3d cs"><svg viewBox="0 0 24 24"><path d="M6 3H4.5v5a4.5 4.5 0 0 0 9 0V3H12M9 12.500V15a5 5 0 0 0 10 0v-1.500"/><circle cx="19" cy="11" r="2.300"/></svg><span data-i18n="mode_case">Clinical cases</span><i>41</i></button>
+    <button id="goHome" class="b3d go"><svg viewBox="0 0 24 24"><path d="M4 5h6v6H4zM14 5h6v6h-6zM4 15h6v4H4zM14 15h6v4h-6z"/></svg><span data-i18n="h_home">Atlas overview</span><i></i></button>
+    <button id="goEm" class="b3d go sap" data-i18n-title="m_em"><svg viewBox="0 0 24 24"><path d="M9 3h6v5l3 4v8H6v-8l3-4zM6 13h12M12 3v5M9 20v1.500M15 20v1.500"/></svg><span data-i18n="b_em">E/M</span><i></i></button>
+    <button id="goLm" class="b3d go gar" data-i18n-title="m_lm"><svg viewBox="0 0 24 24"><path d="M6 20h12M9 20a7 7 0 0 0 5-12M8 15h6M10.500 3.500l3.500 2-4 7-3.500-2z"/></svg><span data-i18n="b_lm">L/M</span><i></i></button>
+    <button id="goSt" class="b3d go ame"><svg viewBox="0 0 24 24"><path d="M12 3.500c3 4 5.500 6.500 5.500 10a5.500 5.500 0 0 1-11 0c0-3.500 2.500-6 5.500-10z"/></svg><span data-i18n="b_stains">Stains</span><i></i></button>
+    <button id="goPr" class="b3d go eme"><svg viewBox="0 0 24 24"><path d="M3 8h18v8H3zM7 8v8M10 12h7"/></svg><span data-i18n="b_prep">Tissue preparation</span><i></i></button>
+    <button id="goQb" class="b3d tea"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.2 9.3a2.9 2.9 0 1 1 4.2 2.6c-.9.5-1.4 1-1.4 2M12 17.2v.1"/></svg><span data-i18n="mode_mcq">Question bank</span><i>320</i></button>
+    <button id="goCs" class="b3d cop"><svg viewBox="0 0 24 24"><path d="M6 3H4.5v5a4.5 4.5 0 0 0 9 0V3H12M9 12.500V15a5 5 0 0 0 10 0v-1.500"/><circle cx="19" cy="11" r="2.300"/></svg><span data-i18n="mode_case">Clinical cases</span><i>41</i></button>
   </div>
   <button id="themeBtn" class="icon" data-i18n-title="theme"><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
   <div class="lang">
@@ -100,8 +105,8 @@
   </div>
 </section>
 
-<script type="module" src="site.js?v=ui22"></script>
-<script type="module" src="qbank.js?v=ui22"></script>
-<script type="module" src="stats.js?v=ui22"></script>
+<script type="module" src="site.js?v=ui24"></script>
+<script type="module" src="qbank.js?v=ui24"></script>
+<script type="module" src="stats.js?v=ui24"></script>
 </body>
 </html>

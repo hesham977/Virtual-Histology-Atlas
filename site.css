@@ -5,24 +5,47 @@ body.histoSite{overflow:hidden}
 .seg a.tab.on{color:var(--goldTxt);background:linear-gradient(180deg,#f3d79f,var(--gold) 45%,var(--gold2));box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 2px 0 #7a5420,0 6px 14px rgba(201,154,78,.3)}
 @media (max-width:760px){ .seg a.tab{padding:6px 10px;font-size:13px} }
 
-
-/* top bar: question bank and clinical cases, raised 3D buttons */
-.top3d{display:flex;gap:10px;margin-inline-start:4px}
-button.b3d{--c1:#5fd0c5;--c2:#1f9a90;--c3:#0f5a54;display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 14px;border:0;border-radius:14px;font-weight:800;font-size:14.5px;white-space:nowrap;color:#04211f;
-  background:linear-gradient(180deg,#a9efe7 0,var(--c1) 12%,var(--c2) 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.75),inset 0 -2px 4px rgba(0,0,0,.18),0 5px 0 var(--c3),0 10px 18px rgba(0,0,0,.45);transform:translateY(-3px);transition:transform .09s,box-shadow .09s,filter .15s}
-button.b3d.cs{--c1:#ff9d86;--c2:#e2583f;--c3:#8c2917;color:#2f0a03;background:linear-gradient(180deg,#ffd0c4 0,var(--c1) 12%,var(--c2) 100%)}
-button.b3d:hover{filter:brightness(1.08)}
-button.b3d:active,button.b3d.on{transform:translateY(1px);box-shadow:inset 0 2px 5px rgba(0,0,0,.35),0 1px 0 var(--c3),0 3px 8px rgba(0,0,0,.4)}
-button.b3d.on{outline:2px solid #fff;outline-offset:2px}
-:root[data-theme=light] button.b3d.on{outline-color:#1d1f24}
-button.b3d svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round;flex:none}
-button.b3d i{font-style:normal;font-size:12px;font-weight:800;padding:2px 7px;border-radius:999px;background:rgba(255,255,255,.5)}
 #qbSec{display:none} body.qbMode #qbSec{display:block}
 body.qbMode #histoPanel>*:not(#qbSec),body.qbMode #stats{display:none}
 #qbBack{width:100%;display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:4px} #qbBack svg{width:16px;height:16px}
-@media (max-width:1240px){ .top3d{gap:8px} button.b3d{padding:0 11px;font-size:13.5px} button.b3d i{display:none} }
-@media (max-width:980px){ .top3d{order:9;flex-basis:100%;margin:2px 0 4px} button.b3d{flex:1;justify-content:center} }
-@media (max-width:400px){ button.b3d{font-size:12.5px;padding:0 6px;gap:5px} }
-@media (prefers-reduced-motion:reduce){ button.b3d{transition:none} }
 @media (max-width:980px){ #top .tabs{order:8} }
 @media (max-width:760px){ #top .tabs{flex-basis:100%} #top .tabs .tab{flex:1;justify-content:center} }
+.hTile.hMore{display:grid;place-items:center;min-height:110px;font-weight:800;color:var(--gold)}
+.hSub{content-visibility:auto;contain-intrinsic-size:auto 400px}
+/* ------------------------------------------------------------------ main sections: raised keys under the top bar */
+#top{height:auto;flex-wrap:wrap;row-gap:10px}
+.top3d{order:10;flex:1 1 100%;display:flex;gap:9px;margin:0 0 8px}
+button.b3d{--j1:#f0cf92;--j2:#b98639;--j3:#6d4a18;position:relative;flex:1 1 auto;display:inline-flex;align-items:center;justify-content:center;gap:9px;height:44px;padding:0 13px 0 8px;border:0;border-radius:13px;
+  font-weight:650;font-size:13.8px;letter-spacing:.15px;white-space:nowrap;color:#eceae4;text-shadow:0 1px 1px rgba(0,0,0,.55);
+  background:linear-gradient(180deg,#43464d 0,#303339 46%,#25272c 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.2),inset 0 0 0 1px rgba(255,255,255,.055),inset 0 -9px 14px -9px rgba(0,0,0,.5),0 4px 0 #131418,0 5px 0 rgba(255,255,255,.05),0 12px 20px -4px rgba(0,0,0,.6);
+  transform:translateY(-2px);transition:transform .12s ease,box-shadow .12s ease,color .15s,background .15s}
+[dir=rtl] button.b3d{padding:0 8px 0 13px;letter-spacing:0}
+button.b3d::before{content:"";position:absolute;inset:1px 1px 54% 1px;border-radius:12px 12px 40% 40%/12px 12px 9px 9px;background:linear-gradient(180deg,rgba(255,255,255,.13),rgba(255,255,255,.015));pointer-events:none}
+button.b3d svg{position:relative;width:29px;height:29px;padding:6px;flex:none;box-sizing:border-box;border-radius:50%;fill:none;stroke:#fffdf7;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round;
+  background:radial-gradient(circle at 34% 24%,rgba(255,255,255,.75) 0,rgba(255,255,255,0) 34%),linear-gradient(165deg,var(--j1),var(--j2) 55%,var(--j3));box-shadow:0 0 0 1px rgba(0,0,0,.5),0 0 0 2px rgba(255,255,255,.09),0 3px 6px rgba(0,0,0,.5),inset 0 -2px 4px rgba(0,0,0,.35)}
+button.b3d span{position:relative}
+button.b3d i{position:relative;font-style:normal;font-size:11.5px;font-weight:700;color:#d8b777;font-variant-numeric:tabular-nums;opacity:.95}
+button.b3d i:empty{display:none}
+button.b3d:hover{color:#fff;filter:none;background:linear-gradient(180deg,#4e525a 0,#393c43 46%,#2b2d33 100%)}
+button.b3d:active{transform:translateY(2px);box-shadow:inset 0 2px 6px rgba(0,0,0,.55),0 0 0 #131418,0 3px 6px rgba(0,0,0,.4)}
+button.b3d.on{color:#2a1d07;text-shadow:0 1px 0 rgba(255,255,255,.35);transform:translateY(0);outline:0;background:linear-gradient(180deg,#f7e2b4 0,#e4c07e 42%,#c99a4e 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.8),inset 0 -8px 12px -8px rgba(92,58,10,.5),0 2px 0 #7a5420,0 8px 20px -2px rgba(201,154,78,.42)}
+button.b3d.on i{color:#5b3d0d}
+button.b3d.sap{--j1:#8fb0ee;--j2:#3f63b5;--j3:#1f3570} button.b3d.gar{--j1:#ec9fb4;--j2:#b0436a;--j3:#651f3a} button.b3d.ame{--j1:#c3a9ec;--j2:#7450b3;--j3:#402a6b}
+button.b3d.eme{--j1:#a3d6a0;--j2:#47875a;--j3:#234c32} button.b3d.tea{--j1:#8fd3cf;--j2:#2f8a89;--j3:#154b4c} button.b3d.cop{--j1:#f0b493;--j2:#b8603a;--j3:#6a301a}
+button.b3d:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+:root[data-theme=light] button.b3d:not(.on){color:#2b2a27;text-shadow:0 1px 0 #fff;background:linear-gradient(180deg,#fff 0,#f7f5f0 46%,#e9e5dc 100%);
+  box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgba(90,72,40,.16),inset 0 -8px 12px -8px rgba(120,98,60,.22),0 4px 0 #c9c1b1,0 11px 18px -5px rgba(60,48,25,.3)}
+:root[data-theme=light] button.b3d:not(.on):hover{background:linear-gradient(180deg,#fff 0,#fcfaf6 46%,#f1ede4 100%)}
+:root[data-theme=light] button.b3d:not(.on) i{color:#93661f}
+@media (max-width:1380px){ .top3d{gap:7px} button.b3d{gap:7px;padding:0 10px 0 6px;font-size:13px} [dir=rtl] button.b3d{padding:0 6px 0 10px} button.b3d svg{width:27px;height:27px} button.b3d i{font-size:11px} }
+@media (max-width:1180px){ button.b3d i{display:none} }
+@media (max-width:760px){
+  .top3d{display:grid;grid-template-columns:repeat(12,1fr);gap:9px 7px;margin:0 0 6px} button.b3d,[dir=rtl] button.b3d{grid-column:span 4;height:38px;padding:0 5px;gap:5px;font-size:11.5px;line-height:1.08;white-space:normal;letter-spacing:0;border-radius:11px}
+  button.b3d svg{width:21px;height:21px;padding:4px}
+  .top3d button.b3d:nth-child(n+4){grid-column:span 3} .top3d.five button.b3d:nth-child(n+4){grid-column:span 6}
+}
+@media (prefers-reduced-motion:reduce){ button.b3d{transition:none} }
+#themeBtn{margin-inline-start:auto}
+/* while the question bank is open its own key is the lit one */

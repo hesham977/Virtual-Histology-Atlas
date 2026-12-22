@@ -29,8 +29,8 @@ images that the slides credit to other people or institutions ("Image courtesy o
 
 924 further micrographs come from Wikimedia Commons. Each keeps its own licence (CC0, public domain, CC BY or CC BY-SA) and is **not**
 covered by the CC BY-NC-SA 4.0 terms above. Author, licence and source page are shown under each image and listed in `COMMONS-CREDITS.md`.
-Changes: images were resized; on 104 of them arrows and structure names were added for this atlas (shown as "adapted" under the image),
-and about 30 titles were corrected.
+Changes: images were resized; on 395 of them arrows and structure names were added for this atlas (shown as "adapted" under the image),
+and about 60 titles were corrected.
 Changes made: resized to at most 1280 px and re-encoded as WebP; titles written or translated into English.
 
 ### Human Protein Atlas
