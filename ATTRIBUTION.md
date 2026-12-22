@@ -7,8 +7,8 @@ The Histology tab (`data-histo/`) uses images, label overlays and descriptions f
 https://digitalhistology.org), licensed under the
 [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
-Changes made: images resized to 1440 px wide and re-encoded as WebP; each image's label overlays cropped and packed into one
-sheet; thumbnails generated; text unchanged except whitespace. Each image in the atlas links to its original page.
+Changes made: some descriptions and label names were corrected against textbooks (list in `tools/histo/fix_text.py`), labels that only pointed to another page were removed; images resized to 1440 px wide and re-encoded as WebP; each image's label overlays cropped and packed into one
+sheet; thumbnails generated. Each image in the atlas links to its original page.
 
 Images that Digital Histology credits to other institutions are **not** included, because their copyright stays with those owners,
 except images from the University of Michigan Histology collection, which is itself licensed CC BY-NC-SA 4.0.
@@ -29,8 +29,8 @@ images that the slides credit to other people or institutions ("Image courtesy o
 
 924 further micrographs come from Wikimedia Commons. Each keeps its own licence (CC0, public domain, CC BY or CC BY-SA) and is **not**
 covered by the CC BY-NC-SA 4.0 terms above. Author, licence and source page are shown under each image and listed in `COMMONS-CREDITS.md`.
-Changes: images were resized; on 395 of them arrows and structure names were added for this atlas (shown as "adapted" under the image),
-and about 60 titles were corrected.
+Changes: images were resized; on 431 of them arrows and structure names were added for this atlas (shown as "adapted" under the image),
+and about 75 titles were corrected.
 Changes made: resized to at most 1280 px and re-encoded as WebP; titles written or translated into English.
 
 ### Human Protein Atlas
