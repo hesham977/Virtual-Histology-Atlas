@@ -22,8 +22,15 @@ and images and content by Dr. Michael Hortsch are licensed under the
 [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 Changes made: each slide's first frame is shown as the image, and the colored marks and answers of each later frame are cut out as
-separate label layers; label and description text was read from the slides by OCR. Electron micrographs, grey-scale images and
-images that the slides credit to other people or institutions ("Image courtesy of …", ©) are **not** included.
+separate label layers; questions, answers and descriptions were rewritten and checked for this atlas.
+
+A further 123 slides (mostly electron micrographs) were added after Dr. Hortsch confirmed by e-mail on 22 December 2026 that they may be used under the same
+CC BY-NC-SA licence: electron micrographs by Dr. Johannes A. G. Rhodin and images by Drs. A. K. Christensen, Y. Raphael, L. A. Beyer, D. Sorensen, J. Hayes and S.-K. Kim
+(all University of Michigan), and images by Dr. S. Rosen, University of California, San Francisco (UCSF). The owner is named under each of these images.
+Copyright of the Michigan material: The Regents of the University of Michigan.
+
+Slides with images owned by other people or institutions (for example A. Forge/UCL Ear Institute, R. C. Wagner/University of Delaware, T. Fujita/Niigata University,
+Dartmouth College Electron Microscope Facility, D. Casellas/Montpellier, and the Universities of Tasmania, Iowa and Drexel) are **not** included.
 
 ### Wikimedia Commons micrographs
 
