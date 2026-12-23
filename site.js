@@ -1,6 +1,6 @@
 /* Virtual Histology Atlas: page shell (language, theme, panel). The atlas itself is histo.js. */
-import { LANGS, t, initialLang, setLangCode, lang, applyStatic } from './i18n.js?v=ui34';
-import { openHisto, histoLang } from './histo.js?v=ui34';
+import { LANGS, t, initialLang, setLangCode, lang, applyStatic } from './i18n.js?v=ui35';
+import { openHisto, histoLang } from './histo.js?v=ui35';
 
 const $ = (s) => document.querySelector(s);
 const FLAGS = {

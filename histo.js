@@ -1,10 +1,10 @@
 /* Histology atlas: labelled light and electron micrographs, by chapter, with on-demand labels.
    Images, labels and descriptions: Digital Histology (Virginia Commonwealth University; A. S. Pakurar and J. W. Bigbee),
    CC BY-NC-SA 4.0, adapted (resized, labels repacked); plus Michigan SecondLook Histology (M. Hortsch, University of Michigan), CC BY-NC-SA 4.0, adapted. Website-only material (data-histo/): not part of the offline app. */
-import { t } from './i18n.js?v=ui34';
+import { t } from './i18n.js?v=ui35';
 
 const $ = (s) => document.querySelector(s);
-const DIR = 'data-histo/', VER = 'h20';
+const DIR = 'data-histo/', VER = 'h21';
 const esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const SECS = ['basics', 'cells', 'tissues', 'organs'];
 let IDX = null;
@@ -291,13 +291,13 @@ const SYN = [/erythrocyte|red blood cell|red cell|\brbcs?\b/i, /leu[ck]ocyte|whi
 const twin = (a, b) => SYN.slice(0, 1).concat(SYN.slice(2, 4), SYN.slice(5, 8), /^(epithelium|mucosa|enterocytes?|simple columnar epithelium|columnar epithelium)$/i).some(r => r.test(a) && r.test(b));   // two names of one structure
 const stems = (x) => x.toLowerCase().split(/[^a-z0-9]+/).filter(w => w.length > 3 && !/^(cells?|layers?|with|from|green|yellow|blue)$/.test(w)).map(w => w.slice(0, 5));
 // whole and part: an arrow on the part also lies in the whole, so the two never stand together as options
-const PART = [[/thyroid follicle/i, /colloid|follicular cell/i], [/^(nucle(us|i|olus)|cytoplasm|cell bod|lobe of the nucleus|.*granules)/i, /cell|neuron|fib(er|re)|oocyte|cyte|phil|epitheli|\btubule|macrophage/i], [/nucleolus/i, /nucleus/i],
+const PART = [[/thyroid follicle/i, /colloid|follicular cell/i], [/^(((round|flat|oval|small|large|acinar cell) )?nucle(us|i|olus)|cytoplasm|cell bod|lobe of the nucleus|.*granules)/i, /cell|neuron|fib(er|re)|oocyte|cyte|phil|epitheli|\btubule|macrophage/i], [/nucleolus/i, /nucleus/i],
   [/lumen|cavity|secretion|red (blood )?cells|blood clot|air space/i, /^(?!.*(lumen|cavity|secretion)).*(vessel|arter|vein|venule|capillar|duct|bronch|tubule|gland|alveol|crypt|ureter|follicle|antrum|calyx|pelvis|acin|sinus)/i], [/renal corpuscle/i, /glomerul|urinary space|macula|bowman|pole/i],
   [/lymph|white pulp|thymic|thymus|cortex|thymocyte/i, /lymphocyte|germinal|mantle|thymocyte|nodule|follicle|cortex|lymphoid/i], [/connective|stroma|interstiti/i, /lamina propria|dermis|submucosa|adventitia|collagen|septum|stroma|capsule|mysium|fat|adipo|fibro|elastic|reticular fib|perichond|perioste|mesentery|dermal papilla|trabecula|interstiti|connective/i],
-  [/dermis|lamina propria|adventitia|submucosa|perichondrium|capsule/i, /collagen|elastic|fib(er|re)|papilla|fibroblast/i], [/exocrine|acin/i, /exocrine|acin|lobule|zymogen/i], [/hair/i, /hair/i], [/epitheli|mucosa|epidermis/i, /umbrella|surface cell|basal|goblet|cilia|brush|epitheli|basket|keratino|melanocyte|spin|corneum|columnar|squamous|ridge|granulosum/i],
+  [/dermis|lamina propria|adventitia|submucosa|perichondrium|capsule/i, /collagen|elastic|fib(er|re)|papilla|fibroblast/i], [/exocrine|acin/i, /exocrine|acin|lobule|zymogen/i], [/hair/i, /hair/i], [/epitheli|mucosa|epidermis/i, /umbrella|surface cell|basal|goblet|cilia|brush|epitheli|basket|keratino|melanocyte|spin|corneum|columnar|squamous|ridge|granulosum|(pale|upper|middle|deep|epithelial|shed) cells|living|cuboidal/i],
   [/mucosa|villus|villi|fold|wall|pits/i, /villi|villus|epitheli|gland|goblet|crypt|mucosa|fold|muscle|tunica|lamina|pits/i], [/proximal|tubule/i, /brush|tubul|proximal|distal|collecting/i], [/cartilage|nasal septum/i, /cartilage|chondro|lacuna|matrix|canal/i], [/bone|osteon|lamella/i, /bone|osteo|lacuna|canal|lamella|matrix/i],
   [/renal (cortex|medulla|papilla)|medullary ray/i, /renal papilla|renal medulla|tubul|corpuscle|glomerul|ray|vasa|duct/i], [/ovarian cortex|follicle/i, /follicle|antrum|granulosa|oocyte|zona|theca|stroma/i], [/lens/i, /lens/i], [/optic/i, /axon|optic|nerve/i], [/microtubule/i, /microtubule/i], [/fat|adipo/i, /fat|adipo/i],
-  [/fascicle|muscle|media|muscularis/i, /muscle fib|muscle cell|fib(er|re)s cut|bundle|fascicle|smooth muscle|muscularis|media/i], [/pinealocyte/i, /pinealocyte/i], [/villus|villi/i, /mesenchyme|trophoblast|villus|villi/i], [/gland|lobule/i, /cells|acin|duct|lobule|gland|alveol|follicle/i], [/nerve|ganglion|fascicle|white matter/i, /nerve fib|axon|myelin|ganglion|satellite|fib(er|re)/i], [/molecular layer|granular layer|gr[ae]y matter|cortex|neuropil/i, /purkinje|granule cell|neuron|neuropil|cortex/i]];
+  [/fascicle|muscle|media|muscularis/i, /muscle fib|muscle cell|fib(er|re)s cut|bundle|fascicle|smooth muscle|muscularis|media/i], [/pinealocyte/i, /pinealocyte/i], [/^(tear|split|crack|fold) /i, /^(tear|split|crack|fold) /i], [/glass/i, /glass/i], [/film|strand of/i, /film|strand of/i], [/^lumen|blood space/i, /in the lumen|blood space|^lumen/i], [/villus|villi/i, /mesenchyme|trophoblast|villus|villi/i], [/gland|lobule/i, /cells|acin|duct|lobule|gland|alveol|follicle/i], [/nerve|ganglion|fascicle|white matter/i, /nerve fib|axon|myelin|ganglion|satellite|fib(er|re)/i], [/molecular layer|granular layer|gr[ae]y matter|cortex|neuropil/i, /purkinje|granule cell|neuron|neuropil|cortex/i]];
 const IF = /\((green|red|blue|yellow-green)\)$/;   // immunofluorescence names stay together
 const partOf = (a, b) => PART.some(([w, p]) => (w.test(a) && p.test(b)) || (w.test(b) && p.test(a)));
 const alike = (a, b) => { const B = stems(b); return stems(a).some(w => B.includes(w)) || SYN.some(r => r.test(a) && r.test(b)); };

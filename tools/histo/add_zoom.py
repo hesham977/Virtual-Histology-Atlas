@@ -5,17 +5,17 @@ import json, sys, os, math, numpy as np, cairocffi as cairo
 from PIL import Image
 spec, CR, UM, D = sys.argv[1:5]; HERE = os.path.dirname(os.path.abspath(__file__)); src = open(f'{HERE}/apply_labels.py').read(); exec(src[src.index('def arrow'):src.index('sheets, moved')])
 CH = dict(cs='cells_structures', ep='tissues_epithelium', ct='tissues_connective', mu='tissues_muscle', ne='tissues_nervous', cv='organs_cardiovascular', di='organs_digestive', ea='organs_ear', en='organs_endocrine',
-          ey='organs_eye', ly='organs_lymphoid', re='organs_reproductive', rs='organs_respiratory', sk='organs_skin', ur='organs_urinary')
+          ey='organs_eye', ly='organs_lymphoid', re='organs_reproductive', rs='organs_respiratory', sk='organs_skin', ur='organs_urinary', st='basics_stains', tp='basics_tissue_preparation', ba='cells_basics', tb='tissues_tissue_basics')
 UCSF = set(range(250, 262)); order = json.load(open(f'{UM}/lm_order.json')); slide = {l.split()[0]: int(l.split()[1]) for l in open(f'{HERE}/zoom/crops.txt') if l.strip()}
 IDX = json.load(open(f'{D}/index.json')); TW, TH, COLS = (IDX['thumb'][x] for x in ('w', 'h', 'cols')); new, tile = {}, {}
 for l in open(f'{HERE}/zoom/{spec}.txt'):
     if not l.strip(): continue
-    i, c, tr, t, de, la = l.rstrip('\n').split('|');  assert not os.path.exists(f'{D}/img/uz{i}.webp'), i; m = Image.open(f'{CR}/{i}.png').convert('RGB'); W, H = m.size; x0, y0, x1, y1 = map(float, tr.split()) if tr else (0, 0, 100, 100)
+    r = l.rstrip('\n').split('|'); i, c, tr, t, de, la = r if len(r) == 6 else r[:3] + r[4:]; own = r[3] if len(r) == 7 else None;   assert not os.path.exists(f'{D}/img/uz{i}.webp'), i; m = Image.open(f'{CR}/{i}.png').convert('RGB'); W, H = m.size; x0, y0, x1, y1 = map(float, tr.split()) if tr else (0, 0, 100, 100)
     m = m.crop((int(W * x0 / 100), int(H * y0 / 100), int(W * x1 / 100), int(H * y1 / 100))); s = 1400 / max(m.size) if max(m.size) > 1400 else max(1, min(1000 / max(m.size), 1.7)); m = m.resize((round(m.width * s), round(m.height * s)), Image.LANCZOS)
     L = []
     for q in la.split(';'):
         n, p = q.rsplit('@', 1); x, y = map(float, p.split(',')); L.append({'n': n, 'x': (x - x0) / (x1 - x0) * 100, 'y': (y - y0) / (y1 - y0) * 100}); assert 0 < L[-1]['x'] < 100 and 0 < L[-1]['y'] < 100, (i, n)
-    n = slide[i]; it = {'id': 'uz' + i, 't': t, 'topic': 'Michigan close-ups: blood cells' if c == 'ct' and n in (80, 81) else 'Michigan close-ups with labels', 'sub': '', 'desc': de, 'src': 'um', 'by': 'S. Rosen, University of California, San Francisco (UCSF)' if n in UCSF else 'University of Michigan Virtual Slide Collection',
+    n = slide[i]; it = {'id': 'uz' + i, 't': t, 'topic': own or 'Michigan close-ups: blood cells' if own or c == 'ct' and n in (80, 81) else 'Michigan close-ups with labels', 'sub': '', 'desc': de, 'src': 'um', 'by': 'S. Rosen, University of California, San Francisco (UCSF)' if n in UCSF else 'University of Michigan Virtual Slide Collection',
         'link': json.load(open(f'{UM}/{order[n]}.json'))['u'].replace(' ', '%20'), 'w': m.width, 'h': m.height}
     assert 'DukeSlides' not in it['link'] and de.endswith('.'); m.save(f'{D}/img/{it["id"]}.webp', 'WEBP', quality=78, method=6); it['labels'] = build(it, L); new.setdefault(CH[c], []).append(it)
     s = max(TW / m.width, TH / m.height); q = m.resize((max(TW, round(m.width * s)), max(TH, round(m.height * s))), Image.LANCZOS); a, b = (q.width - TW) // 2, (q.height - TH) // 2; tile[it['id']] = q.crop((a, b, a + TW, b + TH))
