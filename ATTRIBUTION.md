@@ -37,14 +37,14 @@ Dartmouth College Electron Microscope Facility, D. Casellas/Montpellier, and the
 1104 images come directly from the **Michigan Histology and Virtual Microscopy Learning Resources** (https://histology.medicine.umich.edu/), © The Regents of the University of Michigan,
 used under CC BY-NC-SA 4.0 with the permission of Dr. Michael Hortsch (e-mail of 22 December 2026): light micrographs of the laboratory manual, 140 plates of electron and light micrographs by
 Dr. Johannes A. G. Rhodin, overviews of whole virtual slides, and 300 close-ups cut from the high-resolution slides. Slides from UCSF are credited to Dr. S. Rosen. The owner is named and the source page linked under each image.
-Changes: images were resized, slides cropped to the section or to a detail, arrows and names were added to the close-ups, and titles and descriptions were written for this atlas.
+Changes: images were resized, slides cropped to the section or to a detail, arrows and names were added to the close-ups and to 621 of the other images (not to the Rhodin plates, whose names are already printed on them), and titles and descriptions were written for this atlas.
 Slides of Drexel University, Duke University and Western University are **not** included.
 
 ### Wikimedia Commons micrographs
 
 924 further micrographs come from Wikimedia Commons. Each keeps its own licence (CC0, public domain, CC BY or CC BY-SA) and is **not**
 covered by the CC BY-NC-SA 4.0 terms above. Author, licence and source page are shown under each image and listed in `COMMONS-CREDITS.md`.
-Changes: images were resized; on 430 of them arrows and structure names were added for this atlas (shown as "adapted" under the image),
+Changes: images were resized; on 835 of them arrows and structure names were added for this atlas (shown as "adapted" under the image),
 and about 75 titles were corrected.
 Changes made: resized to at most 1280 px and re-encoded as WebP; titles written or translated into English.
 The short descriptions under these images were written for this atlas; where they differ from the source page, the text says so.
