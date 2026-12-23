@@ -363,6 +363,7 @@ const D = {
   brand_histo: ["Virtual Histology Atlas", "Atlas virtuel d'histologie", "Atlas virtual de histología", "Atlas virtual de histologia", "Virtueller Histologie-Atlas", "الأطلس الافتراضي لعلم الأنسجة", "虚拟组织学图谱", "バーチャル組織学アトラス", "가상 조직학 아틀라스", "आभासी ऊतक विज्ञान एटलस"],
   brand_embryo: ["Virtual Embryology Atlas", "Atlas virtuel d'embryologie", "Atlas virtual de embriología", "Atlas virtual de embriologia", "Virtueller Embryologie-Atlas", "الأطلس الافتراضي لعلم الأجنة", "虚拟胚胎学图谱", "バーチャル発生学アトラス", "가상 발생학 아틀라스", "आभासी भ्रूण विज्ञान एटलस"],
   anat3d: ["3D Anatomy", "Anatomie 3D", "Anatomía 3D", "Anatomia 3D", "3D-Anatomie", "التشريح ثلاثي الأبعاد", "3D 解剖", "3D 解剖", "3D 해부학", "3D शरीर-रचना"],
+  rad_nav: ['Radiology', 'Radiologie', 'Radiología', 'Radiologia', 'Radiologie', 'الأشعة', '放射学', '放射線', '영상의학', 'रेडियोलॉजी'],
   embryo: ["Embryology", "Embryologie", "Embriología", "Embriologia", "Embryologie", "علم الأجنة", "胚胎学", "発生学", "발생학", "भ्रूण विज्ञान"],
   rad_child: ["child", "enfant", "niño", "criança", "Kind", "طفل", "儿童", "小児", "소아", "बच्चा"],
   rad_case: ["About this study", "À propos de cet examen", "Acerca de este estudio", "Sobre este exame", "Zu dieser Untersuchung", "عن هذه الدراسة", "关于本检查", "この検査について", "이 검사에 대하여", "इस अध्ययन के बारे में"],

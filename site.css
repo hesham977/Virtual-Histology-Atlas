@@ -49,3 +49,4 @@ button.b3d:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){ button.b3d{transition:none} }
 #themeBtn{margin-inline-start:auto}
 /* while the question bank is open its own key is the lit one */
+@media (max-width:760px){ #top .seg.tabs{width:100%;display:flex} #top .seg.tabs a.tab{flex:1 1 auto;text-align:center;padding:6px 4px;font-size:12.5px} }
