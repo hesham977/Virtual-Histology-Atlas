@@ -1090,3 +1090,61 @@ q2014|Plasma membrane with MPP1 (green)@6.5,22;Nucleus (blue)@76,44
 q2041|Cell junction with AFDN (green)@53,45;Nucleus (blue)@28,75;Microtubules (red)@16,12
 q2042|Cell junction with CLDN3 (green)@64.2,43;Nucleus (blue)@72,45
 q2110|Cleavage furrow with KATNBL1 (green)@62.5,61;Chromosomes (blue)@67.5,63
+ue67|Cilia in cross-section@75,20;Cell border@20.3,45;Mucus of a goblet cell@78,73
+c2478|Flat surface cells@43,68;Air bubble@72,69.5
+c3303|Goblet cell@64.5,30.5;Nucleus of a columnar cell@54,43;Lamina propria@72,76;Striated border@26.8,72
+c1386|Elastic fiber@90,28.3;Collagen fibers@33,17;Nuclei of connective tissue cells@19,14
+c0167|Fat cell@24,65;Venule@50,55;Red blood cells@58.7,46.5;Loose connective tissue@91,47
+c2393|Volkmann canal@30,14;Haversian canal@45,57.7;Lacuna@30.6,53
+c3658|Nucleus@35,45;Mitochondrion@71,29;Cell membrane@50,16
+ut65|Muscle spindle@45.5,54.5;Skeletal muscle fibers@57.5,37;Nerve@91,78;Connective tissue@66,82
+ut281|Skeletal muscle fiber@53,68;Smooth muscle@47,42;Connective tissue@8,48;Blood vessel@12,26
+ut282|Smooth muscle cut lengthwise@25,60;Smooth muscle cut across@70,68;Connective tissue@20,8
+ut288|Chief cells@25,36;Parietal cell@46,34;Muscularis mucosae@63,18;Submucosa@80,16
+ut292|Parietal cell@36,34.4;Chief cells@22,47;Lamina propria@14.3,50;Zymogen granules@50,77
+ut299|Enteroendocrine cell@45.5,27;Lumen of the crypt@63,40;Lamina propria@45,62
+ul64|Mesothelium@22,61;Blood vessels@57,40;Fat tissue@62,70
+ul110|Exocrine tissue@35,60;Blood vessel@48.5,36;Fold in the section@77.5,51.5
+c0237|Basal cells@34.8,64;Flat cells near the surface@56,13;Connective tissue papilla@40,55;Lamina propria@78,62
+c1000|Connective tissue fibers@70,60;Blood vessel@23,95;Pointer of the microscope@46,73
+c0286|Nucleus@70,38;Mitochondrion@22.5,78
+c3181|Nucleus of the neuron@56,39;Nucleolus@51,48;Cytoplasm of the neuron@70,60;Satellite glial cell@24,81;Blood vessel@31,8;Connective tissue@61,93;Myelin sheath@28,93
+c3139|Nucleus of the neuron@44,45;Nucleolus@53.5,46.5;Satellite glial cells@86,45;Blood vessel@72,75;Myelinated axon@91,25
+c3405|Microvilli@45,20;Nucleus@85,65;Nucleolus@68,71;Mitochondrion@54,31;Basal labyrinth@57,92
+c3141|Layer of glomeruli@14.5,27;Layer of mitral cells@30,16.8;Accessory olfactory bulb@66,31
+c3507|Cerebral cortex@75,24;White matter@74,12;Lateral geniculate nucleus@51,64;Hippocampus@69.5,82;Dentate gyrus@64.5,83.5;Caudate nucleus@43,13;Putamen@60,46;Thalamus@30,40
+c0568|Cerebral cortex@78,33;White matter@40,13;Lateral geniculate nucleus@45,68;Hippocampus@66,85;Dentate gyrus@60,86;Caudate nucleus@35,27;Putamen@55,54;Thalamus@20,43
+c0255|Ganglion cells@54,67.5;Connective tissue@70,72;Mucosal glands@88,22;Muscularis mucosae@67,24
+c1391|Arteriole@35,73;Venule@78,67;Capillary@55,76;Red blood cell@28,51.5
+c3338|Purkinje fiber@73,60;Cardiac muscle@60,88;Endothelium@38,18.5;Blood vessel@85,26;Nucleus of a Purkinje fiber@26.7,43;Subendocardial layer@45,45
+c3650|Telocyte@88,43;Cardiac muscle cell@45,65;Capillary@53,91.5
+c2642|Exocrine tissue@40,57;Islet of Langerhans@54,46;Space between lobules@84.8,50
+c2643|Exocrine tissue@50,30;Islet of Langerhans@79,33;Space between lobules@4,30
+c1407|Portal area@53.5,12;Vein@62,59;Hepatocytes@35,80
+c0442|Nucleus of an acinar cell@52,21;Connective tissue@95,84;Cytoplasm of acinar cells@46,58
+c1254|Colloid@18,40;Follicular cells@35.5,60;Connective tissue between the follicles@56,25
+c1261|Colloid@35,65;Follicular cells@71,28;C cell@40.7,33;Red blood cells@71,34;Connective tissue@5,83
+c0335|Chief cells@90,25;Oxyphil cells@65,84;Fat cells@17,34;Septum@72,31;Blood vessels@57,12
+c1247|Capsule@14.6,20.5;Zona glomerulosa@70,11;Zona fasciculata@70,23;Zona reticularis@68,31.5;Medulla@68,39;Central vein@90,46
+c0419|Bile duct@60,20;Branch of the portal vein@74,32;Branch of the hepatic artery@76.5,11;Hepatocytes@25,60
+c0240|Chondrocyte@34.8,36;Cartilage matrix@52,60;Isogenous group@43.5,13
+c1436|Inner nuclear layer@15,33.5;Outer nuclear layer@15,39;Ganglion cell layer@18,26.5;Optic disc@52,40;Optic nerve@60,72;Lens@60,10;Sclera@82,44
+ut160|High endothelial venule@57,43;Lymphocytes@20,25
+ut169|Macrophage@44.5,23;Lymphocytes@28,40
+ut181|Epithelial reticular cell@50.2,45;Thymocytes@15,18
+ut182|Macrophage@55.5,64;Thymocytes@40,25;Blood vessel@36,84
+c0089|Lumen@71,26;Leydig cells@53,38;Spermatids@62,27
+c0618|Antrum@45,20;Granulosa cells@33,21;Blood vessel@39.2,64
+c3518|Oocyte@34.5,41;Antrum@28.6,42;Granulosa cells@30.9,42;Stroma of the cortex@27,58
+c1014|Cilia@30,29.5;Ciliated pseudostratified epithelium@60,50;Basal cells@50,68;Lamina propria@70,91.7
+c3480|Capsule@42,10;Subcapsular sinus@27,18;Lymphoid nodule@52,32;Reticular fibers@27.5,52
+c0165|Epidermis@31,9;Hair follicle@43,46;Fat tissue@88,38;Dermis@38,62
+c0166|Fat cell@35,63;Connective tissue@72,58;Blood vessel@38.8,34
+c0168|Epidermis@57,16;Reticular layer of the dermis@60,82;Fat tissue@88,75;Sebaceous gland@63,39
+c0170|Epidermis@60,8;Connective tissue of the dermis@40,60;Collagen fibers@75,38;Blood vessel@75.5,65
+c0171|Epidermis@20,13;Fibroblast@38,70;Dermis@50,45;Collagen fiber@92,68
+c3676|Microvilli@8,80;Terminal web@20,57;Tight junction@31.3,79;Adherens junction@35,71.5;Desmosome@41,69
+c0223|Red blood cells@28,59.5;Leukocyte@43.9,56
+c0207|Red blood cells@25.2,77;Leukocyte@33.8,56.5
+c0770|Granule cells@84,17;Nerve fibers@27,56
+c0877|Collagen fibers@33,14;Tear in the section@67,50
