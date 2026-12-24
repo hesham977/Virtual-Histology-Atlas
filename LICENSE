@@ -1,23 +1,50 @@
-MIT License (code)
+Virtual Histology Atlas
+Copyright (c) 2026 Prof. Hesham N. Mustafa
 
-Copyright (c) 2026 Hesham N. Mustafa
+This repository holds three kinds of material under different terms: the program code (part A, MIT), the original
+scientific content (part B, all rights reserved) and third-party material (part C, the owners' licences).
 
-Permission is hereby granted, free of charge, to any person obtaining a copy of the source code of this
-atlas (app.js, index.html, style.css and the build notes) to deal in it without restriction, including without
-limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies, and to
-permit persons to whom it is furnished to do so, subject to the following conditions:
+=== A. PROGRAM CODE - MIT License ===
+Covers the code that runs the site (HTML, CSS, JavaScript and tools), except the files and content named in part B.
 
-The above copyright notice and this permission notice shall be included in all copies or substantial portions.
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the Software without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit
+persons to whom the Software is furnished to do so, subject to the following conditions:
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
-THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
-TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN IT.
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the
+Software.
 
----------------------------------------------------------------------------------------------------------------
-Anatomy data (data/, data-female/) is NOT covered by the MIT licence. It keeps the licences of its sources:
-- BodyParts3D 4.0, (c) The Database Center for Life Science - CC BY 4.0
-- Human Reference Atlas 3D Reference Object Library (HuBMAP) - CC BY 4.0
-- BodyParts3D 3.0 (six organs, entries with "src":"BodyParts3D 3.0") - CC BY-SA 2.1 Japan
-- three.js (vendor/) - MIT, see vendor/LICENSE-three.txt
-Full credits and the list of changes are in ATTRIBUTION.md. Keep them when you reuse the data.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+=== B. ORIGINAL SCIENTIFIC CONTENT - ALL RIGHTS RESERVED ===
+Covers the question bank and clinical cases (data-qbank/) and the selection, arrangement and design of the atlas, apart from the adapted third-party material listed below
+("the Content"). The MIT License does not apply to the Content.
+
+Allowed without asking:
+- Using the website free of charge at https://hesham977.github.io/Virtual-Histology-Atlas/ for personal study.
+- Showing the live website in a class, and linking to it.
+- Short quotation with full credit, and any other use that the law allows without permission.
+
+Everything else needs prior written permission. This includes copying, bulk downloading, re-hosting, modifying,
+translating, redistributing, selling, including the Content in another website, app, book or course, and using it to
+train or build datasets for artificial intelligence.
+Ask by e-mail before any such use: hmustafa@kau.edu.sa
+State who you are, what you want to use, where and for how long. Permission exists only when Prof. Hesham N. Mustafa
+has agreed in writing. No reply means no permission.
+
+If an older note in this repository describes any of the Content as MIT-licensed, this file applies to this version and
+later ones. Versions published earlier under the MIT License stay available under that licence to people who received them.
+
+The Content is for education only. It is not a diagnostic tool and comes without warranty of any kind.
+
+=== C. THIRD-PARTY MATERIAL ===
+Keeps the licence of its owner. Nothing in this file limits the rights those licences give you.
+- Digital Histology, Virginia Commonwealth University; Michigan SecondLook Histology; Michigan Histology and Virtual
+  Microscopy (data-histo/), including the labels, translations and descriptions adapted from them - CC BY-NC-SA 4.0
+- Wikimedia Commons micrographs - each under its own licence, listed in COMMONS-CREDITS.md
+- Every other source - under the licence stated for it in ATTRIBUTION.md
+Full credits and the list of changes are in ATTRIBUTION.md.

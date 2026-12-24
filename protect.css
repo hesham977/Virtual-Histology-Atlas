@@ -1,0 +1,5 @@
+/* Copyright marks, shown only on original content, never on third-party images. */
+#qbCard::after{content:"© Prof. Hesham N. Mustafa";position:absolute;left:50%;top:50%;font-weight:700;white-space:nowrap;pointer-events:none;transform:translate(-50%,-50%) rotate(-18deg);font-size:clamp(17px,2.6vw,30px);opacity:.07;z-index:1}
+/* Original content: no text selection, no printing. */
+#qbCard{-webkit-user-select:none;user-select:none}
+@media print{#qbCard{display:none!important}}

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you refer to this atlas, please cite it as below."
+type: software
+title: "Virtual Histology Atlas"
+authors:
+  - family-names: "Mustafa"
+    given-names: "Hesham N."
+    affiliation: "Faculty of Medicine, King Abdulaziz University, Jeddah, Saudi Arabia"
+    orcid: "https://orcid.org/0000-0003-1188-2187"
+url: "https://hesham977.github.io/Virtual-Histology-Atlas/"
+repository-code: "https://github.com/hesham977/Virtual-Histology-Atlas"
+date-released: "2026-12-24"

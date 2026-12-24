@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-y+AzcWoezivxPvmF5UxkTAwZ/QKKiT0Rylkb2d655Xo=' https://www.gstatic.com/firebasejs/11.0.2/; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self'; font-src 'self'; connect-src 'self' https://firestore.googleapis.com; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Virtual Histology Atlas</title>
 <meta name="description" content="Free virtual histology atlas: 4,363 light and electron micrographs of cells, tissues and organ systems, with on-demand labels, zoom and self-tests, in 10 languages.">
@@ -9,6 +11,12 @@
 <link rel="stylesheet" href="style.css?v=ui38">
 <link rel="stylesheet" href="site.css?v=ui38">
 <script>try{var th=localStorage.getItem('atlas.theme');if(th)document.documentElement.dataset.theme=th}catch(e){}</script>
+<meta name="author" content="Prof. Hesham N. Mustafa">
+<meta name="copyright" content="© 2026 Prof. Hesham N. Mustafa. Original scientific content: all rights reserved.">
+<meta name="tdm-reservation" content="1">
+<link rel="license" href="LICENSE">
+<link rel="stylesheet" href="protect.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Virtual Histology Atlas", "url": "https://hesham977.github.io/Virtual-Histology-Atlas/", "author": {"@type": "Person", "name": "Prof. Hesham N. Mustafa", "identifier": "https://orcid.org/0000-0003-1188-2187"}, "copyrightHolder": {"@type": "Person", "name": "Prof. Hesham N. Mustafa"}, "copyrightYear": 2026, "license": "https://hesham977.github.io/Virtual-Histology-Atlas/LICENSE", "isAccessibleForFree": true}</script>
 </head>
 <body class="rad histoSite">
 <header id="top">
@@ -72,7 +80,8 @@
   <div id="stats" hidden></div>
   <footer>
     <p>&copy; 2026 Prof. Hesham N. Mustafa. Interface, software, chapter layout and translations. Underlying images, labels and descriptions remain the property of their owners under the licences below.</p>
-    <p>Images, labels and descriptions: <a href="https://digitalhistology.org" target="_blank" rel="noopener">Digital Histology</a>, Virginia Commonwealth University (A. S. Pakurar, J. W. Bigbee), licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>, adapted (see <a href="ATTRIBUTION.md">ATTRIBUTION</a>); some images and the SecondLook review slides (M. Hortsch) from the University of Michigan under the same licence; further images from Wikimedia Commons and the Human Protein Atlas, each with its own licence and credit under the image. This site and its data are shared under the same licence. Code: MIT. Part of a set with the <a href="https://hesham977.github.io/Anatomy-Atlas/">3D Anatomy Atlas</a> and the <a href="https://hesham977.github.io/Virtual-Embryology-Atlas/">Virtual Embryology Atlas</a>. Question bank and clinical cases: original material written for this atlas. Free, non-commercial educational use; not a diagnostic tool.</p>
+    <p>Images, labels and descriptions: <a href="https://digitalhistology.org" target="_blank" rel="noopener">Digital Histology</a>, Virginia Commonwealth University (A. S. Pakurar, J. W. Bigbee), licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>, adapted (see <a href="ATTRIBUTION.md">ATTRIBUTION</a>); some images and the SecondLook review slides (M. Hortsch) from the University of Michigan under the same licence; further images from Wikimedia Commons and the Human Protein Atlas, each with its own licence and credit under the image. The images, labels and adapted descriptions are shared under the same licence. Code: MIT. Part of a set with the <a href="https://hesham977.github.io/Anatomy-Atlas/">3D Anatomy Atlas</a> and the <a href="https://hesham977.github.io/Virtual-Embryology-Atlas/">Virtual Embryology Atlas</a>. Question bank and clinical cases: original material written for this atlas. Free, non-commercial educational use; not a diagnostic tool.</p>
+    <p><b>Original scientific content: all rights reserved.</b> Free to use on this website for personal study. Any copying, re-hosting, modification, sale or AI training use needs prior written permission: <a href="mailto:hmustafa@kau.edu.sa">hmustafa@kau.edu.sa</a>. The program code is MIT and third-party material keeps its own licence. See <a href="LICENSE">LICENSE</a>.</p>
   </footer>
 </aside>
 
