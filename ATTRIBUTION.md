@@ -62,3 +62,8 @@ This material is non-commercial. It is served only on the free website and is **
 Everything in `data-histo/` is shared under CC BY-NC-SA 4.0, except the Wikimedia Commons and Human Protein Atlas images, which keep their own licences.
 Build scripts: `tools/histo/`.
 
+## Lectures (`data-les/`)
+
+Notes and tables of the lectures: original text written for this atlas, © 2026 Prof. Hesham N. Mustafa. The pictures shown beside them are the pictures of this atlas; each keeps its own licence and credit, which is printed under the notes. In the lecture view the arrows and outlines of the labels are recoloured and joined to their names by lines.
+
+- `data-les/img/fibretypes.webp`: drawn for this atlas.

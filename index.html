@@ -8,8 +8,8 @@
 <title>Virtual Histology Atlas</title>
 <meta name="description" content="Free virtual histology atlas: 4,363 light and electron micrographs of cells, tissues and organ systems, with on-demand labels, zoom and self-tests, in 10 languages.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23161719'/%3E%3Cpath d='M9 23 23 9' stroke='%23e7c98f' stroke-width='3.2' stroke-linecap='round'/%3E%3Ccircle cx='8' cy='21' r='2.6' fill='%23e7c98f'/%3E%3Ccircle cx='11' cy='24' r='2.6' fill='%23e7c98f'/%3E%3Ccircle cx='21' cy='8' r='2.6' fill='%23e7c98f'/%3E%3Ccircle cx='24' cy='11' r='2.6' fill='%23e7c98f'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=ui38">
-<link rel="stylesheet" href="site.css?v=ui38">
+<link rel="stylesheet" href="style.css?v=ui39">
+<link rel="stylesheet" href="site.css?v=ui39">
 <script>try{var th=localStorage.getItem('atlas.theme');if(th)document.documentElement.dataset.theme=th}catch(e){}</script>
 <meta name="author" content="Prof. Hesham N. Mustafa">
 <meta name="copyright" content="© 2026 Prof. Hesham N. Mustafa. Original scientific content: all rights reserved.">
@@ -33,6 +33,7 @@
   </nav>
   <div class="top3d">
     <button id="goHome" class="b3d go"><svg viewBox="0 0 24 24"><path d="M4 5h6v6H4zM14 5h6v6h-6zM4 15h6v4H4zM14 15h6v4h-6z"/></svg><span data-i18n="h_home">Atlas overview</span><i></i></button>
+    <button id="lesOpen" class="b3d emr"><svg viewBox="0 0 24 24"><path d="M4 5.500c3-1.300 5.500-1 8 .7 2.500-1.700 5-2 8-.7V18c-3-1.200-5.500-1-8 .7-2.500-1.700-5-1.900-8-.7zM12 6.200v12.500"/></svg><span data-i18n="lectures">Lectures</span><i></i></button>
     <button id="goEm" class="b3d go sap" data-i18n-title="m_em"><svg viewBox="0 0 24 24"><path d="M9 3h6v5l3 4v8H6v-8l3-4zM6 13h12M12 3v5M9 20v1.500M15 20v1.500"/></svg><span data-i18n="b_em">E/M</span><i></i></button>
     <button id="goLm" class="b3d go gar" data-i18n-title="m_lm"><svg viewBox="0 0 24 24"><path d="M6 20h12M9 20a7 7 0 0 0 5-12M8 15h6M10.500 3.500l3.500 2-4 7-3.500-2z"/></svg><span data-i18n="b_lm">L/M</span><i></i></button>
     <button id="goSt" class="b3d go ame"><svg viewBox="0 0 24 24"><path d="M12 3.500c3 4 5.500 6.500 5.500 10a5.500 5.500 0 0 1-11 0c0-3.500 2.500-6 5.500-10z"/></svg><span data-i18n="b_stains">Stains</span><i></i></button>
@@ -98,6 +99,13 @@
   <div id="hBusy" hidden><div class="spin"></div></div>
 </section>
 
+<section id="lesView" hidden>
+  <div id="lesBar"><button id="lesPick" class="pk"></button><button id="lesPrev" class="ar" aria-label="Previous topic">‹</button><select id="lesTopic" aria-label="Topic"></select><button id="lesNext" class="ar" aria-label="Next topic">›</button><div id="lesZ"><button id="lesZin" aria-label="Zoom in">+</button><button id="lesZout" aria-label="Zoom out">&minus;</button></div><button id="lesNames">Names</button><button id="lesFacts">Notes</button><button id="lesX" class="x" aria-label="Close">×</button></div>
+  <aside id="lesCard"></aside>
+  <div id="lesMain"><div id="lesStage"><canvas id="lesCv" aria-label="Histology picture"></canvas><svg id="lesLn"></svg><div id="lesNm"></div><div id="lesBusy" hidden><div class="spin"></div></div></div><div id="lesStrip"></div></div>
+</section>
+<div id="lesMenu" hidden></div>
+
 <section id="qbCard" hidden>
   <div class="qtop"><span id="qbProg"></span><span id="qbScore"></span><button id="qbExit" class="link" data-i18n="exit">Exit</button></div>
   <div id="qbCase" hidden><b id="qbCaseT"></b><p id="qbCaseS"></p></div>
@@ -115,8 +123,8 @@
   </div>
 </section>
 
-<script type="module" src="site.js?v=ui38"></script>
-<script type="module" src="qbank.js?v=ui38"></script>
-<script type="module" src="stats.js?v=ui38"></script>
+<script type="module" src="site.js?v=ui39"></script>
+<script type="module" src="qbank.js?v=ui39"></script>
+<script type="module" src="stats.js?v=ui39"></script>
 </body>
 </html>

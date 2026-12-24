@@ -329,6 +329,7 @@ const D = {
   hs_tissues: ["Tissues", "Tissus", "Tejidos", "Tecidos", "Gewebe", "الأنسجة الأساسية", "基本组织", "基本組織", "기본 조직", "ऊतक"],
   hs_organs: ["Organs and systems", "Organes et systèmes", "Órganos y sistemas", "Órgãos e sistemas", "Organe und Systeme", "الأعضاء والأجهزة", "器官与系统", "器官と器官系", "기관과 계통", "अंग और तंत्र"],
   h_search_ph: ["Search tissues, organs, structures", "Rechercher tissus, organes, structures", "Buscar tejidos, órganos, estructuras", "Buscar tecidos, órgãos, estruturas", "Gewebe, Organe, Strukturen suchen", "ابحث عن نسيج أو عضو أو تركيب", "搜索组织、器官、结构", "組織・器官・構造を検索", "조직, 기관, 구조 검색", "ऊतक, अंग, संरचना खोजें"],
+  lectures: ['Lectures', 'Cours', 'Clases', 'Aulas', 'Vorlesungen', 'المحاضرات', '课程', '講義', '강의', 'व्याख्यान'],
   h_labels: ["Labels in this image", "Légendes de cette image", "Rótulos de esta imagen", "Legendas desta imagem", "Beschriftungen in diesem Bild", "التسميات في هذه الصورة", "本图标注", "この画像のラベル", "이 이미지의 레이블", "इस चित्र के लेबल"],
   h_all: ["Show all labels", "Afficher toutes les légendes", "Mostrar todos los rótulos", "Mostrar todas as legendas", "Alle Beschriftungen zeigen", "إظهار كل التسميات", "显示全部标注", "すべてのラベルを表示", "모든 레이블 표시", "सभी लेबल दिखाएँ"],
   h_clear: ["Hide labels", "Masquer les légendes", "Ocultar rótulos", "Ocultar legendas", "Beschriftungen ausblenden", "إخفاء التسميات", "隐藏标注", "ラベルを隠す", "레이블 숨기기", "लेबल छिपाएँ"],

@@ -1,6 +1,7 @@
 /* Virtual Histology Atlas: page shell (language, theme, panel). The atlas itself is histo.js. */
-import { LANGS, t, initialLang, setLangCode, lang, applyStatic } from './i18n.js?v=ui38';
-import { openHisto, histoLang } from './histo.js?v=ui38';
+import { LANGS, t, initialLang, setLangCode, lang, applyStatic } from './i18n.js?v=ui39';
+import { openHisto, histoLang } from './histo.js?v=ui39';
+import { init as lecInit, lecLang } from './lectures.js?v=ui39';
 
 const $ = (s) => document.querySelector(s);
 const FLAGS = {
@@ -22,7 +23,7 @@ function buildLangMenu() {
     if (L.id === 'la') continue;   // Latin only names structures in the 3D atlas
     const li = document.createElement('li'); li.dir = L.rtl ? 'rtl' : 'ltr'; li.className = L.id === lang() ? 'on' : '';
     li.innerHTML = `<span class="flag">${FLAGS[L.id]}</span><span></span>`; li.lastChild.textContent = L.name;
-    li.onclick = () => { ul.hidden = true; setLangCode(L.id); applyStatic(); buildLangMenu(); histoLang(); document.title = t('brand_histo'); };
+    li.onclick = () => { ul.hidden = true; setLangCode(L.id); applyStatic(); buildLangMenu(); histoLang(); lecLang(); document.title = t('brand_histo'); };
     ul.appendChild(li);
   }
   $('#langFlag').innerHTML = FLAGS[lang()];
@@ -39,4 +40,4 @@ new ResizeObserver(() => document.documentElement.style.setProperty('--top', $('
 if (innerWidth < 760) $('#side').classList.add('closed');
 let l0 = initialLang(); if (l0 === 'la') l0 = 'en';
 setLangCode(l0); applyStatic(); buildLangMenu(); document.title = t('brand_histo');
-openHisto().catch((e) => { console.error(e); });
+lecInit(); openHisto().catch((e) => { console.error(e); });
