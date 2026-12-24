@@ -66,4 +66,4 @@ Build scripts: `tools/histo/`.
 
 Notes and tables of the lectures: original text written for this atlas, © 2026 Prof. Hesham N. Mustafa. The pictures shown beside them are the pictures of this atlas; each keeps its own licence and credit, which is printed under the notes. In the lecture view the arrows and outlines of the labels are recoloured and joined to their names by lines.
 
-- `data-les/img/fibretypes.webp`: drawn for this atlas.
+- All pictures in `data-les/img/` were drawn for this atlas.
