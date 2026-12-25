@@ -11,4 +11,4 @@ Companion sites: [3D Anatomy Atlas](https://hesham977.github.io/Anatomy-Atlas/) 
 - Images, labels and descriptions (`data-histo/`): Digital Histology, Virginia Commonwealth University
   (A. S. Pakurar, J. W. Bigbee), **CC BY-NC-SA 4.0**, adapted — see [ATTRIBUTION.md](ATTRIBUTION.md).
   This folder is shared under the same licence. Non-commercial use only.
-- Questions and clinical cases: all rights reserved, use by written permission. Code (`*.js`, `*.css`, `*.html`, `tools/`): MIT. See [LICENSE](LICENSE).
+- Questions and clinical cases: all rights reserved, use by written permission. Code (`*.js`, `*.css`, `*.html`, `tools/`): GNU AGPL 3.0. See [LICENSE](LICENSE).
