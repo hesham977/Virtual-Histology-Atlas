@@ -49,6 +49,13 @@ and about 75 titles were corrected.
 Changes made: resized to at most 1280 px and re-encoded as WebP; titles written or translated into English.
 The short descriptions under these images were written for this atlas; where they differ from the source page, the text says so.
 
+### Open-access articles
+
+7 pictures of Merkel cells come from two open-access articles, each licensed
+[Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). They were cropped and resized, and arrows were added:
+Kervarrec T, et al. Histogenesis of Merkel Cell Carcinoma: A Comprehensive Review. *Front Oncol* 2019;9:451. https://doi.org/10.3389/fonc.2019.00451
+García-Mesa Y, et al. Involvement of Cutaneous Sensory Corpuscles in Non-Painful and Painful Diabetic Neuropathy. *J Clin Med* 2021;10(19):4609. https://doi.org/10.3390/jcm10194609
+
 ### Human Protein Atlas
 
 549 labelled images (H&E sections and cell immunofluorescence) are from the Dictionary of the **Human Protein Atlas** (https://www.proteinatlas.org),
@@ -59,7 +66,7 @@ Changes made: regions cropped from the slides and re-encoded as WebP; annotation
 turned around their tip so that names do not overlap; a few label spellings standardised (for example "seminiferous tubules" for "seminiferous ducts").
 
 This material is non-commercial. It is served only on the free website and is **not** part of the paid offline app.
-Everything in `data-histo/` is shared under CC BY-NC-SA 4.0, except the Wikimedia Commons and Human Protein Atlas images, which keep their own licences.
+Everything in `data-histo/` is shared under CC BY-NC-SA 4.0, except the Wikimedia Commons, open-access article and Human Protein Atlas images, which keep their own licences.
 Build scripts: `tools/histo/`.
 
 ## Lectures (`data-les/`)

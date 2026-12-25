@@ -919,3 +919,17 @@ All images resized and re-encoded.
 | c3201 | Cerebellar cortex (H&E) | Nephron | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [page](https://commons.wikimedia.org/wiki/File:Cerebellar_cortex_-_intermed_mag.jpg) |
 | c3215 | Cerebellum, 10x | Nicolò Gennari | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [page](https://commons.wikimedia.org/wiki/File:Human_cerebellum_under_a_microscope.jpg) |
 | c3623 | Cerebellar cortex (Bielschowsky) | Nephron | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [page](https://commons.wikimedia.org/wiki/File:Cerebellum_-_biel_-_very_high_mag.jpg) |
+
+## Pictures from open-access articles
+
+Cropped, resized and re-encoded; arrows added.
+
+| File | Title | Authors | Licence | Source |
+|---|---|---|---|---|
+| o7001 | Merkel cells of the toe, cytokeratin 20 | García-Mesa et al., J Clin Med 2021 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [article](https://doi.org/10.3390/jcm10194609) |
+| o7002 | Merkel cells of the toe, chromogranin A | García-Mesa et al., J Clin Med 2021 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [article](https://doi.org/10.3390/jcm10194609) |
+| o7003 | Merkel cells: touch channel PIEZO2 | García-Mesa et al., J Clin Med 2021 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [article](https://doi.org/10.3390/jcm10194609) |
+| o7004 | Single Merkel cell beside a hair follicle, cytokeratin 20 | Kervarrec et al., Front Oncol 2019 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [article](https://doi.org/10.3389/fonc.2019.00451) |
+| o7005 | Merkel cells of the epidermis, cytokeratin 20 (fluorescence) | Kervarrec et al., Front Oncol 2019 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [article](https://doi.org/10.3389/fonc.2019.00451) |
+| o7006 | Merkel cell (EM) | Kervarrec et al., Front Oncol 2019 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [article](https://doi.org/10.3389/fonc.2019.00451) |
+| o7007 | Merkel cell: dense-core granules (EM) | Kervarrec et al., Front Oncol 2019 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [article](https://doi.org/10.3389/fonc.2019.00451) |

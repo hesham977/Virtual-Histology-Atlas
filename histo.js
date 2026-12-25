@@ -1,10 +1,10 @@
 /* Histology atlas: labelled light and electron micrographs, by chapter, with on-demand labels.
    Images, labels and descriptions: Digital Histology (Virginia Commonwealth University; A. S. Pakurar and J. W. Bigbee),
    CC BY-NC-SA 4.0, adapted (resized, labels repacked); plus Michigan SecondLook Histology (M. Hortsch, University of Michigan), CC BY-NC-SA 4.0, adapted. Website-only material (data-histo/): not part of the offline app. */
-import { t } from './i18n.js?v=ui41';
+import { t } from './i18n.js?v=ui42';
 
 const $ = (s) => document.querySelector(s);
-const DIR = 'data-histo/', VER = 'h23';
+const DIR = 'data-histo/', VER = 'h24';
 const esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const SECS = ['basics', 'cells', 'tissues', 'organs'];
 let IDX = null;
@@ -148,7 +148,7 @@ async function openImage(cid, n, keepQuiz) {
   $('#hTitle').innerHTML = `<small>${esc(c.name)} › ${esc(it.topic)}${it.sub ? ' › ' + esc(it.sub) : ''}</small><b>${esc(it.t)}</b>`;
   const L = S.mod ? modList(c, S.mod) : null;
   $('#hPos').textContent = L ? `${L.indexOf(n) + 1} / ${L.length}` : `${n + 1} / ${C.items.length}`;
-  const credit = it.src === 'hpa' || it.src === 'um' ? `${it.by}, ${t('h_adapted')}` : it.src === 'commons' ? `${it.by} · Wikimedia Commons${it.labels.length ? `, ${t('h_adapted')}` : ''}` : it.src === 'umsl' ? (it.by ? `${it.by} · ` : '') + t('h_cred_sl') : it.src === 'michigan' ? t('h_cred_um') : t('h_cred_vcu');
+  const credit = it.src === 'hpa' || it.src === 'um' || it.src === 'oa' ? `${it.by}, ${t('h_adapted')}` : it.src === 'commons' ? `${it.by} · Wikimedia Commons${it.labels.length ? `, ${t('h_adapted')}` : ''}` : it.src === 'umsl' ? (it.by ? `${it.by} · ` : '') + t('h_cred_sl') : it.src === 'michigan' ? t('h_cred_um') : t('h_cred_vcu');
   $('#hDesc').innerHTML = `<p>${esc(it.desc)}</p><small>${esc(credit)} · ${!it.lic ? '<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>' : it.lu ? `<a href="${esc(it.lu)}" target="_blank" rel="noopener">${esc(it.lic)}</a>` : esc(it.lic)} · <a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(t('h_source'))}</a></small>`;
   labelsPanel(it);
   try {
