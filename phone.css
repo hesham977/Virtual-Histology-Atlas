@@ -1,0 +1,26 @@
+/* phone and tablet: the Center and Full screen keys (phone.js) */
+#mTools,#mTools .z,#mTools [hidden]{display:none} body.mph #mTools{display:contents} body.mbig #mTools .a{display:none} body.mbig #mTools .z{display:inline}
+#mTools svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;color:var(--gold)} #mTools button{flex:none;touch-action:manipulation} #mTools b{display:none;font:700 12.5px/1 inherit;font-family:inherit}
+#mTools #mBig{background:linear-gradient(180deg,#f7e2b4 0,#e4c07e 42%,#c99a4e 100%);color:#2a1d07;border-color:#c99a4e} #mTools #mBig svg{color:inherit}
+/* the word stands beside the sign where there is room, and always on the key that leads back */
+body.mv-rad:not(.learn) #mTools button,body.mbig #mTools #mBig,body.mv-anim #mTools button,body.mbig.mv-les #mTools button{width:auto;padding:0 12px;border-radius:20px;display:inline-flex;align-items:center;gap:6px} body.mv-rad:not(.learn) #mTools b,body.mbig #mTools #mBig b,body.mv-anim #mTools b,body.mbig.mv-les #mTools b{display:inline} #mTools button[hidden]{display:none!important}
+body.mv-les #mTools,body.mv-rad #mTools{position:absolute;z-index:6;display:flex;gap:6px} body.mv-les #mTools{right:6px;top:6px} body.mv-rad #mTools{left:10px;bottom:calc(12px + env(safe-area-inset-bottom,0px));direction:ltr}
+body.mv-les #mTools button{height:34px} body.mv-les:not(.mbig) #mTools button{width:34px} body.mv-les #mTools #mCenter,body.mv-rad #mTools #mCenter{background:var(--panel);backdrop-filter:blur(8px)}
+body.mv-img #hZoom,body.mv-e3d #e3dTools{align-items:flex-end;z-index:4} body.mv-img #mTools button{height:36px;font-size:12.5px} body.mv-img:not(.mbig) #mTools button,body.mv-img #mTools #mCenter{width:36px} body.mv-anim #mTools button{height:34px}
+body.mv-film #mTools button,body.mv-pair #mTools button{height:32px;font-size:12.5px} body.mv-film:not(.mbig) #mTools button,body.mv-pair:not(.mbig) #mTools button,body.mv-film #mTools #mCenter{width:32px}
+/* full screen: the bars and the text step aside, the keys of the picture stay */
+body.mbig #top,body.mbig .top3d,body.mbig #side,body.mbig #learn,body.mbig #hDesc,body.mbig #aTop,body.mbig #aCap,body.mbig .aHint,body.mbig #e3dInfo,body.mbig #e3dTop .tt,body.mbig #e3dBack,body.mbig #lesView #lesCard,body.mbig #lesStrip,body.mbig #lesView #lesPick,body.mbig #lesView #lesX,body.mbig #lesView #lesFacts,body.mbig #lesView #lesZ,body.mbig #pvB .pc,body.mbig #pvTx:not(:has(.qz)),body.mbig #fvB:not(:has(.os)) #fvS{display:none!important}
+body.mbig #histoView{padding:4px 0 0!important} body.mbig #lesView #lesBar{flex-wrap:nowrap}
+body.mbig #lesView{grid-template:auto minmax(0,1fr)/minmax(0,1fr)} body.mbig #lesView #lesMain{grid-area:2/1!important}
+body.mbig #hViewer:not([hidden]),body.mbig #anim:not([hidden]),body.mbig #e3d:not([hidden]){display:flex!important;flex-direction:column} body.mbig #hViewer #hCv{flex:1;min-height:0;height:auto} body.mbig #hViewer #hZoom,[dir=rtl] body.mbig #hViewer #hZoom{right:12px;left:auto}
+body.mbig #anim #aStage,body.mbig #e3d #e3dWrap{flex:1;height:auto;margin:0 4px}
+body.mbig #fvB:not(:has(.os)){grid-template:minmax(0,1fr)/minmax(0,1fr)} body.mbig #fv{top:0}
+body.mbig.learn #radView,[dir=rtl] body.mbig.learn #radView{padding-right:0;padding-bottom:0} body.mbig.learn #radView #radSliceBox{right:8px}
+@media (orientation:portrait){ body.mbig.learn #radView #radSliceBox{top:50%;transform:translateY(-50%)} body.mbig.learn #radSliceBox .rail{height:min(42vh,320px)} }
+@media (max-height:480px) and (orientation:landscape){ body.mph #mTools button{height:30px} body.mv-e3d #e3dTools{display:grid;grid-template-columns:auto auto;justify-items:end;gap:5px} body.mv-e3d #e3dTools .icon{height:32px} body.mv-e3d:not(.mbig) #e3dTools .icon{width:32px} body.mv-img #hZoom{flex-direction:row;align-items:center} }
+@media (orientation:portrait){ body.mv-rad.learn:not(.mbig) #mTools{bottom:calc(46vh + 16px)} body.mv-rad.learn:not(.mbig) #mTools button{width:34px;height:34px} }
+body.mv-film #fvT,body.mv-pair #pvT{flex:1 1 38%!important} body.mbig #fvT,body.mbig #pvT{display:none}
+@media (orientation:portrait){ body.mv-img #hViewer #hZoom,[dir=rtl] body.mv-img #hViewer #hZoom{position:static;flex:none;flex-direction:row;justify-content:center;align-items:center;gap:10px;margin:7px 0 3px;order:0} body.mv-img #hViewer #hDesc{order:1} body.mv-img #hViewer #mTools b{display:inline} body.mv-img #hViewer #mTools button{width:auto!important;padding:0 12px;border-radius:20px;display:inline-flex;align-items:center;gap:6px}
+  body.mv-rad.learn:not(.mbig) #mTools{left:128px;bottom:calc(46vh + 12px)} }
+[dir=rtl] body.mbig.learn #radView #radSliceBox{right:auto;left:8px}
+@media (max-height:480px) and (orientation:landscape){ body.mv-les:not(.mbig) #mTools{top:auto;bottom:6px} body.mv-img:not(.mbig) #hViewer #hZoom,[dir=rtl] body.mv-img:not(.mbig) #hViewer #hZoom{top:3px;bottom:auto;margin:0;right:172px;left:auto} [dir=rtl] body.mv-img:not(.mbig) #hViewer #hZoom{right:auto;left:172px} body.mv-img:not(.mbig) #hTitle{margin-right:158px} [dir=rtl] body.mv-img:not(.mbig) #hTitle{margin-right:0;margin-left:158px} body.mv-img #hZoom>button{height:30px;width:30px} body.mv-img:not(.mbig) #mTools button{width:30px} }
