@@ -1,7 +1,7 @@
 /* Virtual Histology Atlas: page shell (language, theme, panel). The atlas itself is histo.js. */
-import { LANGS, t, initialLang, setLangCode, lang, applyStatic } from './i18n.js?v=ui46';
-import { openHisto, histoLang } from './histo.js?v=ui46';
-import { init as lecInit, lecLang } from './lectures.js?v=ui46';
+import { LANGS, t, initialLang, setLangCode, lang, applyStatic } from './i18n.js?v=ui47';
+import { openHisto, histoLang } from './histo.js?v=ui47';
+import { init as lecInit, lecLang } from './lectures.js?v=ui47';
 
 const $ = (s) => document.querySelector(s);
 const FLAGS = {
@@ -37,7 +37,7 @@ $('#themeBtn').onclick = () => {
 $('#menuBtn').onclick = () => $('#side').classList.toggle('closed');
 new MutationObserver(() => document.body.classList.toggle('panelClosed', $('#side').classList.contains('closed'))).observe($('#side'), { attributes: true, attributeFilter: ['class'] });
 new ResizeObserver(() => document.documentElement.style.setProperty('--top', $('#top').offsetHeight + 'px')).observe($('#top'));
-if (innerWidth < 760) $('#side').classList.add('closed');
+if (innerWidth < 760 || innerHeight < 481) $('#side').classList.add('closed');
 let l0 = initialLang(); if (l0 === 'la') l0 = 'en';
 setLangCode(l0); applyStatic(); buildLangMenu(); document.title = t('brand_histo');
 lecInit(); openHisto().catch((e) => { console.error(e); });

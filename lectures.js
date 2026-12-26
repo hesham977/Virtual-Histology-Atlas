@@ -1,6 +1,6 @@
 /* Lectures: the topics of the histology course as ready pictures with coloured names, notes and tables.
    Notes and tables: original text written for this atlas (data-les/). Pictures: the images of the atlas, each with its own licence and credit. */
-import { t } from './i18n.js?v=ui46';
+import { t } from './i18n.js?v=ui47';
 
 const $ = (s) => document.querySelector(s);
 const VER = 'l5', HV = 'h24', HD = 'data-histo/', LD = 'data-les/';
