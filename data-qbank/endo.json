@@ -319,6 +319,96 @@
    "answer": 1,
    "explanation": "It descends along the thyroglossal duct; remnants form thyroglossal cysts in the midline.",
    "links": []
+  },
+  {
+   "id": "H-endo-21",
+   "type": "sba",
+   "stem": "Hashimoto thyroiditis shows:",
+   "options": [
+    "Papillae with clear nuclei",
+    "Lymphoid follicles with germinal centres and Hürthle cells",
+    "Normal follicles",
+    "Tall cells with scalloped colloid only",
+    "Amyloid with C cells"
+   ],
+   "answer": 1,
+   "explanation": "Autoimmune destruction leads to hypothyroidism.",
+   "links": []
+  },
+  {
+   "id": "H-endo-22",
+   "type": "sba",
+   "stem": "Zellballen, nests of cells surrounded by thin septa, are typical of:",
+   "options": [
+    "Parathyroid adenoma",
+    "Phaeochromocytoma",
+    "Papillary thyroid carcinoma",
+    "Cortical adenoma",
+    "Pituitary adenoma"
+   ],
+   "answer": 1,
+   "explanation": "The tumour comes from chromaffin cells and releases catecholamines.",
+   "links": []
+  },
+  {
+   "id": "H-endo-23",
+   "type": "sba",
+   "stem": "A pituitary adenoma is told from normal anterior pituitary by:",
+   "options": [
+    "Lymphoid tissue",
+    "Many Herring bodies",
+    "One cell type in sheets and loss of the reticulin network",
+    "Colloid in follicles",
+    "A mixture of all cell types in small acini"
+   ],
+   "answer": 2,
+   "explanation": "Normal acini are outlined by reticulin; in an adenoma this network is broken up.",
+   "links": []
+  },
+  {
+   "id": "H-endo-24",
+   "type": "sba",
+   "stem": "The zona reticularis produces mainly:",
+   "options": [
+    "Calcitonin",
+    "Aldosterone",
+    "Melatonin",
+    "Weak androgens such as DHEA",
+    "Adrenaline"
+   ],
+   "answer": 3,
+   "explanation": "From outside to inside: mineralocorticoids, glucocorticoids, androgens.",
+   "links": []
+  },
+  {
+   "id": "H-endo-25",
+   "type": "sba",
+   "stem": "Medullary carcinoma of the thyroid arises from C cells and often contains:",
+   "options": [
+    "Lipid",
+    "Keratin",
+    "Amyloid derived from calcitonin",
+    "Colloid",
+    "Psammoma bodies"
+   ],
+   "answer": 2,
+   "explanation": "It may be part of multiple endocrine neoplasia type 2.",
+   "links": []
+  },
+  {
+   "id": "H-endo-26",
+   "type": "sba",
+   "stem": "Brain sand (corpora arenacea) is found in the:",
+   "options": [
+    "Adrenal cortex",
+    "Parathyroid gland",
+    "Posterior pituitary",
+    "Pineal gland",
+    "Thymus"
+   ],
+   "answer": 3,
+   "explanation": "These calcified concretions grow with age and can be seen on X-ray films and CT.",
+   "links": []
   }
  ]
 }

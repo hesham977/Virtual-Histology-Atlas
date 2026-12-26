@@ -315,6 +315,96 @@
    "answer": 1,
    "explanation": "T tubules carry the action potential deep into the fibre, where DHP receptors trigger ryanodine receptors of the SR.",
    "links": []
+  },
+  {
+   "id": "H-muscle-21",
+   "type": "sba",
+   "stem": "In a cross-section of normal skeletal muscle the nuclei lie:",
+   "options": [
+    "In the T tubules",
+    "In the Z line",
+    "In the centre of the fibre",
+    "At the edge of the fibre",
+    "Between two fibres in the perimysium only"
+   ],
+   "answer": 3,
+   "explanation": "Many central nuclei point to regeneration or to a myopathy.",
+   "links": []
+  },
+  {
+   "id": "H-muscle-22",
+   "type": "sba",
+   "stem": "Fibre type grouping and groups of small angular fibres in a biopsy suggest:",
+   "options": [
+    "Exercise training",
+    "Acute inflammation",
+    "A normal variant of ageing heart",
+    "Denervation with reinnervation",
+    "Primary muscular dystrophy"
+   ],
+   "answer": 3,
+   "explanation": "Neighbouring nerves take over denervated fibres and give them the same type.",
+   "links": []
+  },
+  {
+   "id": "H-muscle-23",
+   "type": "sba",
+   "stem": "The first microscopic change in cardiac muscle after infarction seen on H&E, within the first day, is:",
+   "options": [
+    "Regeneration of myocytes",
+    "Many fibroblasts",
+    "Wavy fibres and coagulative necrosis with hypereosinophilia",
+    "Granulation tissue",
+    "A dense collagen scar"
+   ],
+   "answer": 2,
+   "explanation": "Neutrophils dominate at about 1 to 3 days, granulation tissue from about a week, and scar after several weeks.",
+   "links": []
+  },
+  {
+   "id": "H-muscle-24",
+   "type": "sba",
+   "stem": "Caveolae in smooth muscle cells play a role similar to that of:",
+   "options": [
+    "Z lines",
+    "T tubules",
+    "Intercalated discs",
+    "Motor end plates",
+    "Sarcomeres"
+   ],
+   "answer": 1,
+   "explanation": "Smooth muscle has no T tubules; caveolae help calcium entry.",
+   "links": []
+  },
+  {
+   "id": "H-muscle-25",
+   "type": "sba",
+   "stem": "The Z line anchors:",
+   "options": [
+    "Thin (actin) filaments",
+    "Collagen fibres",
+    "Microtubules",
+    "Neurofilaments",
+    "Thick (myosin) filaments directly"
+   ],
+   "answer": 0,
+   "explanation": "Thin filaments attach at the Z line through alpha-actinin; the M line holds the thick filaments.",
+   "links": []
+  },
+  {
+   "id": "H-muscle-26",
+   "type": "sba",
+   "stem": "Lipofuscin granules near the poles of the nucleus are common in:",
+   "options": [
+    "Cardiac muscle cells of older people",
+    "Satellite cells",
+    "Myoblasts",
+    "Smooth muscle of the uterus in pregnancy",
+    "Skeletal muscle of newborns"
+   ],
+   "answer": 0,
+   "explanation": "Lipofuscin is a wear-and-tear pigment of long-lived cells.",
+   "links": []
   }
  ]
 }

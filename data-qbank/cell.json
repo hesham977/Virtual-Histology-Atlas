@@ -325,6 +325,96 @@
    "answer": 1,
    "explanation": "The proteasome breaks down ubiquitinated, misfolded or short-lived cytosolic proteins.",
    "links": []
+  },
+  {
+   "id": "H-cell-21",
+   "type": "sba",
+   "stem": "A protein leaves the rough endoplasmic reticulum for the Golgi apparatus in vesicles coated with:",
+   "options": [
+    "Dynamin",
+    "COPII",
+    "Caveolin",
+    "COPI",
+    "Clathrin"
+   ],
+   "answer": 1,
+   "explanation": "COPII carries cargo forward from the rough ER to the Golgi; COPI brings it back, and clathrin works at the trans-Golgi network and cell membrane.",
+   "links": []
+  },
+  {
+   "id": "H-cell-22",
+   "type": "sba",
+   "stem": "Kinesin and dynein are motor proteins that move along:",
+   "options": [
+    "Intermediate filaments",
+    "Collagen fibrils",
+    "Actin filaments",
+    "Nuclear lamins",
+    "Microtubules"
+   ],
+   "answer": 4,
+   "explanation": "Kinesin usually moves towards the plus end (outwards) and dynein towards the minus end. Myosin is the motor of actin.",
+   "links": []
+  },
+  {
+   "id": "H-cell-23",
+   "type": "sba",
+   "stem": "Which intermediate filament is typical of cells of mesenchymal origin such as fibroblasts?",
+   "options": [
+    "Neurofilament",
+    "Desmin",
+    "Vimentin",
+    "Cytokeratin",
+    "Glial fibrillary acidic protein"
+   ],
+   "answer": 2,
+   "explanation": "Vimentin marks mesenchymal cells, desmin muscle, cytokeratin epithelium, neurofilament neurons and GFAP astrocytes.",
+   "links": []
+  },
+  {
+   "id": "H-cell-24",
+   "type": "sba",
+   "stem": "Tay-Sachs disease, in which ganglioside accumulates in neurons, is a defect of:",
+   "options": [
+    "A peroxisomal enzyme",
+    "The Golgi apparatus",
+    "A lysosomal enzyme",
+    "Ribosomal proteins",
+    "Mitochondrial DNA"
+   ],
+   "answer": 2,
+   "explanation": "Hexosaminidase A is missing, so GM2 ganglioside is not broken down in lysosomes.",
+   "links": []
+  },
+  {
+   "id": "H-cell-25",
+   "type": "sba",
+   "stem": "During mitosis the chromosomes line up at the equator of the cell in:",
+   "options": [
+    "Prophase",
+    "Anaphase",
+    "Interphase",
+    "Telophase",
+    "Metaphase"
+   ],
+   "answer": 4,
+   "explanation": "In metaphase the spindle fibres hold the chromosomes at the equator; in anaphase the sister chromatids separate.",
+   "links": []
+  },
+  {
+   "id": "H-cell-26",
+   "type": "sba",
+   "stem": "Necrosis differs from apoptosis because in necrosis:",
+   "options": [
+    "The membrane stays intact",
+    "Only single cells are affected",
+    "Caspases act in a programmed way",
+    "The cell swells and bursts, and inflammation follows",
+    "The cell shrinks without inflammation"
+   ],
+   "answer": 3,
+   "explanation": "Cell contents leak out in necrosis and attract neutrophils; apoptosis is tidy and causes no inflammation.",
+   "links": []
   }
  ]
 }

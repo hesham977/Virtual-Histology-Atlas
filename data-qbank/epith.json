@@ -325,6 +325,96 @@
    "links": [
     "parotid gland"
    ]
+  },
+  {
+   "id": "H-epith-21",
+   "type": "sba",
+   "stem": "The epithelium lining most of the urinary bladder can stretch because its surface cells:",
+   "options": [
+    "Are joined only by gap junctions",
+    "Are dead and keratinised",
+    "Contain many cilia",
+    "Have long microvilli",
+    "Fold their membrane plaques into fusiform vesicles when the bladder is empty"
+   ],
+   "answer": 4,
+   "explanation": "Umbrella cells add or remove rigid membrane plaques (uroplakins), so the surface area changes with the volume of urine.",
+   "links": []
+  },
+  {
+   "id": "H-epith-22",
+   "type": "sba",
+   "stem": "Epithelium that rests on a basement membrane with all its cells, but only some reach the lumen, is called:",
+   "options": [
+    "Simple columnar",
+    "Simple cuboidal",
+    "Pseudostratified",
+    "Transitional",
+    "Stratified columnar"
+   ],
+   "answer": 2,
+   "explanation": "The nuclei lie at several levels, which gives a false impression of layers.",
+   "links": []
+  },
+  {
+   "id": "H-epith-23",
+   "type": "sba",
+   "stem": "Eccrine and merocrine secretion means that the product leaves the cell by:",
+   "options": [
+    "Loss of the top of the cell",
+    "Exocytosis, without loss of cytoplasm",
+    "Diffusion of steroid hormone",
+    "Rupture of the whole cell",
+    "Phagocytosis"
+   ],
+   "answer": 1,
+   "explanation": "Merocrine glands release granules by exocytosis; apocrine glands lose apical cytoplasm and holocrine glands the whole cell.",
+   "links": []
+  },
+  {
+   "id": "H-epith-24",
+   "type": "sba",
+   "stem": "Which stain shows the basement membrane and the brush border in magenta?",
+   "options": [
+    "Prussian blue",
+    "Luxol fast blue",
+    "Congo red",
+    "Sudan black",
+    "Periodic acid-Schiff (PAS)"
+   ],
+   "answer": 4,
+   "explanation": "PAS stains carbohydrate-rich material such as glycoproteins, glycogen and mucins.",
+   "links": []
+  },
+  {
+   "id": "H-epith-25",
+   "type": "sba",
+   "stem": "The brush border of the small intestine and proximal tubule is made of:",
+   "options": [
+    "Cilia",
+    "Tonofibrils",
+    "Stereocilia",
+    "Microvilli",
+    "Basal infoldings"
+   ],
+   "answer": 3,
+   "explanation": "Closely packed microvilli increase the surface for absorption.",
+   "links": []
+  },
+  {
+   "id": "H-epith-26",
+   "type": "sba",
+   "stem": "A sign that an epithelial tumour has become invasive is:",
+   "options": [
+    "Tumour cells have crossed the basement membrane",
+    "Mitoses are present in the basal layer",
+    "The cells contain keratin",
+    "The epithelium is thicker than normal",
+    "Goblet cells are increased"
+   ],
+   "answer": 0,
+   "explanation": "Carcinoma in situ stays above the basement membrane; crossing it gives access to vessels and lymphatics.",
+   "links": []
   }
  ]
 }

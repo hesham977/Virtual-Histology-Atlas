@@ -311,6 +311,96 @@
    "answer": 1,
    "explanation": "Glomus bodies shunt blood past capillaries to conserve or lose heat.",
    "links": []
+  },
+  {
+   "id": "H-cvs-21",
+   "type": "sba",
+   "stem": "Internal elastic lamina is best seen in:",
+   "options": [
+    "Large veins",
+    "Lymphatic capillaries",
+    "Capillaries",
+    "Muscular arteries",
+    "Sinusoids"
+   ],
+   "answer": 3,
+   "explanation": "In sections it looks like a wavy, refractile line because the vessel contracts after death.",
+   "links": []
+  },
+  {
+   "id": "H-cvs-22",
+   "type": "sba",
+   "stem": "In an advanced atherosclerotic plaque the needle-shaped clear spaces are due to:",
+   "options": [
+    "Bacteria",
+    "Cut collagen fibres",
+    "Air bubbles",
+    "Calcium salts",
+    "Cholesterol crystals dissolved during processing"
+   ],
+   "answer": 4,
+   "explanation": "They lie in the necrotic lipid core under the fibrous cap.",
+   "links": []
+  },
+  {
+   "id": "H-cvs-23",
+   "type": "sba",
+   "stem": "Lines of Zahn show that a clot:",
+   "options": [
+    "Formed in flowing blood during life",
+    "Consists of fat",
+    "Is a normal finding in veins",
+    "Is an infected embolus",
+    "Formed after death"
+   ],
+   "answer": 0,
+   "explanation": "Pale layers of platelets and fibrin alternate with dark layers of red cells.",
+   "links": []
+  },
+  {
+   "id": "H-cvs-24",
+   "type": "sba",
+   "stem": "Giant cell arteritis typically shows:",
+   "options": [
+    "Foam cells in the intima only",
+    "Calcification of the media without inflammation",
+    "A normal wall with a thrombus",
+    "Granulomatous inflammation with destruction of the internal elastic lamina",
+    "Loss of the adventitia"
+   ],
+   "answer": 3,
+   "explanation": "The temporal artery is the usual biopsy site; the changes are patchy.",
+   "links": []
+  },
+  {
+   "id": "H-cvs-25",
+   "type": "sba",
+   "stem": "Valves are a feature of:",
+   "options": [
+    "Medium-sized veins and lymphatic vessels",
+    "Arterioles",
+    "Elastic arteries",
+    "The aorta along its length",
+    "Capillaries"
+   ],
+   "answer": 0,
+   "explanation": "They are folds of intima that keep flow towards the heart.",
+   "links": []
+  },
+  {
+   "id": "H-cvs-26",
+   "type": "sba",
+   "stem": "The cells of the sinoatrial node differ from working cardiac muscle in being:",
+   "options": [
+    "Multinucleated",
+    "Striated without mitochondria",
+    "Lined by endothelium",
+    "Larger and rich in glycogen",
+    "Smaller, with few myofibrils, in dense connective tissue"
+   ],
+   "answer": 4,
+   "explanation": "Purkinje fibres, in contrast, are large and pale with much glycogen.",
+   "links": []
   }
  ]
 }

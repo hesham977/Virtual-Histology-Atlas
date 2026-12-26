@@ -319,6 +319,96 @@
    "answer": 1,
    "explanation": "The inner layer has osteoprogenitor cells important in growth and fracture healing. The outer fibrous layer carries vessels and nerves.",
    "links": []
+  },
+  {
+   "id": "H-bone-21",
+   "type": "sba",
+   "stem": "In a decalcified section stained with H&E, which part of bone remains visible?",
+   "options": [
+    "Only the hydroxyapatite",
+    "Nothing",
+    "Only the canaliculi with air",
+    "The collagen matrix and the cells",
+    "Only the marrow fat"
+   ],
+   "answer": 3,
+   "explanation": "Acid removes mineral. Ground sections keep the mineral but lose the cells.",
+   "links": []
+  },
+  {
+   "id": "H-bone-22",
+   "type": "sba",
+   "stem": "In a trabecula of osteoporotic bone one finds:",
+   "options": [
+    "Thin, widely separated trabeculae with normal mineral content",
+    "Too many thick trabeculae",
+    "Wide seams of uncalcified osteoid",
+    "Trabeculae filled with cartilage",
+    "Woven bone with crowded osteoblasts"
+   ],
+   "answer": 0,
+   "explanation": "Osteoporosis is loss of bone mass; wide osteoid seams point to osteomalacia.",
+   "links": []
+  },
+  {
+   "id": "H-bone-23",
+   "type": "sba",
+   "stem": "The mosaic pattern of cement lines is characteristic of:",
+   "options": [
+    "Paget disease of bone",
+    "Osteoporosis",
+    "Rickets",
+    "Osteogenesis imperfecta",
+    "Achondroplasia"
+   ],
+   "answer": 0,
+   "explanation": "Repeated uncontrolled resorption and formation leaves irregular pieces of lamellar bone.",
+   "links": []
+  },
+  {
+   "id": "H-bone-24",
+   "type": "sba",
+   "stem": "Howship lacunae are:",
+   "options": [
+    "Cavities filled with red marrow",
+    "Channels between osteons",
+    "Spaces that hold osteocytes",
+    "Spaces in cartilage matrix",
+    "Shallow pits where osteoclasts resorb bone"
+   ],
+   "answer": 4,
+   "explanation": "The ruffled border of the osteoclast faces the pit.",
+   "links": []
+  },
+  {
+   "id": "H-bone-25",
+   "type": "sba",
+   "stem": "Volkmann canals:",
+   "options": [
+    "Are found only in cartilage",
+    "Lie in the centre of osteons",
+    "Contain osteocyte processes only",
+    "Hold synovial fluid",
+    "Run across bone and connect Haversian canals with the periosteum"
+   ],
+   "answer": 4,
+   "explanation": "They carry vessels and nerves and are not surrounded by concentric lamellae.",
+   "links": []
+  },
+  {
+   "id": "H-bone-26",
+   "type": "sba",
+   "stem": "The histological hallmark of osteosarcoma is:",
+   "options": [
+    "Osteoid produced directly by malignant cells",
+    "Sheets of plasma cells",
+    "Lobules of mature cartilage",
+    "Giant cells only",
+    "Mature lamellar bone with fat"
+   ],
+   "answer": 0,
+   "explanation": "It is usually a tumour of the metaphysis around the knee in adolescents.",
+   "links": []
   }
  ]
 }

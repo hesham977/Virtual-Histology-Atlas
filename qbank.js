@@ -1,9 +1,9 @@
 /* Question bank: single-best-answer MCQs and clinical cases with explanations, by topic.
    Questions are original, written for this atlas (data-qbank/, English). Self-contained: wires its own panel. */
-import { t } from './i18n.js?v=ui48';
+import { t } from './i18n.js?v=ui49';
 
 const $ = (s) => document.querySelector(s);
-const DIR = 'data-qbank/', VER = 'q3';
+const DIR = 'data-qbank/', VER = 'q4';
 let INDEX = null, CASES = null, api = null;
 const S = { list: [], i: 0, score: 0, missed: [], answered: false, order: [], case: null };
 const esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));

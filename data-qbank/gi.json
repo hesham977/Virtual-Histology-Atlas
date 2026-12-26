@@ -323,6 +323,96 @@
    "links": [
     "tooth"
    ]
+  },
+  {
+   "id": "H-gi-21",
+   "type": "sba",
+   "stem": "Goblet cells become more numerous along the gut from:",
+   "options": [
+    "Duodenum to colon",
+    "Anus to rectum",
+    "Stomach to oesophagus",
+    "Ileum to jejunum",
+    "Colon to duodenum"
+   ],
+   "answer": 0,
+   "explanation": "More mucus is needed as the contents become drier.",
+   "links": []
+  },
+  {
+   "id": "H-gi-22",
+   "type": "sba",
+   "stem": "Acute appendicitis is confirmed microscopically by:",
+   "options": [
+    "Fat in the submucosa",
+    "Goblet cells in the crypts",
+    "Neutrophils in the muscularis propria",
+    "Plasma cells in the lamina propria",
+    "Lymphoid follicles in the mucosa"
+   ],
+   "answer": 2,
+   "explanation": "Lymphoid follicles are normal in the appendix.",
+   "links": []
+  },
+  {
+   "id": "H-gi-23",
+   "type": "sba",
+   "stem": "Crypt abscesses and inflammation limited to the mucosa and submucosa favour:",
+   "options": [
+    "Coeliac disease",
+    "Diverticulosis",
+    "Ischaemia",
+    "Crohn disease",
+    "Ulcerative colitis"
+   ],
+   "answer": 4,
+   "explanation": "Crohn disease is transmural and may show non-caseating granulomas.",
+   "links": []
+  },
+  {
+   "id": "H-gi-24",
+   "type": "sba",
+   "stem": "A signet ring cell in gastric carcinoma has:",
+   "options": [
+    "A brush border",
+    "Many zymogen granules",
+    "Keratin filaments",
+    "A mucin vacuole that pushes the nucleus to the side",
+    "Two nuclei"
+   ],
+   "answer": 3,
+   "explanation": "Single infiltrating cells may give a rigid stomach wall (linitis plastica).",
+   "links": []
+  },
+  {
+   "id": "H-gi-25",
+   "type": "sba",
+   "stem": "Intestinal metaplasia of the stomach is recognised by the appearance of:",
+   "options": [
+    "Goblet cells",
+    "Squamous cells",
+    "Smooth muscle",
+    "Parietal cells",
+    "Chief cells"
+   ],
+   "answer": 0,
+   "explanation": "It follows long-standing gastritis and raises the risk of carcinoma.",
+   "links": []
+  },
+  {
+   "id": "H-gi-26",
+   "type": "sba",
+   "stem": "Dentine is produced by:",
+   "options": [
+    "Ameloblasts",
+    "Fibroblasts of the gingiva",
+    "Odontoblasts",
+    "Osteoclasts",
+    "Cementoblasts"
+   ],
+   "answer": 2,
+   "explanation": "Odontoblast processes stay in the dentinal tubules, so dentine can be formed throughout life.",
+   "links": []
   }
  ]
 }

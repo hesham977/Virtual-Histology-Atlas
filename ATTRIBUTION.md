@@ -81,3 +81,66 @@ Notes and tables of the lectures: original text written for this atlas, © 2026 
 
 ## Self-test (ui48)
 On 196 pictures the names are printed in the original picture. The covers of the self-test only lie over these names; the pictures are unchanged. Names with arrows were added to 16 further pictures for this atlas.
+
+## Normal and pathology (ui49)
+The 57 pathology pictures in `data-patho/` come from Wikimedia Commons. All were resized; three were cropped (marked as adapted). Texts, comparisons and named points are original.
+
+- Barrett oesophagus: Mikael Häggström, CC0, <https://commons.wikimedia.org/wiki/File:Histopathology_of_Barrett's_esophagus,_original.jpg>
+- Eosinophilic oesophagitis: Nephron, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Eosinophilic_esophagitis_-_very_high_mag.jpg>
+- Signet ring cell carcinoma of the stomach: Nephron, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Signet_ring_cell_carcinoma_-_high_mag.jpg>
+- Coeliac disease: Nephron, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Celiac_disease_-_high_mag.jpg>
+- Crohn disease of the colon: Nephron, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Crohn's_disease_-_colon_-_high_mag.jpg>
+- Severe ulcerative colitis: Mikael Häggström, CC0, <https://commons.wikimedia.org/wiki/File:Histopathology_of_severe_ulcerative_colitis.jpg>
+- Tubular adenoma of the colon: Nephron, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Tubular_adenoma_2_intermed_mag.jpg>
+- Adenocarcinoma of the caecum: Nephron, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Cecal_adenocarcinoma.jpg>
+- Acute appendicitis: Department of Pathology, Calicut Medical college, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Acute_appendicitis_High_Power.jpg>
+- Fatty liver (macrovesicular steatosis): Nephron, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Periportal_hepatosteatosis_intermed_mag.jpg>
+- Cirrhosis of the liver: Nephron, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Cirrhosis_high_mag.jpg>
+- Cholesterolosis of the gallbladder: K C Geetika, Talwar OP, CC BY 4.0, <https://commons.wikimedia.org/wiki/File:Histopathology_of_cholesterolosis.jpg>
+- Acute pneumonia: Nephron, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Acute_pneumonia_--_intermed_mag.jpg>
+- Emphysema: Calicut Medical College, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Emphysema_Lung_4x.jpg>
+- Small cell carcinoma of the lung: Mikael Häggström, CC0, <https://commons.wikimedia.org/wiki/File:Histopathology_of_small_cell_carcinoma.jpg>
+- Atherosclerosis of a coronary artery: Nephron, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:RCA_atherosclerosis.jpg>
+- Giant cell (temporal) arteritis: Nephron, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Giant_cell_arteritis_--_intermed_mag.jpg>
+- Myocardial infarction: Nephron, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:MI_with_contraction_bands_high_mag.jpg>
+- Sickle cell anaemia: Keith Chambers, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Sickle_Cell_Blood_Smear.JPG>
+- Hypersegmented neutrophil: Bobjgalindo, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Hypersegmented_PMN.JPG>
+- Acute myeloid leukaemia (marrow smear): Paulo Henrique Orlandi Mourao, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Myeloblast_with_Auer_rod_smear_2010-01-27.JPG>
+- Chronic lymphocytic leukaemia: Mary Ann Thompson, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Chronic_lymphocytic_leukemia.jpg>
+- Tuberculosis of a lymph node: Department of Pathology, Calicut Medical College, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Tuberculous_lymph_node_with_caseating_granuloma_4X.jpg>
+- Hodgkin lymphoma: Calicut Medical College, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Hodgkin's_lymphoma_40X.jpg>
+- Follicular lymphoma: Nephron, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Follicular_lymphoma_--_low_mag.jpg>
+- Diabetic nephropathy: Doc.mari, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Diabetic_nephropathy.jpg>
+- Crescentic glomerulonephritis: Nephron, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Crescentic_glomerulonephritis_-_high_mag.jpg>
+- Membranous nephropathy (silver stain): Nephron, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Membranous_nephropathy_-_mpas_-_very_high_mag.jpg>
+- Clear cell renal cell carcinoma: Nephron, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Clear_cell_renal_cell_carcinoma_high_mag.jpg>
+- Papillary urothelial carcinoma of the bladder: CoRus13, CC0, <https://commons.wikimedia.org/wiki/File:Papillary_urothelial_carcinoma_(high-grade),_low_mag.jpg>
+- Graves disease: Librepath, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Graves_disease_--_high_mag.jpg>
+- Hashimoto thyroiditis: Librepath, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Hashimoto_thyroiditis_-_alt_--_very_low_mag.jpg>
+- Papillary thyroid carcinoma: Mikael Häggström, CC0, <https://commons.wikimedia.org/wiki/File:Histopathology_of_papillary_thyroid_cancer_in_a_thyroglossal_cyst,_high_magnification.jpg>
+- Phaeochromocytoma: Mikael Häggström, CC0, <https://commons.wikimedia.org/wiki/File:Histopathology_of_pheochromocytoma.jpg>
+- Parathyroid adenoma: Mikael Häggström, CC0, <https://commons.wikimedia.org/wiki/File:Histopathology_of_parathyroid_adenoma.jpg>
+- Psoriasis: Jenny Giang, Marc A. J. Seelen, Martijn B. A. van Doorn, Robert Rissmann,Errol P. Prens and Jeffrey Damman, CC BY 4.0, <https://commons.wikimedia.org/wiki/File:Micrograph_of_psoriasis_vulgaris.jpg>
+- Bullous pemphigoid: Jenny Giang, Marc A. J. Seelen, Martijn B. A. van Doorn, Robert Rissmann,Errol P. Prens and Jeffrey Damman, CC BY 4.0, <https://commons.wikimedia.org/wiki/File:Micrograph_of_bullous_pemphigoid.jpg>
+- Pemphigus vulgaris: Nephron, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Pemphigus_vulgaris_-_high_mag.jpg>
+- Squamous cell carcinoma of the skin: Valerie R. Yanofsky, Stephen E.Mercer, and Robert G. Phelps, CC BY 4.0, <https://commons.wikimedia.org/wiki/File:Micrograph_of_well-differentiated_and_invasive_squamous-cell_carcinoma.jpg>
+- Malignant melanoma in situ: Nephron, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Malignant_melanoma_in_situ_--_high_mag.jpg>
+- Osteosarcoma: Nephron, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Osteosarcoma_-_high_mag.jpg>
+- Gout: tophus: Nephron, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Gouty_tophus_-_intermed_mag.jpg>
+- Duchenne muscular dystrophy: Edwin P. Ewing Jr., CDC, Public domain, <https://commons.wikimedia.org/wiki/File:Duchenne-muscular-dystrophy.jpg>
+- Alzheimer disease: amyloid plaque: Mikael Häggström, CC0, <https://commons.wikimedia.org/wiki/File:Histopathology_of_amyloid_plaque_in_Alzheimer's_disease.jpg>
+- Alzheimer disease: neurofibrillary tangles: Mikael Häggström, CC0, <https://commons.wikimedia.org/wiki/File:Histopathology_of_neurofibrillary_tangles_in_Alzheimer's_disease.jpg>
+- Parkinson disease: Lewy body: Tulemo, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Lewy_body_in_the_substantia_nigra_from_a_person_with_Parkinson's_disease.jpg>
+- Multiple sclerosis: demyelinated plaque: Marvin 101, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:MS_Demyelinisation_KB_10x.jpg>
+- Glioblastoma: Jensflorian, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:GBM_pseudopalisading_necrosis.jpg>
+- Schwannoma: Nephron, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Schwannoma_-_Antoni_A_and_B_-_intermed_mag.jpg>
+- Benign prostatic hyperplasia: Nephron, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Nodular_hyperplasia_of_the_prostate.jpg>
+- Adenocarcinoma of the prostate: Nephron, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Prostate_adenocarcinoma_2_high_mag_hps.jpg>
+- Seminoma of the testis: Mikael Häggström, CC0, <https://commons.wikimedia.org/wiki/File:Histopathology_of_seminoma,_intermediate_magnification.jpg>
+- Cervical intraepithelial neoplasia (CIN 3): KGH, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Cervical_intraepithelial_neoplasia_(4)_CIN3.jpg>
+- Endometrial hyperplasia: Nephron, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Simple_endometrial_hyperplasia_-_low_mag.jpg>
+- Leiomyoma (fibroid) of the uterus: Mikael Häggström, CC0, <https://commons.wikimedia.org/wiki/File:Histopathology_of_a_leiomyoma_with_fascicular_growth.jpg>
+- Hydatidiform mole: KGH, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Hydatidiform_mole_(1)_complete_type.jpg>
+- Invasive ductal carcinoma of the breast: Mikael Häggström, CC0, <https://commons.wikimedia.org/wiki/File:Histopathology_of_invasive_ductal_carcinoma_of_the_breast.jpg>
+
+The question bank has 416 questions; 96 were added in ui49.

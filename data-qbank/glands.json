@@ -321,6 +321,96 @@
    "answer": 0,
    "explanation": "Glisson capsule continues into the portal tracts with the vessels.",
    "links": []
+  },
+  {
+   "id": "H-glands-21",
+   "type": "sba",
+   "stem": "Macrovesicular steatosis is seen as:",
+   "options": [
+    "A single large clear vacuole that displaces the nucleus of the hepatocyte",
+    "Brown granules at the canaliculi",
+    "Loss of all nuclei",
+    "Pink globules in the sinusoids",
+    "Fibrous bands between nodules"
+   ],
+   "answer": 0,
+   "explanation": "Alcohol, obesity and diabetes are common causes; it is reversible.",
+   "links": []
+  },
+  {
+   "id": "H-glands-22",
+   "type": "sba",
+   "stem": "In cirrhosis, collagen in the fibrous septa is best shown with:",
+   "options": [
+    "Congo red",
+    "Masson trichrome",
+    "PAS with diastase",
+    "Prussian blue",
+    "Sudan black"
+   ],
+   "answer": 1,
+   "explanation": "Collagen stains blue or green and outlines the regenerative nodules.",
+   "links": []
+  },
+  {
+   "id": "H-glands-23",
+   "type": "sba",
+   "stem": "Chronic pancreatitis shows:",
+   "options": [
+    "Many new acini",
+    "Caseating granulomas",
+    "Large islets with amyloid only",
+    "Loss of acini, fibrosis and dilated ducts, with islets kept longer",
+    "Normal lobules with fat only"
+   ],
+   "answer": 3,
+   "explanation": "Acinar loss gives malabsorption; diabetes comes later.",
+   "links": []
+  },
+  {
+   "id": "H-glands-24",
+   "type": "sba",
+   "stem": "Serous demilunes are:",
+   "options": [
+    "Ducts lined by cuboidal cells",
+    "Groups of myoepithelial cells",
+    "Mucous cells in the parotid",
+    "Caps of serous cells on mucous acini",
+    "Lymphoid follicles"
+   ],
+   "answer": 3,
+   "explanation": "They are typical of the submandibular and sublingual glands.",
+   "links": []
+  },
+  {
+   "id": "H-glands-25",
+   "type": "sba",
+   "stem": "Foamy macrophages in the lamina propria of the gallbladder are typical of:",
+   "options": [
+    "Amyloidosis",
+    "Cholesterolosis",
+    "Adenocarcinoma",
+    "Normal mucosa",
+    "Acute cholecystitis"
+   ],
+   "answer": 1,
+   "explanation": "The yellow dots on the mucosa give the name strawberry gallbladder.",
+   "links": []
+  },
+  {
+   "id": "H-glands-26",
+   "type": "sba",
+   "stem": "The hepatocytes that receive blood richest in oxygen are those:",
+   "options": [
+    "In zone 2 only",
+    "Under the capsule only",
+    "Around the central vein (zone 3)",
+    "Next to the portal tract (zone 1)",
+    "Beside the hepatic vein"
+   ],
+   "answer": 3,
+   "explanation": "Zone 1 is the first to be damaged by some toxins, and zone 3 the first to suffer from lack of oxygen.",
+   "links": []
   }
  ]
 }
