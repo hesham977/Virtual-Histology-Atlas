@@ -74,3 +74,7 @@ Build scripts: `tools/histo/`.
 Notes and tables of the lectures: original text written for this atlas, © 2026 Prof. Hesham N. Mustafa. The pictures shown beside them are the pictures of this atlas; each keeps its own licence and credit, which is printed under the notes. In the lecture view the arrows and outlines of the labels are recoloured and joined to their names by lines.
 
 - All pictures in `data-les/img/` were drawn for this atlas.
+
+## Checking
+
+- ui46: a random sample of 300 items (200 pictures with their arrows, 60 questions, 40 lecture topics) was checked item by item; doubtful points were looked up in Junqueira 17e. Four corrections: the arrow to the capsule of a lymph node, a bronchus labeled as bronchioles, the thickness of paraffin sections (3–10 µm) and the comparison of dentin and cementum with bone.
