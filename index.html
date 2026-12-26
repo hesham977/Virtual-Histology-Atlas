@@ -9,8 +9,8 @@
 <script src="guard.js?v=1"></script>
 <meta name="description" content="Free virtual histology atlas: 4,370 light and electron micrographs of cells, tissues and organ systems, with on-demand labels, zoom and self-tests, in 10 languages.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23161719'/%3E%3Cpath d='M9 23 23 9' stroke='%23e7c98f' stroke-width='3.2' stroke-linecap='round'/%3E%3Ccircle cx='8' cy='21' r='2.6' fill='%23e7c98f'/%3E%3Ccircle cx='11' cy='24' r='2.6' fill='%23e7c98f'/%3E%3Ccircle cx='21' cy='8' r='2.6' fill='%23e7c98f'/%3E%3Ccircle cx='24' cy='11' r='2.6' fill='%23e7c98f'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=ui47">
-<link rel="stylesheet" href="site.css?v=ui47">
+<link rel="stylesheet" href="style.css?v=ui48">
+<link rel="stylesheet" href="site.css?v=ui48">
 <script>try{var th=localStorage.getItem('atlas.theme');if(th)document.documentElement.dataset.theme=th}catch(e){}</script>
 <meta name="author" content="Prof. Hesham N. Mustafa">
 <meta name="copyright" content="© 2026 Prof. Hesham N. Mustafa. Original scientific content: all rights reserved.">
@@ -83,7 +83,7 @@
   <footer>
     <p>Checked against standard reference textbooks. The four atlases (Anatomy, Histology, Embryology, Radiology) are updated continuously; our goal is a scientific accuracy of 98&nbsp;%.</p>
     <p>&copy; 2026 Prof. Hesham N. Mustafa. Interface, software, chapter layout and translations. Underlying images, labels and descriptions remain the property of their owners under the licences below.</p>
-    <p>Images, labels and descriptions: <a href="https://digitalhistology.org" target="_blank" rel="noopener">Digital Histology</a>, Virginia Commonwealth University (A. S. Pakurar, J. W. Bigbee), licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>, adapted (see <a href="ATTRIBUTION.md">ATTRIBUTION</a>); some images and the SecondLook review slides (M. Hortsch) from the University of Michigan under the same licence; further images from Wikimedia Commons and the Human Protein Atlas, each with its own licence and credit under the image. The images, labels and adapted descriptions are shared under the same licence. Code: MIT. Part of a set with the <a href="https://hesham977.github.io/Anatomy-Atlas/">3D Anatomy Atlas</a> and the <a href="https://hesham977.github.io/Virtual-Embryology-Atlas/">Virtual Embryology Atlas</a>. Question bank and clinical cases: original material written for this atlas. Free, non-commercial educational use; not a diagnostic tool.</p>
+    <p>Images, labels and descriptions: <a href="https://digitalhistology.org" target="_blank" rel="noopener">Digital Histology</a>, Virginia Commonwealth University (A. S. Pakurar, J. W. Bigbee), licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>, adapted (see <a href="ATTRIBUTION.md">ATTRIBUTION</a>); some images and the SecondLook review slides (M. Hortsch) from the University of Michigan under the same licence; further images from Wikimedia Commons and the Human Protein Atlas, each with its own licence and credit under the image. The images, labels and adapted descriptions are shared under the same licence. Code: GNU AGPL 3.0. Part of a set with the <a href="https://hesham977.github.io/Anatomy-Atlas/">3D Anatomy Atlas</a> and the <a href="https://hesham977.github.io/Virtual-Embryology-Atlas/">Virtual Embryology Atlas</a>. Question bank and clinical cases: original material written for this atlas. Free, non-commercial educational use; not a diagnostic tool.</p>
     <p><b>Original scientific content: all rights reserved.</b> Free to use on this website for personal study. Any copying, re-hosting, modification, sale or AI training use needs prior written permission: <a href="mailto:hesham9770@gmail.com">hesham9770@gmail.com</a>. The program code is <a href="LICENSE">GNU AGPL 3.0</a> and third-party material keeps its own licence. See <a href="LICENSE">LICENSE</a>.</p>
   </footer>
 </aside>
@@ -91,7 +91,7 @@
 <section id="histoView">
   <div id="hGal"></div>
   <div id="hViewer" hidden>
-    <div id="hTop"><button id="hBack" class="icon" data-i18n-title="h_back"><svg viewBox="0 0 24 24"><path d="M4 5h6v6H4zM14 5h6v6h-6zM4 15h6v6H4zM14 15h6v6h-6z"/></svg></button><div id="hTitle"></div><span id="hPos"></span>
+    <div id="hTop"><button id="hBack" class="icon" data-i18n-title="h_back"><svg viewBox="0 0 24 24"><path d="M4 5h6v6H4zM14 5h6v6h-6zM4 15h6v6H4zM14 15h6v6h-6z"/></svg></button><div id="hTitle"></div><div id="hNmBar" hidden><button id="hTest" data-i18n="h_test">Test yourself</button></div><span id="hPos"></span>
       <button id="hPrev" class="icon" data-i18n-title="h_prev"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button><button id="hNext" class="icon" data-i18n-title="h_next"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button></div>
     <canvas id="hCv" aria-label="Histology image"></canvas>
     <div id="hZoom"><button id="hZin" class="icon">+</button><button id="hZout" class="icon">&minus;</button></div>
@@ -125,8 +125,8 @@
   </div>
 </section>
 
-<script type="module" src="site.js?v=ui47"></script>
-<script type="module" src="qbank.js?v=ui47"></script>
-<script type="module" src="stats.js?v=ui47"></script>
+<script type="module" src="site.js?v=ui48"></script>
+<script type="module" src="qbank.js?v=ui48"></script>
+<script type="module" src="stats.js?v=ui48"></script>
 </body>
 </html>

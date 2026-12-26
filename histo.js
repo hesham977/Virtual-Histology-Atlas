@@ -1,18 +1,18 @@
 /* Histology atlas: labelled light and electron micrographs, by chapter, with on-demand labels.
    Images, labels and descriptions: Digital Histology (Virginia Commonwealth University; A. S. Pakurar and J. W. Bigbee),
    CC BY-NC-SA 4.0, adapted (resized, labels repacked); plus Michigan SecondLook Histology (M. Hortsch, University of Michigan), CC BY-NC-SA 4.0, adapted. Website-only material (data-histo/): not part of the offline app. */
-import { t } from './i18n.js?v=ui47';
+import { t } from './i18n.js?v=ui48';
 
 const $ = (s) => document.querySelector(s);
-const DIR = 'data-histo/', VER = 'h24';
+const DIR = 'data-histo/', VER = 'h24', JV = 'ui48';     // pictures keep their version; texts and names have their own
 const esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const SECS = ['basics', 'cells', 'tissues', 'organs'];
 let IDX = null;
 const CH = {};                                 // loaded chapter files
-const S = { ch: null, i: -1, list: null, on: new Set(), all: false, hover: -1, zoom: 1, px: 0, py: 0, quiz: null, score: [0, 0], q: '', mod: '' };
+const S = { ch: null, i: -1, list: null, on: new Set(), all: false, hover: -1, zoom: 1, px: 0, py: 0, quiz: null, score: [0, 0], q: '', mod: '', test: false, rev: new Set(), nh: -1 };
 let cv, g, img = null, spr = null, sprData = null, raf = 0, started = false;
 
-const get = async (f) => { const r = await fetch(`${DIR}${f}?v=${VER}`); if (!r.ok) throw new Error(`${f}: ${r.status}`); return r; };
+const get = async (f) => { const r = await fetch(`${DIR}${f}?v=${JV}`); if (!r.ok) throw new Error(`${f}: ${r.status}`); return r; };
 const chap = async (id) => CH[id] || (CH[id] = await (await get(`${id}.json`)).json());
 const loadImg = (src) => new Promise((ok, no) => { const im = new Image(); im.decoding = 'async'; im.onload = () => ok(im); im.onerror = () => no(new Error(src)); im.src = src; });
 
@@ -142,7 +142,7 @@ function search(q) {
 async function openImage(cid, n, keepQuiz) {
   if (!keepQuiz) stopQuiz(true);
   const C = await chap(cid), it = C.items[n];
-  S.ch = cid; S.i = n; S.on.clear(); S.hover = -1; markNav();
+  S.ch = cid; S.i = n; S.on.clear(); S.hover = -1; S.rev.clear(); S.nh = -1; markNav(); testBar(it);
   $('#hGal').hidden = true; $('#hViewer').hidden = false; $('#hBusy').hidden = false;
   const c = IDX.chapters.find(x => x.id === cid);
   $('#hTitle').innerHTML = `<small>${esc(c.name)} › ${esc(it.topic)}${it.sub ? ' › ' + esc(it.sub) : ''}</small><b>${esc(it.t)}</b>`;
@@ -201,7 +201,7 @@ function draw() {
     g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, cv.width, cv.height);
     const B = base(); g.imageSmoothingQuality = 'high';
     g.drawImage(img, B.x, B.y, img.width * B.s, img.height * B.s);
-    const it = CH[S.ch]?.items[S.i]; if (!spr || !it) return;
+    const it = CH[S.ch]?.items[S.i]; if (it) covers(it, B); if (!spr || !it) return;
     const show = (k) => shown(it.labels[k], k) || S.hover === k || (S.quiz && S.quiz.k === k);
     it.labels.forEach((L, k) => {
       if (!show(k)) return;
@@ -219,6 +219,25 @@ function draw() {
       g.strokeStyle = 'rgba(255,255,255,.95)'; g.strokeText(L.t, x, y); g.fillStyle = '#10131c'; g.fillText(L.t, x, y);
     });
   });
+}
+/* self-test on pictures whose names are printed in them: the names are covered and shown again one by one */
+function testBar(it) { $('#hNmBar').hidden = !it.hid; $('#hTest').classList.toggle('on', S.test); $('#hDesc').classList.toggle('veil', S.test && !!it.hid); }
+function covers(it, B) {
+  if (!S.test || !it.hid) return;
+  const d = cv.width / (cv.getBoundingClientRect().width || 1);
+  g.font = `800 ${12 * d}px system-ui,sans-serif`; g.textBaseline = 'middle'; g.textAlign = 'center';
+  it.hid.forEach((b, k) => {
+    if (S.rev.has(k)) return;
+    const x = B.x + b[0] / 1000 * img.width * B.s, y = B.y + b[1] / 1000 * img.height * B.s, w = (b[2] - b[0]) / 1000 * img.width * B.s, h = (b[3] - b[1]) / 1000 * img.height * B.s;
+    g.beginPath(); if (g.roundRect) g.roundRect(x, y, w, h, Math.min(5 * d, h / 3)); else g.rect(x, y, w, h);
+    g.fillStyle = S.nh === k ? '#e4c07e' : '#c9974a'; g.fill(); g.lineWidth = d; g.strokeStyle = '#5b3d0d'; g.stroke();
+    if (h > 9 * d) { g.fillStyle = '#2a1d07'; g.fillText('?', x + w / 2, y + h / 2 + 0.5 * d); }
+  });
+}
+function coverAt(ev) {
+  const it = CH[S.ch]?.items[S.i]; if (!it || !img || !S.test || !it.hid) return -1;
+  const r = cv.getBoundingClientRect(), d = cv.width / r.width, B = base(), u = ((ev.clientX - r.left) * d - B.x) / (img.width * B.s) * 1000, v = ((ev.clientY - r.top) * d - B.y) / (img.height * B.s) * 1000, e = 6;
+  return it.hid.findIndex((q, k) => !S.rev.has(k) && u > q[0] - e && u < q[2] + e && v > q[1] - e && v < q[3] + e);
 }
 function hit(ev) {   // which label's arrow or outline is under the pointer (only labels currently shown)
   if (!sprData || S.quiz || !CH[S.ch]?.items[S.i]) return -1;
@@ -243,6 +262,8 @@ function wire() {
     const dpr = cv.width / cv.getBoundingClientRect().width;
     if (pinch && pts.size === 2) { const [a, b] = [...pts.values()]; S.zoom = Math.max(1, Math.min(12, pinch.z * Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY) / pinch.d)); draw(); return; }
     if (drag) { S.px = drag.px + (e.clientX - drag.x) * dpr; S.py = drag.py + (e.clientY - drag.y) * dpr; cv.style.cursor = 'grabbing'; draw(); return; }
+    const nk = coverAt(e); if (nk !== S.nh) { S.nh = nk; draw(); }
+    if (nk >= 0) { $('#hTip').hidden = true; cv.style.cursor = 'pointer'; return; }
     const k = hit(e), tip = $('#hTip');
     if (k >= 0) { const L = CH[S.ch]?.items[S.i].labels[k]; tip.textContent = L.t; tip.hidden = false; const r = $('#histoView').getBoundingClientRect(); tip.style.left = `${e.clientX - r.left + 14}px`; tip.style.top = `${e.clientY - r.top + 14}px`; cv.style.cursor = 'help'; }
     else { tip.hidden = true; cv.style.cursor = 'grab'; }
@@ -260,6 +281,10 @@ function wire() {
   }, { passive: false });
   cv.addEventListener('dblclick', () => { S.zoom = 1; S.px = 0; S.py = 0; draw(); });
   new ResizeObserver(() => { if (img && !$('#hViewer').hidden) { const z = S.zoom, x = S.px, y = S.py; fit(); S.zoom = z; S.px = x; S.py = y; draw(); } }).observe(cv);
+  let at = null;
+  cv.addEventListener('pointerdown', (e) => { at = [e.clientX, e.clientY]; });
+  cv.addEventListener('click', (e) => { if (!at || Math.hypot(e.clientX - at[0], e.clientY - at[1]) > 6) return; const k = coverAt(e); if (k >= 0) { S.rev.add(k); S.nh = -1; draw(); } });
+  $('#hTest').onclick = () => { S.test = !S.test; S.nh = -1; S.rev.clear(); testBar(CH[S.ch].items[S.i]); draw(); };
   $('#hBack').onclick = () => S.mod ? modGallery(S.mod) : S.q ? search(S.q) : S.ch ? gallery(S.ch) : home();
   $('#hPrev').onclick = () => step(-1); $('#hNext').onclick = () => step(1);
   $('#hZin').onclick = () => { S.zoom = Math.min(12, S.zoom * 1.4); draw(); };

@@ -78,3 +78,6 @@ Notes and tables of the lectures: original text written for this atlas, © 2026 
 ## Checking
 
 - ui46: a random sample of 300 items (200 pictures with their arrows, 60 questions, 40 lecture topics) was checked item by item; doubtful points were looked up in Junqueira 17e. Four corrections: the arrow to the capsule of a lymph node, a bronchus labeled as bronchioles, the thickness of paraffin sections (3–10 µm) and the comparison of dentin and cementum with bone.
+
+## Self-test (ui48)
+On 196 pictures the names are printed in the original picture. The covers of the self-test only lie over these names; the pictures are unchanged. Names with arrows were added to 16 further pictures for this atlas.
