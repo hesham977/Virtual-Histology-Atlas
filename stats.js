@@ -16,9 +16,25 @@ function render(d) {
     <span title="${t('st_visitors')}"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 4 6"/></svg>${n(last.visitors)}</span>`;
   el.hidden = false;
 }
+// App Check is initialized before Firebase services; enforcement is not enabled here.
+async function setupAppCheck(fb) {
+  try {
+    const { initializeAppCheck, ReCaptchaEnterpriseProvider } = await import(`${CDN}/firebase-app-check.js`);
+    initializeAppCheck(fb, {
+      provider: new ReCaptchaEnterpriseProvider('6LdXdVEuAAAAAADlDiCP3gQQD7WsZhkt9vnAIm2a'),
+      isTokenAutoRefreshEnabled: true
+    });
+  } catch {
+    // Keep the atlas available if the attestation library cannot load.
+    console.warn('App Check initialization unavailable.');
+  }
+}
+
 async function boot() {
   const [app, F] = await Promise.all([import(`${CDN}/firebase-app.js`), import(`${CDN}/firebase-firestore.js`)]);
-  const db = F.getFirestore(app.initializeApp(firebaseConfig));
+  const fb = app.initializeApp(firebaseConfig);
+  await setupAppCheck(fb);
+  const db = F.getFirestore(fb);
   const ref = F.doc(db, 'stats', PAGE);
   const firstTime = !storeGet(KEY);
   try {
