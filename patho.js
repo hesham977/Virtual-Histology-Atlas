@@ -1,12 +1,14 @@
 /* Normal and pathology: each picture of a disease beside the normal tissue of the atlas, with the differences and a test.
    Texts, comparisons and named points: original, written for this atlas (data-patho/). Pictures: open licences, credit under each one. */
-import { t } from './i18n.js?v=ui49';
+import { t } from './i18n.js?v=ui51';
 
 const $ = (s) => document.querySelector(s), VER = 'p1', DIR = 'data-patho/', HV = 'h24', JV = 'ui48', HD = 'data-histo/';
 const esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const J = {}, json = (u) => J[u] ||= fetch(u).then(r => { if (!r.ok) throw new Error(`${u}: ${r.status}`); return r.json(); }).catch(e => { delete J[u]; throw e; });
 const pic = (u) => new Promise((ok, no) => { const m = new Image(); m.onload = () => ok(m); m.onerror = () => no(new Error(u)); m.src = u; });
-let D = null, cur = -1, names = innerWidth > 760, test = false, sc = [0, 0], tr = 0, N = null, on = new Set(), root = null, order = [];
+/* names stay hidden until the pointer touches a structure; the choice of the reader is kept and is shared by the four atlases */
+const allNames = () => { try { return localStorage.getItem('atlas.names') === 'all'; } catch { return false; } }, keepNames = (on) => { try { localStorage.setItem('atlas.names', on ? 'all' : 'hover'); } catch { /* storage blocked */ } };
+let D = null, cur = -1, names = allNames(), test = false, sc = [0, 0], tr = 0, N = null, on = new Set(), root = null, order = [];
 
 function build() {
   root = document.createElement('section'); root.id = 'pv'; root.hidden = true; document.body.appendChild(root);
@@ -15,7 +17,7 @@ function build() {
     <div id="pvG"></div>
     <div id="pvB"><figure id="pvL"><figcaption></figcaption><div class="pw"><canvas></canvas></div><div class="pc"></div></figure><figure id="pvR"><figcaption></figcaption><div class="pw"><div class="pi"><img alt=""><div class="pd"></div></div></div><div class="pc"></div></figure><div id="pvTx"></div></div>`;
   $('#pvAll').onclick = grid; $('#pvX').onclick = close; $('#pvP').onclick = () => step(-1); $('#pvN').onclick = () => step(1);
-  $('#pvNm').onclick = () => { names = !names; on.clear(); bar(); paint(); };
+  $('#pvNm').onclick = () => { names = !names; keepNames(names); on.clear(); bar(); paint(); };
   $('#pvQz').onclick = () => { test = !test; sc = [0, 0]; if (test) { order = D.items.map((_, i) => i).sort(() => Math.random() - 0.5); show(order[0]); } else show(cur < 0 ? 0 : cur); };
   for (const f of ['#pvL', '#pvR']) $(f + ' .pw').onclick = () => { $('#pvB').classList.toggle(f === '#pvL' ? 'bigL' : 'bigR'); $('#pvB').classList.remove(f === '#pvL' ? 'bigR' : 'bigL'); size(); };
   new ResizeObserver(size).observe($('#pvB'));

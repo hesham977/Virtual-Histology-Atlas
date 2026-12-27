@@ -20,6 +20,7 @@ const ORDER = ['en', 'fr', 'es', 'pt', 'de', 'ar', 'zh', 'ja', 'ko', 'hi'];
 
 // key: [en, fr, es, pt, de, ar, zh, ja, ko, hi]
 const D = {
+  m3_btn: ['3D models', 'Modèles 3D', 'Modelos 3D', 'Modelos 3D', '3D-Modelle', 'نماذج ثلاثية الأبعاد', '3D 模型', '3D モデル', '3D 모형', '3D मॉडल'],
   brand: ['3D Anatomy Atlas', 'Atlas d\'anatomie 3D', 'Atlas de anatomía 3D', 'Atlas de anatomia 3D', '3D-Anatomieatlas', 'أطلس التشريح ثلاثي الأبعاد', '3D 解剖图谱', '3D 解剖アトラス', '3D 해부학 아틀라스', '3D शरीर-रचना एटलस'],
   sub_male: ['Adult male reference', 'Référence : homme adulte', 'Referencia: hombre adulto', 'Referência: homem adulto', 'Referenz: erwachsener Mann', 'مرجع: ذكر بالغ', '参考：成年男性', '基準：成人男性', '기준: 성인 남성', 'संदर्भ: वयस्क पुरुष'],
   sub_female: ['Adult female reference (partial)', 'Référence : femme adulte (partielle)', 'Referencia: mujer adulta (parcial)', 'Referência: mulher adulta (parcial)', 'Referenz: erwachsene Frau (teilweise)', 'مرجع: أنثى بالغة (جزئي)', '参考：成年女性（部分）', '基準：成人女性（一部）', '기준: 성인 여성(일부)', 'संदर्भ: वयस्क महिला (आंशिक)'],

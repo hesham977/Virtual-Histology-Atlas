@@ -2,15 +2,15 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-y+AzcWoezivxPvmF5UxkTAwZ/QKKiT0Rylkb2d655Xo=' https://www.gstatic.com/firebasejs/11.0.2/; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self'; font-src 'self'; connect-src 'self' https://firestore.googleapis.com; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-5wA3Z8E0Y0OTGN2sJH6JJETuF5CYTp6eGDxFbK0Gl1s=' 'sha256-y+AzcWoezivxPvmF5UxkTAwZ/QKKiT0Rylkb2d655Xo=' https://www.gstatic.com/firebasejs/11.0.2/; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self'; font-src 'self'; connect-src 'self' https://firestore.googleapis.com; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Virtual Histology Atlas</title>
 <script src="guard.js?v=1"></script>
 <meta name="description" content="Free virtual histology atlas: 4,370 light and electron micrographs of cells, tissues and organ systems, with on-demand labels, zoom and self-tests, in 10 languages.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23161719'/%3E%3Cpath d='M9 23 23 9' stroke='%23e7c98f' stroke-width='3.2' stroke-linecap='round'/%3E%3Ccircle cx='8' cy='21' r='2.6' fill='%23e7c98f'/%3E%3Ccircle cx='11' cy='24' r='2.6' fill='%23e7c98f'/%3E%3Ccircle cx='21' cy='8' r='2.6' fill='%23e7c98f'/%3E%3Ccircle cx='24' cy='11' r='2.6' fill='%23e7c98f'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=ui49">
-<link rel="stylesheet" href="site.css?v=ui49">
+<link rel="stylesheet" href="style.css?v=ui51">
+<link rel="stylesheet" href="site.css?v=ui51">
 <script>try{var th=localStorage.getItem('atlas.theme');if(th)document.documentElement.dataset.theme=th}catch(e){}</script>
 <meta name="author" content="Prof. Hesham N. Mustafa">
 <meta name="copyright" content="© 2026 Prof. Hesham N. Mustafa. Original scientific content: all rights reserved.">
@@ -18,7 +18,11 @@
 <link rel="license" href="LICENSE">
 <link rel="stylesheet" href="protect.css?v=1">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Virtual Histology Atlas", "url": "https://hesham977.github.io/Virtual-Histology-Atlas/", "author": {"@type": "Person", "name": "Prof. Hesham N. Mustafa", "identifier": "https://orcid.org/0000-0003-1188-2187"}, "copyrightHolder": {"@type": "Person", "name": "Prof. Hesham N. Mustafa"}, "copyrightYear": 2026, "license": "https://hesham977.github.io/Virtual-Histology-Atlas/LICENSE", "isAccessibleForFree": true}</script>
-<link rel="stylesheet" href="phone.css?v=ui50">
+<link rel="stylesheet" href="phone.css?v=ui51">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.min.js", "three/addons/": "./vendor/addons/" } }
+</script>
+<link rel="stylesheet" href="m3d/m3d.css?v=ui51">
 </head>
 <body class="rad histoSite">
 <header id="top">
@@ -40,6 +44,7 @@
     <button id="goLm" class="b3d go gar" data-i18n-title="m_lm"><svg viewBox="0 0 24 24"><path d="M6 20h12M9 20a7 7 0 0 0 5-12M8 15h6M10.500 3.500l3.500 2-4 7-3.500-2z"/></svg><span data-i18n="b_lm">L/M</span><i></i></button>
     <button id="goSt" class="b3d go ame"><svg viewBox="0 0 24 24"><path d="M12 3.500c3 4 5.500 6.500 5.500 10a5.500 5.500 0 0 1-11 0c0-3.500 2.500-6 5.500-10z"/></svg><span data-i18n="b_stains">Stains</span><i></i></button>
     <button id="goPr" class="b3d go eme"><svg viewBox="0 0 24 24"><path d="M3 8h18v8H3zM7 8v8M10 12h7"/></svg><span data-i18n="b_prep">Tissue preparation</span><i></i></button>
+    <button id="goM3" class="b3d sap"><svg viewBox="0 0 24 24"><path d="M12 3 4 7.500v9L12 21l8-4.500v-9zM4 7.500l8 4.500 8-4.500M12 12v9"/></svg><span data-i18n="m3_btn">3D models</span><i>6</i></button>
     <button id="goPt" class="b3d cop pt"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="8" height="14" rx="1.500"/><rect x="13" y="5" width="8" height="14" rx="1.500"/><circle cx="17" cy="11" r="1.600"/></svg><span data-i18n="p_btn">Pathology</span><i>57</i></button>
     <button id="goQb" class="b3d tea"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.2 9.3a2.9 2.9 0 1 1 4.2 2.6c-.9.5-1.4 1-1.4 2M12 17.2v.1"/></svg><span data-i18n="mode_mcq">Question bank</span><i>416</i></button>
     <button id="goCs" class="b3d cop"><svg viewBox="0 0 24 24"><path d="M6 3H4.5v5a4.5 4.5 0 0 0 9 0V3H12M9 12.500V15a5 5 0 0 0 10 0v-1.500"/><circle cx="19" cy="11" r="2.300"/></svg><span data-i18n="mode_case">Clinical cases</span><i>41</i></button>
@@ -93,7 +98,7 @@
 <section id="histoView">
   <div id="hGal"></div>
   <div id="hViewer" hidden>
-    <div id="hTop"><button id="hBack" class="icon" data-i18n-title="h_back"><svg viewBox="0 0 24 24"><path d="M4 5h6v6H4zM14 5h6v6h-6zM4 15h6v6H4zM14 15h6v6h-6z"/></svg></button><div id="hTitle"></div><div id="hNmBar" hidden><button id="hTest" data-i18n="h_test">Test yourself</button></div><span id="hPos"></span>
+    <div id="hTop"><button id="hBack" class="icon" data-i18n-title="h_back"><svg viewBox="0 0 24 24"><path d="M4 5h6v6H4zM14 5h6v6h-6zM4 15h6v6H4zM14 15h6v6h-6z"/></svg></button><div id="hTitle"></div><div id="hNmBar" hidden><button id="hPrint">Names</button><button id="hTest" data-i18n="h_test">Test yourself</button></div><span id="hPos"></span>
       <button id="hPrev" class="icon" data-i18n-title="h_prev"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button><button id="hNext" class="icon" data-i18n-title="h_next"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button></div>
     <canvas id="hCv" aria-label="Histology image"></canvas>
     <div id="hZoom"><button id="hZin" class="icon">+</button><button id="hZout" class="icon">&minus;</button></div>
@@ -127,10 +132,11 @@
   </div>
 </section>
 
-<script type="module" src="site.js?v=ui49"></script>
-<script type="module" src="qbank.js?v=ui49"></script>
-<script type="module" src="patho.js?v=ui49"></script>
-<script type="module" src="stats.js?v=ui49"></script>
-<script type="module" src="phone.js?v=ui50"></script>
+<script type="module" src="site.js?v=ui51"></script>
+<script type="module" src="qbank.js?v=ui51"></script>
+<script type="module" src="patho.js?v=ui51"></script>
+<script type="module" src="m3d/open.js?v=ui51"></script>
+<script type="module" src="stats.js?v=ui51"></script>
+<script type="module" src="phone.js?v=ui51"></script>
 </body>
 </html>

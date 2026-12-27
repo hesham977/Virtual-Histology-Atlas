@@ -144,3 +144,7 @@ The 57 pathology pictures in `data-patho/` come from Wikimedia Commons. All were
 - Invasive ductal carcinoma of the breast: Mikael Häggström, CC0, <https://commons.wikimedia.org/wiki/File:Histopathology_of_invasive_ductal_carcinoma_of_the_breast.jpg>
 
 The question bank has 416 questions; 96 were added in ui49.
+
+## 3D models (ui51)
+
+`data-m3d/`: lung alveoli, liver lobule, intestinal wall, nephron, cochlea and organ of Corti. Schematic models made for this atlas by Prof. Hesham N. Mustafa; all rights reserved. `vendor/`: three.js, MIT licence (`vendor/LICENSE-three.txt`).

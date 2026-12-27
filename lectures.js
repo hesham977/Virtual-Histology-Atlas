@@ -1,6 +1,6 @@
 /* Lectures: the topics of the histology course as ready pictures with coloured names, notes and tables.
    Notes and tables: original text written for this atlas (data-les/). Pictures: the images of the atlas, each with its own licence and credit. */
-import { t } from './i18n.js?v=ui49';
+import { t } from './i18n.js?v=ui51';
 
 const $ = (s) => document.querySelector(s);
 const VER = 'l5', HV = 'h24', HD = 'data-histo/', LD = 'data-les/';
@@ -9,7 +9,7 @@ const esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;
 const rich = (x) => esc(x).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
 const JS = {}, json = (u) => JS[u] ||= fetch(u).then(r => { if (!r.ok) throw new Error(`${u}: ${r.status}`); return r.json(); }).catch(e => { delete JS[u]; throw e; });
 const pic = (src) => new Promise((ok, no) => { const im = new Image(); im.decoding = 'async'; im.onload = () => ok(im); im.onerror = () => no(new Error(src)); im.src = src; });
-let IDX = null, TH = null, cur = null, names = true, card = true, tr = 0, cv, g, V = { z: 1, x: 0, y: 0 }, im = null, LB = [], QA = null, solo = -1, hov = -1, raf = 0;
+let IDX = null, TH = null, cur = null, names = false, card = true, DOT = [], tr = 0, cv, g, V = { z: 1, x: 0, y: 0 }, im = null, LB = [], QA = null, solo = -1, hov = -1, raf = 0;
 
 const index = async () => IDX ||= await json(`${LD}index.json?v=${VER}`);
 const lec = (l) => json(`${LD}${IDX[l].id}.json?v=${VER}`);
@@ -94,11 +94,21 @@ function paintCard() {
 
 /* ---------------------------------------------------------------- picture and names */
 const phone = () => innerWidth <= 760;
+/* names stay hidden until the pointer touches a structure; the choice of the reader is kept and is shared by the four atlases */
+const allNames = () => { try { return localStorage.getItem('atlas.names') === 'all'; } catch { return false; } }, keepNames = (on) => { try { localStorage.setItem('atlas.names', on ? 'all' : 'hover'); } catch { /* storage blocked */ } };
+names = allNames();
 function paintNames() {
   const el = $('#lesNm'); el.innerHTML = LB.map((o, n) => `<button data-n="${n}" class="${o.m ? 'mk' : ''}"${o.m ? ' title="Touch the name to see its place"' : ''}><i style="--c:${o.c}"></i>${esc(o.t)}</button>`).join('');
   $('#lesNames').classList.toggle('on', names);
 }
 const vis = (n) => names && (solo >= 0 ? solo === n : !LB[n].m || hov === n), line = (n) => names && (solo >= 0 ? solo === n : true);
+// the one name under the pointer, with its arrow or outline
+function hint([n, X, Y], x0, y0, s, W) {
+  const o = LB[n], L = o.L; if (o.cv) g.drawImage(o.cv, x0 + L.x * s, y0 + L.y * s, L.w * s, L.h * s);
+  g.beginPath(); g.arc(X, Y, 5.5, 0, 7); g.fillStyle = o.c; g.fill(); g.lineWidth = 2; g.strokeStyle = '#000'; g.stroke();
+  g.font = '650 14px system-ui,sans-serif'; g.textBaseline = 'middle'; g.textAlign = 'left'; const m = Math.min(W - 24, g.measureText(o.t).width), bw = m + 16, l = Math.max(4, Math.min(W - bw - 4, X + 12)), t = Y > 44 ? Y - 40 : Y + 14; g.beginPath(); if (g.roundRect) g.roundRect(l, t, bw, 28, 8); else g.rect(l, t, bw, 28); g.fillStyle = 'rgba(18,19,23,.94)'; g.fill(); g.lineWidth = 1.2; g.strokeStyle = o.c; g.stroke(); g.fillStyle = '#fff'; g.fillText(o.t, l + 8, t + 14.5, m);
+}
+function near(e, r) { const b = cv.getBoundingClientRect(), x = e.clientX - b.left, y = e.clientY - b.top; let k = -1, m = r * r; for (const [n, X, Y] of DOT) { const d = (X - x) ** 2 + (Y - y) ** 2; if (d < m) { m = d; k = n; } } return k; }
 function draw() { cancelAnimationFrame(raf); raf = requestAnimationFrame(paint); }
 function paint() {
   if (!im || !cur) return;
@@ -107,7 +117,9 @@ function paint() {
   $('#lesNm').hidden = !any; $('#lesNm').classList.toggle('ph', ph); const HP = ph && any ? H - $('#lesNm').offsetHeight - 4 : H, s = Math.min((W - 2 * side) / im.width, HP / im.height) * V.z, w = im.width * s, h = im.height * s, x0 = (W - w) / 2 + V.x, y0 = (HP - h) / 2 + V.y;
   g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H); g.save(); g.beginPath(); g.rect(side, 0, W - 2 * side, H); g.clip(); g.imageSmoothingQuality = 'high'; g.drawImage(im, x0, y0, w, h);
   if (QA && names) for (const L of QA[0]) g.drawImage(QA[1], L.sx, L.sy, L.sw, L.sh, x0 + L.x * s, y0 + L.y * s, L.w * s, L.h * s);   // question slides keep their written answers
-  LB.forEach((o, n) => { if (!vis(n) || !o.cv) return; const L = o.L; g.globalAlpha = hov >= 0 && hov !== n ? 0.18 : 1; if (!o.m) { g.shadowColor = 'rgba(0,0,0,.95)'; g.shadowBlur = 3 * dpr; } g.drawImage(o.cv, x0 + L.x * s, y0 + L.y * s, L.w * s, L.h * s); g.shadowBlur = 0; }); g.globalAlpha = 1; g.restore();
+  LB.forEach((o, n) => { if (!vis(n) || !o.cv) return; const L = o.L; g.globalAlpha = hov >= 0 && hov !== n ? 0.18 : 1; if (!o.m) { g.shadowColor = 'rgba(0,0,0,.95)'; g.shadowBlur = 3 * dpr; } g.drawImage(o.cv, x0 + L.x * s, y0 + L.y * s, L.w * s, L.h * s); g.shadowBlur = 0; }); g.globalAlpha = 1;
+  DOT = []; if (!names) { LB.forEach((o, n) => { const p = o.pts[0]; if (!p) return; const X = x0 + p[0] * w, Y = y0 + p[1] * h; if (X < 2 || Y < 2 || X > W - 2 || Y > HP - 2) return; DOT.push([n, X, Y]); if (n === hov) return; g.beginPath(); g.arc(X, Y, 4, 0, 7); g.fillStyle = o.c; g.fill(); g.lineWidth = 1.6; g.strokeStyle = 'rgba(0,0,0,.75)'; g.stroke(); }); const q = DOT.find(d => d[0] === hov); if (q) hint(q, x0, y0, s, W); }
+  g.restore();
   const box = $('#lesNm'), B = [...box.children], sv = $('#lesLn');
   B.forEach((b, n) => { b.classList.toggle('off', !vis(n) && !LB[n].m); b.classList.toggle('on', solo === n || hov === n); });
   if (!any || ph) { sv.innerHTML = ''; B.forEach(b => { b.style.cssText = ''; }); return; }
@@ -134,7 +146,7 @@ export function init() {
   cv = $('#lesCv'); g = cv.getContext('2d'); const fail = (e) => console.error(e);
   $('#lesOpen').onclick = () => menu().catch(fail); $('#lesPick').onclick = () => menu().catch(fail); $('#lesX').onclick = close;
   $('#lesPrev').onclick = () => step(-1); $('#lesNext').onclick = () => step(1); $('#lesTopic').onchange = (e) => go(cur.l, +e.target.value);
-  $('#lesNames').onclick = () => { names = !names; solo = -1; $('#lesNames').classList.toggle('on', names); draw(); };
+  $('#lesNames').onclick = () => { names = !names; keepNames(names); solo = hov = -1; $('#lesNames').classList.toggle('on', names); draw(); };
   $('#lesFacts').onclick = () => { card = !card; paintCard(); };
   $('#lesStrip').onclick = (e) => { const k = e.target.dataset?.k; if (k) show(+k); };
   $('#lesMenu').onclick = (e) => { const b = e.target.closest('button'); if (e.target.id === 'lesMenu' || b?.id === 'lesMenuX') return hideMenu(); if (b?.dataset.to) return $('#lesS' + b.dataset.to).scrollIntoView({ block: 'start', behavior: 'smooth' }); if (b?.dataset.go) { const [l, i] = b.dataset.go.split('|'); go(+l, +i).catch(fail); } };
@@ -144,7 +156,10 @@ export function init() {
   const P = new Map(); let pd = 0;
   cv.addEventListener('pointerdown', (e) => { cv.setPointerCapture(e.pointerId); P.set(e.pointerId, [e.clientX, e.clientY]); pd = 0; });
   cv.addEventListener('pointermove', (e) => { const a = P.get(e.pointerId); if (!a) return; if (P.size === 1 && V.z > 1) { V.x += e.clientX - a[0]; V.y += e.clientY - a[1]; draw(); } P.set(e.pointerId, [e.clientX, e.clientY]); if (P.size === 2) { const [p, q] = [...P.values()], d = Math.hypot(p[0] - q[0], p[1] - q[1]), r = cv.getBoundingClientRect(); if (pd) zoom(d / pd, (p[0] + q[0]) / 2 - r.left, (p[1] + q[1]) / 2 - r.top); pd = d; } });
-  const up = (e) => { P.delete(e.pointerId); pd = 0; }; cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
+  cv.addEventListener('pointermove', (e) => { if (names || P.size) return; const k = near(e, 20); cv.style.cursor = k >= 0 ? 'pointer' : ''; if (k !== hov) { hov = k; draw(); } });
+  cv.addEventListener('pointerleave', () => { if (!names && hov >= 0 && !P.size) { hov = -1; draw(); } });
+  let dn0 = null; cv.addEventListener('pointerdown', (e) => { dn0 = [e.clientX, e.clientY]; });
+  const up = (e) => { if (!names && e.type === 'pointerup' && dn0 && Math.hypot(e.clientX - dn0[0], e.clientY - dn0[1]) < 6) { hov = near(e, 28); draw(); } P.delete(e.pointerId); pd = 0; }; cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
   cv.addEventListener('wheel', (e) => { e.preventDefault(); const r = cv.getBoundingClientRect(); zoom(Math.exp(-e.deltaY * 0.0015), e.clientX - r.left, e.clientY - r.top); }, { passive: false });
   cv.addEventListener('dblclick', () => { V = { z: 1, x: 0, y: 0 }; draw(); });
   new ResizeObserver(draw).observe($('#lesStage'));
