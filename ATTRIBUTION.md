@@ -148,3 +148,7 @@ The question bank has 416 questions; 96 were added in ui49.
 ## 3D models (ui51)
 
 `data-m3d/`: lung alveoli, liver lobule, intestinal wall, nephron, cochlea and organ of Corti. Schematic models made for this atlas by Prof. Hesham N. Mustafa; all rights reserved. `vendor/`: three.js, MIT licence (`vendor/LICENSE-three.txt`).
+
+## Additions of ui53
+
+3D models of the blood–air barrier and of the hepatic sinusoid, topics 11.22 (lung lobule, acinus and lymphatics, with its drawing `data-les/img/lung-lobule.webp`) and 12b.25 (portal canal, bile ductule and sublobular vein). Models and drawing were made for this atlas by formulas (`tools/m3d/`); they are schematic and not to scale between parts. All rights reserved. A part of a model can be opened by address, for example `#model=sinus.stel`; the 3D Anatomy Atlas uses these addresses.

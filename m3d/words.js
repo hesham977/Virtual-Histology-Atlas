@@ -1,5 +1,7 @@
 /* Words of the 3D models: [en, fr, es, pt, de, ar, zh, ja, ko, hi] */
-export const W = {"models":["Enlarged models","Modèles agrandis","Modelos ampliados","Modelos ampliados","Vergrößerte Modelle","نماذج مكبرة","放大模型","拡大モデル","확대 모형","बड़े किए गए मॉडल"],
+export const W = {"m_barrier":["Blood–air barrier","Barrière alvéolo-capillaire","Barrera hematogaseosa","Barreira hematoaérea","Blut-Luft-Schranke","الحاجز الدموي الهوائي","气血屏障","血液空気関門","혈액공기장벽","रक्त-वायु अवरोध"],
+  "m_sinus":["Hepatic sinusoid and hepatocytes","Sinusoïde hépatique et hépatocytes","Sinusoide hepático y hepatocitos","Sinusoide hepático e hepatócitos","Lebersinusoid und Hepatozyten","الجيباني الكبدي والخلايا الكبدية","肝血窦与肝细胞","肝類洞と肝細胞","간굴모세혈관과 간세포","यकृत साइनुसॉइड और यकृत कोशिकाएँ"],
+  "models":["Enlarged models","Modèles agrandis","Modelos ampliados","Modelos ampliados","Vergrößerte Modelle","نماذج مكبرة","放大模型","拡大モデル","확대 모형","बड़े किए गए मॉडल"],
   "close":["Close","Fermer","Cerrar","Fechar","Schließen","إغلاق","关闭","閉じる","닫기","बंद करें"],
   "sec_find":["Click on:","Cliquez sur :","Haz clic en:","Clique em:","Klicke auf:","اضغط على:","请点击：","クリック：","클릭:","क्लिक करें:"],
   "sec_names":["Names","Noms","Nombres","Nomes","Namen","الأسماء","名称","名称","이름","नाम"],

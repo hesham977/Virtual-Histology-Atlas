@@ -4,8 +4,8 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
-import { t, dn, tx } from './words-of.js?v=ui51';
-import * as nm from './names.js?v=ui51';
+import { t, dn, tx } from './words-of.js?v=ui53';
+import * as nm from './names.js?v=ui53';
 
 const NS = 'http://www.w3.org/2000/svg', ICON = { x: 'M6 6l12 12M18 6 6 18', eye: 'M2 12s4-6.500 10-6.500S22 12 22 12s-4 6.500-10 6.500S2 12 2 12zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z', all: 'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5' };
 const h = (tag, a = {}, ...kids) => { const e = document.createElement(tag); for (const k in a) if (k === 'cls') e.className = a[k]; else if (k.startsWith('on')) e[k] = a[k]; else e.setAttribute(k, a[k]); e.append(...kids); return e; };
@@ -22,6 +22,8 @@ export async function show(m, id) {
   menu = m; open = true; names = nm.all(); document.body.classList.add('sec'); if (!el || el.dataset.menu !== m.key) { if (el) { el.remove(); R.dispose(); } build(); } el.hidden = false; cancelAnimationFrame(raf); loop();
   await use(m.items.some((i) => i.id === id) ? id : m.items[0].id);
 }
+// opened from another atlas on one word: the part is shown and its card is open
+export function pickPart(k) { if (M?.byId?.has(k)) { pick = null; choose(k, true); } }
 export function close() { open = false; quiz = null; cancelAnimationFrame(raf); raf = 0; document.body.classList.remove('sec'); if (el) el.hidden = true; if (/^#(skin|model|xray|attach)=/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search); }
 
 function build() {
