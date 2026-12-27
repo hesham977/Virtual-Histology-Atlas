@@ -1,9 +1,8 @@
 /* Virtual Histology Atlas: page shell (language, theme, panel). The atlas itself is histo.js. */
-import { LANGS, t, initialLang, setLangCode, lang, applyStatic } from './i18n.js?v=ui51';
-import { openHisto, histoLang } from './histo.js?v=ui51';
-import { pathoLang } from './patho.js?v=ui51';
-import { lang as m3Lang } from './m3d/open.js?v=ui51';
-import { init as lecInit, lecLang } from './lectures.js?v=ui51';
+import { LANGS, t, initialLang, setLangCode, lang, applyStatic } from './i18n.js?v=ui52';
+import { openHisto, histoLang } from './histo.js?v=ui52';
+import { lang as m3Lang } from './m3d/open.js?v=ui52';
+import { init as lecInit, lecLang } from './lectures.js?v=ui52';
 
 const $ = (s) => document.querySelector(s);
 const FLAGS = {
@@ -25,7 +24,7 @@ function buildLangMenu() {
     if (L.id === 'la') continue;   // Latin only names structures in the 3D atlas
     const li = document.createElement('li'); li.dir = L.rtl ? 'rtl' : 'ltr'; li.className = L.id === lang() ? 'on' : '';
     li.innerHTML = `<span class="flag">${FLAGS[L.id]}</span><span></span>`; li.lastChild.textContent = L.name;
-    li.onclick = () => { ul.hidden = true; setLangCode(L.id); applyStatic(); buildLangMenu(); histoLang(); lecLang(); pathoLang(); m3Lang(); document.title = t('brand_histo'); };
+    li.onclick = () => { ul.hidden = true; setLangCode(L.id); applyStatic(); buildLangMenu(); histoLang(); lecLang(); m3Lang(); document.title = t('brand_histo'); };
     ul.appendChild(li);
   }
   $('#langFlag').innerHTML = FLAGS[lang()];
