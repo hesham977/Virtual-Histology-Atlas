@@ -1,5 +1,5 @@
 // Virtual Histology Atlas - (c) Prof. Hesham N. Mustafa - program code: AGPL-3.0
-/* Texts of the models added in version ui57 (cells, epithelium, glands, muscle, nerve). Shapes: tools/m3d/more.py and more2.py. All are schematic and not to scale. */
+/* Texts of the models added in version ui58 (cells, epithelium, glands, muscle, nerve). Shapes: tools/m3d/more.py and more2.py. All are schematic and not to scale. */
 const F = (d, y = 0, x = 0) => ({ v_front: [0, 4, d, x, y, -1], v_angle: [-32, 18, d * 1.05, x, y, -1] });
 export const MC = {
   cell: { key: 'm_cell', note: 'A secretory cell cut open. No single cell looks exactly like this: the organelles are drawn larger and fewer than they are.', views: { ...F(38), v_close: [0, 6, 18, -2, 1, 0] }, parts: {

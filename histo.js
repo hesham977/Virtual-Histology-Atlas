@@ -1,12 +1,13 @@
 /* Histology atlas: labelled light and electron micrographs, by chapter, with on-demand labels.
    Images, labels and descriptions: Digital Histology (Virginia Commonwealth University; A. S. Pakurar and J. W. Bigbee),
    CC BY-NC-SA 4.0, adapted (resized, labels repacked); plus Michigan SecondLook Histology (M. Hortsch, University of Michigan), CC BY-NC-SA 4.0, adapted. Website-only material (data-histo/): not part of the offline app. */
-import { t, lang } from './i18n.js?v=ui57';
-import { ar, expand, load as terms } from './terms.js?v=ui57';
-import { w } from './words2.js?v=ui57';
+import { t, lang } from './i18n.js?v=ui58';
+import { ar, expand, load as terms } from './terms.js?v=ui58';
+import { w } from './words2.js?v=ui58';
+import { store } from './store.js?v=ui58';
 
 const $ = (s) => document.querySelector(s);
-const DIR = 'data-histo/', VER = 'h24', JV = 'ui57';     // pictures keep their version; texts and names have their own
+const DIR = 'data-histo/', VER = 'h24', JV = 'ui58';     // pictures keep their version; texts and names have their own
 const esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 /* names stay hidden until the pointer touches a structure; the choice of the reader is kept and is shared by the four atlases */
 const allNames = () => { try { return localStorage.getItem('atlas.names') === 'all'; } catch { return false; } }, keepNames = (on) => { try { localStorage.setItem('atlas.names', on ? 'all' : 'hover'); } catch { /* storage blocked */ } };
@@ -81,7 +82,7 @@ function modGallery(m) {
 /* ---------------------------------------------------------------- gallery */
 const thumbStyle = (cid, n) => {
   const T = IDX.thumb, x = (n % T.cols) * T.w, y = Math.floor(n / T.cols) * T.h;
-  return `background-image:url(${DIR}thumb/${cid}.webp?v=ui57);background-position:-${x}px -${y}px`;
+  return `background-image:url(${DIR}thumb/${cid}.webp?v=ui58);background-position:-${x}px -${y}px`;
 };
 function tile(cid, n, title, sub) {
   const d = document.createElement('button'); d.className = 'hTile';
@@ -151,20 +152,21 @@ async function openImage(cid, n, keepQuiz) {
   $('#hGal').hidden = true; $('#hViewer').hidden = false; $('#hBusy').hidden = false;
   const c = IDX.chapters.find(x => x.id === cid);
   $('#hTitle').innerHTML = `<small>${esc(c.name)} › ${esc(it.topic)}${it.sub ? ' › ' + esc(it.sub) : ''}</small><b>${esc(it.t)}</b>`;
+  $('#hCv').setAttribute('role', 'img'); $('#hCv').setAttribute('aria-label', it.t);
   const L = S.mod ? modList(c, S.mod) : null;
   $('#hPos').textContent = L ? `${L.indexOf(n) + 1} / ${L.length}` : `${n + 1} / ${C.items.length}`;
   const credit = it.src === 'hpa' || it.src === 'gtex' || it.src === 'um' || it.src === 'oa' ? `${it.by}, ${t('h_adapted')}` : it.src === 'commons' ? `${it.by} · Wikimedia Commons${it.labels.length ? `, ${t('h_adapted')}` : ''}` : it.src === 'umsl' ? (it.by ? `${it.by} · ` : '') + t('h_cred_sl') : it.src === 'michigan' ? t('h_cred_um') : t('h_cred_vcu');
   $('#hDesc').innerHTML = `<p>${esc(it.desc)}</p><small>${esc(credit)} · ${!it.lic ? '<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>' : it.lu ? `<a href="${esc(it.lu)}" target="_blank" rel="noopener">${esc(it.lic)}</a>` : esc(it.lic)} · <a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(t('h_source'))}</a></small>`;
   labelsPanel(it); say('image', { id: cid, n, it, k: c.k[n], quiz: !!S.quiz });
   try {
-    const [im, sp] = await Promise.all([loadImg(`${DIR}img/${it.id}.webp?v=${VER}`), it.labels.length ? loadImg(`${DIR}lab/${it.id}.webp?v=${VER}`) : null]);
+    const [im, sp] = await Promise.all([loadImg(`${store(cid)}img/${it.id}.webp?v=${VER}`), it.labels.length ? loadImg(`${store(cid)}lab/${it.id}.webp?v=${VER}`) : null]);
     if (S.ch !== cid || S.i !== n) return;
     img = im; spr = sp; sprData = null;
     if (sp) { const o = document.createElement('canvas'); o.width = sp.width; o.height = sp.height; const og = o.getContext('2d', { willReadFrequently: true }); og.drawImage(sp, 0, 0); sprData = og.getImageData(0, 0, o.width, o.height).data; }
     fit(); draw();
   } finally { $('#hBusy').hidden = true; }
   // warm the cache for the next image
-  const nx = C.items[n + 1]; if (nx) { new Image().src = `${DIR}img/${nx.id}.webp?v=${VER}`; }
+  const nx = C.items[n + 1]; if (nx) { new Image().src = `${store(cid)}img/${nx.id}.webp?v=${VER}`; }
 }
 function labelsPanel(it) {
   $('#hLabsBox').hidden = !it.labels.length;

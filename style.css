@@ -2,7 +2,7 @@
 :root{
   --bg1:#0a0b0d; --bg2:#1e2024;
   --panel:rgba(20,21,25,.84); --panel2:rgba(255,255,255,.035); --line:rgba(255,255,255,.08); --line2:rgba(255,255,255,.14);
-  --txt:#eef0f3; --mut:#9aa1ab; --faint:#6c727c;
+  --txt:#eef0f3; --mut:#9aa1ab; --faint:#969da8;
   --gold:#e4c07e; --gold2:#c99a4e; --goldTxt:#2a1d07;
   --acc2:#e4c07e; --ok:#3ecf8e; --bad:#ff5d6c;
   /* 3D button */
@@ -14,8 +14,8 @@
 :root[data-theme=light]{
   --bg1:#d9dde3; --bg2:#f6f7f9;
   --panel:rgba(255,255,255,.86); --panel2:rgba(0,0,0,.03); --line:rgba(20,24,32,.09); --line2:rgba(20,24,32,.16);
-  --txt:#16181c; --mut:#5d6470; --faint:#8a909a;
-  --gold:#c99a4e; --gold2:#a87a32; --goldTxt:#fff;
+  --txt:#16181c; --mut:#525964; --faint:#555c67;
+  --gold:#76500f; --gold2:#6a470c; --goldTxt:#fff;
   --b-top:#ffffff; --b-bot:#e9ebef; --b-edge:#b9bec7; --b-hi:rgba(255,255,255,.9); --b-txt:#1b1e24;
   --shadow:0 18px 50px rgba(30,40,60,.18);
   color-scheme:light;

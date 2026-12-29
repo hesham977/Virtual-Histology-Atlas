@@ -1,5 +1,5 @@
 /* Words of the virtual microscope, the learning path, the comparisons and the OSPE stations, in the ten languages of the page */
-import { lang } from './i18n.js?v=ui57';
+import { lang } from './i18n.js?v=ui58';
 const ORDER = ['en', 'fr', 'es', 'pt', 'de', 'ar', 'zh', 'ja', 'ko', 'hi'];
 const W = {
   ws: ['Virtual microscope', 'Microscope virtuel', 'Microscopio virtual', 'Microscópio virtual', 'Virtuelles Mikroskop', 'الميكروسكوب الافتراضي', '虚拟显微镜', 'バーチャル顕微鏡', '가상 현미경', 'आभासी सूक्ष्मदर्शी'],
@@ -67,6 +67,10 @@ const W = {
   again: ['Try again', 'Recommencer', 'Otra vez', 'Tentar de novo', 'Noch einmal', 'مرة أخرى', '再来一次', 'もう一度', '다시 하기', 'फिर से'],
   why: ['Why', 'Pourquoi', 'Por qué', 'Porquê', 'Warum', 'السبب', '原因', '理由', '이유', 'क्यों'],
   close: ['Close', 'Fermer', 'Cerrar', 'Fechar', 'Schließen', 'إغلاق', '关闭', '閉じる', '닫기', 'बंद करें'],
+  um_live: ['Full zoom', 'Zoom complet', 'Zoom completo', 'Zoom completo', 'Voller Zoom', 'تكبير كامل', '完整缩放', 'フルズーム', '전체 확대', 'पूरा ज़ूम'],
+  um_fast: ['Quick view', 'Vue rapide', 'Vista rápida', 'Vista rápida', 'Schnellansicht', 'عرض سريع', '快速查看', 'クイック表示', '빠른 보기', 'त्वरित दृश्य'],
+  um_slow: ['The Michigan server is slow to answer.', 'Le serveur du Michigan tarde à répondre.', 'El servidor de Míchigan tarda en responder.', 'O servidor de Michigan está a demorar a responder.', 'Der Server in Michigan antwortet langsam.', 'خادم جامعة ميشيغان بطيء في الرد.', '密歇根大学服务器响应缓慢。', 'ミシガン大学のサーバーの応答が遅れています。', '미시간 대학교 서버의 응답이 느립니다.', 'मिशिगन का सर्वर देर से जवाब दे रहा है।'],
+  um_two: ['The quick view is a reduced copy kept in this atlas. Full zoom shows the original slide live from the University of Michigan. The source gives no scale, so there is no scale bar here.', 'La vue rapide est une copie réduite conservée dans cet atlas. Le zoom complet montre la lame originale en direct de l’Université du Michigan. La source ne donne pas d’échelle.', 'La vista rápida es una copia reducida guardada en este atlas. El zoom completo muestra la lámina original en directo desde la Universidad de Míchigan. La fuente no indica la escala.', 'A vista rápida é uma cópia reduzida guardada neste atlas. O zoom completo mostra a lâmina original em direto da Universidade de Michigan. A fonte não indica a escala.', 'Die Schnellansicht ist eine verkleinerte Kopie in diesem Atlas. Der volle Zoom zeigt den Originalschnitt direkt von der University of Michigan. Die Quelle nennt keinen Maßstab.', 'العرض السريع نسخة مصغّرة محفوظة في هذا الأطلس، والتكبير الكامل يعرض الشريحة الأصلية مباشرة من جامعة ميشيغان. المصدر لا يذكر مقياس الرسم، لذلك لا يظهر هنا مقياس.', '快速查看是保存在本图谱中的缩小副本。完整缩放直接显示密歇根大学的原始切片。来源未给出比例，故无标尺。', 'クイック表示は本アトラスに保存した縮小版です。フルズームではミシガン大学の元の標本を直接表示します。出典に縮尺がないため目盛りはありません。', '빠른 보기는 이 아틀라스에 저장된 축소본입니다. 전체 확대는 미시간 대학교의 원본 슬라이드를 직접 보여 줍니다. 출처에 축척이 없어 눈금자가 없습니다.', 'त्वरित दृश्य इस एटलस में रखी छोटी प्रति है। पूरा ज़ूम मिशिगन विश्वविद्यालय से मूल स्लाइड सीधे दिखाता है। स्रोत में पैमाना नहीं दिया गया है।'],
   en_only: ['', '', '', '', '', 'الأسئلة مكتوبة بالإنجليزية، لغة الامتحان.', '', '', '', '']
 };
 const i = () => Math.max(0, ORDER.indexOf(lang()));

@@ -1,12 +1,12 @@
 // 3D Anatomy Atlas - (c) Prof. Hesham N. Mustafa - program code: AGPL-3.0
 /* Models of the microscopic structure: the end of the airway, a hepatic lobule and the wall of the small intestine. Shapes: tools/models/. */
 import * as THREE from 'three';
-import { bytes } from './net.js?v=ui57';
-import { t } from './words-of.js?v=ui57';
-import { MB } from './models-b.js?v=ui57';
-import { MC } from './models-c.js?v=ui57';
-import { MD } from './models-d.js?v=ui57';
-import { ME } from './models-e.js?v=ui57';
+import { bytes } from './net.js?v=ui58';
+import { t } from './words-of.js?v=ui58';
+import { MB } from './models-b.js?v=ui58';
+import { MC } from './models-c.js?v=ui58';
+import { MD } from './models-d.js?v=ui58';
+import { ME } from './models-e.js?v=ui58';
 const VER = 'e6';
 // part: [name, colour, text, { r: roughness, wet, front (drawn over its neighbours), off (hidden at the start), o: opacity }]
 const M = {

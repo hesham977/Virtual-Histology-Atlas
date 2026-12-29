@@ -440,5 +440,5 @@ export function applyStatic(root = document) {
   document.documentElement.dir = L && L.rtl ? 'rtl' : 'ltr';
   for (const el of root.querySelectorAll('[data-i18n]')) el.textContent = t(el.dataset.i18n);
   for (const el of root.querySelectorAll('[data-i18n-ph]')) el.placeholder = t(el.dataset.i18nPh);
-  for (const el of root.querySelectorAll('[data-i18n-title]')) { el.title = t(el.dataset.i18nTitle); el.setAttribute('aria-label', el.title); }
+  for (const el of root.querySelectorAll('[data-i18n-title]')) { el.title = t(el.dataset.i18nTitle); if (/\p{L}/u.test(el.textContent)) el.removeAttribute('aria-label'); else el.setAttribute('aria-label', el.title); }   // a button with words is named by its words
 }

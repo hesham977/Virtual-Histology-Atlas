@@ -1,11 +1,13 @@
 /* Slide box: every whole slide of the virtual microscope in one place. 43 human slides (GTEx) open in our own viewer (slides.js). The slides of the
-   University of Michigan (CC BY-NC-SA 4.0) are shown live from its server, in its own viewer inside a frame; nothing of them is stored here but a small preview.
+   University of Michigan (CC BY-NC-SA 4.0) open at once as a reduced copy (Virtual-Histology-Atlas-2, data-wsi/um/); Full zoom shows the original live from
+   its server, in its own viewer inside a frame. Slides lent by other universities have no copy and are always shown live.
    Addresses: #slides, #slides=organs_eye, #slide=m150 */
-import { w, fill } from './words2.js?v=ui57';
-import { ar } from './terms.js?v=ui57';
-import { lang } from './i18n.js?v=ui57';
-import * as own from './slides.js?v=ui57';
-const $ = (s) => document.querySelector(s), A = () => lang() === 'ar', V = 'ui57', esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+import { w, fill } from './words2.js?v=ui58';
+import { ar } from './terms.js?v=ui58';
+import { lang } from './i18n.js?v=ui58';
+import * as own from './slides.js?v=ui58';
+import { fast } from './store.js?v=ui58';
+const $ = (s) => document.querySelector(s), A = () => lang() === 'ar', V = 'ui58', esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const ORD = ['cells_structures', 'tissues_epithelium', 'tissues_connective', 'tissues_muscle', 'tissues_nervous', 'organs_cardiovascular', 'organs_lymphoid', 'organs_skin', 'organs_respiratory', 'organs_digestive', 'organs_urinary', 'organs_endocrine', 'organs_reproductive', 'organs_eye', 'organs_ear'];
 let ALL = null, base = '', cur = null, flt = 'all', q = '', chap = '';
 export async function load() {
@@ -45,20 +47,33 @@ function shut() { $('#boxView').hidden = true; free(); put(''); $('#goWs')?.focu
 /* ---------------------------------------------------------------- one slide */
 export async function go(id) {
   await load(); const s = ALL.find(x => x.id === id); if (!s) return slidebox(); if (s.g) { leave(); return own.open(id); }
-  const v = $('#umView') || el('umView', `<div class="vb"><button id="umAll" data-w="bx_back"></button><b id="umT"></b><button id="umP" data-wt="bx_prev">‹</button><button id="umN" data-wt="bx_next">›</button><button id="umI" data-w="bx_info" aria-pressed="false"></button><button id="umF" data-w="full"></button><button id="umX" class="x" data-wt="close">×</button></div><div id="umMain"><p id="umW" role="status"></p><iframe id="umO" allow="fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe></div><aside id="umCard"></aside>`);
+  const v = $('#umView') || el('umView', `<div class="vb"><button id="umAll" data-w="bx_back"></button><b id="umT"></b><button id="umP" data-wt="bx_prev">‹</button><button id="umN" data-wt="bx_next">›</button><button id="umL" aria-pressed="false"></button><button id="umI" data-w="bx_info" aria-pressed="false"></button><button id="umF" data-w="full"></button><button id="umX" class="x" data-wt="close">×</button></div><div id="umMain"><p id="umW" role="status"></p><iframe id="umO" allow="fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe><div id="umFast" hidden></div><div id="umS" role="status" hidden><span data-w="um_slow"></span> <a target="_blank" rel="noopener" data-w="bx_tab"></a></div></div><aside id="umCard"></aside>`);
   if (!v.dataset.on) {
     v.dataset.on = 1; $('#umX').onclick = () => { leave(); if ($('#boxView') && !$('#boxView').hidden) put(chap ? `#slides=${chap}` : '#slides'); else put(''); }; $('#umAll').onclick = () => { leave(); slidebox(); };
     const step = (d) => { const L = ALL.filter(x => !x.g), k = L.indexOf(cur); go(L[(k + d + L.length) % L.length].id); }; $('#umP').onclick = () => step(-1); $('#umN').onclick = () => step(1);
     $('#umI').onclick = () => { const c = $('#umCard'); c.hidden = !c.hidden; $('#umI').setAttribute('aria-pressed', !c.hidden); }; $('#umCard').hidden = innerWidth <= 760; $('#umI').setAttribute('aria-pressed', innerWidth > 760);
+    $('#umL').onclick = () => { if ($('#umFast').hidden) quick(); else live(); }; $('#umO').onload = () => { if ($('#umO').src !== 'about:blank') { clearTimeout(late); $('#umS').hidden = true; } };
     $('#umF').onclick = () => { if (document.fullscreenElement) document.exitFullscreen(); else v.requestFullscreen?.().catch(() => {}); };
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !v.hidden && !document.fullscreenElement) { e.stopImmediatePropagation(); $('#umX').click(); } }, true);
   }
-  if ($('#wsView') && !$('#wsView').hidden) own.close(); cur = s; v.hidden = false; document.body.classList.add('lesson'); $('#umW').textContent = w('bx_wait'); const f = $('#umO'); f.title = s.n; f.src = base + s.u.split('/').map(encodeURIComponent).join('/'); info(); put(`#slide=${s.id}`); dispatchEvent(new CustomEvent('atlasseen', { detail: ['slide', s.id] }));
+  if ($('#wsView') && !$('#wsView').hidden) own.close(); cur = s; v.hidden = false; document.body.classList.add('lesson'); $('#umW').textContent = w('bx_wait'); $('#umO').title = s.n; $('#umO').src = 'about:blank'; $('#umS').hidden = true; clearTimeout(late); if (fast(s)) quick(); else live(); info(); put(`#slide=${s.id}`); dispatchEvent(new CustomEvent('atlasseen', { detail: ['slide', s.id] }));
 }
-function leave() { const v = $('#umView'); if (!v || v.hidden) return; v.hidden = true; $('#umO').src = 'about:blank'; if (document.fullscreenElement) document.exitFullscreen(); free(); }
+/* the reduced copy first; the live viewer only on request, or when there is no copy */
+let vw = null, late = 0; const link = (s) => base + s.u.split('/').map(encodeURIComponent).join('/');
+const key = () => { const b = $('#umL'), on = $('#umFast').hidden; b.hidden = !fast(cur); b.textContent = w(on ? 'um_fast' : 'um_live'); b.setAttribute('aria-pressed', on); };
+async function quick() {
+  const s = cur; clearTimeout(late); $('#umS').hidden = true; $('#umFast').hidden = false; key(); const O = await own.lib().catch(() => null); if (cur !== s || $('#umView').hidden) return; if (!O) return live();
+  if (!vw) { vw = O({ element: $('#umFast'), drawer: 'canvas', showNavigationControl: false, visibilityRatio: 0.5, maxZoomPixelRatio: 3, animationTime: 0.6, gestureSettingsMouse: { clickToZoom: false, dblClickToZoom: true }, crossOriginPolicy: false }); vw.addHandler('open-failed', () => { if (!$('#umView').hidden) live(); }); }
+  vw.canvas.setAttribute('role', 'img'); vw.canvas.setAttribute('aria-label', s.n); vw.close(); vw.open({ tileSource: { type: 'image', url: `${fast(s)}?v=1` } });
+}
+function live() {
+  const s = cur, f = $('#umO'), u = link(s); $('#umFast').hidden = true; key(); if (f.src === new URL(u, location.href).href) return;
+  $('#umS a').href = u; clearTimeout(late); late = setTimeout(() => { if (cur === s && $('#umFast').hidden) $('#umS').hidden = false; }, 10000); f.src = u;
+}
+function leave() { clearTimeout(late); const v = $('#umView'); if (!v || v.hidden) return; v.hidden = true; $('#umO').src = 'about:blank'; if (document.fullscreenElement) document.exitFullscreen(); free(); }
 function info() {
-  const s = cur, u = $('#umO').src; $('#umT').textContent = A() ? s.a : s.n;
-  $('#umCard').innerHTML = `<h2>${A() ? `${esc(s.a)} <small dir="ltr">${esc(s.n)}</small>` : esc(s.n)}</h2><dl class="mt"><dt>${w('x_organ')}</dt><dd>${esc(cname(s.c))}</dd><dt>${w('x_kind')}</dt><dd>${w(s.em ? 'k_e' : 'k_l')}</dd>${s.em ? '' : `<dt>${w('x_stain')}</dt><dd>${esc(s.st || w('x_no'))}</dd>`}<dt>${w('x_species')}</dt><dd>${esc(s.sp === 'Human' ? w('human') : s.sp || w('x_no'))}</dd>${s.x ? `<dt>${w('x_mag')}</dt><dd dir="ltr">${s.x}×</dd>` : ''}</dl>${s.s ? `<h3>${w('bx_look')}</h3><ul dir="ltr">${s.s.split(/,\s*/).map(x => `<li>${esc(x)}${ar(x, ' <em>', '</em>')}</li>`).join('')}</ul>` : ''}<p class="hint">${w('bx_um')}</p><a class="lk" href="${esc(base + s.u.split('/').map(encodeURIComponent).join('/'))}" target="_blank" rel="noopener">${w('bx_tab')} ↗</a> <button class="lk" data-ch="${s.c}">${w('pics')}</button><small>© Regents of the University of Michigan; <a href="https://histology.medicine.umich.edu/" target="_blank" rel="noopener">Michigan Histology</a> (M. Hortsch), <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a></small>`;
+  const s = cur; key(); $('#umT').textContent = A() ? s.a : s.n;
+  $('#umCard').innerHTML = `<h2>${A() ? `${esc(s.a)} <small dir="ltr">${esc(s.n)}</small>` : esc(s.n)}</h2><dl class="mt"><dt>${w('x_organ')}</dt><dd>${esc(cname(s.c))}</dd><dt>${w('x_kind')}</dt><dd>${w(s.em ? 'k_e' : 'k_l')}</dd>${s.em ? '' : `<dt>${w('x_stain')}</dt><dd>${esc(s.st || w('x_no'))}</dd>`}<dt>${w('x_species')}</dt><dd>${esc(s.sp === 'Human' ? w('human') : s.sp || w('x_no'))}</dd>${s.x ? `<dt>${w('x_mag')}</dt><dd dir="ltr">${s.x}×</dd>` : ''}</dl>${s.s ? `<h3>${w('bx_look')}</h3><ul dir="ltr">${s.s.split(/,\s*/).map(x => `<li>${esc(x)}${ar(x, ' <em>', '</em>')}</li>`).join('')}</ul>` : ''}<p class="hint">${w(fast(s) ? 'um_two' : 'bx_um')}</p><a class="lk" href="${esc(base + s.u.split('/').map(encodeURIComponent).join('/'))}" target="_blank" rel="noopener">${w('bx_tab')} ↗</a> <button class="lk" data-ch="${s.c}">${w('pics')}</button><small>© Regents of the University of Michigan; <a href="https://histology.medicine.umich.edu/" target="_blank" rel="noopener">Michigan Histology</a> (M. Hortsch), <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a></small>`;
   $('#umCard').onclick = (e) => { const c = e.target.dataset.ch; if (c) { leave(); if ($('#boxView')) $('#boxView').hidden = true; free(); location.hash = `#chapter=${c}`; } };
 }
 const hash = () => { let m = /^#slides(?:=([a-z_]+))?$/.exec(location.hash); if (m) return slidebox(m[1] || '').catch(console.error); m = /^#slide=(m\d+)$/.exec(location.hash); if (m) go(m[1]).catch(console.error); };

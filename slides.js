@@ -1,16 +1,16 @@
 /* Virtual microscope: whole human slides with a known scale. Overview pictures are in data-wsi/; the full slides stay in the public archive of the
    NCI Imaging Data Commons (GTEx Project, CC BY 4.0) and only the tiles in view are read from there. Viewer: OpenSeadragon (BSD-3-Clause, vendor/). Address: #slide=liver or #slide=liver.2 */
-import { w, fill } from './words2.js?v=ui57';
-import { ar } from './terms.js?v=ui57';
-import { lang } from './i18n.js?v=ui57';
+import { w, fill } from './words2.js?v=ui58';
+import { ar } from './terms.js?v=ui58';
+import { lang } from './i18n.js?v=ui58';
 const A = () => lang() === 'ar';
 
-const V = 'ui57', $ = (s) => document.querySelector(s), HOSTS = ['https://storage.googleapis.com/idc-open-data/', 'https://idc-open-data.s3.amazonaws.com/'];
+const V = 'ui58', $ = (s) => document.querySelector(s), HOSTS = ['https://storage.googleapis.com/idc-open-data/', 'https://idc-open-data.s3.amazonaws.com/'];
 const esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 let D = null, vw = null, cur = null, host = 0, okTiles = 0, bad = 0, tool = false, mp = [], card = innerWidth > 760, OS = null;
 export const slides = async () => (D ??= await (await fetch(`data-wsi/index.json?v=${V}`)).json()).slides;
 const namesAll = () => { try { return localStorage.getItem('atlas.names') === 'all'; } catch { return false; } };
-const lib = () => OS ??= new Promise((ok, no) => { const s = document.createElement('script'); s.src = `vendor/openseadragon.min.js?v=${V}`; s.onload = () => { window.OpenSeadragon.console = { ...console, error: (...a) => /closed$/.test(String(a.at(-1))) || console.error(...a) }; ok(window.OpenSeadragon); }; s.onerror = no; document.head.append(s); });
+export const lib = () => OS ??= new Promise((ok, no) => { const s = document.createElement('script'); s.src = `vendor/openseadragon.min.js?v=${V}`; s.onload = () => { window.OpenSeadragon.console = { ...console, error: (...a) => /closed$/.test(String(a.at(-1))) || console.error(...a) }; ok(window.OpenSeadragon); }; s.onerror = no; document.head.append(s); });
 
 /* tables of the tile positions: 16-bit lengths, one level after the other */
 async function table(s) {
@@ -46,9 +46,10 @@ function shell() {
   if ($('#wsView')) return;
   const v = document.createElement('section'); v.id = 'wsView'; v.hidden = true;
   v.innerHTML = `<div id="wsBar" class="vb"><button id="wsBox" data-w="bx_back"></button><select id="wsSel" aria-label="${w('ws')}"></select><span id="wsMag" dir="ltr"></span><span class="vg" id="wsObj">${[2, 5, 10, 20, 40].map(m => `<button data-m="${m}" dir="ltr">${m}×</button>`).join('')}</span><button id="wsAll" data-w="whole"></button><button id="wsNames" data-w="names" aria-pressed="false"></button><button id="wsMeas" data-w="measure" aria-pressed="false"></button><button id="wsInfo" aria-pressed="false" data-w="ws_struct"></button><button id="wsFull" data-w="full"></button><button id="wsX" class="x" data-wt="close">×</button></div>
-    <div id="wsMain"><div id="wsOsd"></div><div id="wsScale" aria-hidden="true"><i></i><b></b></div><div id="wsOff" role="status" hidden data-w="ws_off"></div><div id="wsM" role="status" hidden></div><svg id="wsLine" aria-hidden="true"></svg></div><aside id="wsCard"></aside>`;
+    <div id="wsMain"><div id="wsOsd"></div><div id="wsScale" aria-hidden="true"><i></i><b></b></div><div id="wsOff" role="status" hidden><span data-w="ws_off"></span> <button id="wsTry" class="lk" data-w="again"></button></div><div id="wsM" role="status" hidden></div><svg id="wsLine" aria-hidden="true"></svg></div><aside id="wsCard"></aside>`;
   document.body.append(v); fill(v);
-  $('#wsX').onclick = close; $('#wsBox').onclick = () => { close(); import('./slidebox.js?v=ui57').then(m => m.slidebox()); }; $('#wsAll').onclick = () => vw?.viewport.goHome();
+  $('#wsX').onclick = close; $('#wsBox').onclick = () => { close(); import('./slidebox.js?v=ui58').then(m => m.slidebox()); }; $('#wsAll').onclick = () => vw?.viewport.goHome();
+  $('#wsTry').onclick = () => { const s = cur; open(s.id); };
   $('#wsObj').onclick = (e) => { const m = +e.target.dataset?.m; if (m) mag(m); };
   $('#wsNames').onclick = () => { const on = !namesAll(); try { localStorage.setItem('atlas.names', on ? 'all' : 'hover'); } catch { /* storage blocked */ } marks(); };
   $('#wsInfo').onclick = () => { card = !card; $('#wsCard').hidden = !card; $('#wsInfo').setAttribute('aria-pressed', card); };

@@ -1,9 +1,10 @@
 /* Lectures: the topics of the histology course as ready pictures with coloured names, notes and tables.
    Notes and tables: original text written for this atlas (data-les/). Pictures: the images of the atlas, each with its own licence and credit. */
-import { t } from './i18n.js?v=ui57';
+import { t } from './i18n.js?v=ui58';
+import { store } from './store.js?v=ui58';
 
 const $ = (s) => document.querySelector(s);
-const VER = 'l6', HV = 'h24', HJ = 'ui57', HD = 'data-histo/', LD = 'data-les/';
+const VER = 'l6', HV = 'h24', HJ = 'ui58', HD = 'data-histo/', LD = 'data-les/';
 const COL = ['#ffd23f', '#4cc9f0', '#ff6b6b', '#7ae582', '#f78bd0', '#ff9f43', '#a78bfa', '#2ee6c5', '#f4f1de', '#c5e063', '#ff5da2', '#6ea8ff', '#e0a96d', '#b8f2e6', '#ffb3c1', '#d4bfff'];
 const esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const rich = (x) => esc(x).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
@@ -51,7 +52,7 @@ async function show(k) {
   try {
     let it; if (x.f) it = { t: x.t, desc: x.d || '', own: 1, labels: (x.l || []).map(a => ({ t: a[0], at: [a[1] / 100, a[2] / 100] })) }; else it = (await json(`${HD}${x[0]}.json?v=${HJ}`)).items[x[1]];
     if (my !== tr) return; cur.it = it; paintCard();
-    const [a, s] = await Promise.all([pic(x.f ? `${x.f}?v=${VER}` : `${HD}img/${it.id}.webp?v=${HV}`), !x.f && it.labels.length ? pic(`${HD}lab/${it.id}.webp?v=${HV}`) : null]);
+    const [a, s] = await Promise.all([pic(x.f ? `${x.f}?v=${VER}` : `${store(x[0])}img/${it.id}.webp?v=${HV}`), !x.f && it.labels.length ? pic(`${store(x[0])}lab/${it.id}.webp?v=${HV}`) : null]);
     if (my !== tr) return; im = a; LB = it.src === 'umsl' ? [] : it.labels.map((L, n) => prep(L, n, s)); QA = it.src === 'umsl' ? [it.labels, s] : null; for (let a = 0; a < LB.length; a++) if (LB[a].m && LB[a].pts.length) for (let b = a + 1; b < LB.length; b++) if (LB[b].m && LB[b].pts.length && Math.hypot(LB[b].pts[0][0] - LB[a].pts[0][0], LB[b].pts[0][1] - LB[a].pts[0][1]) < 0.03) LB[b].pts = [];
     paintNames(); draw();
   } catch (e) { console.error(e); } finally { if (my === tr) $('#lesBusy').hidden = true; }
