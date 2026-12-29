@@ -1,7 +1,7 @@
 # SHA-256 of the original content files, 24 December 2026; slides, models, questions, cases, objectives and Arabic names (ui55) 29 December 2026. (c) Prof. Hesham N. Mustafa. Check with: sha256sum -c FINGERPRINTS.sha256
 35006439fabffb09487f7695ebd8ca2a4cc7d97260089787261a4d3266dd883c  data-learn/compare.json
 dcafcfc493165e13f03f80d5ee34df5523a331f0d4fb98263582943749a84c76  data-learn/paths.json
-a77d5b4114de2ac891e0629f37beec243c7316f2f27bf30b7018a25b8744a61b  data-learn/terms-ar.json
+94acf76e4d29a3b45e170024f510b46b9d19d658484ff9614bc872ddbdcc649c  data-learn/terms-ar.json
 39e6c857287caa868590aa6ecf1b2d301972a57f83f6da2be00d6331a4b89d0e  data-les/h1.json
 b1511030f74b1181646bf0d6ec08a166201afeacda05f1d3430cb41aabfa0d4d  data-les/h10a.json
 11420a5ce9c3a04b6712be41b3513d23c35a792a2e48b7a6d378641f43876a0f  data-les/h10b.json
@@ -58,7 +58,7 @@ c316a518841b2fa845b2e62632d2e381fb08ba10ed509e7570c58d845bd91339  data-m3d/model
 ce366e22bc47a18e69417c35f4f46bdd229f975cff710a103a7c0a812f784087  data-m3d/model-snail.bin.gz
 52b0fb15a12e2535735befe43d09063a819962a3ad170d36f6efb134141e7575  data-m3d/model-synapse.bin.gz
 39a13dab11d4ed0c1998203d2662cc70c7116c8f2e31b621a66376095dd86019  data-m3d/model-tooth.bin.gz
-8c8f8e5c2252889282a6587817c1dda212f29264b778cd11db910d331d3adbdf  data-m3d/txt/ar.json
+773b4a8039c84ceb87244f8f0a537b472b04661f5e39969986f6202548661ef1  data-m3d/txt/ar.json
 387247388015b1d41fec5b2426020772e1a02a1ef62ce134a655ea92b02199ea  data-patho/index.json
 8aa6c7a8bd039866536aa44d8c809e4f00369bf9ffe18320e6407a65ba61dc09  data-qbank/blood.json
 8ad623b166fd53a79563d694bbf335efb804ea534f9c9c6db30c616cfd166f1f  data-qbank/bone.json
@@ -78,7 +78,7 @@ c71e6253f34ae2f400502b7e11ff580f5e906e3428556b2265b6d7ab626f9a28  data-qbank/mus
 fc121a903943c4fd34f188318109ef41433953929c7be6a9cc8270fbe966f09e  data-qbank/resp.json
 3b4c9daea3b217fc832783478f9c75c00f53333b3180cb16a1a1ffc2f7c7df85  data-qbank/skin.json
 1632a7791d7e2abaa6119c15f10023031592ad9a94e08ad925e768c7f7e0463c  data-qbank/urinary.json
-f0946f8d5a1a356db3470386d735a25179dfbc83681918182a0d1a2708457fe9  data-wsi/index.json
+22ea2a0a416835f4d0a40c11bf892c2d123e20c4ff25222ceeda8538543552e8  data-wsi/index.json
 2a7384da7c5d16fe65ea4bebf53bdc42ee1809c6b09df67585dcb0ac3aaf5291  data-wsi/michigan.json
 155d25319f0c7ca53fef1d09cc82091e5695152ec362cc2b6a69461eedcfaa56  m3d/m3d.css
 069e39725d5ea992b6a72fcb5ae775ec19343e0a7eabea7ca827f6346d93d4d8  m3d/models-b.js
