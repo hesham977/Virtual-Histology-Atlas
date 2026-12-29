@@ -413,6 +413,534 @@
    "answer": 2,
    "explanation": "The number of melanocytes is similar in all people.",
    "links": []
+  },
+  {
+   "id": "N-skin-01",
+   "type": "img",
+   "stem": "Which layer of the skin is marked?",
+   "options": [
+    "Fascia",
+    "Reticular dermis",
+    "Epidermis",
+    "Papillary dermis",
+    "Hypodermis"
+   ],
+   "why": [
+    "It lies deeper than the skin.",
+    "It has thick bundles of collagen.",
+    "Keratinized stratified squamous epithelium with ridges that dip into the dermis.",
+    "It is loose connective tissue below it.",
+    "It is fat with septa."
+   ],
+   "st": "skin-s1",
+   "im": {
+    "c": "organs_skin",
+    "id": "g_skinleg0c",
+    "l": 0
+   },
+   "answer": 2
+  },
+  {
+   "id": "N-skin-02",
+   "type": "img",
+   "stem": "Which layer of this epithelium holds the dividing stem cells?",
+   "options": [
+    "Stratum granulosum",
+    "Stratum basale",
+    "Stratum corneum",
+    "Stratum lucidum",
+    "Stratum spinosum, upper part"
+   ],
+   "why": [
+    "Its cells are about to die.",
+    "One row on the basement membrane.",
+    "Its cells are dead.",
+    "It is present only in thick skin and is dead.",
+    "Its cells grow keratin filaments but do not divide."
+   ],
+   "st": "skin-s1",
+   "im": {
+    "c": "organs_skin",
+    "id": "g_skinleg0c",
+    "l": 0
+   },
+   "answer": 1
+  },
+  {
+   "id": "N-skin-03",
+   "type": "img",
+   "stem": "Name the marked gland in the dermis.",
+   "options": [
+    "Eccrine sweat gland",
+    "Sebaceous gland",
+    "Apocrine sweat gland",
+    "Lymph node",
+    "Mucous salivary gland"
+   ],
+   "why": [
+    "It is a coiled tube with a clear lumen.",
+    "Pale foamy cells full of lipid, beside a hair follicle.",
+    "It has a wide lumen and eosinophilic cells.",
+    "It is made of lymphocytes.",
+    "It is not found in the skin."
+   ],
+   "st": "skin-s2",
+   "im": {
+    "c": "organs_skin",
+    "id": "g_skinhair1c",
+    "l": 0
+   },
+   "answer": 1
+  },
+  {
+   "id": "N-skin-04",
+   "type": "img",
+   "stem": "Which hormones make this gland active at puberty?",
+   "options": [
+    "Parathyroid hormone",
+    "Androgens",
+    "Thyroid hormones",
+    "Prolactin",
+    "Insulin"
+   ],
+   "why": [
+    "It acts on calcium.",
+    "This is why acne begins at that age.",
+    "They act on metabolism.",
+    "It acts on the breast.",
+    "It acts on glucose."
+   ],
+   "st": "skin-s2",
+   "im": {
+    "c": "organs_skin",
+    "id": "g_skinhair1c",
+    "l": 0
+   },
+   "answer": 1
+  },
+  {
+   "id": "N-skin-05",
+   "type": "img",
+   "stem": "What are the marked coiled tubes in the deep dermis?",
+   "options": [
+    "Blood capillaries",
+    "Sebaceous gland",
+    "Sweat gland",
+    "Hair follicle",
+    "Nerve bundles"
+   ],
+   "why": [
+    "They are much thinner and have endothelium only.",
+    "It is a solid group of foamy cells.",
+    "Pale secretory tubes and darker ducts with two layers of cells.",
+    "It is a wide tube with a hair shaft.",
+    "They are solid and wavy."
+   ],
+   "st": "skin-s3",
+   "im": {
+    "c": "organs_skin",
+    "id": "g_skinhair2c",
+    "l": 0
+   },
+   "answer": 2
+  },
+  {
+   "id": "N-skin-06",
+   "type": "img",
+   "stem": "Which nerves make eccrine sweat glands work in the heat?",
+   "options": [
+    "Sympathetic nerves that release noradrenaline",
+    "Motor nerves",
+    "Sensory nerves of touch",
+    "Parasympathetic nerves",
+    "Sympathetic nerves that release acetylcholine"
+   ],
+   "why": [
+    "This is true for most other sympathetic targets.",
+    "They supply skeletal muscle.",
+    "They carry signals to the brain.",
+    "They do not reach the skin glands of the trunk.",
+    "This is an exception among sympathetic nerves."
+   ],
+   "st": "skin-s3",
+   "im": {
+    "c": "organs_skin",
+    "id": "g_skinhair2c",
+    "l": 0
+   },
+   "answer": 4
+  },
+  {
+   "id": "N-skin-07",
+   "type": "img",
+   "stem": "The mark lies on the pale centre of a dark round structure. What is this pale centre?",
+   "options": [
+    "Germinal centre",
+    "Dermal papilla of the hair bulb",
+    "Medulla of a sebaceous gland",
+    "Hair shaft",
+    "Pacinian corpuscle"
+   ],
+   "why": [
+    "It lies in lymphoid tissue.",
+    "Connective tissue with capillaries that feeds and controls the matrix cells.",
+    "This gland has no medulla.",
+    "It is hard keratin without nuclei.",
+    "It shows thin rings like an onion."
+   ],
+   "st": "skin-s4",
+   "im": {
+    "c": "organs_skin",
+    "id": "g_skinhair4c",
+    "l": 0
+   },
+   "answer": 1
+  },
+  {
+   "id": "N-skin-08",
+   "type": "img",
+   "stem": "Which cells around it give the hair its colour?",
+   "options": [
+    "Merkel cells",
+    "Fibroblasts",
+    "Sebocytes",
+    "Melanocytes of the matrix",
+    "Langerhans cells"
+   ],
+   "why": [
+    "They sense light touch.",
+    "They make collagen.",
+    "They make sebum.",
+    "They hand melanin to the cells of the growing shaft.",
+    "They present antigen."
+   ],
+   "st": "skin-s4",
+   "im": {
+    "c": "organs_skin",
+    "id": "g_skinhair4c",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-skin-09",
+   "type": "sba",
+   "stem": "Which cells of the epidermis present antigen to T cells?",
+   "options": [
+    "Melanocytes",
+    "Keratinocytes of the horny layer",
+    "Merkel cells",
+    "Fibroblasts",
+    "Langerhans cells"
+   ],
+   "why": [
+    "They make melanin.",
+    "They are dead.",
+    "They are linked to nerve endings.",
+    "They lie in the dermis.",
+    "They carry Birbeck granules and lie in the stratum spinosum."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-skin-10",
+   "type": "sba",
+   "stem": "Which nerve ending lies with a touch cell in the basal layer of the epidermis?",
+   "options": [
+    "Meissner corpuscle",
+    "Ruffini ending",
+    "Pacinian corpuscle",
+    "Merkel ending",
+    "Tendon organ"
+   ],
+   "why": [
+    "It lies in the dermal papillae.",
+    "It lies in the dermis and answers to stretch.",
+    "It lies deep and answers to vibration.",
+    "It answers to steady light touch and shows edges and form.",
+    "It lies at the end of a muscle."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-skin-11",
+   "type": "sba",
+   "stem": "What do the granules of the stratum granulosum contain?",
+   "options": [
+    "Glycogen",
+    "Melanin",
+    "Keratohyalin with profilaggrin",
+    "Zymogen",
+    "Histamine"
+   ],
+   "why": [
+    "It is not the content of these granules.",
+    "It lies in melanosomes.",
+    "It packs the keratin filaments; lamellar bodies seal the space with lipid.",
+    "It lies in pancreatic cells.",
+    "It lies in mast cells."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-skin-12",
+   "type": "sba",
+   "stem": "Which receptor in the dermal papillae of the fingertips senses light touch?",
+   "options": [
+    "Pacinian corpuscle",
+    "Ruffini ending",
+    "Free nerve ending",
+    "Muscle spindle",
+    "Meissner (tactile) corpuscle"
+   ],
+   "why": [
+    "It lies deep and senses vibration.",
+    "It senses stretch.",
+    "It senses pain and temperature.",
+    "It lies in muscle.",
+    "An oval body with stacked Schwann cells."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-skin-13",
+   "type": "sba",
+   "stem": "Which structure raises the hair in the cold?",
+   "options": [
+    "Myoepithelial cells",
+    "Dermal papilla",
+    "Panniculus muscle",
+    "Elastic fibres",
+    "Arrector pili muscle"
+   ],
+   "why": [
+    "They squeeze glands.",
+    "It feeds the hair.",
+    "It is skeletal muscle and hardly present in man.",
+    "They pull back passively.",
+    "A bundle of smooth muscle from follicle to papillary dermis."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-skin-14",
+   "type": "sba",
+   "stem": "Where are apocrine sweat glands found?",
+   "options": [
+    "Lips",
+    "Palms and soles",
+    "Tips of the fingers",
+    "Armpit and genital region",
+    "Forehead only"
+   ],
+   "why": [
+    "They have small salivary glands and sebaceous glands.",
+    "These have eccrine glands.",
+    "They have eccrine glands.",
+    "They open into hair follicles and work from puberty on.",
+    "This has mainly eccrine and sebaceous glands."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-skin-15",
+   "type": "sba",
+   "stem": "How long does a keratinocyte take from the basal layer to the surface?",
+   "options": [
+    "About five days",
+    "About four weeks",
+    "It never leaves the basal layer",
+    "About one day",
+    "About one year"
+   ],
+   "why": [
+    "This is the time for the lining of the gut.",
+    "It is much faster in psoriasis.",
+    "Cells move up all the time.",
+    "No epithelium of the skin is so fast.",
+    "This is far too long."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-skin-16",
+   "type": "clin",
+   "stem": "A patient has silvery scales over thick red plaques. Which change of the epidermis is typical?",
+   "options": [
+    "Loss of all melanocytes",
+    "Thin epidermis without ridges",
+    "Lack of sebaceous glands",
+    "Faster renewal with nuclei left in the horny layer",
+    "Split between the basal cells and the basal lamina"
+   ],
+   "why": [
+    "This is vitiligo.",
+    "This is seen in old age.",
+    "This is not the change.",
+    "Psoriasis: acanthosis and parakeratosis.",
+    "This is a blistering disease."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-skin-17",
+   "type": "clin",
+   "stem": "White patches of skin without pigment spread on the hands of a man. Which cells are lost?",
+   "options": [
+    "Merkel cells",
+    "Melanocytes",
+    "Mast cells",
+    "Langerhans cells",
+    "Keratinocytes"
+   ],
+   "why": [
+    "Their loss does not change colour.",
+    "Vitiligo, usually by an attack of the immune system.",
+    "They lie in the dermis.",
+    "Their loss does not change colour.",
+    "The skin would be wounded."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-skin-18",
+   "type": "clin",
+   "stem": "A child with albinism has a normal number of melanocytes. What is wrong?",
+   "options": [
+    "Melanin is broken down too fast",
+    "Melanocytes did not migrate from the neural crest",
+    "The skin lacks vessels",
+    "Tyrosinase does not work",
+    "Keratin has a wrong structure"
+   ],
+   "why": [
+    "This is not the cause.",
+    "This causes white patches (piebaldism).",
+    "Skin has vessels.",
+    "No melanin is made from tyrosine.",
+    "This causes blistering or scaling."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-skin-19",
+   "type": "clin",
+   "stem": "A mole has changed: it is uneven, with several colours and a growing edge. Which measure in the section tells most about the outlook?",
+   "options": [
+    "Colour of the horny layer",
+    "Depth of the tumour (Breslow thickness)",
+    "Number of hairs in it",
+    "Thickness of the hypodermis",
+    "Number of sweat glands"
+   ],
+   "why": [
+    "It has no value.",
+    "The deeper a melanoma, the more likely it has spread.",
+    "It has no value.",
+    "It is not used.",
+    "It is not used."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-skin-20",
+   "type": "clin",
+   "stem": "A burn of the arm is white, dry and without pain. Which layers are destroyed?",
+   "options": [
+    "Horny layer only",
+    "Epidermis and papillary dermis",
+    "Hypodermis alone",
+    "Epidermis only",
+    "Epidermis and the whole dermis"
+   ],
+   "why": [
+    "The skin would hardly change.",
+    "This gives painful blisters and heals from the follicles.",
+    "A burn reaches it through the skin.",
+    "This is a red, painful sunburn.",
+    "Nerve endings and hair follicles are lost, so grafts are needed."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-skin-21",
+   "type": "clin",
+   "stem": "An old farmer has a pearly nodule with fine vessels on the nose. Nests of dark basal-like cells grow into the dermis. What is it?",
+   "options": [
+    "Melanoma",
+    "Basal cell carcinoma",
+    "Squamous cell carcinoma",
+    "Lipoma",
+    "Wart"
+   ],
+   "why": [
+    "It is made of malignant melanocytes.",
+    "It destroys tissue nearby but rarely spreads far.",
+    "It shows keratin pearls.",
+    "It is made of fat.",
+    "It is a benign growth caused by a virus."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-skin-22",
+   "type": "clin",
+   "stem": "A newborn's skin peels off in sheets after slight rubbing. The split runs through the basal cells. Which protein is defective?",
+   "options": [
+    "Collagen type VII",
+    "Elastin",
+    "Keratin 5 or 14",
+    "Desmoglein 3",
+    "Fibrillin"
+   ],
+   "why": [
+    "The split would lie below the basal lamina and leave scars.",
+    "It belongs to the dermis.",
+    "Epidermolysis bullosa simplex.",
+    "It is the target of antibodies in pemphigus.",
+    "It belongs to elastic fibres."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-skin-23",
+   "type": "adv",
+   "stem": "Superficial wounds heal without a scar even when all the epidermis between the hairs is gone. Which cells close the wound?",
+   "options": [
+    "Fibroblasts that turn into keratinocytes",
+    "Stem cells of hair follicles and sweat ducts",
+    "Endothelial cells",
+    "Melanocytes",
+    "Macrophages"
+   ],
+   "why": [
+    "They do not do this.",
+    "They spread over the wound from below.",
+    "They form new vessels.",
+    "They do not form an epithelium.",
+    "They clean the wound."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-skin-24",
+   "type": "adv",
+   "stem": "People with dark skin and people with light skin have about the same number of melanocytes. What differs?",
+   "options": [
+    "Presence of tyrosinase",
+    "Thickness of the dermis",
+    "Size, number and lasting of the melanosomes in keratinocytes",
+    "Number of basal cell rows",
+    "Number of Langerhans cells"
+   ],
+   "why": [
+    "Both have it.",
+    "It does not decide the colour.",
+    "Dark skin has larger, single melanosomes that are broken down slowly.",
+    "There is one row in both.",
+    "It does not decide the colour."
+   ],
+   "answer": 2
   }
  ]
 }

@@ -423,6 +423,534 @@
    "answer": 1,
    "explanation": "Haemosiderin in macrophages marks repeated bleeding.",
    "links": []
+  },
+  {
+   "id": "N-repro-01",
+   "type": "img",
+   "stem": "Name the marked round structure.",
+   "options": [
+    "Gland of the prostate",
+    "Renal tubule",
+    "Ductus deferens",
+    "Seminiferous tubule",
+    "Duct of the epididymis"
+   ],
+   "why": [
+    "It has a folded epithelium of one or two layers.",
+    "It has one layer of cells.",
+    "It has a very thick muscle wall.",
+    "Several rows of germ cells and Sertoli cells around a lumen.",
+    "It has tall columnar cells with stereocilia and sperm in the lumen."
+   ],
+   "st": "repro-s1",
+   "im": {
+    "c": "organs_reproductive",
+    "id": "g_testis1c",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-repro-02",
+   "type": "img",
+   "stem": "Which cells of its wall reach from the basement membrane to the lumen?",
+   "options": [
+    "Spermatogonia",
+    "Myoid cells",
+    "Sertoli cells",
+    "Primary spermatocytes",
+    "Leydig cells"
+   ],
+   "why": [
+    "They lie on the basement membrane.",
+    "They lie outside the basement membrane.",
+    "They feed the germ cells and form the blood–testis barrier.",
+    "They lie above the barrier.",
+    "They lie between the tubules."
+   ],
+   "st": "repro-s1",
+   "im": {
+    "c": "organs_reproductive",
+    "id": "g_testis1c",
+    "l": 0
+   },
+   "answer": 2
+  },
+  {
+   "id": "N-repro-03",
+   "type": "img",
+   "stem": "The mark lies in the wall of a round structure of the ovary with a wide clear cavity. Name the structure.",
+   "options": [
+    "Primordial follicle",
+    "Antral follicle",
+    "Uterine gland",
+    "Corpus luteum",
+    "Corpus albicans"
+   ],
+   "why": [
+    "It has one flat layer of cells and no cavity.",
+    "Granulosa cells surround a cavity with follicular fluid.",
+    "It lies in the uterus.",
+    "It is a solid folded mass of large pale cells.",
+    "It is a pale scar of collagen."
+   ],
+   "st": "repro-s2",
+   "im": {
+    "c": "organs_reproductive",
+    "id": "g_ovary0b",
+    "l": 0
+   },
+   "answer": 1
+  },
+  {
+   "id": "N-repro-04",
+   "type": "img",
+   "stem": "Which hormone is made in the marked cells from the androgens of the theca?",
+   "options": [
+    "Oxytocin",
+    "Progesterone in large amounts",
+    "hCG",
+    "Oestradiol",
+    "FSH"
+   ],
+   "why": [
+    "It comes from the hypothalamus.",
+    "It is made after ovulation in the corpus luteum.",
+    "It comes from the trophoblast.",
+    "FSH induces the aromatase.",
+    "It comes from the pituitary."
+   ],
+   "st": "repro-s2",
+   "im": {
+    "c": "organs_reproductive",
+    "id": "g_ovary0b",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-repro-05",
+   "type": "img",
+   "stem": "Tubes lined by simple columnar cells lie in a cell-rich stroma. Name the marked gland.",
+   "options": [
+    "Endocervical gland",
+    "Gland of the colon",
+    "Seminiferous tubule",
+    "Lactiferous duct",
+    "Endometrial gland"
+   ],
+   "why": [
+    "Its cells are tall, pale and mucous.",
+    "It is full of goblet cells.",
+    "It has many rows of germ cells.",
+    "It lies in dense collagen of the breast.",
+    "It opens to the uterine cavity."
+   ],
+   "st": "repro-s3",
+   "im": {
+    "c": "organs_reproductive",
+    "id": "g_uterus0b",
+    "l": 0
+   },
+   "answer": 4
+  },
+  {
+   "id": "N-repro-06",
+   "type": "img",
+   "stem": "Which signs in glands and stroma show the secretory phase?",
+   "options": [
+    "Loss of the functional layer",
+    "Cartilage in the stroma",
+    "Keratin on the surface",
+    "Wide saw-toothed glands with glycogen and spiral arteries near the surface",
+    "Narrow straight glands with many mitoses"
+   ],
+   "why": [
+    "This is menstruation.",
+    "It is not normal there.",
+    "It is not normal there.",
+    "Progesterone of the corpus luteum causes them.",
+    "This is the proliferative phase."
+   ],
+   "st": "repro-s3",
+   "im": {
+    "c": "organs_reproductive",
+    "id": "g_uterus0b",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-repro-07",
+   "type": "img",
+   "stem": "Tall pale cells with nuclei at the base line the marked gland. Where in the female tract is it?",
+   "options": [
+    "Endocervix",
+    "Myometrium",
+    "Vagina",
+    "Ovary",
+    "Uterine tube"
+   ],
+   "why": [
+    "Its mucus changes with the cycle.",
+    "It is smooth muscle.",
+    "It has no glands and has squamous epithelium.",
+    "It has follicles.",
+    "It has folds with ciliated cells and no glands."
+   ],
+   "st": "repro-s4",
+   "im": {
+    "c": "organs_reproductive",
+    "id": "g_endocervix1c",
+    "l": 0
+   },
+   "answer": 0
+  },
+  {
+   "id": "N-repro-08",
+   "type": "img",
+   "stem": "How is the mucus of these glands around ovulation?",
+   "options": [
+    "Absent",
+    "Thick and sticky",
+    "Full of keratin",
+    "Thin, clear and easy to pass for sperm",
+    "Bloody as a rule"
+   ],
+   "why": [
+    "It is most abundant then.",
+    "This is the effect of progesterone.",
+    "It is not.",
+    "Oestrogen is high.",
+    "It is not."
+   ],
+   "st": "repro-s4",
+   "im": {
+    "c": "organs_reproductive",
+    "id": "g_endocervix1c",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-repro-09",
+   "type": "sba",
+   "stem": "Which cells of the testis make testosterone?",
+   "options": [
+    "Spermatids",
+    "Myoid cells",
+    "Leydig cells",
+    "Sertoli cells",
+    "Cells of the rete testis"
+   ],
+   "why": [
+    "They become sperm.",
+    "They contract.",
+    "They lie in groups between the tubules and respond to LH.",
+    "They respond to FSH and make inhibin.",
+    "They line channels."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-repro-10",
+   "type": "sba",
+   "stem": "Where do sperm gain the power to move forward?",
+   "options": [
+    "In the rete testis",
+    "In the seminal vesicle",
+    "In the epididymis",
+    "In the seminiferous tubule",
+    "In the urethra"
+   ],
+   "why": [
+    "It is only a net of channels.",
+    "It gives fluid; sperm are not stored there.",
+    "They ripen on their way through its long duct for about 12 days.",
+    "They leave it without moving on their own.",
+    "They pass it in seconds."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-repro-11",
+   "type": "sba",
+   "stem": "Which organ has a star-shaped lumen and three thick layers of smooth muscle?",
+   "options": [
+    "Ureter",
+    "Prostate",
+    "Seminal vesicle",
+    "Ductus deferens",
+    "Epididymis"
+   ],
+   "why": [
+    "Its epithelium is urothelium.",
+    "It is a gland.",
+    "It has a honeycomb of mucosal folds.",
+    "It can be felt as a hard cord.",
+    "It has a round lumen and a thin muscle layer."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-repro-12",
+   "type": "sba",
+   "stem": "What becomes of the corpus luteum if no pregnancy follows?",
+   "options": [
+    "It becomes a new follicle",
+    "It moves into the uterine tube",
+    "It turns into theca cells",
+    "It lasts for nine months",
+    "It shrinks after about 10–14 days and leaves a corpus albicans"
+   ],
+   "why": [
+    "It does not.",
+    "The oocyte does this.",
+    "It does not.",
+    "It is replaced by the placenta even in pregnancy.",
+    "Progesterone falls and menstruation begins."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-repro-13",
+   "type": "sba",
+   "stem": "In which phase is the oocyte stopped from birth until ovulation?",
+   "options": [
+    "Metaphase of the second division",
+    "Interphase before the first division",
+    "Metaphase of the first division",
+    "Mitosis",
+    "Prophase of the first meiotic division"
+   ],
+   "why": [
+    "It stops here until fertilisation.",
+    "The DNA has been copied long before.",
+    "It is passed quickly.",
+    "Oogonia divide only before birth.",
+    "It goes on after the surge of LH."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-repro-14",
+   "type": "sba",
+   "stem": "Which cells separate the blood of mother and child in the early placenta?",
+   "options": [
+    "Syncytiotrophoblast, cytotrophoblast, connective tissue and endothelium",
+    "Decidua alone",
+    "Smooth muscle",
+    "Endothelium of the mother alone",
+    "Amnion only"
+   ],
+   "why": [
+    "The cytotrophoblast becomes incomplete later.",
+    "It is the maternal tissue below.",
+    "It is not part of the barrier.",
+    "Maternal blood bathes the villi directly.",
+    "It covers the fetal side."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-repro-15",
+   "type": "sba",
+   "stem": "What feeds the sperm in the semen and comes mainly from the seminal vesicles?",
+   "options": [
+    "Glycogen of the vagina",
+    "Lipid of the epididymis",
+    "Fructose",
+    "Glucose from the prostate",
+    "Citrate"
+   ],
+   "why": [
+    "It feeds the lactobacilli.",
+    "It is not the main fuel.",
+    "The vesicles give about two thirds of the fluid.",
+    "It is not the main sugar.",
+    "It comes from the prostate."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-repro-16",
+   "type": "clin",
+   "stem": "A woman has pain at each period, and tissue with glands and stroma is found on the ovary. What is this tissue?",
+   "options": [
+    "Endocervix",
+    "Squamous epithelium",
+    "Endometrium",
+    "Corpus luteum",
+    "Myometrium"
+   ],
+   "why": [
+    "It is mucous and does not bleed with the cycle.",
+    "It has no glands.",
+    "Endometriosis: it bleeds with the cycle.",
+    "It is part of the ovary itself.",
+    "It is muscle without glands."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-repro-17",
+   "type": "clin",
+   "stem": "A smear of the cervix shows cells with large dark nuclei and clear halos. Where did they most likely arise?",
+   "options": [
+    "Vaginal fornix",
+    "Transformation zone",
+    "Myometrium",
+    "Fundus of the uterus",
+    "Uterine tube"
+   ],
+   "why": [
+    "It is a less common site.",
+    "Human papillomavirus enters the young squamous cells here.",
+    "It is muscle.",
+    "It is not reached by the virus in this way.",
+    "It is not the site."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-repro-18",
+   "type": "clin",
+   "stem": "An old man passes urine with difficulty. Which part of the prostate has grown?",
+   "options": [
+    "Peripheral zone",
+    "Transition zone around the urethra",
+    "Seminal vesicle",
+    "Central zone behind the ejaculatory ducts only",
+    "Capsule"
+   ],
+   "why": [
+    "Most cancers begin here.",
+    "Benign hyperplasia.",
+    "It is another organ.",
+    "It is not the usual site.",
+    "It does not grow so."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-repro-19",
+   "type": "clin",
+   "stem": "A boy's testis was not brought down until late. Which cells are damaged most by the heat of the belly?",
+   "options": [
+    "Cells of the tunica albuginea",
+    "Leydig cells",
+    "Myoid cells",
+    "Germ cells",
+    "Sertoli cells first and only"
+   ],
+   "why": [
+    "They survive.",
+    "They stand the heat.",
+    "They survive.",
+    "Leydig cells still make testosterone.",
+    "They survive better than germ cells."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-repro-20",
+   "type": "clin",
+   "stem": "A woman with irregular periods has large ovaries with many small cysts under a thick capsule. Which hormone is high from the theca?",
+   "options": [
+    "Progesterone",
+    "Androgen",
+    "FSH",
+    "Inhibin of the testis",
+    "hCG"
+   ],
+   "why": [
+    "It is low, as ovulation fails.",
+    "Polycystic ovary syndrome with raised LH.",
+    "It is normal or low.",
+    "It is not present.",
+    "It is found in pregnancy."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-repro-21",
+   "type": "clin",
+   "stem": "A pregnant woman bleeds at 12 weeks; the uterus is too large and hCG very high. Villi are swollen like grapes. What is this?",
+   "options": [
+    "Hydatidiform mole",
+    "Placenta praevia",
+    "Fibroid of the uterus",
+    "Ectopic pregnancy",
+    "Normal placenta"
+   ],
+   "why": [
+    "A complete mole has only paternal chromosomes.",
+    "It is a normal placenta in the wrong place.",
+    "It is smooth muscle.",
+    "hCG would be lower.",
+    "Villi would be slender."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-repro-22",
+   "type": "clin",
+   "stem": "A hard lump of the breast shows cancer cells inside ducts with a whole myoepithelial layer around them. What does this layer tell?",
+   "options": [
+    "The breast is lactating",
+    "The tumour is benign by definition",
+    "The tumour comes from fat",
+    "The tumour has spread to the bones",
+    "The tumour has not yet invaded"
+   ],
+   "why": [
+    "Alveoli would be wide with milk.",
+    "It may become invasive.",
+    "It comes from the duct system.",
+    "The section cannot show this.",
+    "Ductal carcinoma in situ."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-repro-23",
+   "type": "adv",
+   "stem": "A man has no sperm and a high FSH, but normal testosterone. Which cell signal is missing?",
+   "options": [
+    "LH",
+    "Testosterone from Leydig cells",
+    "Prolactin",
+    "Inhibin from Sertoli cells",
+    "GnRH"
+   ],
+   "why": [
+    "It drives testosterone, which is normal.",
+    "It is normal.",
+    "It would lower FSH if high.",
+    "It normally holds back FSH.",
+    "It must be present if FSH is high."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-repro-24",
+   "type": "adv",
+   "stem": "In the first weeks of pregnancy the ovary is removed with the corpus luteum. When could the pregnancy survive without added hormone?",
+   "options": [
+    "After about 8–10 weeks",
+    "After 30 weeks only",
+    "Never",
+    "From the first day",
+    "Only after birth"
+   ],
+   "why": [
+    "The placenta then makes enough progesterone.",
+    "It takes over much earlier.",
+    "The placenta takes over.",
+    "Progesterone of the corpus luteum is needed at first.",
+    "The placenta takes over much earlier."
+   ],
+   "answer": 0
   }
  ]
 }

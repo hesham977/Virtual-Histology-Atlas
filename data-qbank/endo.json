@@ -409,6 +409,534 @@
    "answer": 3,
    "explanation": "These calcified concretions grow with age and can be seen on X-ray films and CT.",
    "links": []
+  },
+  {
+   "id": "N-endo-01",
+   "type": "img",
+   "stem": "Rounded groups of cells lie just below the capsule of this gland. Name the zone.",
+   "options": [
+    "Adrenal medulla",
+    "Zona glomerulosa of the adrenal cortex",
+    "Zona fasciculata",
+    "Zona reticularis",
+    "Parathyroid gland"
+   ],
+   "why": [
+    "It lies in the centre.",
+    "It is the outermost zone, about 15 % of the cortex.",
+    "Its cells form long straight cords.",
+    "Its cells form a net next to the medulla.",
+    "It has no zones."
+   ],
+   "st": "endo-s1",
+   "im": {
+    "c": "organs_endocrine",
+    "id": "g_adrenal2c",
+    "l": 0
+   },
+   "answer": 1
+  },
+  {
+   "id": "N-endo-02",
+   "type": "img",
+   "stem": "Which hormone does this zone make, and what controls it?",
+   "options": [
+    "Aldosterone, controlled by angiotensin II and potassium",
+    "Calcitonin, controlled by calcium",
+    "Cortisol, controlled by ACTH",
+    "Adrenaline, controlled by sympathetic nerves",
+    "Weak androgens, controlled by ACTH"
+   ],
+   "why": [
+    "It keeps sodium in the body.",
+    "It comes from the thyroid.",
+    "It comes from the zona fasciculata.",
+    "It comes from the medulla.",
+    "They come from the zona reticularis."
+   ],
+   "st": "endo-s1",
+   "im": {
+    "c": "organs_endocrine",
+    "id": "g_adrenal2c",
+    "l": 0
+   },
+   "answer": 0
+  },
+  {
+   "id": "N-endo-03",
+   "type": "img",
+   "stem": "The marked pale cells lie in the centre of the adrenal gland. Name them.",
+   "options": [
+    "Cells of the zona fasciculata",
+    "Oxyphil cells",
+    "Follicular cells",
+    "Chromaffin cells",
+    "Pituicytes"
+   ],
+   "why": [
+    "They lie in the cortex and hold lipid.",
+    "They belong to the parathyroid.",
+    "They belong to the thyroid.",
+    "They belong to the medulla and hold catecholamines.",
+    "They belong to the posterior lobe of the pituitary."
+   ],
+   "st": "endo-s2",
+   "im": {
+    "c": "organs_endocrine",
+    "id": "g_adrenal0c",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-endo-04",
+   "type": "img",
+   "stem": "From which embryonic tissue do these cells come?",
+   "options": [
+    "Endoderm",
+    "Notochord",
+    "Mesoderm",
+    "Neural crest",
+    "Surface ectoderm"
+   ],
+   "why": [
+    "It gives thyroid and parathyroid.",
+    "It gives the nucleus pulposus.",
+    "It gives the adrenal cortex.",
+    "They are changed postganglionic sympathetic neurons.",
+    "It gives the anterior pituitary by Rathke pouch."
+   ],
+   "st": "endo-s2",
+   "im": {
+    "c": "organs_endocrine",
+    "id": "g_adrenal0c",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-endo-05",
+   "type": "img",
+   "stem": "What is the pink material inside the marked follicle?",
+   "options": [
+    "Milk",
+    "Mucus",
+    "Colloid with thyroglobulin",
+    "Amyloid",
+    "Blood plasma"
+   ],
+   "why": [
+    "It is found in the lactating breast.",
+    "The thyroid makes none.",
+    "The store of thyroid hormone outside the cells.",
+    "It is found in one type of thyroid tumour.",
+    "It lies in vessels."
+   ],
+   "st": "endo-s3",
+   "im": {
+    "c": "organs_endocrine",
+    "id": "g_thyroid0c",
+    "l": 0
+   },
+   "answer": 2
+  },
+  {
+   "id": "N-endo-06",
+   "type": "img",
+   "stem": "How do the cells of the wall look when TSH is high?",
+   "options": [
+    "Tall, with scalloped colloid",
+    "Flat, with much dense colloid",
+    "Without nuclei",
+    "Stratified and keratinized",
+    "Ciliated"
+   ],
+   "why": [
+    "They take colloid back to release hormone.",
+    "This is a resting gland.",
+    "Living cells keep them.",
+    "This does not occur in a thyroid follicle.",
+    "Follicular cells have no beating cilia."
+   ],
+   "st": "endo-s3",
+   "im": {
+    "c": "organs_endocrine",
+    "id": "g_thyroid0c",
+    "l": 0
+   },
+   "answer": 0
+  },
+  {
+   "id": "N-endo-07",
+   "type": "img",
+   "stem": "The mark lies among many bright red cells of the anterior pituitary. Which cells are these?",
+   "options": [
+    "Chromophobes",
+    "Plasma cells",
+    "Acidophils",
+    "Pituicytes",
+    "Basophils"
+   ],
+   "why": [
+    "They are pale.",
+    "They have a clock-face nucleus and are not typical there.",
+    "They make growth hormone or prolactin.",
+    "They are glial cells of the posterior lobe.",
+    "They are blue-purple."
+   ],
+   "st": "endo-s4",
+   "im": {
+    "c": "organs_endocrine",
+    "id": "g_pituitary1c",
+    "l": 0
+   },
+   "answer": 2
+  },
+  {
+   "id": "N-endo-08",
+   "type": "img",
+   "stem": "A tumour of growth hormone cells in an adult causes which disease?",
+   "options": [
+    "Acromegaly",
+    "Gigantism",
+    "Diabetes insipidus",
+    "Cushing disease",
+    "Dwarfism"
+   ],
+   "why": [
+    "Hands, feet and jaw grow wider, as the growth plates are closed.",
+    "It arises before the growth plates close.",
+    "It comes from lack of ADH.",
+    "It comes from ACTH cells.",
+    "It comes from lack of growth hormone in childhood."
+   ],
+   "st": "endo-s4",
+   "im": {
+    "c": "organs_endocrine",
+    "id": "g_pituitary1c",
+    "l": 0
+   },
+   "answer": 0
+  },
+  {
+   "id": "N-endo-09",
+   "type": "sba",
+   "stem": "What are Herring bodies?",
+   "options": [
+    "Calcium grains of the pineal gland",
+    "Granules of the thyroid",
+    "Dead cells of the thymus",
+    "Cysts of the pars intermedia",
+    "Swellings of axons that store oxytocin and ADH"
+   ],
+   "why": [
+    "These are brain sand.",
+    "They are not called so.",
+    "These are Hassall corpuscles.",
+    "These are remnants of Rathke pouch.",
+    "They lie in the posterior lobe of the pituitary."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-endo-10",
+   "type": "sba",
+   "stem": "Which cells of the thyroid make calcitonin?",
+   "options": [
+    "C (parafollicular) cells",
+    "Follicular cells",
+    "Endothelial cells",
+    "Oxyphil cells",
+    "Chief cells"
+   ],
+   "why": [
+    "They are pale and lie at the edge of follicles.",
+    "They make T3 and T4.",
+    "They line capillaries.",
+    "They belong to the parathyroid.",
+    "They make parathyroid hormone."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-endo-11",
+   "type": "sba",
+   "stem": "Which cells make up most of a pancreatic islet?",
+   "options": [
+    "B cells",
+    "A cells",
+    "PP cells",
+    "D cells",
+    "Acinar cells"
+   ],
+   "why": [
+    "They make insulin and are about 70 % in man.",
+    "They make glucagon and are about 20 %.",
+    "They are few.",
+    "They make somatostatin and are about 5–10 %.",
+    "They lie outside the islet."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-endo-12",
+   "type": "sba",
+   "stem": "What do pinealocytes release at night?",
+   "options": [
+    "Cortisol",
+    "Melanin",
+    "Oxytocin",
+    "Thyroxine",
+    "Melatonin"
+   ],
+   "why": [
+    "It peaks in the morning.",
+    "It is a pigment.",
+    "It comes from the hypothalamus.",
+    "It comes from the thyroid.",
+    "It is made from serotonin."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-endo-13",
+   "type": "sba",
+   "stem": "How do releasing hormones of the hypothalamus reach the anterior pituitary?",
+   "options": [
+    "By ducts",
+    "By portal veins between two nets of capillaries",
+    "By axons",
+    "By lymph vessels",
+    "By the cerebrospinal fluid"
+   ],
+   "why": [
+    "Endocrine glands have none.",
+    "They keep a high level in a small volume of blood.",
+    "Axons lead to the posterior lobe.",
+    "The brain has no such way to the gland.",
+    "It is not the main way."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-endo-14",
+   "type": "sba",
+   "stem": "What tells a parathyroid gland from a thyroid gland?",
+   "options": [
+    "Cortex and medulla",
+    "Packed small cells with fat between them and no follicles with colloid",
+    "Lobules with Hassall corpuscles",
+    "Large follicles",
+    "Ducts and acini"
+   ],
+   "why": [
+    "They belong to the adrenal gland.",
+    "Chief cells and a few pink oxyphil cells.",
+    "They belong to the thymus.",
+    "They belong to the thyroid.",
+    "They belong to exocrine glands."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-endo-15",
+   "type": "sba",
+   "stem": "Which cells look foamy because lipid is washed out in H&E?",
+   "options": [
+    "Chief cells of the parathyroid",
+    "Chromaffin cells",
+    "Follicular cells of the thyroid",
+    "B cells of the islets",
+    "Spongiocytes of the zona fasciculata"
+   ],
+   "why": [
+    "They store glycogen.",
+    "They store amines.",
+    "They store hormone outside the cell.",
+    "They store insulin.",
+    "They store cholesterol esters for cortisol."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-endo-16",
+   "type": "clin",
+   "stem": "A woman is nervous, loses weight and has bulging eyes. Her thyroid shows tall cells and scalloped colloid. What stimulates it?",
+   "options": [
+    "Antibodies that act on the TSH receptor",
+    "Destruction by lymphocytes",
+    "Too much TSH of the pituitary",
+    "Lack of iodine",
+    "A tumour of C cells"
+   ],
+   "why": [
+    "Graves disease.",
+    "It lowers the hormone in the end.",
+    "TSH is low.",
+    "It causes a goitre with low hormone.",
+    "It makes calcitonin."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-endo-17",
+   "type": "clin",
+   "stem": "A woman is tired, cold and has a firm goitre. The section shows lymphoid follicles with germinal centres and pink, swollen follicular cells. What is the disease?",
+   "options": [
+    "Graves disease",
+    "Hashimoto thyroiditis",
+    "Simple goitre",
+    "Normal gland",
+    "Papillary carcinoma"
+   ],
+   "why": [
+    "Cells would be tall and active.",
+    "Antibodies against thyroid peroxidase are typical.",
+    "Follicles would be large with much colloid.",
+    "It has no germinal centres.",
+    "Nuclei would be clear with grooves."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-endo-18",
+   "type": "clin",
+   "stem": "A man has dark skin folds, low blood pressure and low sodium. His adrenal cortex is destroyed. Why is his skin dark?",
+   "options": [
+    "Melanocytes have become tumours",
+    "The precursor of ACTH also gives a hormone that acts on melanocytes",
+    "Iron is stored in the skin",
+    "His thyroid is overactive",
+    "He makes too much cortisol"
+   ],
+   "why": [
+    "They have not.",
+    "ACTH is high in Addison disease.",
+    "This is another disease.",
+    "It does not cause this.",
+    "He makes too little."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-endo-19",
+   "type": "clin",
+   "stem": "A patient has attacks of headache, sweating and very high blood pressure. Where is the tumour?",
+   "options": [
+    "Adrenal medulla",
+    "Thyroid C cells",
+    "Zona fasciculata",
+    "Parathyroid",
+    "Pineal gland"
+   ],
+   "why": [
+    "Pheochromocytoma releases catecholamines.",
+    "They release calcitonin.",
+    "Too much cortisol gives another picture.",
+    "It raises calcium.",
+    "It does not raise blood pressure."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-endo-20",
+   "type": "clin",
+   "stem": "After removal of the thyroid a patient has cramps and tingling of the lips. What was removed by mistake?",
+   "options": [
+    "Vagus nerve",
+    "Lymph nodes",
+    "C cells",
+    "Thymus",
+    "Parathyroid glands"
+   ],
+   "why": [
+    "It would change the voice.",
+    "Their loss does not lower calcium.",
+    "Loss of calcitonin has little effect.",
+    "It is lower in the chest.",
+    "Blood calcium falls."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-endo-21",
+   "type": "clin",
+   "stem": "A woman passes much milk without being pregnant and has no periods. A small tumour is found in the pituitary. Which cells form it?",
+   "options": [
+    "Somatotrophs",
+    "Pituicytes",
+    "Corticotrophs",
+    "Lactotrophs",
+    "Thyrotrophs"
+   ],
+   "why": [
+    "They cause acromegaly.",
+    "They are glia.",
+    "They cause Cushing disease.",
+    "A prolactinoma is the commonest working tumour there.",
+    "They are rare and raise thyroid hormone."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-endo-22",
+   "type": "clin",
+   "stem": "A young man with new diabetes has weight loss and thirst. What would a biopsy of the pancreas show?",
+   "options": [
+    "Amyloid in the islets",
+    "Islets with lymphocytes and few B cells",
+    "Loss of all acini",
+    "Normal islets and normal insulin",
+    "Large islets with many B cells"
+   ],
+   "why": [
+    "It is typical of type 2 diabetes.",
+    "Type 1 diabetes.",
+    "Digestion would fail first.",
+    "Sugar would be normal.",
+    "This would cause low sugar."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-endo-23",
+   "type": "adv",
+   "stem": "A patient takes cortisone for years and stops suddenly. Which zones of the adrenal cortex are thin?",
+   "options": [
+    "None",
+    "All three to the same degree",
+    "Glomerulosa only",
+    "Fasciculata and reticularis",
+    "The medulla"
+   ],
+   "why": [
+    "Lack of ACTH shrinks the cortex.",
+    "The glomerulosa stays.",
+    "It keeps its own control.",
+    "ACTH was low, while the glomerulosa depends on angiotensin II.",
+    "It is not under ACTH."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-endo-24",
+   "type": "adv",
+   "stem": "Blood flows from the adrenal cortex through the medulla. Why does this help to make adrenaline?",
+   "options": [
+    "ACTH is made in the cortex",
+    "The cortex makes noradrenaline",
+    "Much cortisol raises the enzyme that turns noradrenaline into adrenaline",
+    "The medulla gets more oxygen",
+    "Aldosterone is changed into adrenaline"
+   ],
+   "why": [
+    "It comes from the pituitary.",
+    "It makes steroids.",
+    "PNMT is induced by cortisol.",
+    "Blood from the cortex has less.",
+    "One is a steroid, the other an amine."
+   ],
+   "answer": 2
   }
  ]
 }

@@ -26,3 +26,4 @@
 @media (min-width:761px) and (max-height:700px){ #stView .st3t{flex-wrap:nowrap;padding:5px 9px;gap:7px;bottom:6px} .st3t b{white-space:nowrap} .st3u input{width:130px} #stView .st3t button{padding:5px 8px;font-size:12px;white-space:nowrap} #stView .st3t~.scard,#stView:has(.st3t) .st3c{bottom:56px} }
 .st3t.att button{display:flex;align-items:center;gap:7px} .st3t.att button i{width:13px;height:13px;border-radius:4px} .st3t.att button:not(.on) i{opacity:.35} .st3c dl{margin:4px 0 0;display:grid;grid-template-columns:auto 1fr;gap:3px 10px;font-size:13px;line-height:1.4} .st3c dt{color:#9aa1ab;font-weight:700} .st3c dd{margin:0;color:#dfe3e9} @media (max-width:760px){ .st3t.att{flex-wrap:nowrap!important;overflow-x:auto;justify-content:flex-start!important} #stView:has(.att) .st3c{bottom:58px} }
 @media (max-width:760px){ #stView .st3s{max-width:150px;font-size:12.5px} }
+@media (max-width:480px){#stView h2{display:none}}

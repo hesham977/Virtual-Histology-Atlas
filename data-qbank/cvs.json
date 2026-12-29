@@ -401,6 +401,534 @@
    "answer": 4,
    "explanation": "Purkinje fibres, in contrast, are large and pale with much glycogen.",
    "links": []
+  },
+  {
+   "id": "N-cvs-01",
+   "type": "img",
+   "stem": "Which layer is the wavy pink line at the edge of the lumen?",
+   "options": [
+    "Basement membrane of a vein",
+    "Adventitia",
+    "Endothelium",
+    "Vasa vasorum",
+    "Internal elastic lamina"
+   ],
+   "why": [
+    "Veins have no such thick wavy line.",
+    "It is the outer coat.",
+    "It is the single layer of flat cells on top of it.",
+    "They are small vessels in the outer wall.",
+    "It lies between intima and media and folds when the artery contracts."
+   ],
+   "st": "cvs-s1",
+   "im": {
+    "c": "organs_cardiovascular",
+    "id": "g_artery3b",
+    "l": 0
+   },
+   "answer": 4
+  },
+  {
+   "id": "N-cvs-02",
+   "type": "img",
+   "stem": "Which type of vessel shows this layer most clearly?",
+   "options": [
+    "Vein",
+    "Lymph vessel",
+    "Elastic artery",
+    "Muscular artery",
+    "Capillary"
+   ],
+   "why": [
+    "It is thin or absent.",
+    "Its wall is very thin.",
+    "It is hidden among many similar lamellae.",
+    "It is a sign of medium-sized arteries.",
+    "It has only endothelium and basal lamina."
+   ],
+   "st": "cvs-s1",
+   "im": {
+    "c": "organs_cardiovascular",
+    "id": "g_artery3b",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-cvs-03",
+   "type": "img",
+   "stem": "Which vessel has a media like the marked one, with dozens of parallel wavy lamellae?",
+   "options": [
+    "Femoral vein",
+    "Arteriole",
+    "Radial artery",
+    "Aorta",
+    "Vena cava"
+   ],
+   "why": [
+    "Its media is thin.",
+    "It has one or two layers of smooth muscle.",
+    "Its media is mainly smooth muscle.",
+    "Elastic lamellae alternate with smooth muscle cells.",
+    "Its thickest coat is the adventitia with bundles of longitudinal muscle."
+   ],
+   "st": "cvs-s2",
+   "im": {
+    "c": "organs_cardiovascular",
+    "id": "g_aorta1c",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-cvs-04",
+   "type": "img",
+   "stem": "What do these lamellae do during diastole?",
+   "options": [
+    "They make the heart sound",
+    "They contract actively",
+    "They close the valve",
+    "They feed the media",
+    "They recoil and keep the blood flowing"
+   ],
+   "why": [
+    "The sounds come from the valves.",
+    "Only muscle cells contract.",
+    "The valve is closed by the pressure of the blood.",
+    "Diffusion and vasa vasorum feed it.",
+    "The wall stored energy in systole."
+   ],
+   "st": "cvs-s2",
+   "im": {
+    "c": "organs_cardiovascular",
+    "id": "g_aorta1c",
+    "l": 0
+   },
+   "answer": 4
+  },
+  {
+   "id": "N-cvs-05",
+   "type": "img",
+   "stem": "A vessel runs between bundles of heart muscle. Which vessels supply this muscle?",
+   "options": [
+    "Internal thoracic arteries",
+    "Vasa recta",
+    "Branches of the pulmonary arteries",
+    "Branches of the coronary arteries",
+    "Bronchial arteries"
+   ],
+   "why": [
+    "They supply the chest wall.",
+    "They lie in the medulla of the kidney.",
+    "They carry blood to the lungs.",
+    "They fill mainly in diastole.",
+    "They supply the airways."
+   ],
+   "st": "cvs-s3",
+   "im": {
+    "c": "organs_cardiovascular",
+    "id": "g_ventricle2c",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-cvs-06",
+   "type": "img",
+   "stem": "Which part of the heart wall suffers first when flow in such a vessel falls?",
+   "options": [
+    "The endocardium itself",
+    "The pericardium",
+    "The epicardium",
+    "The muscle below the endocardium",
+    "The valves"
+   ],
+   "why": [
+    "It is fed by diffusion from the cavity.",
+    "It has its own vessels.",
+    "It lies closest to the large arteries.",
+    "It lies farthest from the epicardial arteries and is pressed most in systole.",
+    "They live by diffusion."
+   ],
+   "st": "cvs-s3",
+   "im": {
+    "c": "organs_cardiovascular",
+    "id": "g_ventricle2c",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-cvs-07",
+   "type": "img",
+   "stem": "The mark lies in the outer coat of an artery. What is this coat mainly made of?",
+   "options": [
+    "Collagen and elastic fibres with fibroblasts",
+    "Cardiac muscle",
+    "Hyaline cartilage",
+    "Endothelial cells",
+    "Smooth muscle in rings"
+   ],
+   "why": [
+    "This is the adventitia, which joins the vessel to its surroundings.",
+    "It belongs to the heart wall.",
+    "It is not found in arteries.",
+    "They line the lumen.",
+    "This is the media."
+   ],
+   "st": "cvs-s4",
+   "im": {
+    "c": "organs_cardiovascular",
+    "id": "g_coronary2c",
+    "l": 0
+   },
+   "answer": 0
+  },
+  {
+   "id": "N-cvs-08",
+   "type": "img",
+   "stem": "Which small structures run in this coat of large vessels and feed the outer wall?",
+   "options": [
+    "Glomeruli",
+    "Haversian canals",
+    "Lacteals",
+    "Vasa vasorum",
+    "Bile canaliculi"
+   ],
+   "why": [
+    "They filter blood in the kidney.",
+    "They run in bone.",
+    "They are lymph vessels of the villi.",
+    "The inner part of the wall is fed from the lumen.",
+    "They run between hepatocytes."
+   ],
+   "st": "cvs-s4",
+   "im": {
+    "c": "organs_cardiovascular",
+    "id": "g_coronary2c",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-cvs-09",
+   "type": "sba",
+   "stem": "Which capillaries let proteins pass most easily?",
+   "options": [
+    "Continuous capillaries of muscle",
+    "Capillaries of the brain",
+    "Fenestrated capillaries of the gut",
+    "Capillaries of the lung",
+    "Sinusoids"
+   ],
+   "why": [
+    "Their endothelium has no pores.",
+    "Tight junctions close them.",
+    "Their pores let water and small molecules pass, few proteins.",
+    "They are of the continuous type.",
+    "Large gaps and an incomplete basal lamina, as in the liver."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-cvs-10",
+   "type": "sba",
+   "stem": "Which vessels control the resistance of the circulation?",
+   "options": [
+    "Large veins",
+    "Arterioles",
+    "Aorta",
+    "Venules",
+    "Capillaries"
+   ],
+   "why": [
+    "They store blood.",
+    "Small changes of their width change blood pressure.",
+    "It stores energy but offers little resistance.",
+    "They collect blood.",
+    "They exchange substances."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-cvs-11",
+   "type": "sba",
+   "stem": "Where do leukocytes leave the blood in inflammation?",
+   "options": [
+    "Aorta",
+    "Lymph vessels",
+    "Postcapillary venules",
+    "Elastic arteries",
+    "Arterioles"
+   ],
+   "why": [
+    "Its wall is too thick.",
+    "They bring cells back.",
+    "Histamine opens them and their endothelium shows adhesion molecules.",
+    "Their wall is too thick.",
+    "The flow is fast and the wall thick."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-cvs-12",
+   "type": "sba",
+   "stem": "Which structure of the heart is made of dense connective tissue that keeps atria and ventricles apart electrically?",
+   "options": [
+    "The papillary muscles",
+    "The fibrous skeleton",
+    "The epicardial fat",
+    "The crista terminalis",
+    "The endocardium"
+   ],
+   "why": [
+    "They are muscle and hold the valves.",
+    "Only the atrioventricular bundle passes through it.",
+    "It lies outside the muscle.",
+    "It is a ridge of muscle in the right atrium.",
+    "It lines all the cavities."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-cvs-13",
+   "type": "sba",
+   "stem": "What does the endothelium release to relax the smooth muscle below it?",
+   "options": [
+    "Angiotensin II",
+    "Nitric oxide",
+    "Von Willebrand factor",
+    "Collagen",
+    "Endothelin"
+   ],
+   "why": [
+    "It narrows the vessel.",
+    "It raises cyclic GMP in the muscle.",
+    "It helps platelets to stick.",
+    "It is a fibre.",
+    "It narrows the vessel."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-cvs-14",
+   "type": "sba",
+   "stem": "In which coat of a large vein are bundles of longitudinal smooth muscle found?",
+   "options": [
+    "Endothelium",
+    "Adventitia",
+    "Valve",
+    "Intima",
+    "Media"
+   ],
+   "why": [
+    "It is a single cell layer.",
+    "It is the thickest coat, as in the vena cava.",
+    "It is a fold of the intima.",
+    "It is thin.",
+    "It is thin with a few rings."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-cvs-15",
+   "type": "sba",
+   "stem": "Which layer covers the outer surface of the heart?",
+   "options": [
+    "Myocardium",
+    "Epicardium",
+    "Endocardium",
+    "Adventitia",
+    "Parietal pericardium"
+   ],
+   "why": [
+    "It is the muscle layer.",
+    "Mesothelium on connective tissue with fat and coronary vessels.",
+    "It lines the cavities.",
+    "It covers vessels.",
+    "It lies outside the pericardial space."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-cvs-16",
+   "type": "clin",
+   "stem": "A man of 55 has pain in the calves when he walks. Plaques narrow his arteries. In which layer do they begin?",
+   "options": [
+    "External elastic lamina",
+    "Intima",
+    "Media",
+    "Vasa vasorum",
+    "Adventitia"
+   ],
+   "why": [
+    "It is not the starting point.",
+    "Lipid and foam cells collect below the endothelium.",
+    "It becomes thin later.",
+    "They grow into the plaque later.",
+    "It is reached late."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-cvs-17",
+   "type": "clin",
+   "stem": "A tall man has sudden tearing pain in the back. Blood has split the wall of the aorta. Between which parts does it run?",
+   "options": [
+    "Between adventitia and the surroundings",
+    "Between endothelium and basal lamina",
+    "Within the media",
+    "Inside the valve",
+    "Inside the lumen"
+   ],
+   "why": [
+    "This would be a rupture.",
+    "The split is deeper.",
+    "Aortic dissection, favoured by weak elastic lamellae.",
+    "The valve is not split.",
+    "This is the normal way."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-cvs-18",
+   "type": "clin",
+   "stem": "An old woman has headache, pain on chewing and loss of vision. Biopsy of the temporal artery shows giant cells at a broken elastic lamina. What is the diagnosis?",
+   "options": [
+    "Normal artery of old age",
+    "Varicose vein",
+    "Aneurysm of the brain",
+    "Atherosclerosis",
+    "Giant cell arteritis"
+   ],
+   "why": [
+    "Giant cells are not normal.",
+    "It is a disease of veins.",
+    "The biopsy is of an artery of the scalp.",
+    "Foam cells and lipid would be seen in the intima.",
+    "Steroids are given at once to save sight."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-cvs-19",
+   "type": "clin",
+   "stem": "A man has wide, winding veins in the leg. Which structure has failed?",
+   "options": [
+    "Internal elastic lamina",
+    "Pericytes",
+    "Arterioles",
+    "Venous valves",
+    "Endocardium"
+   ],
+   "why": [
+    "It is a layer of arteries.",
+    "They belong to capillaries.",
+    "They do not cause varicose veins.",
+    "Blood flows back and stretches the thin wall.",
+    "It belongs to the heart."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-cvs-20",
+   "type": "clin",
+   "stem": "In long-standing high blood pressure the arterioles of the kidney show a pink, glassy thick wall. What is this?",
+   "options": [
+    "Normal elastic lamina",
+    "Fatty streak",
+    "Amyloid by definition",
+    "Hyaline arteriolosclerosis",
+    "Vasculitis"
+   ],
+   "why": [
+    "It is thin and wavy.",
+    "It lies in large arteries.",
+    "It would need a Congo red stain to prove it.",
+    "Plasma proteins leak in and the lumen narrows.",
+    "Inflammatory cells would be seen."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-cvs-21",
+   "type": "clin",
+   "stem": "A child has a strawberry-red lump of the skin that slowly fades. It is made of which cells?",
+   "options": [
+    "Keratinocytes",
+    "Smooth muscle",
+    "Adipocytes",
+    "Melanocytes",
+    "Endothelial cells of capillaries"
+   ],
+   "why": [
+    "They form a wart or a cyst.",
+    "It forms a leiomyoma.",
+    "They form a lipoma.",
+    "They form a naevus.",
+    "Infantile hemangioma."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-cvs-22",
+   "type": "clin",
+   "stem": "After weeks in bed a man has a swollen, painful leg and then sudden shortness of breath. What has reached his lungs?",
+   "options": [
+    "A piece of plaque from the aorta",
+    "Fat from the liver",
+    "A clot from a deep vein",
+    "Lymph",
+    "Air from the alveoli"
+   ],
+   "why": [
+    "It would travel to organs of the body.",
+    "It is not the usual cause.",
+    "It travels through the right heart into the pulmonary arteries.",
+    "It does not block arteries.",
+    "Air passes the other way only in injury."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-cvs-23",
+   "type": "adv",
+   "stem": "A drug blocks the formation of prostacyclin in endothelium more than that of thromboxane in platelets. What is the danger?",
+   "options": [
+    "Clots in arteries",
+    "Fall of the platelet count",
+    "Rupture of veins",
+    "Bleeding from capillaries",
+    "Loss of elastic lamellae"
+   ],
+   "why": [
+    "Platelets clump and vessels narrow, as seen with some COX-2 inhibitors.",
+    "The number of platelets is not changed.",
+    "It is not expected.",
+    "The balance shifts towards clotting.",
+    "This is not an effect of prostacyclin."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-cvs-24",
+   "type": "adv",
+   "stem": "In which vessel would the wall tension be highest at the same pressure?",
+   "options": [
+    "The longest vessel",
+    "The vessel with the largest radius",
+    "The vessel with the slowest flow",
+    "The vessel with the most pericytes",
+    "The vessel with the smallest radius"
+   ],
+   "why": [
+    "Length does not enter the law.",
+    "Law of Laplace: tension rises with the radius, so a widened aorta may burst.",
+    "Flow does not enter the law.",
+    "They do not decide the tension.",
+    "Capillaries stand pressure with one cell layer because they are narrow."
+   ],
+   "answer": 1
   }
  ]
 }

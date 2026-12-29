@@ -413,6 +413,534 @@
    "answer": 2,
    "explanation": "Odontoblast processes stay in the dentinal tubules, so dentine can be formed throughout life.",
    "links": []
+  },
+  {
+   "id": "N-gi-01",
+   "type": "img",
+   "stem": "The mark lies in long glands with red and blue-purple cells. Name the glands.",
+   "options": [
+    "Glands of the oesophagus",
+    "Glands of the colon",
+    "Fundic (gastric) glands",
+    "Pyloric glands",
+    "Brunner glands"
+   ],
+   "why": [
+    "They lie in its submucosa.",
+    "They are full of goblet cells.",
+    "Red parietal cells and basophilic chief cells.",
+    "They are pale, mucous and have deep pits.",
+    "They are pale mucous glands in the submucosa of the duodenum."
+   ],
+   "st": "gi-s1",
+   "im": {
+    "c": "organs_digestive",
+    "id": "g_stomach1c",
+    "l": 0
+   },
+   "answer": 2
+  },
+  {
+   "id": "N-gi-02",
+   "type": "img",
+   "stem": "What do the red (eosinophilic) cells release besides acid?",
+   "options": [
+    "Gastrin",
+    "Mucus",
+    "Somatostatin",
+    "Intrinsic factor",
+    "Pepsinogen"
+   ],
+   "why": [
+    "G cells release it.",
+    "Surface and neck cells release it.",
+    "D cells release it.",
+    "It is needed to absorb vitamin B12 in the ileum.",
+    "Chief cells release it."
+   ],
+   "st": "gi-s1",
+   "im": {
+    "c": "organs_digestive",
+    "id": "g_stomach1c",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-gi-03",
+   "type": "img",
+   "stem": "The marked structure projects into the lumen and carries pale goblet cells. Name it.",
+   "options": [
+    "Papilla of the tongue",
+    "Fold of the gallbladder",
+    "Crypt of the colon",
+    "Gastric pit",
+    "Villus of the small intestine"
+   ],
+   "why": [
+    "It is covered by stratified squamous epithelium.",
+    "It has no goblet cells.",
+    "It dips down into the mucosa.",
+    "It is a hollow and has no goblet cells.",
+    "A finger of lamina propria covered by simple columnar epithelium."
+   ],
+   "st": "gi-s2",
+   "im": {
+    "c": "organs_digestive",
+    "id": "g_ileum3c",
+    "l": 0
+   },
+   "answer": 4
+  },
+  {
+   "id": "N-gi-04",
+   "type": "img",
+   "stem": "What lies in the core of this structure and takes up the chylomicrons?",
+   "options": [
+    "Lacteal",
+    "Myenteric ganglion",
+    "Paneth cell",
+    "Vein of the submucosa",
+    "Bile duct"
+   ],
+   "why": [
+    "A blind lymph vessel.",
+    "It lies between the muscle layers.",
+    "It lies at the base of the crypts.",
+    "It lies deeper.",
+    "It lies in the liver."
+   ],
+   "st": "gi-s2",
+   "im": {
+    "c": "organs_digestive",
+    "id": "g_ileum3c",
+    "l": 0
+   },
+   "answer": 0
+  },
+  {
+   "id": "N-gi-05",
+   "type": "img",
+   "stem": "The mark lies between two layers of smooth muscle, on a pale group of cells. What is it?",
+   "options": [
+    "Blood clot",
+    "Islet of Langerhans",
+    "Myenteric (Auerbach) plexus",
+    "Submucosal (Meissner) plexus",
+    "Lymphoid nodule"
+   ],
+   "why": [
+    "It would lie in a vessel.",
+    "It lies in the pancreas.",
+    "It drives the movement of the gut.",
+    "It lies in the submucosa.",
+    "It is a dense blue group of lymphocytes."
+   ],
+   "st": "gi-s3",
+   "im": {
+    "c": "organs_digestive",
+    "id": "g_sigmoid1c",
+    "l": 0
+   },
+   "answer": 2
+  },
+  {
+   "id": "N-gi-06",
+   "type": "img",
+   "stem": "Lack of these cells in the last part of the colon of a newborn leads to which disease?",
+   "options": [
+    "Achalasia",
+    "Pyloric stenosis",
+    "Coeliac disease",
+    "Hirschsprung disease",
+    "Crohn disease"
+   ],
+   "why": [
+    "The same type of cells is lost in the lower oesophagus of adults.",
+    "The muscle of the pylorus is too thick.",
+    "It harms the villi.",
+    "Neural crest cells did not reach the end of the gut.",
+    "It is an inflammation of all layers."
+   ],
+   "st": "gi-s3",
+   "im": {
+    "c": "organs_digestive",
+    "id": "g_sigmoid1c",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-gi-07",
+   "type": "img",
+   "stem": "Name the organ from its mucosa: straight glands packed with goblet cells, flat surface.",
+   "options": [
+    "Oesophagus",
+    "Stomach",
+    "Jejunum",
+    "Duodenum",
+    "Colon"
+   ],
+   "why": [
+    "It has stratified squamous epithelium.",
+    "It has pits and no goblet cells.",
+    "It has long villi.",
+    "It has villi and Brunner glands.",
+    "No villi, many goblet cells."
+   ],
+   "st": "gi-s4",
+   "im": {
+    "c": "organs_digestive",
+    "id": "g_colon0c",
+    "l": 0
+   },
+   "answer": 4
+  },
+  {
+   "id": "N-gi-08",
+   "type": "img",
+   "stem": "What is the main task of the pale-topped cells and their neighbours in this organ?",
+   "options": [
+    "Mucus for sliding and uptake of water and salt",
+    "Uptake of vitamin B12",
+    "Uptake of iron",
+    "Release of bile",
+    "Digestion of protein by pepsin"
+   ],
+   "why": [
+    "The absorbing cells lie between the goblet cells.",
+    "It takes place in the ileum.",
+    "It takes place in the duodenum.",
+    "It comes from the liver.",
+    "It takes place in the stomach."
+   ],
+   "st": "gi-s4",
+   "im": {
+    "c": "organs_digestive",
+    "id": "g_colon0c",
+    "l": 0
+   },
+   "answer": 0
+  },
+  {
+   "id": "N-gi-09",
+   "type": "sba",
+   "stem": "Which cells at the base of the crypts of the small intestine have bright red granules?",
+   "options": [
+    "Enteroendocrine cells",
+    "Paneth cells",
+    "Stem cells",
+    "Parietal cells",
+    "Goblet cells"
+   ],
+   "why": [
+    "Their fine granules lie towards the base.",
+    "They release lysozyme and defensins.",
+    "They have no granules.",
+    "They belong to the stomach.",
+    "They are pale."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-gi-10",
+   "type": "sba",
+   "stem": "Which part of the gut has glands in the submucosa besides the oesophagus?",
+   "options": [
+    "Colon",
+    "Jejunum",
+    "Ileum",
+    "Duodenum",
+    "Stomach"
+   ],
+   "why": [
+    "It has none.",
+    "It has none.",
+    "It has lymphoid nodules.",
+    "Brunner glands release an alkaline mucus.",
+    "Its glands stay in the lamina propria."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-gi-11",
+   "type": "sba",
+   "stem": "Which type of muscle lies in the upper third of the oesophagus?",
+   "options": [
+    "Cardiac muscle",
+    "Skeletal muscle",
+    "No muscle",
+    "Three layers of smooth muscle",
+    "Smooth muscle only"
+   ],
+   "why": [
+    "It is not found there.",
+    "The middle third is mixed and the lower third smooth.",
+    "The wall has two layers.",
+    "This is typical of the stomach.",
+    "This is true of the lower third."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-gi-12",
+   "type": "sba",
+   "stem": "Which cells of the gastric gland make pepsinogen?",
+   "options": [
+    "Mucous neck cells",
+    "Parietal cells",
+    "Surface cells",
+    "G cells",
+    "Chief cells"
+   ],
+   "why": [
+    "They make mucus.",
+    "They make acid.",
+    "They make mucus and bicarbonate.",
+    "They make gastrin.",
+    "They are basophilic and lie deep in the gland."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-gi-13",
+   "type": "sba",
+   "stem": "What are the taeniae coli?",
+   "options": [
+    "Lymph nodes along the colon",
+    "Three bands of the outer longitudinal muscle",
+    "Fatty tags of the serosa",
+    "Veins of the anal canal",
+    "Folds of the mucosa of the small intestine"
+   ],
+   "why": [
+    "They are not bands.",
+    "Their tone forms the haustra.",
+    "These are the appendices epiploicae.",
+    "They are plexuses.",
+    "These are the plicae circulares."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-gi-14",
+   "type": "sba",
+   "stem": "Where are taste buds most numerous?",
+   "options": [
+    "On the hard palate only",
+    "In the submucosa of the tongue",
+    "In the walls of the circumvallate papillae",
+    "On filiform papillae",
+    "On the gums"
+   ],
+   "why": [
+    "It has few.",
+    "They lie in the epithelium.",
+    "Glands of von Ebner rinse the furrow.",
+    "They have none.",
+    "They are not typical there."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-gi-15",
+   "type": "sba",
+   "stem": "Which cell makes enamel?",
+   "options": [
+    "Osteoblast",
+    "Odontoblast",
+    "Fibroblast of the pulp",
+    "Ameloblast",
+    "Cementoblast"
+   ],
+   "why": [
+    "It makes bone.",
+    "It makes dentin.",
+    "It makes the collagen of the pulp.",
+    "It is lost when the tooth erupts, so enamel cannot be renewed.",
+    "It makes cement."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-gi-16",
+   "type": "clin",
+   "stem": "A woman has anaemia with large red cells, numb feet and antibodies against parietal cells. Which part of her stomach is thin?",
+   "options": [
+    "Pylorus",
+    "Cardia only",
+    "Body and fundus",
+    "Serosa",
+    "Muscularis externa"
+   ],
+   "why": [
+    "It has few parietal cells.",
+    "It has mucous glands.",
+    "Pernicious anaemia: intrinsic factor is lacking.",
+    "It is not attacked.",
+    "The muscle is not attacked."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-gi-17",
+   "type": "clin",
+   "stem": "A child fails to thrive on wheat. Biopsy of the duodenum shows a flat mucosa with deep crypts and many lymphocytes. What is the cause?",
+   "options": [
+    "Coeliac disease",
+    "Lack of lactase",
+    "Crohn disease",
+    "Whipple disease",
+    "Cystic fibrosis"
+   ],
+   "why": [
+    "An immune response to gluten destroys the villi.",
+    "The mucosa looks normal.",
+    "Granulomas and deep ulcers in patches would be seen.",
+    "Macrophages full of PAS-positive bacteria would be seen.",
+    "Glands are blocked by mucus."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-gi-18",
+   "type": "clin",
+   "stem": "A man has pain in the upper belly. Curved bacteria lie in the mucus of his stomach. What do they do to survive?",
+   "options": [
+    "They live inside parietal cells",
+    "They block gastrin",
+    "They split urea and make ammonia",
+    "They form spores",
+    "They digest the acid"
+   ],
+   "why": [
+    "They live in the mucus.",
+    "Gastrin often rises.",
+    "Helicobacter pylori surrounds itself with a neutral cloud.",
+    "They do not.",
+    "Acid cannot be digested."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-gi-19",
+   "type": "clin",
+   "stem": "A man vomits blood and has cirrhosis. Which vessels have burst?",
+   "options": [
+    "Arteries of the tongue",
+    "Capillaries of the colon",
+    "Lacteals",
+    "Veins of the submucosa of the lower oesophagus",
+    "Arteries of the serosa"
+   ],
+   "why": [
+    "They are not involved.",
+    "This would cause blood in the stool.",
+    "They carry lymph.",
+    "They join the portal and the systemic veins.",
+    "They do not bleed into the lumen."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-gi-20",
+   "type": "clin",
+   "stem": "A biopsy of the colon shows crypts full of neutrophils and ulcers of the mucosa from the rectum upwards without gaps. What is the disease?",
+   "options": [
+    "Diverticulosis",
+    "Crohn disease",
+    "Ulcerative colitis",
+    "Coeliac disease",
+    "Hirschsprung disease"
+   ],
+   "why": [
+    "The mucosa bulges through the muscle.",
+    "It affects all layers in patches.",
+    "It is limited to mucosa and submucosa.",
+    "It affects the small intestine.",
+    "Ganglion cells are missing."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-gi-21",
+   "type": "clin",
+   "stem": "A man swallows with growing difficulty. The lower oesophagus is tight and the part above is wide. Which cells are lost?",
+   "options": [
+    "Squamous cells",
+    "Neurons of the myenteric plexus",
+    "Goblet cells",
+    "Smooth muscle cells of the lower third",
+    "Mast cells"
+   ],
+   "why": [
+    "They are present.",
+    "Achalasia: the sphincter does not relax.",
+    "There are none in the normal oesophagus.",
+    "They are present and contract.",
+    "Their loss has no such effect."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-gi-22",
+   "type": "clin",
+   "stem": "A young woman has severe heartburn and many ulcers down to the jejunum. A tumour of the pancreas is found. Which hormone does it release?",
+   "options": [
+    "Somatostatin",
+    "Insulin",
+    "Gastrin",
+    "Glucagon",
+    "Secretin"
+   ],
+   "why": [
+    "It would lower acid.",
+    "It would cause low blood sugar.",
+    "Zollinger–Ellison syndrome: parietal cells multiply.",
+    "It would cause a rash and raised blood sugar.",
+    "It would lower acid."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-gi-23",
+   "type": "adv",
+   "stem": "A drug blocks the H⁺/K⁺ pump for good. Why does acid return within days?",
+   "options": [
+    "Gastrin stops",
+    "All parietal cells die and regrow in days",
+    "Chief cells take over",
+    "The drug is turned into acid",
+    "Parietal cells make new pumps"
+   ],
+   "why": [
+    "It rises when acid is low.",
+    "They live for months.",
+    "They have no such pump.",
+    "This does not happen.",
+    "The bound pumps stay blocked but are replaced."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-gi-24",
+   "type": "adv",
+   "stem": "After removal of the last metre of the ileum a patient has fatty stools and lacks vitamin B12. Why the fat?",
+   "options": [
+    "The ileum makes lipase",
+    "Villi of the jejunum disappear",
+    "The colon absorbs too much water",
+    "Goblet cells are lost",
+    "Bile acids are no longer taken back"
+   ],
+   "why": [
+    "The pancreas makes it.",
+    "They stay.",
+    "This would not cause fatty stools.",
+    "Mucus does not digest fat.",
+    "The liver cannot replace the loss, so fat is not dissolved."
+   ],
+   "answer": 4
   }
  ]
 }

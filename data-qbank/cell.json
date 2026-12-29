@@ -415,6 +415,534 @@
    "answer": 3,
    "explanation": "Cell contents leak out in necrosis and attract neutrophils; apoptosis is tidy and causes no inflammation.",
    "links": []
+  },
+  {
+   "id": "N-cell-01",
+   "type": "img",
+   "stem": "Which organelle is marked in this electron micrograph?",
+   "options": [
+    "Golgi apparatus",
+    "Rough endoplasmic reticulum",
+    "Nuclear envelope",
+    "Mitochondrion",
+    "Lysosome"
+   ],
+   "why": [
+    "A stack of smooth, curved sacs with vesicles at its edges.",
+    "Its flat sacs carry ribosomes and are not stacked as a small curved pile.",
+    "It surrounds the chromatin of the nucleus and has pores.",
+    "It has two membranes, the inner one folded into cristae.",
+    "A single dense body without stacked sacs."
+   ],
+   "st": "cell-s1",
+   "im": {
+    "c": "cells_structures",
+    "id": "h1576",
+    "l": 0
+   },
+   "answer": 0
+  },
+  {
+   "id": "N-cell-02",
+   "type": "img",
+   "stem": "What happens to a protein in the marked organelle?",
+   "options": [
+    "It is broken down by acid hydrolases",
+    "It is oxidized to yield ATP",
+    "It is translated from messenger RNA",
+    "It is modified, sorted and packed into vesicles",
+    "It is copied from DNA"
+   ],
+   "why": [
+    "That is the work of lysosomes.",
+    "Oxidative phosphorylation belongs to mitochondria.",
+    "Translation takes place on ribosomes.",
+    "Sugars are trimmed and added, and the trans face sends the product to its target.",
+    "Transcription makes RNA, in the nucleus."
+   ],
+   "st": "cell-s1",
+   "im": {
+    "c": "cells_structures",
+    "id": "h1576",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-cell-03",
+   "type": "img",
+   "stem": "The arrows point to folds of a membrane. What are they called?",
+   "options": [
+    "Cisternae of rough endoplasmic reticulum",
+    "Thylakoids",
+    "Matrix granules",
+    "Microvilli",
+    "Cristae"
+   ],
+   "why": [
+    "They carry ribosomes and are not enclosed in a second membrane.",
+    "These belong to the chloroplasts of plants.",
+    "They are small dense dots between the folds.",
+    "Finger-like folds of the cell surface, not of an organelle.",
+    "Folds of the inner mitochondrial membrane that enlarge its surface."
+   ],
+   "st": "cell-s2",
+   "im": {
+    "c": "cells_structures",
+    "id": "h1811",
+    "l": 3
+   },
+   "answer": 4
+  },
+  {
+   "id": "N-cell-04",
+   "type": "img",
+   "stem": "Which process depends on proteins built into the marked membrane?",
+   "options": [
+    "The citric acid cycle as a whole",
+    "Electron transport and synthesis of ATP",
+    "Glycosylation of secreted proteins",
+    "Glycolysis",
+    "Synthesis of steroid from acetate"
+   ],
+   "why": [
+    "Most of its enzymes are dissolved in the matrix.",
+    "The respiratory chain and ATP synthase lie in the inner membrane.",
+    "It takes place in the endoplasmic reticulum and Golgi apparatus.",
+    "It takes place in the cytosol.",
+    "It begins in the smooth endoplasmic reticulum."
+   ],
+   "st": "cell-s2",
+   "im": {
+    "c": "cells_structures",
+    "id": "h1811",
+    "l": 3
+   },
+   "answer": 1
+  },
+  {
+   "id": "N-cell-05",
+   "type": "img",
+   "stem": "What are the parallel dark lines marked by the arrows?",
+   "options": [
+    "Cristae of mitochondria",
+    "Bundles of actin filaments",
+    "Rough endoplasmic reticulum",
+    "Smooth endoplasmic reticulum",
+    "Myofibrils"
+   ],
+   "why": [
+    "They lie inside the double membrane of the organelle.",
+    "They are thin threads without a lumen.",
+    "Flat sacs studded with ribosomes, arranged in parallel.",
+    "It forms branching tubules without ribosomes.",
+    "They show a regular pattern of bands."
+   ],
+   "st": "cell-s3",
+   "im": {
+    "c": "cells_structures",
+    "id": "h1436",
+    "l": 0
+   },
+   "answer": 2
+  },
+  {
+   "id": "N-cell-06",
+   "type": "img",
+   "stem": "How does a cell rich in the marked organelle look in an H&E section?",
+   "options": [
+    "Its cytoplasm is brown",
+    "Its cytoplasm is strongly eosinophilic",
+    "Its cytoplasm is basophilic (blue)",
+    "Its cytoplasm is foamy and empty",
+    "Its cytoplasm is bright magenta"
+   ],
+   "why": [
+    "Brown points to a pigment such as lipofuscin or melanin.",
+    "Many mitochondria or filaments would give this look.",
+    "The RNA of the ribosomes binds hematoxylin.",
+    "That is typical of cells with many lipid droplets.",
+    "This colour is given by PAS, not by H&E."
+   ],
+   "st": "cell-s3",
+   "im": {
+    "c": "cells_structures",
+    "id": "h1436",
+    "l": 0
+   },
+   "answer": 2
+  },
+  {
+   "id": "N-cell-07",
+   "type": "img",
+   "stem": "In which phase of mitosis are the marked cells?",
+   "options": [
+    "Anaphase",
+    "Interphase",
+    "Telophase",
+    "Metaphase",
+    "Prophase"
+   ],
+   "why": [
+    "Two separate groups of chromosomes would move apart.",
+    "The chromatin would be spread in a round nucleus.",
+    "Two new nuclei would be forming at the ends of the cell.",
+    "The chromosomes are lined up in one plane, the metaphase plate.",
+    "The chromosomes would be condensing but not lined up."
+   ],
+   "st": "cell-s4",
+   "im": {
+    "c": "cells_cell_division",
+    "id": "h2410",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-cell-08",
+   "type": "img",
+   "stem": "Which drug stops dividing cells at the marked phase by blocking the assembly of microtubules?",
+   "options": [
+    "Cyclosporine",
+    "Cisplatin",
+    "Colchicine",
+    "Doxorubicin",
+    "Methotrexate"
+   ],
+   "why": [
+    "It inhibits calcineurin in T cells.",
+    "It binds DNA and links its strands.",
+    "It binds tubulin, so no working spindle forms and the cells stay in metaphase.",
+    "It inserts into DNA and inhibits topoisomerase II.",
+    "It blocks the synthesis of nucleotides and so the S phase."
+   ],
+   "st": "cell-s4",
+   "im": {
+    "c": "cells_cell_division",
+    "id": "h2410",
+    "l": 0
+   },
+   "answer": 2
+  },
+  {
+   "id": "N-cell-09",
+   "type": "sba",
+   "stem": "Which type of intermediate filament is typical of muscle cells?",
+   "options": [
+    "Glial fibrillary acidic protein",
+    "Vimentin",
+    "Desmin",
+    "Lamin",
+    "Keratin"
+   ],
+   "why": [
+    "It marks astrocytes.",
+    "It is typical of cells of mesenchymal origin such as fibroblasts.",
+    "It links the myofibrils and the dense bodies.",
+    "It lines the nuclear envelope of nearly all cells.",
+    "It is found in epithelial cells."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-cell-10",
+   "type": "sba",
+   "stem": "What is the normal life-long use of peroxisomes in the liver cell?",
+   "options": [
+    "Synthesis of ribosomal RNA",
+    "Formation of the spindle",
+    "Oxidation of very long-chain fatty acids",
+    "Packing of secretory proteins",
+    "Storage of calcium"
+   ],
+   "why": [
+    "This is the work of the nucleolus.",
+    "The centrosome does this.",
+    "They also break down hydrogen peroxide with catalase.",
+    "The Golgi apparatus does this.",
+    "Smooth endoplasmic reticulum does this."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-cell-11",
+   "type": "sba",
+   "stem": "Which part of the cell cycle is the longest and most variable in length?",
+   "options": [
+    "G1",
+    "G2",
+    "Mitosis",
+    "Cytokinesis",
+    "S"
+   ],
+   "why": [
+    "A cell may stay in G1, or leave it for G0, for hours to years.",
+    "It lasts only some hours.",
+    "It is over in about one hour.",
+    "It is the short last step of cell division.",
+    "It takes about 7–8 hours in most human cells."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-cell-12",
+   "type": "sba",
+   "stem": "Which structure forms the basal body of a cilium?",
+   "options": [
+    "A desmosome",
+    "A ribosome",
+    "A nucleolus",
+    "A lysosome",
+    "A centriole"
+   ],
+   "why": [
+    "It joins neighbouring cells.",
+    "It translates messenger RNA.",
+    "It makes ribosomal RNA.",
+    "It holds hydrolases.",
+    "It moves below the cell membrane and acts as the base from which the axoneme grows."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-cell-13",
+   "type": "sba",
+   "stem": "Which feature of a nucleus points to a cell that is active in transcription?",
+   "options": [
+    "Loss of the nucleus",
+    "Clumped chromatin without a nucleolus",
+    "Pale euchromatin with a clear nucleolus",
+    "Nucleus broken into fragments",
+    "Small, evenly dark nucleus"
+   ],
+   "why": [
+    "A cell without a nucleus cannot transcribe.",
+    "This suggests low activity.",
+    "Loose chromatin can be read and the nucleolus makes ribosomal RNA.",
+    "This is seen in dying cells.",
+    "Dense chromatin is silent."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-cell-14",
+   "type": "sba",
+   "stem": "Which junction lets ions pass straight from cell to cell?",
+   "options": [
+    "Adhering belt",
+    "Tight junction",
+    "Hemidesmosome",
+    "Gap junction",
+    "Desmosome"
+   ],
+   "why": [
+    "It ties the actin of neighbouring cells together.",
+    "It closes the space between the cells.",
+    "It fixes a cell to the basal lamina.",
+    "Its connexons form channels between the two cells.",
+    "It joins cells mechanically."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-cell-15",
+   "type": "sba",
+   "stem": "Which pigment gathers in long-lived cells such as neurons and heart muscle with age?",
+   "options": [
+    "Carbon",
+    "Bilirubin",
+    "Hemosiderin",
+    "Melanin",
+    "Lipofuscin"
+   ],
+   "why": [
+    "It is breathed in and lies in macrophages.",
+    "It is dissolved in bile and plasma.",
+    "It holds iron from broken-down hemoglobin.",
+    "It is made in melanosomes of pigment cells.",
+    "A yellow-brown rest of digestion inside old lysosomes."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-cell-16",
+   "type": "clin",
+   "stem": "A boy has chronic cough, sinusitis and a heart on the right side. Electron microscopy of his cilia is most likely to show the lack of which structure?",
+   "options": [
+    "Basal lamina",
+    "Desmosomes",
+    "Dynein arms",
+    "Actin filaments",
+    "Connexons"
+   ],
+   "why": [
+    "It is part of the epithelium, not of the cilium.",
+    "Their loss causes blisters of the skin.",
+    "Without this motor protein the cilia do not beat: primary ciliary dyskinesia.",
+    "They belong to microvilli.",
+    "They form gap junctions."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-cell-17",
+   "type": "clin",
+   "stem": "An infant has loss of motor skills and a cherry-red spot in the retina. Which organelle fails in this disease?",
+   "options": [
+    "Mitochondrion",
+    "Ribosome",
+    "Lysosome",
+    "Peroxisome",
+    "Golgi apparatus"
+   ],
+   "why": [
+    "Its disorders mainly show as muscle weakness and lactic acidosis.",
+    "Its defects mainly disturb blood formation.",
+    "Tay–Sachs disease: hexosaminidase A is missing and ganglioside is stored in neurons.",
+    "Its failure causes Zellweger spectrum disorders.",
+    "Its enzyme defects give other storage or glycosylation disorders."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-cell-18",
+   "type": "clin",
+   "stem": "A man with chronic use of phenobarbital needs higher and higher doses. Which change in his liver cells explains this?",
+   "options": [
+    "More microvilli",
+    "Larger nucleoli",
+    "More rough endoplasmic reticulum",
+    "More lysosomes",
+    "More smooth endoplasmic reticulum"
+   ],
+   "why": [
+    "They enlarge the surface but do not break down drugs.",
+    "They show more production of ribosomes.",
+    "It makes proteins for export.",
+    "They digest material that was taken up.",
+    "Its enzymes break down the drug faster."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-cell-19",
+   "type": "clin",
+   "stem": "A tumour of unknown origin is stained for intermediate filaments. The cells contain keratin. What does this suggest?",
+   "options": [
+    "Carcinoma",
+    "Tumour of astrocytes",
+    "Sarcoma of fibroblasts",
+    "Tumour of smooth muscle",
+    "Lymphoma"
+   ],
+   "why": [
+    "Keratin points to epithelial origin.",
+    "Glial fibrillary acidic protein would be expected.",
+    "Vimentin would be expected.",
+    "Desmin would be expected.",
+    "Its cells carry leukocyte markers and no keratin."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-cell-20",
+   "type": "clin",
+   "stem": "A child with muscle weakness inherited the disease from his mother; all her children are affected, but none of her brother's. Where does the mutation lie?",
+   "options": [
+    "An autosome, recessive",
+    "An autosome, dominant",
+    "X chromosome",
+    "Mitochondrial DNA",
+    "Y chromosome"
+   ],
+   "why": [
+    "Both parents would carry the gene and only some children be ill.",
+    "About half of the children of either sex and parent would be ill.",
+    "Daughters of an affected man would carry the gene.",
+    "It is passed on by the mother only, to all children.",
+    "Only sons of an affected father would be ill."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-cell-21",
+   "type": "clin",
+   "stem": "A biopsy shows cells with shrunken, dense, broken nuclei wrapped in membrane and no inflammation around them. What has happened?",
+   "options": [
+    "Metaplasia",
+    "Mitosis",
+    "Apoptosis",
+    "Hypertrophy",
+    "Necrosis"
+   ],
+   "why": [
+    "One mature cell type would be replaced by another.",
+    "Chromosomes would be lined up or separating.",
+    "Programmed death packs the cell into bodies that are cleared quietly.",
+    "The cells would be larger, with intact nuclei.",
+    "The cells swell and burst, which causes inflammation."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-cell-22",
+   "type": "clin",
+   "stem": "In I-cell disease enzymes meant for lysosomes leave the cell and reach the blood. Which signal is missing on these enzymes?",
+   "options": [
+    "Mannose 6-phosphate",
+    "Signal peptide",
+    "Sialic acid of the cell coat",
+    "Ubiquitin",
+    "Nuclear localization signal"
+   ],
+   "why": [
+    "The Golgi apparatus adds it and its receptor sends the enzymes to lysosomes.",
+    "Without it the protein would not enter the endoplasmic reticulum at all.",
+    "It is not the address of lysosomal enzymes.",
+    "It marks proteins for the proteasome.",
+    "It leads proteins into the nucleus."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-cell-23",
+   "type": "adv",
+   "stem": "A cell is treated with a poison that destroys the gradient of protons across the inner mitochondrial membrane but leaves electron transport running. What is the result?",
+   "options": [
+    "Glycolysis stops at once",
+    "Oxygen is used, but heat is made in place of ATP",
+    "Oxygen use stops and ATP falls",
+    "ATP rises and oxygen use falls",
+    "The outer membrane becomes impermeable"
+   ],
+   "why": [
+    "It runs in the cytosol and in fact speeds up.",
+    "The energy of the gradient is lost, as with thermogenin in brown fat.",
+    "This happens when the respiratory chain itself is blocked.",
+    "Without a gradient ATP synthase cannot work.",
+    "Its porins do not depend on the gradient."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-cell-24",
+   "type": "adv",
+   "stem": "Which finding best tells a steroid-secreting cell from a protein-secreting cell in the electron microscope?",
+   "options": [
+    "Bundles of keratin and desmosomes",
+    "Smooth endoplasmic reticulum, tubular cristae and lipid droplets",
+    "Stacks of rough endoplasmic reticulum and dense granules",
+    "Many free ribosomes and no granules",
+    "Many lysosomes and vacuoles"
+   ],
+   "why": [
+    "It is a cell of a covering epithelium.",
+    "These are the tools for making steroid from cholesterol.",
+    "This is the picture of a protein-secreting cell.",
+    "It suggests a young, growing cell.",
+    "It suggests a phagocyte."
+   ],
+   "answer": 1
   }
  ]
 }

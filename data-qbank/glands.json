@@ -411,6 +411,534 @@
    "answer": 3,
    "explanation": "Zone 1 is the first to be damaged by some toxins, and zone 3 the first to suffer from lack of oxygen.",
    "links": []
+  },
+  {
+   "id": "N-glands-01",
+   "type": "img",
+   "stem": "The marked end pieces are pale with flat nuclei at the base. What type are they?",
+   "options": [
+    "Fat cells",
+    "Serous acini",
+    "Thyroid follicles",
+    "Islets of Langerhans",
+    "Mucous acini"
+   ],
+   "why": [
+    "Each holds one empty space and has no lumen in the centre.",
+    "They are dark with round nuclei.",
+    "They hold pink colloid.",
+    "They are groups of small pale cells without a lumen.",
+    "Mucin fills the cells and is washed out or stains weakly."
+   ],
+   "st": "glands-s1",
+   "im": {
+    "c": "organs_digestive",
+    "id": "g_salivary0c",
+    "l": 0
+   },
+   "answer": 4
+  },
+  {
+   "id": "N-glands-02",
+   "type": "img",
+   "stem": "In which large salivary gland is this type of acinus nearly absent?",
+   "options": [
+    "Parotid gland",
+    "Labial glands",
+    "Sublingual gland",
+    "Palatine glands",
+    "Submandibular gland"
+   ],
+   "why": [
+    "It is a purely serous gland.",
+    "They are mixed or mucous.",
+    "It is mainly mucous.",
+    "They are mucous.",
+    "It is mixed, mostly serous."
+   ],
+   "st": "glands-s1",
+   "im": {
+    "c": "organs_digestive",
+    "id": "g_salivary0c",
+    "l": 0
+   },
+   "answer": 0
+  },
+  {
+   "id": "N-glands-03",
+   "type": "img",
+   "stem": "Which gland is shown, with dark acini and red granules towards the lumen?",
+   "options": [
+    "Prostate",
+    "Liver",
+    "Sebaceous gland",
+    "Pancreas",
+    "Sublingual gland"
+   ],
+   "why": [
+    "Its glands have wide, folded lumens.",
+    "Its cells form plates and not acini.",
+    "Its cells are pale and foamy.",
+    "Serous acini with zymogen granules.",
+    "It is mainly mucous."
+   ],
+   "st": "glands-s2",
+   "im": {
+    "c": "organs_digestive",
+    "id": "g_pancreas2c",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-glands-04",
+   "type": "img",
+   "stem": "Why is the base of these cells blue?",
+   "options": [
+    "It holds glycogen",
+    "The basal lamina is thick",
+    "It holds mucin",
+    "It holds many mitochondria",
+    "It is packed with rough endoplasmic reticulum"
+   ],
+   "why": [
+    "It does not stain blue with H&E.",
+    "It is too thin to be seen.",
+    "Mucin stains weakly with H&E.",
+    "They would make it pink.",
+    "The RNA of the ribosomes binds hematoxylin."
+   ],
+   "st": "glands-s2",
+   "im": {
+    "c": "organs_digestive",
+    "id": "g_pancreas2c",
+    "l": 0
+   },
+   "answer": 4
+  },
+  {
+   "id": "N-glands-05",
+   "type": "img",
+   "stem": "Plates of cells run towards the marked vessel, which has a thin wall and no companions. Name it.",
+   "options": [
+    "Central vein",
+    "Lymph vessel",
+    "Bile duct",
+    "Hepatic artery branch",
+    "Portal vein branch"
+   ],
+   "why": [
+    "It drains the sinusoids of a lobule.",
+    "It lies in the portal area.",
+    "It is lined by cuboidal cells.",
+    "It has a muscular wall and lies in the portal area.",
+    "It lies in the portal area beside an artery and a bile duct."
+   ],
+   "st": "glands-s3",
+   "im": {
+    "c": "organs_digestive",
+    "id": "g_liver1c",
+    "l": 0
+   },
+   "answer": 0
+  },
+  {
+   "id": "N-glands-06",
+   "type": "img",
+   "stem": "Which cells of the lobule are the first to die when oxygen is short?",
+   "options": [
+    "Bile duct cells",
+    "Hepatocytes around this vessel (zone 3)",
+    "Kupffer cells",
+    "Cells of the capsule",
+    "Hepatocytes next to the portal area (zone 1)"
+   ],
+   "why": [
+    "They are fed by the hepatic artery.",
+    "They receive blood last, after the others have used the oxygen.",
+    "They are not the first to die.",
+    "They are fibroblasts and mesothelium.",
+    "They receive the best blood."
+   ],
+   "st": "glands-s3",
+   "im": {
+    "c": "organs_digestive",
+    "id": "g_liver1c",
+    "l": 0
+   },
+   "answer": 1
+  },
+  {
+   "id": "N-glands-07",
+   "type": "img",
+   "stem": "What is the marked structure with a clear lumen between the acini?",
+   "options": [
+    "Serous acinus",
+    "Capillary",
+    "Lymph nodule",
+    "Intralobular duct",
+    "Nerve"
+   ],
+   "why": [
+    "Its lumen is hardly visible.",
+    "It has flat endothelium and is much narrower.",
+    "It is a solid group of lymphocytes.",
+    "A ring of cuboidal cells around an open lumen.",
+    "It has no lumen."
+   ],
+   "st": "glands-s4",
+   "im": {
+    "c": "organs_digestive",
+    "id": "g_salivary1c",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-glands-08",
+   "type": "img",
+   "stem": "What do striated ducts of the large salivary glands do to the saliva?",
+   "options": [
+    "Add amylase",
+    "Add blood cells",
+    "Add mucus",
+    "Add calcium phosphate crystals",
+    "Take back sodium and give potassium"
+   ],
+   "why": [
+    "Serous acini do this.",
+    "This does not happen.",
+    "Mucous acini do this.",
+    "This would form a stone.",
+    "The saliva becomes hypotonic, as water cannot follow."
+   ],
+   "st": "glands-s4",
+   "im": {
+    "c": "organs_digestive",
+    "id": "g_salivary1c",
+    "l": 0
+   },
+   "answer": 4
+  },
+  {
+   "id": "N-glands-09",
+   "type": "sba",
+   "stem": "What makes up the portal triad?",
+   "options": [
+    "Hepatic vein, bile duct and nerve",
+    "Central vein, artery and lymph node",
+    "Sinusoid, bile canaliculus and hepatocyte",
+    "Three branches of the hepatic artery",
+    "Branch of the portal vein, hepatic artery and bile duct"
+   ],
+   "why": [
+    "Hepatic veins leave the liver on their own.",
+    "The central vein lies in the middle of the lobule.",
+    "These are parts of the plate.",
+    "There is one artery as a rule.",
+    "Lymph vessels run with them."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-glands-10",
+   "type": "sba",
+   "stem": "Between which cells do bile canaliculi run?",
+   "options": [
+    "Between hepatocytes and endothelium",
+    "Between neighbouring hepatocytes",
+    "Between two endothelial cells",
+    "Between Kupffer cells",
+    "Between cells of the portal vein"
+   ],
+   "why": [
+    "This is the space of Disse.",
+    "Tight junctions seal them from the space of Disse.",
+    "These gaps let plasma pass.",
+    "They lie in the sinusoid.",
+    "It carries blood."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-glands-11",
+   "type": "sba",
+   "stem": "Which cells lie in the centre of the pancreatic acinus and begin the duct?",
+   "options": [
+    "Paneth cells",
+    "Beta cells",
+    "Myoepithelial cells",
+    "Centroacinar cells",
+    "Goblet cells"
+   ],
+   "why": [
+    "They lie in the crypts of the gut.",
+    "They lie in the islets.",
+    "The pancreas has none.",
+    "They release fluid rich in bicarbonate.",
+    "They lie in larger ducts and in the gut."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-glands-12",
+   "type": "sba",
+   "stem": "What is a feature of the wall of the gallbladder?",
+   "options": [
+    "It has villi with lacteals",
+    "It has three regular layers of muscle",
+    "It has goblet cells in great number",
+    "It has no muscularis mucosae and no submucosa",
+    "It has stratified squamous epithelium"
+   ],
+   "why": [
+    "These belong to the small intestine.",
+    "This is typical of the stomach.",
+    "The normal wall has none.",
+    "Folds of mucosa lie on a loose layer of muscle.",
+    "It has simple columnar epithelium."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-glands-13",
+   "type": "sba",
+   "stem": "In which space between hepatocytes and endothelium does plasma collect?",
+   "options": [
+    "Bile canaliculus",
+    "Space of Disse",
+    "Lumen of the sinusoid",
+    "Space of Mall",
+    "Bowman space"
+   ],
+   "why": [
+    "It lies between two hepatocytes.",
+    "Microvilli of the hepatocytes reach into it.",
+    "It is on the other side of the endothelium.",
+    "It lies at the edge of the portal area.",
+    "It lies in the kidney."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-glands-14",
+   "type": "sba",
+   "stem": "Which gland has long intercalated ducts and mostly serous acini, but no islets?",
+   "options": [
+    "Thyroid gland",
+    "Brunner glands",
+    "Pancreas",
+    "Parotid gland",
+    "Sublingual gland"
+   ],
+   "why": [
+    "It has no ducts.",
+    "They are mucous.",
+    "It has islets.",
+    "The islets tell the pancreas from it.",
+    "It is mostly mucous."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-glands-15",
+   "type": "sba",
+   "stem": "In which direction does bile flow in the lobule?",
+   "options": [
+    "From the centre to the portal area",
+    "Along the hepatic vein",
+    "From the portal area to the central vein",
+    "Into the lymph vessels",
+    "Into the sinusoids"
+   ],
+   "why": [
+    "It runs against the stream of blood.",
+    "It carries blood.",
+    "This is the way of the blood.",
+    "It does not.",
+    "This happens only in disease."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-glands-16",
+   "type": "clin",
+   "stem": "A man who drinks heavily has a small, hard, knobbly liver. Which cells make the scar?",
+   "options": [
+    "Cholangiocytes",
+    "Kupffer cells",
+    "Endothelial cells",
+    "Hepatocytes",
+    "Hepatic stellate cells"
+   ],
+   "why": [
+    "They form ductules.",
+    "They give signals but do not make collagen.",
+    "They lose their pores.",
+    "They form the nodules.",
+    "They lose vitamin A and become myofibroblasts."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-glands-17",
+   "type": "clin",
+   "stem": "A man has severe pain in the upper belly and high lipase after a meal with much alcohol. What destroys the gland?",
+   "options": [
+    "Bacteria from the mouth",
+    "Antibodies against islets",
+    "Its own enzymes, activated too early",
+    "Virus of hepatitis B",
+    "Acid of the stomach"
+   ],
+   "why": [
+    "They may infect it later.",
+    "They cause type 1 diabetes.",
+    "Trypsin starts the chain in acute pancreatitis.",
+    "It attacks the liver.",
+    "It is neutralized in the duodenum."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-glands-18",
+   "type": "clin",
+   "stem": "A patient has dry eyes and a dry mouth. Biopsy of the lip shows small salivary glands full of lymphocytes. What is the disease?",
+   "options": [
+    "Mumps",
+    "Sjögren syndrome",
+    "Pleomorphic adenoma",
+    "Cystic fibrosis",
+    "Stone in a duct"
+   ],
+   "why": [
+    "It is an acute infection, mostly of the parotid.",
+    "The immune system destroys the acini.",
+    "It is a firm lump of the parotid.",
+    "It affects mainly pancreas and lung.",
+    "It causes pain at meals on one side."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-glands-19",
+   "type": "clin",
+   "stem": "A slow, painless lump in front of the ear shows epithelium, myoepithelium and a cartilage-like matrix. What is it?",
+   "options": [
+    "Mucoepidermoid carcinoma",
+    "Warthin tumour",
+    "Lymph node metastasis",
+    "Pleomorphic adenoma",
+    "Lipoma"
+   ],
+   "why": [
+    "It shows mucous and squamous cells that invade.",
+    "It shows two layers of pink cells over lymphoid tissue.",
+    "It lacks this mixture.",
+    "The commonest tumour of salivary glands.",
+    "It is made of fat."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-glands-20",
+   "type": "clin",
+   "stem": "A woman has colicky pain after fatty food. Which hormone made her gallbladder contract against a stone?",
+   "options": [
+    "Motilin",
+    "Secretin",
+    "Gastrin",
+    "Insulin",
+    "Cholecystokinin"
+   ],
+   "why": [
+    "It moves the empty gut.",
+    "It makes the ducts release bicarbonate.",
+    "It drives acid.",
+    "It lowers glucose.",
+    "I cells of the duodenum release it when fat arrives."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-glands-21",
+   "type": "clin",
+   "stem": "After an overdose of paracetamol hepatocytes die mostly around the central veins. Why there?",
+   "options": [
+    "Bile is thickest there",
+    "These cells have no nuclei",
+    "Enzymes that make the toxic product are most active there",
+    "Kupffer cells attack them",
+    "The drug enters by the central vein"
+   ],
+   "why": [
+    "Bile flows towards the portal area.",
+    "They have.",
+    "Zone 3 is rich in cytochrome P450 and poor in glutathione.",
+    "This is not the cause.",
+    "It arrives by the portal vein and artery."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-glands-22",
+   "type": "clin",
+   "stem": "A yellow newborn has pale stools. Biopsy of the liver shows many bile ductules and plugs of bile. Which structure is blocked?",
+   "options": [
+    "Bile ducts outside the liver",
+    "Lacteals",
+    "Central veins",
+    "Pancreatic duct",
+    "Hepatic artery"
+   ],
+   "why": [
+    "Biliary atresia needs early surgery.",
+    "Fat would be lost.",
+    "The liver would swell with blood.",
+    "Stools would be fatty but not white.",
+    "Tissue would die."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-glands-23",
+   "type": "adv",
+   "stem": "Portal blood reaches zone 1 first. What does this mean for cells of zone 3 in the normal liver?",
+   "options": [
+    "They are stem cells",
+    "They have no mitochondria",
+    "They form bile only",
+    "They make no protein",
+    "They specialise in work that needs less oxygen"
+   ],
+   "why": [
+    "They are mature cells.",
+    "They have fewer, not none.",
+    "All hepatocytes form bile.",
+    "They do, though less of some kinds.",
+    "Glycolysis, fat synthesis and drug metabolism."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-glands-24",
+   "type": "adv",
+   "stem": "In a biopsy of the pancreas of a patient with cystic fibrosis the ducts are blocked and the acini lost, but most islets remain at first. Why?",
+   "options": [
+    "Islets have CFTR in great amounts and are protected",
+    "Islets release into the blood and do not need the ducts",
+    "Islets lie outside the gland",
+    "Islet cells are replaced daily",
+    "Islets have no blood supply"
+   ],
+   "why": [
+    "This is not the reason.",
+    "The enzymes stay in the acini and destroy them.",
+    "They lie inside it.",
+    "They live long.",
+    "They have a dense net of capillaries."
+   ],
+   "answer": 1
   }
  ]
 }

@@ -411,6 +411,534 @@
    "answer": 1,
    "explanation": "They join to form the papillary ducts (of Bellini).",
    "links": []
+  },
+  {
+   "id": "N-urinary-01",
+   "type": "img",
+   "stem": "Name the marked round structure with a clear ring around it.",
+   "options": [
+    "Thyroid follicle",
+    "Renal corpuscle",
+    "Germinal centre",
+    "Proximal tubule",
+    "Islet of Langerhans"
+   ],
+   "why": [
+    "It holds colloid.",
+    "A tuft of capillaries inside a capsule with the urinary space.",
+    "It is a group of lymphocytes without a ring of space.",
+    "It is a tube with one layer of cells.",
+    "It has no capsule with a space."
+   ],
+   "st": "urinary-s1",
+   "im": {
+    "c": "organs_urinary",
+    "id": "g_kidcortex0c",
+    "l": 0
+   },
+   "answer": 1
+  },
+  {
+   "id": "N-urinary-02",
+   "type": "img",
+   "stem": "Which cells cover the outer side of its capillaries?",
+   "options": [
+    "Podocytes",
+    "Principal cells",
+    "Mesangial cells",
+    "Cells of the macula densa",
+    "Juxtaglomerular cells"
+   ],
+   "why": [
+    "Their foot processes and slit diaphragms are the last layer of the filter.",
+    "They lie in the collecting duct.",
+    "They lie between the capillaries.",
+    "They lie in the distal tubule.",
+    "They lie in the wall of the afferent arteriole."
+   ],
+   "st": "urinary-s1",
+   "im": {
+    "c": "organs_urinary",
+    "id": "g_kidcortex0c",
+    "l": 0
+   },
+   "answer": 0
+  },
+  {
+   "id": "N-urinary-03",
+   "type": "img",
+   "stem": "The section shows tubes with pink cuboidal cells in the renal cortex. Which kind is the most common there?",
+   "options": [
+    "Collecting duct",
+    "Distal convoluted tubule",
+    "Thin limb of the loop",
+    "Proximal convoluted tubule",
+    "Ureter"
+   ],
+   "why": [
+    "It has distinct cell borders and lies in the medullary rays.",
+    "It is shorter, paler, with a clear lumen.",
+    "It lies in the medulla.",
+    "It is the longest part, with a brush border and a narrow, fuzzy lumen.",
+    "It lies outside the kidney."
+   ],
+   "st": "urinary-s2",
+   "im": {
+    "c": "organs_urinary",
+    "id": "g_kidcortex5c",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-urinary-04",
+   "type": "img",
+   "stem": "How much of the filtered glucose is normally taken back by these tubes?",
+   "options": [
+    "All of it",
+    "None",
+    "About 10 %",
+    "About half",
+    "Only the part bound to protein"
+   ],
+   "why": [
+    "Sodium–glucose transporters work until the blood sugar is too high.",
+    "It would appear in the urine.",
+    "This is far too little.",
+    "The rest would be lost.",
+    "Glucose is not bound to protein."
+   ],
+   "st": "urinary-s2",
+   "im": {
+    "c": "organs_urinary",
+    "id": "g_kidcortex5c",
+    "l": 0
+   },
+   "answer": 0
+  },
+  {
+   "id": "N-urinary-05",
+   "type": "img",
+   "stem": "Parallel straight tubules run through the cortex here. What is this region called?",
+   "options": [
+    "Renal papilla",
+    "Renal column",
+    "Renal pelvis",
+    "Medullary ray",
+    "Glomerulus"
+   ],
+   "why": [
+    "It is the tip of a pyramid.",
+    "It is cortex between two pyramids.",
+    "It is lined by urothelium.",
+    "Collecting ducts and straight parts of the nephrons in the middle of a lobule.",
+    "It is a tuft of capillaries."
+   ],
+   "st": "urinary-s3",
+   "im": {
+    "c": "organs_urinary",
+    "id": "g_kidcortex6c",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-urinary-06",
+   "type": "img",
+   "stem": "What marks the middle of a renal lobule?",
+   "options": [
+    "A septum of connective tissue",
+    "An interlobular artery",
+    "A minor calyx",
+    "A medullary ray",
+    "A renal corpuscle"
+   ],
+   "why": [
+    "There are none in the human kidney.",
+    "It marks the border.",
+    "It lies in the renal sinus.",
+    "Interlobular arteries run at its borders.",
+    "Corpuscles lie beside the arteries."
+   ],
+   "st": "urinary-s3",
+   "im": {
+    "c": "organs_urinary",
+    "id": "g_kidcortex6c",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-urinary-07",
+   "type": "img",
+   "stem": "The section shows only round tubules and vessels, no corpuscles. From which part of the kidney is it?",
+   "options": [
+    "Capsule",
+    "Renal pelvis",
+    "Medulla",
+    "Cortex",
+    "Fat of the renal sinus"
+   ],
+   "why": [
+    "It is connective tissue.",
+    "It would show urothelium and smooth muscle.",
+    "Collecting ducts, thin and thick limbs and vasa recta.",
+    "It would show corpuscles.",
+    "It would show fat cells."
+   ],
+   "st": "urinary-s4",
+   "im": {
+    "c": "organs_urinary",
+    "id": "g_kidmedulla4b",
+    "l": 0
+   },
+   "answer": 2
+  },
+  {
+   "id": "N-urinary-08",
+   "type": "img",
+   "stem": "Which hormone puts water channels into the collecting ducts of this region?",
+   "options": [
+    "Antidiuretic hormone (vasopressin)",
+    "Erythropoietin",
+    "Atrial natriuretic peptide",
+    "Parathyroid hormone",
+    "Aldosterone"
+   ],
+   "why": [
+    "Aquaporin 2 moves into the apical membrane of principal cells.",
+    "It acts on the marrow.",
+    "It raises the loss of sodium.",
+    "It acts on calcium and phosphate.",
+    "It raises the uptake of sodium."
+   ],
+   "st": "urinary-s4",
+   "im": {
+    "c": "organs_urinary",
+    "id": "g_kidmedulla4b",
+    "l": 0
+   },
+   "answer": 0
+  },
+  {
+   "id": "N-urinary-09",
+   "type": "sba",
+   "stem": "Which cells release renin?",
+   "options": [
+    "Podocytes",
+    "Cells of the proximal tubule",
+    "Cells of the macula densa",
+    "Intercalated cells",
+    "Juxtaglomerular cells of the afferent arteriole"
+   ],
+   "why": [
+    "They are part of the filter.",
+    "They take back most of the filtrate.",
+    "They sense sodium chloride.",
+    "They control acid.",
+    "Changed smooth muscle cells with granules."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-urinary-10",
+   "type": "sba",
+   "stem": "What tells a proximal from a distal convoluted tubule in H&E?",
+   "options": [
+    "Cilia that beat",
+    "A muscle layer",
+    "Stratified epithelium",
+    "Brush border, pinker cells and fewer nuclei per section",
+    "Goblet cells"
+   ],
+   "why": [
+    "They have single primary cilia at most.",
+    "Neither has one.",
+    "Both have a single layer.",
+    "The distal tubule has a wide clear lumen and more nuclei.",
+    "Neither has them."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-urinary-11",
+   "type": "sba",
+   "stem": "Which part of the nephron is impermeable to water and pumps out salt?",
+   "options": [
+    "Thin descending limb",
+    "Proximal tubule",
+    "Thick ascending limb",
+    "Glomerulus",
+    "Collecting duct with ADH"
+   ],
+   "why": [
+    "It lets water out.",
+    "Water follows salt freely.",
+    "It makes the medulla salty: the diluting segment.",
+    "It filters.",
+    "It lets water pass."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-urinary-12",
+   "type": "sba",
+   "stem": "Which cells of the collecting duct release acid?",
+   "options": [
+    "Principal cells",
+    "Umbrella cells",
+    "Mesangial cells",
+    "Intercalated cells of type A",
+    "Podocytes"
+   ],
+   "why": [
+    "They handle sodium, potassium and water.",
+    "They lie in the urothelium.",
+    "They lie in the corpuscle.",
+    "They hold proton pumps.",
+    "They lie in the corpuscle."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-urinary-13",
+   "type": "sba",
+   "stem": "What are vasa recta?",
+   "options": [
+    "Straight tubules of the testis",
+    "Arteries of the capsule",
+    "Veins of the bladder",
+    "Lymph vessels of the cortex",
+    "Straight vessels beside the loops of Henle"
+   ],
+   "why": [
+    "They have a similar name.",
+    "They are other vessels.",
+    "They form a plexus.",
+    "They are not called so.",
+    "They exchange salt and water without washing out the gradient."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-urinary-14",
+   "type": "sba",
+   "stem": "What changes in the urothelium when the bladder fills?",
+   "options": [
+    "It becomes keratinized",
+    "The cells divide quickly",
+    "Goblet cells appear",
+    "The layers become fewer and the surface cells flatten",
+    "It loses its basement membrane"
+   ],
+   "why": [
+    "It does not in health.",
+    "Renewal is slow.",
+    "They do not in health.",
+    "Vesicles of membrane are added to the surface.",
+    "It stays."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-urinary-15",
+   "type": "sba",
+   "stem": "Which muscle layers has the lower third of the ureter?",
+   "options": [
+    "One circular layer of skeletal muscle",
+    "Three layers of elastic lamellae",
+    "Only a muscularis mucosae",
+    "No muscle",
+    "Inner longitudinal, middle circular, outer longitudinal"
+   ],
+   "why": [
+    "The ureter has smooth muscle.",
+    "These belong to arteries.",
+    "It has none.",
+    "Peristalsis needs muscle.",
+    "The upper part lacks the outer layer."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-urinary-16",
+   "type": "clin",
+   "stem": "A child is swollen and has much protein in the urine. The glomeruli look normal in the light microscope. What does the electron microscope show?",
+   "options": [
+    "A split basement membrane",
+    "Flattened foot processes",
+    "Thick deposits below the epithelium",
+    "Loss of all capillaries",
+    "Crescents"
+   ],
+   "why": [
+    "This suggests Alport syndrome.",
+    "Minimal change disease; it responds to steroids.",
+    "They suggest another disease.",
+    "The light microscope would show it.",
+    "The light microscope would show them."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-urinary-17",
+   "type": "clin",
+   "stem": "A boy has blood in the urine, loses his hearing and has a lens of odd shape. Which molecule is defective?",
+   "options": [
+    "Collagen type I",
+    "Nephrin",
+    "Collagen type IV",
+    "Actin",
+    "Uromodulin"
+   ],
+   "why": [
+    "Bones would break.",
+    "Heavy loss of protein would begin at birth.",
+    "Alport syndrome: the basement membranes are weak.",
+    "This does not fit.",
+    "It gives another disease of the tubules."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-urinary-18",
+   "type": "clin",
+   "stem": "A man coughs blood and has kidney failure. A smooth line of IgG covers the glomerular basement membrane. What is the disease?",
+   "options": [
+    "Infection of the bladder",
+    "Diabetic disease",
+    "Lupus",
+    "Goodpasture (anti-GBM) disease",
+    "IgA nephropathy"
+   ],
+   "why": [
+    "It does not affect glomeruli.",
+    "The membrane is thick without such antibodies.",
+    "Deposits are lumpy and of many kinds.",
+    "The same collagen lies in the alveoli.",
+    "IgA lies in the mesangium."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-urinary-19",
+   "type": "clin",
+   "stem": "In long-standing diabetes the glomeruli show round pink nodules. Which part has grown?",
+   "options": [
+    "Podocytes",
+    "Macula densa",
+    "Bowman capsule",
+    "Tubules",
+    "Mesangial matrix"
+   ],
+   "why": [
+    "They are lost.",
+    "It is part of the distal tubule.",
+    "It may thicken but does not form these nodules.",
+    "They lie outside the glomerulus.",
+    "Kimmelstiel–Wilson nodules."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-urinary-20",
+   "type": "clin",
+   "stem": "After a long fall in blood pressure a patient passes little urine. Brown casts fill the tubules. Which cells died first?",
+   "options": [
+    "Cells of the proximal tubule and thick ascending limb",
+    "Podocytes",
+    "Fibroblasts",
+    "Endothelial cells of the capsule",
+    "Cells of the renal pelvis"
+   ],
+   "why": [
+    "They need the most ATP.",
+    "They need less.",
+    "They stand lack of oxygen well.",
+    "They are not the first.",
+    "They are not the first."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-urinary-21",
+   "type": "clin",
+   "stem": "A dye worker and smoker has painless blood in the urine. Where does the tumour most likely arise?",
+   "options": [
+    "Podocytes",
+    "Smooth muscle of the ureter",
+    "Juxtaglomerular cells",
+    "Urothelium of the bladder",
+    "Fat of the renal sinus"
+   ],
+   "why": [
+    "They hardly ever form tumours.",
+    "Its tumours are rare.",
+    "Their tumour causes high blood pressure.",
+    "Carcinogens are concentrated in the urine.",
+    "It is not linked to dyes."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-urinary-22",
+   "type": "clin",
+   "stem": "A patient passes 10 litres of thin urine a day. ADH in the blood is high. Which cells do not respond?",
+   "options": [
+    "Cells of the proximal tubule",
+    "Cells of the thin descending limb",
+    "Principal cells of the collecting duct",
+    "Cells of the posterior pituitary",
+    "Podocytes"
+   ],
+   "why": [
+    "They do not need ADH.",
+    "They always let water pass.",
+    "Nephrogenic diabetes insipidus.",
+    "They release enough hormone.",
+    "They do not respond to ADH in this way."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-urinary-23",
+   "type": "adv",
+   "stem": "A diuretic blocks the Na⁺–K⁺–2Cl⁻ carrier. Why can the kidney no longer make concentrated urine?",
+   "options": [
+    "The glomerular filter closes",
+    "ADH is destroyed",
+    "The proximal tubule stops all uptake",
+    "The medulla loses its salt gradient",
+    "The vasa recta disappear"
+   ],
+   "why": [
+    "It stays open.",
+    "It is still present.",
+    "It works on.",
+    "The thick ascending limb builds it.",
+    "They stay."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-urinary-24",
+   "type": "adv",
+   "stem": "Proteins with a negative charge pass the glomerular filter less than neutral proteins of the same size. What explains this?",
+   "options": [
+    "The macula densa blocks them",
+    "Reabsorption by podocytes",
+    "Pores that measure charge with ions of calcium",
+    "Digestion in the urinary space",
+    "Negative heparan sulfate and sialic acid in the filter"
+   ],
+   "why": [
+    "It lies outside the filter.",
+    "It is not the main cause.",
+    "There is no such device.",
+    "It does not take place.",
+    "Like charges repel each other."
+   ],
+   "answer": 4
   }
  ]
 }

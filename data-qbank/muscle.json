@@ -405,6 +405,534 @@
    "answer": 0,
    "explanation": "Lipofuscin is a wear-and-tear pigment of long-lived cells.",
    "links": []
+  },
+  {
+   "id": "N-muscle-01",
+   "type": "img",
+   "stem": "Which tissue is marked?",
+   "options": [
+    "Cardiac muscle in cross-section",
+    "Smooth muscle in cross-section",
+    "Tendon",
+    "Skeletal muscle in cross-section",
+    "Peripheral nerve"
+   ],
+   "why": [
+    "Its fibres are narrower, with a nucleus in the centre.",
+    "Its cells are much thinner and differ in size.",
+    "It shows collagen bundles with small dark nuclei between them.",
+    "Wide polygonal fibres with nuclei at the edge.",
+    "It shows small rings of myelin with a dot in the centre."
+   ],
+   "st": "muscle-s1",
+   "im": {
+    "c": "tissues_muscle",
+    "id": "g_muscle0c",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-muscle-02",
+   "type": "img",
+   "stem": "What does a central nucleus in many of these fibres suggest?",
+   "options": [
+    "Normal ageing of the nucleus",
+    "A change to smooth muscle",
+    "A longitudinal section",
+    "Regeneration or a muscle disease",
+    "Good training"
+   ],
+   "why": [
+    "The nuclei stay at the edge with age.",
+    "Muscle types do not change into one another.",
+    "The plane of the section does not move nuclei to the centre.",
+    "Nuclei of a healthy adult skeletal fibre lie at the edge.",
+    "Training makes fibres thicker without moving the nuclei to the centre."
+   ],
+   "st": "muscle-s1",
+   "im": {
+    "c": "tissues_muscle",
+    "id": "g_muscle0c",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-muscle-03",
+   "type": "img",
+   "stem": "Name the marked tissue.",
+   "options": [
+    "Peripheral nerve",
+    "Skeletal muscle in longitudinal section",
+    "Cardiac muscle in longitudinal section",
+    "Dense regular connective tissue",
+    "Smooth muscle"
+   ],
+   "why": [
+    "Its fibres are wavy and pale.",
+    "Its fibres do not branch and their nuclei lie at the edge.",
+    "Branching, striated fibres with central nuclei.",
+    "It has no striations and few flat nuclei.",
+    "It has no striations."
+   ],
+   "st": "muscle-s2",
+   "im": {
+    "c": "organs_cardiovascular",
+    "id": "g_ventricle0c",
+    "l": 0
+   },
+   "answer": 2
+  },
+  {
+   "id": "N-muscle-04",
+   "type": "img",
+   "stem": "How do the cells of this tissue pass the action potential to one another?",
+   "options": [
+    "By acetylcholine at a motor end plate",
+    "By T tubules that join two cells",
+    "By hormones of the blood",
+    "Through gap junctions of the intercalated discs",
+    "By desmosomes"
+   ],
+   "why": [
+    "This is how a nerve excites skeletal muscle.",
+    "T tubules lead the potential into one cell.",
+    "They change rate and force but do not carry the beat.",
+    "They make the muscle work as one unit.",
+    "They hold the cells together but have no channels."
+   ],
+   "st": "muscle-s2",
+   "im": {
+    "c": "organs_cardiovascular",
+    "id": "g_ventricle0c",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-muscle-05",
+   "type": "img",
+   "stem": "Name the marked tissue in the wall of the colon.",
+   "options": [
+    "Tendon",
+    "Peripheral nerve",
+    "Cardiac muscle",
+    "Smooth muscle in longitudinal section",
+    "Skeletal muscle"
+   ],
+   "why": [
+    "Its nuclei are thin lines between collagen bundles.",
+    "It is paler, wavy and wrapped in perineurium.",
+    "It is found in the heart and the roots of its great veins.",
+    "Spindle cells, one long central nucleus each, no striations.",
+    "It would show striations and nuclei at the edge."
+   ],
+   "st": "muscle-s3",
+   "im": {
+    "c": "organs_digestive",
+    "id": "g_sigmoid3c",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-muscle-06",
+   "type": "img",
+   "stem": "Which protein binds calcium to start contraction in this tissue?",
+   "options": [
+    "Troponin C",
+    "Calsequestrin",
+    "Calmodulin",
+    "Dystrophin",
+    "Titin"
+   ],
+   "why": [
+    "Smooth muscle has no troponin.",
+    "It stores calcium in the reticulum of striated muscle.",
+    "With calcium it activates myosin light-chain kinase.",
+    "It links actin to the membrane of striated muscle.",
+    "It is a spring of striated muscle."
+   ],
+   "st": "muscle-s3",
+   "im": {
+    "c": "organs_digestive",
+    "id": "g_sigmoid3c",
+    "l": 0
+   },
+   "answer": 2
+  },
+  {
+   "id": "N-muscle-07",
+   "type": "img",
+   "stem": "The marked smooth muscle is cut across. Why do only some profiles show a nucleus?",
+   "options": [
+    "The other profiles are capillaries",
+    "The cells are long spindles cut at different levels",
+    "The nuclei lie outside the cells",
+    "Most of the cells have lost their nuclei",
+    "The stain has not reached them"
+   ],
+   "why": [
+    "They would have a lumen and endothelium.",
+    "Only cuts through the middle of a cell hit its nucleus.",
+    "The nucleus lies in the centre of the cell.",
+    "Every living smooth muscle cell has one.",
+    "The dye reaches the whole section."
+   ],
+   "st": "muscle-s4",
+   "im": {
+    "c": "organs_digestive",
+    "id": "g_esomus0c",
+    "l": 0
+   },
+   "answer": 1
+  },
+  {
+   "id": "N-muscle-08",
+   "type": "img",
+   "stem": "Which feature lets smooth muscle keep up tension for a long time with little energy?",
+   "options": [
+    "T tubules at every A–I border",
+    "Many motor end plates",
+    "Fusion of cells into long fibres",
+    "A large store of creatine phosphate",
+    "The latch state of slowly cycling cross-bridges"
+   ],
+   "why": [
+    "Smooth muscle has caveolae and no T tubules.",
+    "Smooth muscle has none.",
+    "Smooth muscle cells stay single.",
+    "It feeds short bursts of skeletal muscle.",
+    "Myosin stays bound to actin with little use of ATP."
+   ],
+   "st": "muscle-s4",
+   "im": {
+    "c": "organs_digestive",
+    "id": "g_esomus0c",
+    "l": 0
+   },
+   "answer": 4
+  },
+  {
+   "id": "N-muscle-09",
+   "type": "sba",
+   "stem": "Which sheath surrounds a single skeletal muscle fibre?",
+   "options": [
+    "Epimysium",
+    "Sarcolemma",
+    "Perimysium",
+    "Endomysium",
+    "Epineurium"
+   ],
+   "why": [
+    "It surrounds the whole muscle.",
+    "It is the cell membrane, not a connective tissue sheath.",
+    "It surrounds a fascicle.",
+    "Fine reticular fibres with capillaries.",
+    "It surrounds a nerve."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-muscle-10",
+   "type": "sba",
+   "stem": "Where do the T tubules of cardiac muscle lie?",
+   "options": [
+    "Only at the intercalated discs",
+    "At the border of the A and I bands",
+    "At the M line",
+    "At the Z line",
+    "Cardiac muscle has none"
+   ],
+   "why": [
+    "They lie along the whole cell.",
+    "This is their place in skeletal muscle.",
+    "No tubules lie there.",
+    "They are wide and usually form a diad with one cisterna.",
+    "Ventricular muscle has well-developed T tubules."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-muscle-11",
+   "type": "sba",
+   "stem": "Which band of the sarcomere keeps its length during contraction?",
+   "options": [
+    "H zone",
+    "Distance between two Z lines",
+    "A band",
+    "I band",
+    "The part of the I band without titin"
+   ],
+   "why": [
+    "It becomes narrow.",
+    "It shortens; this is the contraction itself.",
+    "It is as long as the thick filaments.",
+    "It becomes narrow.",
+    "All I bands contain titin and become narrow."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-muscle-12",
+   "type": "sba",
+   "stem": "What are satellite cells of muscle?",
+   "options": [
+    "Sensory endings",
+    "Glial cells around neurons of a ganglion",
+    "Nuclei of the muscle fibre",
+    "Fibroblasts of the epimysium",
+    "Stem cells between sarcolemma and basal lamina"
+   ],
+   "why": [
+    "These belong to muscle spindles.",
+    "These have the same name but another place.",
+    "These lie inside the fibre.",
+    "They lie outside the fibres.",
+    "They repair damaged fibres."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-muscle-13",
+   "type": "sba",
+   "stem": "What does a muscle spindle measure?",
+   "options": [
+    "Length of the muscle and the speed of its change",
+    "Tension of the tendon",
+    "Pressure of the joint fluid",
+    "Oxygen in the blood",
+    "Temperature of the muscle"
+   ],
+   "why": [
+    "It starts the stretch reflex.",
+    "The tendon organ measures this.",
+    "It is not a joint receptor.",
+    "The carotid body measures this.",
+    "This is not its task."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-muscle-14",
+   "type": "sba",
+   "stem": "What are dense bodies?",
+   "options": [
+    "Clusters of ribosomes",
+    "Remains of lysosomes",
+    "Stores of glycogen",
+    "Granules of calcium in mitochondria",
+    "Anchors of actin in smooth muscle"
+   ],
+   "why": [
+    "These are polysomes.",
+    "These are residual bodies.",
+    "Glycogen has no protein body like this.",
+    "These are matrix granules.",
+    "They do the work of the Z lines and contain α-actinin."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-muscle-15",
+   "type": "sba",
+   "stem": "Which fibres are rich in myoglobin and mitochondria and tire slowly?",
+   "options": [
+    "Purkinje fibres",
+    "Type I (slow, red)",
+    "Nuclear bag fibres",
+    "Extrafusal fibres of the eye only",
+    "Type IIx (fast, white)"
+   ],
+   "why": [
+    "They conduct in the heart.",
+    "They work by oxidative metabolism.",
+    "They are sensory parts of a spindle.",
+    "Fibre type is not tied to the eye.",
+    "They depend on glycolysis and tire quickly."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-muscle-16",
+   "type": "clin",
+   "stem": "A boy of 4 rises from the floor by climbing up his own legs. Biopsy shows fibres of uneven size and fat between them. Which protein is missing?",
+   "options": [
+    "Desmin",
+    "Actin",
+    "Myoglobin",
+    "Dystrophin",
+    "Titin"
+   ],
+   "why": [
+    "Its defects are rare and appear later.",
+    "Without it no contraction would be possible.",
+    "Its lack does not cause this picture.",
+    "Duchenne muscular dystrophy: the membrane tears during contraction.",
+    "Its defects mostly cause disease of the heart."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-muscle-17",
+   "type": "clin",
+   "stem": "A woman has drooping eyelids that get worse in the evening. Antibodies are found against which structure?",
+   "options": [
+    "Voltage-gated calcium channel of the nerve ending",
+    "Acetylcholine receptor of the motor end plate",
+    "Dystrophin",
+    "Sodium channel of the axon",
+    "Ryanodine receptor"
+   ],
+   "why": [
+    "This is Lambert–Eaton syndrome, in which use improves strength.",
+    "Myasthenia gravis: fewer receptors make transmission fail with repeated use.",
+    "Its lack is inherited.",
+    "Its antibodies are not the cause here.",
+    "Inherited defects of it cause malignant hyperthermia."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-muscle-18",
+   "type": "clin",
+   "stem": "Under anaesthesia a patient becomes stiff and very hot. Which channel lets too much calcium into the cytosol?",
+   "options": [
+    "Ryanodine receptor of the terminal cisternae",
+    "Porin",
+    "Aquaporin",
+    "Connexon",
+    "Acetylcholine receptor"
+   ],
+   "why": [
+    "Malignant hyperthermia; dantrolene closes the channel.",
+    "It lies in the outer mitochondrial membrane.",
+    "It lets water pass.",
+    "It joins cells in the heart.",
+    "It lets sodium in at the end plate."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-muscle-19",
+   "type": "clin",
+   "stem": "Some hours after chest pain, which protein of the thin filament appears in the blood and proves damage of heart muscle?",
+   "options": [
+    "Desmin",
+    "Cardiac troponin",
+    "Tropomyosin of smooth muscle",
+    "Fibrillin",
+    "Calmodulin"
+   ],
+   "why": [
+    "It is an intermediate filament and not the usual marker.",
+    "Its cardiac forms do not come from skeletal muscle.",
+    "It is not used as a marker.",
+    "It belongs to the matrix.",
+    "It is found in all cells."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-muscle-20",
+   "type": "clin",
+   "stem": "After a heart attack the dead muscle is replaced by what?",
+   "options": [
+    "New cardiac muscle from satellite cells",
+    "Skeletal muscle",
+    "Fibrocartilage",
+    "Scar of collagen",
+    "Smooth muscle"
+   ],
+   "why": [
+    "The heart has no satellite cells.",
+    "It does not form in the heart.",
+    "It is not the usual scar of the heart.",
+    "Cardiac muscle cells hardly divide.",
+    "It does not fill the defect."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-muscle-21",
+   "type": "clin",
+   "stem": "Six hours after death the muscles are stiff. What is lacking?",
+   "options": [
+    "Acetylcholine",
+    "Calcium in the cytosol",
+    "Actin",
+    "Myosin",
+    "ATP to release the myosin heads from actin"
+   ],
+   "why": [
+    "Its lack would relax the muscle.",
+    "It leaks into the cytosol after death.",
+    "It is still there.",
+    "It is bound to actin.",
+    "The cross-bridges stay fixed until the proteins break down."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-muscle-22",
+   "type": "clin",
+   "stem": "An athlete's biceps grows during months of training. What happens mainly?",
+   "options": [
+    "The fibres become thicker by adding myofibrils",
+    "Smooth muscle changes into skeletal muscle",
+    "Fat turns into muscle",
+    "Cardiac fibres move into the muscle",
+    "The fibres divide into new ones"
+   ],
+   "why": [
+    "This is hypertrophy.",
+    "This does not happen.",
+    "Tissues do not change into each other in this way.",
+    "This does not happen.",
+    "The number of fibres hardly changes."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-muscle-23",
+   "type": "adv",
+   "stem": "In a stretched muscle the overlap of thick and thin filaments is lost. What happens to active force?",
+   "options": [
+    "It stays the same",
+    "It rises because Z discs come closer",
+    "It falls because titin breaks",
+    "It falls towards zero",
+    "It rises without limit"
+   ],
+   "why": [
+    "Force depends on the number of cross-bridges.",
+    "They move apart in stretch.",
+    "Titin is stretched but does not make active force.",
+    "Without overlap no cross-bridges can form.",
+    "Only passive tension rises."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-muscle-24",
+   "type": "adv",
+   "stem": "The heart stops soon after calcium is removed from the fluid around it, but a skeletal muscle goes on twitching for some time. Why?",
+   "options": [
+    "Cardiac muscle has no sarcoplasmic reticulum",
+    "Skeletal muscle needs no calcium",
+    "Entry of calcium from outside triggers release in cardiac muscle",
+    "Cardiac muscle has no troponin",
+    "Skeletal muscle uses calmodulin only"
+   ],
+   "why": [
+    "It has one, though less developed.",
+    "It needs calcium from its own stores.",
+    "Skeletal muscle releases calcium by a direct link of voltage sensor and ryanodine receptor.",
+    "It has cardiac troponin.",
+    "It uses troponin C."
+   ],
+   "answer": 2
   }
  ]
 }

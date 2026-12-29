@@ -415,6 +415,534 @@
    "answer": 2,
    "explanation": "Ten to twenty deep crypts are lined by epithelium infiltrated with lymphocytes.",
    "links": []
+  },
+  {
+   "id": "N-lymph-01",
+   "type": "img",
+   "stem": "What are the two marked pale areas in the cortex of this lymph node?",
+   "options": [
+    "Tonsillar crypts",
+    "Thymic corpuscles",
+    "Medullary cords",
+    "Periarteriolar sheaths",
+    "Germinal centres"
+   ],
+   "why": [
+    "They are lined by epithelium.",
+    "They are whorls of epithelial cells in the thymus.",
+    "They lie deep, near the hilum.",
+    "They surround arterioles in the spleen.",
+    "B cells divide and are selected here after contact with antigen."
+   ],
+   "st": "lymph-s1",
+   "im": {
+    "c": "organs_lymphoid",
+    "id": "h8551",
+    "l": 3
+   },
+   "answer": 4
+  },
+  {
+   "id": "N-lymph-02",
+   "type": "img",
+   "stem": "Which event in these areas makes antibodies fit the antigen better and better?",
+   "options": [
+    "Phagocytosis of red cells",
+    "Positive selection on cortical epithelium",
+    "Somatic hypermutation with selection",
+    "Release of histamine",
+    "Rearrangement of the T-cell receptor"
+   ],
+   "why": [
+    "It takes place in the spleen.",
+    "It takes place in the thymus.",
+    "B cells with the best fit survive.",
+    "It is done by mast cells.",
+    "It takes place in the thymus."
+   ],
+   "st": "lymph-s1",
+   "im": {
+    "c": "organs_lymphoid",
+    "id": "h8551",
+    "l": 3
+   },
+   "answer": 2
+  },
+  {
+   "id": "N-lymph-03",
+   "type": "img",
+   "stem": "The arrows mark the pale centre of each lobule of this organ. Name the organ.",
+   "options": [
+    "Lymph node",
+    "Spleen",
+    "Appendix",
+    "Thymus",
+    "Palatine tonsil"
+   ],
+   "why": [
+    "It has follicles and a subcapsular sinus.",
+    "It has red and white pulp.",
+    "It has crypts with goblet cells and a muscular wall.",
+    "Lobules with a dark cortex and a pale medulla, without follicles.",
+    "It has crypts with squamous epithelium."
+   ],
+   "st": "lymph-s2",
+   "im": {
+    "c": "organs_lymphoid",
+    "id": "h8585",
+    "l": 4
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-lymph-04",
+   "type": "img",
+   "stem": "What happens to T cells that bind strongly to the body's own proteins in the marked region?",
+   "options": [
+    "They are stored for life",
+    "They become plasma cells",
+    "They multiply and leave",
+    "They die by apoptosis",
+    "They change into macrophages"
+   ],
+   "why": [
+    "Most of them are removed.",
+    "Plasma cells come from B cells.",
+    "This would cause autoimmune disease.",
+    "Negative selection; medullary cells show body proteins with the help of AIRE.",
+    "T cells do not do this."
+   ],
+   "st": "lymph-s2",
+   "im": {
+    "c": "organs_lymphoid",
+    "id": "h8585",
+    "l": 4
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-lymph-05",
+   "type": "img",
+   "stem": "The arrows show pink whorls of flat cells. What are they?",
+   "options": [
+    "Thymic (Hassall) corpuscles",
+    "Lamellar corpuscles",
+    "Renal corpuscles",
+    "Islets of Langerhans",
+    "Germinal centres"
+   ],
+   "why": [
+    "Whorls of epithelial reticular cells, only in the medulla of the thymus.",
+    "They are pressure receptors in the deep dermis.",
+    "They lie in the renal cortex.",
+    "They are clusters of endocrine cells in the pancreas.",
+    "They hold B cells."
+   ],
+   "st": "lymph-s3",
+   "im": {
+    "c": "organs_lymphoid",
+    "id": "h8595",
+    "l": 0
+   },
+   "answer": 0
+  },
+  {
+   "id": "N-lymph-06",
+   "type": "img",
+   "stem": "From which embryonic source do the cells of these whorls develop?",
+   "options": [
+    "Mesoderm of the somites",
+    "Neural crest",
+    "Bone marrow stem cells",
+    "Endoderm of the third pharyngeal pouch",
+    "Surface ectoderm of the limb"
+   ],
+   "why": [
+    "It gives muscle, bone and dermis.",
+    "It gives ganglia, melanocytes and the adrenal medulla.",
+    "They give the lymphocytes of the thymus.",
+    "It gives the epithelial framework of the thymus.",
+    "It gives epidermis."
+   ],
+   "st": "lymph-s3",
+   "im": {
+    "c": "organs_lymphoid",
+    "id": "h8595",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-lymph-07",
+   "type": "img",
+   "stem": "A small vessel lies beside a mass of lymphocytes in the spleen. Name it.",
+   "options": [
+    "Trabecular vein",
+    "Splenic sinus",
+    "High endothelial venule",
+    "Afferent lymph vessel",
+    "Central arteriole"
+   ],
+   "why": [
+    "It runs in a trabecula of dense connective tissue.",
+    "It is a wide vessel of the red pulp with rod-shaped endothelial cells.",
+    "It is found in lymph nodes and tonsils.",
+    "The spleen has none.",
+    "It is wrapped by a sheath of T cells."
+   ],
+   "st": "lymph-s4",
+   "im": {
+    "c": "organs_lymphoid",
+    "id": "g_spleen2c",
+    "l": 0
+   },
+   "answer": 4
+  },
+  {
+   "id": "N-lymph-08",
+   "type": "img",
+   "stem": "Which cells make up the sheath right around this vessel?",
+   "options": [
+    "Plasma cells",
+    "Smooth muscle cells of the trabeculae",
+    "B lymphocytes",
+    "T lymphocytes",
+    "Red cells"
+   ],
+   "why": [
+    "They lie mainly in the cords of the red pulp.",
+    "They are few and lie elsewhere.",
+    "They lie in the follicles.",
+    "This is the periarteriolar lymphoid sheath.",
+    "They fill the red pulp."
+   ],
+   "st": "lymph-s4",
+   "im": {
+    "c": "organs_lymphoid",
+    "id": "g_spleen2c",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-lymph-09",
+   "type": "sba",
+   "stem": "What do high endothelial venules do?",
+   "options": [
+    "Let lymphocytes pass from the blood into the lymph node",
+    "Drain lymph from the node",
+    "Make antibodies",
+    "Filter old red cells",
+    "Bring antigen from the tissues"
+   ],
+   "why": [
+    "Their cuboidal endothelium carries adhesion molecules.",
+    "The efferent vessel does this.",
+    "Plasma cells do this.",
+    "The spleen does this.",
+    "Afferent lymph vessels do this."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-lymph-10",
+   "type": "sba",
+   "stem": "Which lymphoid organ filters blood and not lymph?",
+   "options": [
+    "Spleen",
+    "Lymph node",
+    "Thymus",
+    "Palatine tonsil",
+    "Peyer patch"
+   ],
+   "why": [
+    "It has no afferent lymph vessels.",
+    "It filters lymph.",
+    "It does not filter; T cells mature there.",
+    "It guards the entrance of the throat.",
+    "It samples the contents of the gut."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-lymph-11",
+   "type": "sba",
+   "stem": "Which epithelium covers the palatine tonsil?",
+   "options": [
+    "Pseudostratified ciliated epithelium",
+    "Simple cuboidal epithelium",
+    "Simple columnar epithelium",
+    "Nonkeratinized stratified squamous epithelium",
+    "Transitional epithelium"
+   ],
+   "why": [
+    "It covers the pharyngeal tonsil.",
+    "It lines ducts and tubules.",
+    "It covers the gut.",
+    "It dips into 10–20 crypts.",
+    "It lines the urinary tract."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-lymph-12",
+   "type": "sba",
+   "stem": "What do M cells of the ileum do?",
+   "options": [
+    "Make mucus",
+    "Carry antigen from the lumen to lymphocytes",
+    "Make gastrin",
+    "Release lysozyme",
+    "Absorb fat"
+   ],
+   "why": [
+    "Goblet cells do this.",
+    "They lie in the epithelium over Peyer patches.",
+    "G cells do this.",
+    "Paneth cells do this.",
+    "Enterocytes do this."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-lymph-13",
+   "type": "sba",
+   "stem": "What happens to the thymus after puberty?",
+   "options": [
+    "It shrinks and is replaced largely by fat",
+    "It changes into a lymph node",
+    "It disappears completely",
+    "It grows until old age",
+    "It becomes bone marrow"
+   ],
+   "why": [
+    "The epithelium remains in small islands.",
+    "It has no such change.",
+    "Remnants keep working.",
+    "Its greatest relative size is in childhood.",
+    "It does not form blood."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-lymph-14",
+   "type": "sba",
+   "stem": "Through which space does lymph first pass after it enters a lymph node?",
+   "options": [
+    "Efferent vessel",
+    "Medullary sinus",
+    "Paracortex",
+    "Hilum",
+    "Subcapsular sinus"
+   ],
+   "why": [
+    "It carries lymph away.",
+    "It is reached last.",
+    "It is tissue and not a sinus.",
+    "It is the way out.",
+    "It lies just below the capsule."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-lymph-15",
+   "type": "sba",
+   "stem": "Which cells keep antigen on their surface for B cells in the follicles?",
+   "options": [
+    "Mast cells",
+    "Follicular dendritic cells",
+    "Epithelial reticular cells",
+    "Langerhans cells of the skin",
+    "Endothelial cells"
+   ],
+   "why": [
+    "They bind IgE.",
+    "They hold complexes of antigen and antibody for weeks.",
+    "They belong to the thymus.",
+    "They carry antigen to T cells.",
+    "They line vessels."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-lymph-16",
+   "type": "clin",
+   "stem": "A child has lost the spleen in an accident. Against which germs is protection weakest?",
+   "options": [
+    "Worms",
+    "Prions",
+    "Bacteria with a capsule, such as pneumococci",
+    "Viruses of the common cold",
+    "Fungi of the skin"
+   ],
+   "why": [
+    "Eosinophils defend against them.",
+    "There is no immune defence against them.",
+    "The marginal zone makes the antibodies against them.",
+    "Defence does not depend on the spleen.",
+    "T cells and skin defend against them."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-lymph-17",
+   "type": "clin",
+   "stem": "A newborn has low calcium, a heart defect and no shadow of the thymus on the radiograph. Which part of the lymph node is empty?",
+   "options": [
+    "Capsule",
+    "Subcapsular sinus",
+    "Follicles",
+    "Medullary sinuses",
+    "Paracortex"
+   ],
+   "why": [
+    "It is connective tissue.",
+    "It is a space for lymph.",
+    "B cells are present.",
+    "They hold macrophages.",
+    "DiGeorge syndrome: T cells are missing."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-lymph-18",
+   "type": "clin",
+   "stem": "A boy has repeated bacterial infections since the age of six months. His tonsils are tiny and his lymph nodes lack follicles. Which cells are missing?",
+   "options": [
+    "T lymphocytes",
+    "Neutrophils",
+    "Platelets",
+    "B lymphocytes",
+    "Macrophages"
+   ],
+   "why": [
+    "The paracortex would be empty.",
+    "Follicles would be present.",
+    "They are not cells of immunity.",
+    "X-linked agammaglobulinemia: a defect of BTK.",
+    "Follicles would be present."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-lymph-19",
+   "type": "clin",
+   "stem": "A woman has a hard lump in the breast. Which lymph node should be examined first for spread?",
+   "options": [
+    "A node of the mesentery",
+    "The first (sentinel) node in the armpit",
+    "A node of the groin",
+    "The palatine tonsil",
+    "The spleen"
+   ],
+   "why": [
+    "It drains the gut.",
+    "Tumour cells arrive first in its subcapsular sinus.",
+    "It drains the leg and lower trunk.",
+    "It does not drain the breast.",
+    "It does not filter lymph."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-lymph-20",
+   "type": "clin",
+   "stem": "A biopsy of a swollen neck node shows large cells with two nuclei like owl eyes. What is the diagnosis?",
+   "options": [
+    "Normal reaction to infection",
+    "Tuberculosis",
+    "Hodgkin lymphoma",
+    "Lipoma",
+    "Metastasis of a carcinoma"
+   ],
+   "why": [
+    "Follicles would be large but without such cells.",
+    "Granulomas with central necrosis would be seen.",
+    "These are Reed–Sternberg cells.",
+    "It is made of fat cells.",
+    "Nests of epithelial cells would be seen."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-lymph-21",
+   "type": "clin",
+   "stem": "A smear of a person without a spleen shows small dark dots inside red cells. What are they?",
+   "options": [
+    "Remains of the nucleus (Howell–Jolly bodies)",
+    "Ribosomes in clumps",
+    "Malaria parasites",
+    "Granules of iron",
+    "Platelets on top"
+   ],
+   "why": [
+    "The spleen normally removes them.",
+    "They are seen as fine blue stippling.",
+    "They form rings and other stages.",
+    "They need an iron stain.",
+    "They would lie on the cell and have a halo."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-lymph-22",
+   "type": "clin",
+   "stem": "A patient with myasthenia gravis has a mass in the front of the chest. From which cells does it usually come?",
+   "options": [
+    "B cells of the marrow",
+    "Cells of the thyroid",
+    "Fat cells of the heart",
+    "Cartilage of the ribs",
+    "Epithelial cells of the thymus"
+   ],
+   "why": [
+    "They give myeloma.",
+    "A goitre may reach the chest but is not tied to this disease.",
+    "They are not linked to myasthenia.",
+    "It gives a chondroma.",
+    "A thymoma."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-lymph-23",
+   "type": "adv",
+   "stem": "Mice without the chemokine receptor CCR7 have T cells but a poor first response to antigen. What fails?",
+   "options": [
+    "T cells and dendritic cells do not meet in the paracortex",
+    "Macrophages do not take up particles",
+    "Red cells are not removed",
+    "B cells do not make antibodies at all",
+    "T cells do not rearrange their receptor"
+   ],
+   "why": [
+    "The receptor guides both to this zone.",
+    "This does not need the receptor.",
+    "This is a task of the splenic cords.",
+    "They can do so without T cells for some antigens.",
+    "This takes place in the thymus."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-lymph-24",
+   "type": "adv",
+   "stem": "Why are old red cells caught in the cords of the splenic red pulp?",
+   "options": [
+    "They are too small",
+    "They still have nuclei",
+    "They stick to the capsule",
+    "They are too stiff to pass the slits between the sinus endothelial cells",
+    "They change into platelets"
+   ],
+   "why": [
+    "Old cells are not trapped because of size.",
+    "They lost them in the marrow.",
+    "The capsule is not reached by the blood stream.",
+    "Macrophages of the cords then remove them.",
+    "Platelets come from megakaryocytes."
+   ],
+   "answer": 3
   }
  ]
 }

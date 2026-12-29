@@ -409,6 +409,534 @@
    "answer": 0,
    "explanation": "It is usually a tumour of the metaphysis around the knee in adolescents.",
    "links": []
+  },
+  {
+   "id": "N-bone-01",
+   "type": "img",
+   "stem": "What do the marked dark openings in this ground bone contain in life?",
+   "options": [
+    "Small blood vessels and nerves",
+    "Cartilage cells",
+    "Osteocytes",
+    "Osteoclasts at rest",
+    "Bone marrow with blood formation"
+   ],
+   "why": [
+    "They are central (Haversian) canals of the osteons.",
+    "Mature compact bone holds no cartilage.",
+    "They lie in the small lacunae between the lamellae.",
+    "They lie on bone surfaces.",
+    "It lies between the trabeculae and in the marrow cavity."
+   ],
+   "st": "bone-s1",
+   "im": {
+    "c": "tissues_connective",
+    "id": "h9835",
+    "l": 3
+   },
+   "answer": 0
+  },
+  {
+   "id": "N-bone-02",
+   "type": "img",
+   "stem": "Which canals join the marked canals with each other and with the periosteum?",
+   "options": [
+    "Perforating (Volkmann) canals",
+    "Howship lacunae",
+    "Nutrient foramina of the marrow",
+    "Cement lines",
+    "Canaliculi"
+   ],
+   "why": [
+    "They run across the lamellae and have no rings of their own.",
+    "They are pits made by osteoclasts.",
+    "They are openings for the large nutrient artery.",
+    "They are borders of osteons, not canals.",
+    "They are very fine and join lacunae."
+   ],
+   "st": "bone-s1",
+   "im": {
+    "c": "tissues_connective",
+    "id": "h9835",
+    "l": 3
+   },
+   "answer": 0
+  },
+  {
+   "id": "N-bone-03",
+   "type": "img",
+   "stem": "The arrows mark fine lines between the dark lacunae. What are they?",
+   "options": [
+    "Capillaries",
+    "Sharpey fibres",
+    "Canaliculi",
+    "Cracks of the section",
+    "Elastic fibres"
+   ],
+   "why": [
+    "They are much wider and run in canals.",
+    "They are thick collagen bundles that enter from the periosteum.",
+    "Channels that hold processes of osteocytes.",
+    "These lines are regular and join the lacunae.",
+    "Bone matrix has none."
+   ],
+   "st": "bone-s2",
+   "im": {
+    "c": "tissues_connective",
+    "id": "h9821",
+    "l": 1
+   },
+   "answer": 2
+  },
+  {
+   "id": "N-bone-04",
+   "type": "img",
+   "stem": "What travels along the marked structures?",
+   "options": [
+    "Food, waste and signals between osteocytes",
+    "Synovial fluid",
+    "Red blood cells",
+    "Nerve impulses",
+    "Osteoclasts"
+   ],
+   "why": [
+    "The processes touch at gap junctions.",
+    "It lies in the joint.",
+    "They are far too large.",
+    "There are no axons here.",
+    "They move on the bone surface."
+   ],
+   "st": "bone-s2",
+   "im": {
+    "c": "tissues_connective",
+    "id": "h9821",
+    "l": 1
+   },
+   "answer": 0
+  },
+  {
+   "id": "N-bone-05",
+   "type": "img",
+   "stem": "Name the large cells at the surface of the bone.",
+   "options": [
+    "Adipocytes",
+    "Osteocytes",
+    "Osteoblasts",
+    "Megakaryocytes",
+    "Osteoclasts"
+   ],
+   "why": [
+    "They hold one fat droplet.",
+    "They lie inside the matrix.",
+    "They are smaller, basophilic, with one nucleus, in a row.",
+    "They lie in the marrow and have one lobed nucleus.",
+    "Many nuclei, eosinophilic cytoplasm, lying in pits of the bone."
+   ],
+   "st": "bone-s3",
+   "im": {
+    "c": "tissues_connective",
+    "id": "h30698",
+    "l": 0
+   },
+   "answer": 4
+  },
+  {
+   "id": "N-bone-06",
+   "type": "img",
+   "stem": "From which line of cells do the marked cells develop?",
+   "options": [
+    "Chondroblasts",
+    "Monocyte–macrophage line",
+    "Megakaryocytes",
+    "Osteoprogenitor cells",
+    "B lymphocytes"
+   ],
+   "why": [
+    "They give rise to chondrocytes.",
+    "Precursors fuse under the influence of RANKL and M-CSF.",
+    "They give rise to platelets.",
+    "They give rise to osteoblasts.",
+    "They become plasma cells."
+   ],
+   "st": "bone-s3",
+   "im": {
+    "c": "tissues_connective",
+    "id": "h30698",
+    "l": 0
+   },
+   "answer": 1
+  },
+  {
+   "id": "N-bone-07",
+   "type": "img",
+   "stem": "Which zone of the growth plate is marked?",
+   "options": [
+    "Zone of hypertrophy",
+    "Resting (reserve) zone",
+    "Zone of ossification",
+    "Zone of calcified cartilage",
+    "Zone of proliferation"
+   ],
+   "why": [
+    "Its cells are swollen and round.",
+    "Its cells are small and scattered next to the epiphysis.",
+    "New bone lies on cartilage spicules.",
+    "The matrix is mineralized and the cells are dying.",
+    "Flat chondrocytes divide and form columns like stacks of coins."
+   ],
+   "st": "bone-s4",
+   "im": {
+    "c": "tissues_connective",
+    "id": "h10629",
+    "l": 1
+   },
+   "answer": 4
+  },
+  {
+   "id": "N-bone-08",
+   "type": "img",
+   "stem": "A mutation that slows down growth in the marked zone causes short limbs with a normal trunk. Which receptor is affected?",
+   "options": [
+    "Receptor for insulin",
+    "Receptor for oestrogen",
+    "Receptor for vitamin D",
+    "Receptor for parathyroid hormone",
+    "FGFR3"
+   ],
+   "why": [
+    "Its failure causes severe insulin resistance.",
+    "Its failure delays closure of the plate.",
+    "Its failure causes a form of rickets.",
+    "Its mutations cause other, rare forms of dwarfism.",
+    "Achondroplasia: the overactive receptor holds back the chondrocytes."
+   ],
+   "st": "bone-s4",
+   "im": {
+    "c": "tissues_connective",
+    "id": "h10629",
+    "l": 1
+   },
+   "answer": 4
+  },
+  {
+   "id": "N-bone-09",
+   "type": "sba",
+   "stem": "What is osteoid?",
+   "options": [
+    "Bone laid down in tendon",
+    "Cartilage that has calcified",
+    "Bone matrix that is not yet mineralized",
+    "Marrow without blood formation",
+    "A canal in the centre of an osteon"
+   ],
+   "why": [
+    "This is a sesamoid or heterotopic bone.",
+    "It lies in the growth plate.",
+    "A pink seam between osteoblasts and mineralized bone.",
+    "This is yellow marrow.",
+    "This is the Haversian canal."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-bone-10",
+   "type": "sba",
+   "stem": "Which bones develop mainly by intramembranous ossification?",
+   "options": [
+    "Bones of the skull base",
+    "Vertebrae",
+    "Metacarpal bones",
+    "Femur and tibia",
+    "Flat bones of the skull"
+   ],
+   "why": [
+    "Most of them form from cartilage.",
+    "They form from a cartilage model.",
+    "They form from a cartilage model.",
+    "They form from a cartilage model.",
+    "They form straight from mesenchyme."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-bone-11",
+   "type": "sba",
+   "stem": "What makes up most of the mineral of bone?",
+   "options": [
+    "Hydroxyapatite",
+    "Magnesium phosphate",
+    "Sodium urate",
+    "Calcium oxalate",
+    "Calcium carbonate alone"
+   ],
+   "why": [
+    "Crystals of calcium phosphate along the collagen fibrils.",
+    "It is a minor part.",
+    "It forms the crystals of gout.",
+    "It forms kidney stones.",
+    "It is only a small part."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-bone-12",
+   "type": "sba",
+   "stem": "How does woven bone differ from lamellar bone?",
+   "options": [
+    "It has many osteons",
+    "Its collagen runs in all directions and it has more cells",
+    "It is stronger",
+    "It contains no osteocytes",
+    "It is found only in old age"
+   ],
+   "why": [
+    "Osteons are made of lamellae.",
+    "It is made quickly, in the fetus and in a healing fracture.",
+    "It is weaker and is replaced later.",
+    "It has many.",
+    "It is typical of the young and of repair."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-bone-13",
+   "type": "sba",
+   "stem": "Which layer of the periosteum holds the cells that make new bone?",
+   "options": [
+    "The perichondrium",
+    "The endosteum",
+    "The synovial membrane",
+    "The outer, fibrous layer",
+    "The inner, osteogenic layer"
+   ],
+   "why": [
+    "It covers cartilage.",
+    "It lines the inner surfaces and is not a part of the periosteum.",
+    "It lines the joint capsule.",
+    "It holds collagen, vessels and nerves.",
+    "It lies next to the bone."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-bone-14",
+   "type": "sba",
+   "stem": "Which vitamin is needed so that enough calcium is taken up to mineralize osteoid?",
+   "options": [
+    "Vitamin D",
+    "Vitamin B12",
+    "Vitamin B1",
+    "Vitamin E",
+    "Vitamin B2"
+   ],
+   "why": [
+    "It raises the uptake of calcium and phosphate in the intestine.",
+    "It is needed for blood formation and myelin.",
+    "It is needed for the use of glucose.",
+    "It is an antioxidant.",
+    "It is part of flavin coenzymes."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-bone-15",
+   "type": "sba",
+   "stem": "How does cartilage of the growth plate end up as bone?",
+   "options": [
+    "Vessels change into canaliculi",
+    "Its collagen changes into lamellae",
+    "Chondrocytes fuse to form osteoclasts",
+    "It calcifies, is partly removed and serves as a scaffold for bone",
+    "Perichondrium changes into marrow"
+   ],
+   "why": [
+    "Canaliculi form around processes of osteocytes.",
+    "Cartilage collagen is not turned into bone lamellae.",
+    "Osteoclasts come from the monocyte line.",
+    "Osteoblasts lay bone on the spicules that remain.",
+    "It becomes periosteum."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-bone-16",
+   "type": "clin",
+   "stem": "A child has bowed legs and wide wrists on the radiograph. A bone biopsy would show wide seams of what?",
+   "options": [
+    "Fat",
+    "Fibrous scar",
+    "Osteoid",
+    "Lamellar bone",
+    "Dense cartilage in the marrow of all bones"
+   ],
+   "why": [
+    "It is not the cause of bowed legs.",
+    "It is not typical of rickets.",
+    "Rickets: matrix is made but not mineralized.",
+    "The problem is the lack of mineral, not of lamellae.",
+    "This would suggest osteopetrosis."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-bone-17",
+   "type": "clin",
+   "stem": "A woman of 70 has a fracture of a vertebra after a minor fall. Which change in bone explains it?",
+   "options": [
+    "Normal amount of bone with too little mineral",
+    "Less bone of normal composition",
+    "Bone with a mosaic of cement lines",
+    "Bone replaced by cartilage",
+    "Too much dense bone"
+   ],
+   "why": [
+    "This is osteomalacia.",
+    "Osteoporosis: trabeculae are thin and have lost their links.",
+    "This is Paget disease.",
+    "This is not osteoporosis.",
+    "This is osteopetrosis."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-bone-18",
+   "type": "clin",
+   "stem": "A child with many fractures has blue sclerae. Which protein is defective?",
+   "options": [
+    "Fibrillin",
+    "Elastin",
+    "Collagen type I",
+    "Collagen type II",
+    "Osteocalcin"
+   ],
+   "why": [
+    "Its defects cause Marfan syndrome.",
+    "Its defects cause lax skin or narrow arteries.",
+    "Osteogenesis imperfecta: thin sclera lets the choroid shine through.",
+    "Its defects disturb cartilage.",
+    "It is not the cause of this disease."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-bone-19",
+   "type": "clin",
+   "stem": "A biopsy of thick, deformed bone in an old man shows a mosaic of irregular cement lines. What is the diagnosis?",
+   "options": [
+    "Paget disease of bone",
+    "Rickets",
+    "Osteoporosis",
+    "Gout",
+    "Achondroplasia"
+   ],
+   "why": [
+    "Fast, disordered breakdown and rebuilding leaves this pattern.",
+    "Osteoid seams would be wide in a growing child.",
+    "The bone would be thin, with normal lamellae.",
+    "Urate crystals would be found near joints.",
+    "It is a disorder of growing cartilage."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-bone-20",
+   "type": "clin",
+   "stem": "A drug for bone metastases binds RANKL. What does it do to bone?",
+   "options": [
+    "It keeps osteoclasts from forming and lowers resorption",
+    "It dissolves hydroxyapatite",
+    "It turns osteocytes into osteoclasts",
+    "It activates osteoblasts directly",
+    "It blocks the uptake of calcium in the gut"
+   ],
+   "why": [
+    "Denosumab acts like natural osteoprotegerin.",
+    "This would weaken bone.",
+    "This does not happen.",
+    "This is the effect of pulses of parathyroid hormone analogues.",
+    "This would harm bone."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-bone-21",
+   "type": "clin",
+   "stem": "A child has very dense but brittle bones, anaemia and an enlarged spleen. Which cell fails?",
+   "options": [
+    "Megakaryocyte",
+    "Osteoblast",
+    "Fibroblast",
+    "Chondrocyte",
+    "Osteoclast"
+   ],
+   "why": [
+    "Its failure lowers the platelets only.",
+    "Its failure would leave too little bone.",
+    "Its failure would affect connective tissue.",
+    "Its failure would disturb growth in length.",
+    "Osteopetrosis: bone is not removed, so the marrow space is lost."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-bone-22",
+   "type": "clin",
+   "stem": "Three weeks after a fracture of the radius a firm swelling joins the ends. What is it made of at this stage?",
+   "options": [
+    "Callus of fibrocartilage and woven bone",
+    "Lamellar bone with complete osteons",
+    "Scar of dense regular tissue",
+    "Blood clot alone",
+    "Yellow marrow"
+   ],
+   "why": [
+    "It bridges the gap and is later replaced by lamellar bone.",
+    "This takes months to years.",
+    "This would mean that the bone does not heal.",
+    "This is seen in the first days.",
+    "It does not bridge the gap."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-bone-23",
+   "type": "adv",
+   "stem": "Parathyroid hormone raises blood calcium by osteoclasts, yet osteoclasts have no receptor for it. How does it act?",
+   "options": [
+    "It destroys osteoblasts",
+    "It lowers the pH of blood",
+    "It makes osteoblasts and osteocytes release RANKL",
+    "It dissolves crystals by itself",
+    "It enters osteoclasts and binds DNA"
+   ],
+   "why": [
+    "They carry its receptor.",
+    "This is not its mechanism.",
+    "RANKL then activates osteoclast precursors.",
+    "A hormone at this level cannot dissolve mineral.",
+    "It is a peptide that acts at the cell membrane."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-bone-24",
+   "type": "adv",
+   "stem": "Astronauts lose bone during long flights. Which cell senses the missing load?",
+   "options": [
+    "Adipocyte",
+    "Osteocyte",
+    "Osteoclast",
+    "Megakaryocyte",
+    "Chondrocyte of the joint"
+   ],
+   "why": [
+    "It is not a sensor of load.",
+    "Less flow of fluid in the canaliculi changes its signals, such as sclerostin.",
+    "It removes bone when told to.",
+    "It makes platelets.",
+    "It reacts to load on cartilage, not on bone."
+   ],
+   "answer": 1
   }
  ]
 }

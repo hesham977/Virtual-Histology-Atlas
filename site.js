@@ -1,8 +1,8 @@
 /* Virtual Histology Atlas: page shell (language, theme, panel). The atlas itself is histo.js. */
-import { LANGS, t, initialLang, setLangCode, lang, applyStatic } from './i18n.js?v=ui53';
-import { openHisto, histoLang } from './histo.js?v=ui53';
-import { lang as m3Lang } from './m3d/open.js?v=ui53';
-import { init as lecInit, lecLang } from './lectures.js?v=ui53';
+import { LANGS, t, initialLang, setLangCode, lang, applyStatic } from './i18n.js?v=ui56';
+import { openHisto, histoLang } from './histo.js?v=ui56';
+import { lang as m3Lang } from './m3d/open.js?v=ui56';
+import { init as lecInit, lecLang } from './lectures.js?v=ui56';
 
 const $ = (s) => document.querySelector(s);
 const FLAGS = {
@@ -25,11 +25,12 @@ function buildLangMenu() {
     const li = document.createElement('li'); li.dir = L.rtl ? 'rtl' : 'ltr'; li.className = L.id === lang() ? 'on' : '';
     li.innerHTML = `<span class="flag">${FLAGS[L.id]}</span><span></span>`; li.lastChild.textContent = L.name;
     li.onclick = () => { ul.hidden = true; setLangCode(L.id); applyStatic(); buildLangMenu(); histoLang(); lecLang(); m3Lang(); document.title = t('brand_histo'); };
+    li.tabIndex = 0; li.setAttribute('role', 'menuitem'); li.lang = L.id; li.onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); li.click(); $('#langBtn').focus(); } else if (e.key === 'Escape') { ul.hidden = true; $('#langBtn').focus(); } else if (/^Arrow(Up|Down)$/.test(e.key)) { e.preventDefault(); (e.key === 'ArrowDown' ? li.nextSibling : li.previousSibling)?.focus(); } };
     ul.appendChild(li);
   }
   $('#langFlag').innerHTML = FLAGS[lang()];
 }
-$('#langBtn').onclick = (e) => { e.stopPropagation(); $('#langMenu').hidden = !$('#langMenu').hidden; };
+$('#langBtn').onclick = (e) => { e.stopPropagation(); $('#langMenu').hidden = !$('#langMenu').hidden; if (!$('#langMenu').hidden && e.detail === 0) ($('#langMenu .on') || $('#langMenu li')).focus(); };
 addEventListener('click', (e) => { if (!e.target.closest('.lang')) $('#langMenu').hidden = true; });
 $('#themeBtn').onclick = () => {
   const next = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
@@ -41,4 +42,5 @@ new ResizeObserver(() => document.documentElement.style.setProperty('--top', $('
 if (innerWidth < 760 || innerHeight < 481) $('#side').classList.add('closed');
 let l0 = initialLang(); if (l0 === 'la') l0 = 'en';
 setLangCode(l0); applyStatic(); buildLangMenu(); document.title = t('brand_histo');
-lecInit(); openHisto().catch((e) => { console.error(e); });
+lecInit(); const root = document.documentElement; root.style.setProperty('--top', $('#top').offsetHeight + 'px'); requestAnimationFrame(() => requestAnimationFrame(() => root.classList.remove('boot')));
+openHisto().catch((e) => { console.error(e); }).finally(() => root.classList.remove('load'));

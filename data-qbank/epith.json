@@ -415,6 +415,534 @@
    "answer": 0,
    "explanation": "Carcinoma in situ stays above the basement membrane; crossing it gives access to vessels and lymphatics.",
    "links": []
+  },
+  {
+   "id": "N-epith-01",
+   "type": "img",
+   "stem": "Which epithelium lines the marked folds?",
+   "options": [
+    "Transitional epithelium",
+    "Stratified squamous epithelium",
+    "Stratified cuboidal epithelium",
+    "Simple columnar epithelium with ciliated cells",
+    "Simple squamous epithelium"
+   ],
+   "why": [
+    "It has several layers with dome-shaped surface cells.",
+    "It has many layers with flat cells at the surface.",
+    "It has two or more layers and lines some large ducts.",
+    "One layer of tall cells, some with cilia and some secretory, lines the uterine tube.",
+    "Its cells are thin and flat."
+   ],
+   "st": "epith-s1",
+   "im": {
+    "c": "organs_reproductive",
+    "id": "g_tube5c",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-epith-02",
+   "type": "img",
+   "stem": "What is the main use of the cilia on this epithelium?",
+   "options": [
+    "They make the nutritive secretion",
+    "They absorb the tubal fluid",
+    "They move the ovum towards the uterus",
+    "They anchor the cells to the basal lamina",
+    "They sense pressure of the lumen"
+   ],
+   "why": [
+    "The non-ciliated (peg) cells do this.",
+    "Absorption depends on microvilli and transport proteins.",
+    "They beat towards the uterine cavity, helped by contractions of the muscle.",
+    "Hemidesmosomes do this.",
+    "This is not the task of motile cilia here."
+   ],
+   "st": "epith-s1",
+   "im": {
+    "c": "organs_reproductive",
+    "id": "g_tube5c",
+    "l": 0
+   },
+   "answer": 2
+  },
+  {
+   "id": "N-epith-03",
+   "type": "img",
+   "stem": "Name the marked epithelium.",
+   "options": [
+    "Simple columnar epithelium",
+    "Transitional epithelium",
+    "Keratinized stratified squamous epithelium",
+    "Nonkeratinized stratified squamous epithelium",
+    "Pseudostratified columnar epithelium"
+   ],
+   "why": [
+    "It has one layer of tall cells.",
+    "Its surface cells are large and dome-shaped, not flat.",
+    "A layer of dead cells without nuclei would cover the surface.",
+    "Many layers; the flat surface cells keep their nuclei.",
+    "All its cells touch the basement membrane."
+   ],
+   "st": "epith-s2",
+   "im": {
+    "c": "organs_digestive",
+    "id": "g_esomuc0c",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-epith-04",
+   "type": "img",
+   "stem": "In which organ would you find the same type of epithelium?",
+   "options": [
+    "Ureter",
+    "Thyroid gland",
+    "Vagina",
+    "Trachea",
+    "Stomach"
+   ],
+   "why": [
+    "It has transitional epithelium.",
+    "Its follicles have simple cuboidal epithelium.",
+    "It has nonkeratinized stratified squamous epithelium, as do the mouth and the ectocervix.",
+    "It has pseudostratified ciliated epithelium.",
+    "It has simple columnar epithelium."
+   ],
+   "st": "epith-s2",
+   "im": {
+    "c": "organs_digestive",
+    "id": "g_esomuc0c",
+    "l": 0
+   },
+   "answer": 2
+  },
+  {
+   "id": "N-epith-05",
+   "type": "img",
+   "stem": "Which epithelium is marked in this wall of the urinary bladder?",
+   "options": [
+    "Nonkeratinized stratified squamous epithelium",
+    "Mesothelium",
+    "Transitional epithelium (urothelium)",
+    "Pseudostratified ciliated epithelium",
+    "Simple cuboidal epithelium"
+   ],
+   "why": [
+    "Its surface cells would be flat even in the empty organ.",
+    "It is a single flat layer on serous membranes.",
+    "Several layers of cells that can glide over one another when the wall is stretched.",
+    "There are no cilia and more than one true layer.",
+    "It has only one layer."
+   ],
+   "st": "epith-s3",
+   "im": {
+    "c": "organs_urinary",
+    "id": "g_bladder0c",
+    "l": 0
+   },
+   "answer": 2
+  },
+  {
+   "id": "N-epith-06",
+   "type": "img",
+   "stem": "What protects the cells of this epithelium from the contents of the lumen?",
+   "options": [
+    "A thick layer of keratin",
+    "Mucus of goblet cells",
+    "A layer of surfactant",
+    "A brush border",
+    "Uroplakin plaques in the surface membrane"
+   ],
+   "why": [
+    "This epithelium is not keratinized.",
+    "Normal urothelium has no goblet cells.",
+    "It is found in the alveoli of the lung.",
+    "This would increase absorption.",
+    "These stiff plates and tight junctions of the umbrella cells form the barrier."
+   ],
+   "st": "epith-s3",
+   "im": {
+    "c": "organs_urinary",
+    "id": "g_bladder0c",
+    "l": 0
+   },
+   "answer": 4
+  },
+  {
+   "id": "N-epith-07",
+   "type": "img",
+   "stem": "Which cells with pale, rounded tops fill most of the marked crypts?",
+   "options": [
+    "Goblet cells",
+    "Mast cells",
+    "Parietal cells",
+    "Paneth cells",
+    "Adipocytes"
+   ],
+   "why": [
+    "Their mucus is washed out or stains weakly with H&E.",
+    "They lie in the connective tissue.",
+    "They are eosinophilic and belong to the stomach.",
+    "They have bright red granules and lie at the base of crypts of the small intestine.",
+    "They lie in connective tissue and each has one large droplet."
+   ],
+   "st": "epith-s4",
+   "im": {
+    "c": "organs_digestive",
+    "id": "g_colon1c",
+    "l": 0
+   },
+   "answer": 0
+  },
+  {
+   "id": "N-epith-08",
+   "type": "img",
+   "stem": "Which stain shows the product of these cells most clearly?",
+   "options": [
+    "Prussian blue",
+    "Luxol fast blue",
+    "Alcian blue or PAS",
+    "Sudan black",
+    "Verhoeff stain"
+   ],
+   "why": [
+    "It shows iron.",
+    "It stains myelin.",
+    "Both stain mucins.",
+    "It stains fat.",
+    "It stains elastic fibres."
+   ],
+   "st": "epith-s4",
+   "im": {
+    "c": "organs_digestive",
+    "id": "g_colon1c",
+    "l": 0
+   },
+   "answer": 2
+  },
+  {
+   "id": "N-epith-09",
+   "type": "sba",
+   "stem": "How do sebaceous glands release their product?",
+   "options": [
+    "Merocrine secretion",
+    "Paracrine secretion",
+    "Holocrine secretion",
+    "Apocrine secretion",
+    "Endocrine secretion"
+   ],
+   "why": [
+    "The product leaves by exocytosis and the cell stays whole.",
+    "The product acts on cells nearby.",
+    "The whole cell breaks down and becomes the secretion.",
+    "A part of the tip of the cell leaves with the product.",
+    "The product enters the blood."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-epith-10",
+   "type": "sba",
+   "stem": "Which cells lie between the secretory cells and the basal lamina and squeeze out the secretion of sweat and salivary glands?",
+   "options": [
+    "Myoepithelial cells",
+    "Fibroblasts",
+    "Pericytes",
+    "Goblet cells",
+    "Basal stem cells"
+   ],
+   "why": [
+    "They contain actin and myosin and contract.",
+    "They lie outside the basal lamina.",
+    "They embrace capillaries.",
+    "They secrete mucus.",
+    "They renew the epithelium and do not contract."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-epith-11",
+   "type": "sba",
+   "stem": "What are stereocilia?",
+   "options": [
+    "Bundles of keratin at the surface",
+    "Folds of the basal membrane",
+    "Cilia without basal bodies",
+    "Short motile cilia",
+    "Long, non-motile microvilli"
+   ],
+   "why": [
+    "Keratin does not form processes of the surface.",
+    "These enlarge the base of ion-pumping cells.",
+    "Every cilium grows from a basal body.",
+    "Motile cilia have microtubules in a 9 + 2 pattern.",
+    "They have an actin core and are found in the epididymis and on hair cells."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-epith-12",
+   "type": "sba",
+   "stem": "Where is stratified cuboidal epithelium normally found?",
+   "options": [
+    "Trachea",
+    "Small intestine",
+    "Peritoneum",
+    "Ducts of sweat glands",
+    "Alveoli of the lung"
+   ],
+   "why": [
+    "It has pseudostratified epithelium.",
+    "It has simple columnar epithelium.",
+    "It has mesothelium.",
+    "Two layers of cuboidal cells line them.",
+    "They have simple squamous epithelium."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-epith-13",
+   "type": "sba",
+   "stem": "What feeds the cells of an epithelium?",
+   "options": [
+    "Canaliculi between the cells",
+    "Diffusion from the vessels of the connective tissue below",
+    "Lymph vessels inside the epithelium",
+    "Fluid of the lumen alone",
+    "Capillaries between the epithelial cells"
+   ],
+   "why": [
+    "These belong to bone.",
+    "Epithelium has no vessels of its own.",
+    "These do not enter the epithelium.",
+    "It is not the regular source of oxygen and food.",
+    "They are absent, with rare exceptions such as the stria vascularis."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-epith-14",
+   "type": "sba",
+   "stem": "Which protein is the main component of the tight junction?",
+   "options": [
+    "Claudin",
+    "Desmoglein",
+    "E-cadherin",
+    "Connexin",
+    "Integrin"
+   ],
+   "why": [
+    "Together with occludin it seals the space between the cells.",
+    "It belongs to desmosomes.",
+    "It belongs to the adhering belt.",
+    "It belongs to gap junctions.",
+    "It belongs to hemidesmosomes and focal contacts."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-epith-15",
+   "type": "sba",
+   "stem": "Which gland is a single cell?",
+   "options": [
+    "Goblet cell",
+    "Thyroid gland",
+    "Eccrine sweat gland",
+    "Parotid gland",
+    "Sebaceous gland"
+   ],
+   "why": [
+    "It is a unicellular exocrine gland.",
+    "It is a large endocrine gland of follicles.",
+    "It is a coiled tube of many cells.",
+    "It is a large compound gland.",
+    "It is a branched acinar gland."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-epith-16",
+   "type": "clin",
+   "stem": "A smoker's bronchus shows stratified squamous epithelium where ciliated epithelium should be. What is this change called?",
+   "options": [
+    "Hyperplasia",
+    "Neoplasia",
+    "Metaplasia",
+    "Dysplasia",
+    "Atrophy"
+   ],
+   "why": [
+    "There would be more cells of the same type.",
+    "Growth would be independent and uncontrolled.",
+    "One mature epithelium replaces another that is less resistant to the stress.",
+    "The cells would show disordered growth and atypical nuclei.",
+    "The epithelium would be thinner, of the same type."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-epith-17",
+   "type": "clin",
+   "stem": "A patient has fragile blisters and oral erosions. Antibodies between the keratinocytes are found. Which junction is attacked?",
+   "options": [
+    "Desmosome",
+    "Gap junction",
+    "Tight junction",
+    "Hemidesmosome",
+    "Focal contact"
+   ],
+   "why": [
+    "Pemphigus vulgaris: antibodies against desmogleins separate the keratinocytes.",
+    "Its failure disturbs signals between cells.",
+    "Its loss makes the epithelium leaky but does not cause blisters.",
+    "Its attack gives tense blisters below the epidermis.",
+    "It joins actin to the matrix in cultured and moving cells."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-epith-18",
+   "type": "clin",
+   "stem": "An older patient has tense blisters that do not break easily. Immunofluorescence shows a line along the basement membrane. Which structure is the target?",
+   "options": [
+    "Collagen type I",
+    "Microvilli",
+    "Hemidesmosome",
+    "Desmosome",
+    "Adhering belt"
+   ],
+   "why": [
+    "It is the main collagen of the dermis and is not attacked here.",
+    "The epidermis has no brush border.",
+    "Bullous pemphigoid: the whole epidermis lifts from the dermis.",
+    "Its attack separates cells inside the epidermis.",
+    "It is not the target of this disease."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-epith-19",
+   "type": "clin",
+   "stem": "A child with recurrent chest infections has thick mucus because a chloride channel is missing. In which part of epithelial cells does this channel lie?",
+   "options": [
+    "Tight junction",
+    "Basal membrane",
+    "Apical membrane",
+    "Cilium axoneme",
+    "Nuclear envelope"
+   ],
+   "why": [
+    "It seals the space between cells.",
+    "It faces the basal lamina.",
+    "CFTR lets chloride pass into the lumen, and water follows.",
+    "It is made of microtubules, not of channels.",
+    "Its pores let RNA and proteins pass."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-epith-20",
+   "type": "clin",
+   "stem": "Biopsy of the lower oesophagus of a man with long-standing reflux shows columnar epithelium with goblet cells. What is this finding?",
+   "options": [
+    "Candida infection",
+    "Gastric fundic mucosa",
+    "Normal lining of the oesophagus",
+    "Barrett oesophagus",
+    "Squamous cell carcinoma"
+   ],
+   "why": [
+    "It gives white patches with fungi on squamous epithelium.",
+    "It has no goblet cells.",
+    "The normal lining is stratified squamous epithelium.",
+    "Intestinal metaplasia of the squamous lining; it carries a risk of adenocarcinoma.",
+    "It is made of malignant squamous cells."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-epith-21",
+   "type": "clin",
+   "stem": "A child eats only small amounts of vitamin A. Which change of the conjunctiva and airway is expected?",
+   "options": [
+    "Keratinizing squamous metaplasia",
+    "Conversion to transitional epithelium",
+    "Loss of all basement membranes",
+    "Growth of intestinal glands",
+    "Thickening of cilia"
+   ],
+   "why": [
+    "Vitamin A keeps mucous and ciliated epithelia in their special form.",
+    "This type is limited to the urinary tract.",
+    "This is not caused by lack of the vitamin.",
+    "This is not the change seen in lack of the vitamin.",
+    "Ciliated cells are lost instead."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-epith-22",
+   "type": "clin",
+   "stem": "After chemotherapy a patient has mouth ulcers and diarrhoea. Why are these epithelia hit first?",
+   "options": [
+    "They have no blood supply",
+    "Their cells are renewed quickly",
+    "Their cells are joined by tight junctions",
+    "They lack stem cells",
+    "They hold the most fat"
+   ],
+   "why": [
+    "All epithelia lack vessels, yet not all are hit equally.",
+    "Drugs against dividing cells stop the renewal within days.",
+    "This does not make them sensitive.",
+    "They depend on many active stem cells.",
+    "Fat content does not decide."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-epith-23",
+   "type": "adv",
+   "stem": "Cells of the proximal tubule have deep folds of the basal membrane with mitochondria between them. What does this arrangement serve?",
+   "options": [
+    "Movement of fluid along the lumen",
+    "Mechanical strength of the epithelium",
+    "Secretion of protein into the blood",
+    "Active transport of ions",
+    "Storage of glycogen"
+   ],
+   "why": [
+    "Cilia would do this at the apical side.",
+    "Junctions and filaments give strength.",
+    "Rough endoplasmic reticulum and granules would be needed.",
+    "The sodium pump sits in the folds and the mitochondria deliver ATP.",
+    "It lies free in the cytoplasm."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-epith-24",
+   "type": "adv",
+   "stem": "Which experiment would show that a layer of cells is polarized?",
+   "options": [
+    "Finding the sodium pump only in the basolateral membrane",
+    "Counting mitotic figures",
+    "Finding actin in all cells",
+    "Measuring the height of the cells",
+    "Finding a nucleus in each cell"
+   ],
+   "why": [
+    "A protein kept on one side, separated by tight junctions, proves polarity.",
+    "This measures renewal.",
+    "Actin occurs in every cell.",
+    "Height does not show different surfaces.",
+    "This says nothing about the sides of the cell."
+   ],
+   "answer": 0
   }
  ]
 }

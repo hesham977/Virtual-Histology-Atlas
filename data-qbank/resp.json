@@ -413,6 +413,534 @@
    "answer": 4,
    "explanation": "Some enter the interstitium and lymphatics, which darkens the lung with carbon.",
    "links": []
+  },
+  {
+   "id": "N-resp-01",
+   "type": "img",
+   "stem": "What lines the marked airway?",
+   "options": [
+    "Simple squamous epithelium",
+    "Simple cuboidal epithelium without cilia",
+    "Stratified squamous epithelium",
+    "Pseudostratified ciliated columnar epithelium",
+    "Transitional epithelium"
+   ],
+   "why": [
+    "It lines the alveoli.",
+    "It is found in the smallest bronchioles.",
+    "It lines the vocal folds.",
+    "All cells touch the basement membrane, with nuclei at several heights.",
+    "It lines the urinary tract."
+   ],
+   "st": "resp-s1",
+   "im": {
+    "c": "organs_respiratory",
+    "id": "g_bronchus0c",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-resp-02",
+   "type": "img",
+   "stem": "Which two cell types clear dust from this airway by working together?",
+   "options": [
+    "Chondrocytes and smooth muscle cells",
+    "Goblet cells and ciliated cells",
+    "Basal cells and brush cells",
+    "Mast cells and fibroblasts",
+    "Club cells and type II cells"
+   ],
+   "why": [
+    "They shape the wall.",
+    "Mucus traps the dust and cilia move it towards the pharynx.",
+    "They renew and sense.",
+    "They lie in the connective tissue.",
+    "They lie in bronchioles and alveoli."
+   ],
+   "st": "resp-s1",
+   "im": {
+    "c": "organs_respiratory",
+    "id": "g_bronchus0c",
+    "l": 0
+   },
+   "answer": 1
+  },
+  {
+   "id": "N-resp-03",
+   "type": "img",
+   "stem": "The marked airway has folded epithelium and no cartilage or glands in its wall. Name it.",
+   "options": [
+    "Bronchus",
+    "Trachea",
+    "Bronchiole",
+    "Alveolar duct",
+    "Pulmonary artery"
+   ],
+   "why": [
+    "It has plates of cartilage and glands.",
+    "It has C-shaped rings of cartilage.",
+    "Its diameter is about 1 mm or less and smooth muscle rings its wall.",
+    "Its wall is made of openings of alveoli.",
+    "It is lined by flat endothelium."
+   ],
+   "st": "resp-s2",
+   "im": {
+    "c": "organs_respiratory",
+    "id": "g_lung0b",
+    "l": 0
+   },
+   "answer": 2
+  },
+  {
+   "id": "N-resp-04",
+   "type": "img",
+   "stem": "Narrowing of which part of this wall causes the attack in asthma?",
+   "options": [
+    "Elastic fibres",
+    "Smooth muscle",
+    "Basement membrane alone",
+    "Cartilage",
+    "Pleura"
+   ],
+   "why": [
+    "They hold the airway open.",
+    "It contracts and can close the lumen, as there is no cartilage.",
+    "It thickens slowly but does not cause the attack.",
+    "It is absent.",
+    "It covers the lung."
+   ],
+   "st": "resp-s2",
+   "im": {
+    "c": "organs_respiratory",
+    "id": "g_lung0b",
+    "l": 0
+   },
+   "answer": 1
+  },
+  {
+   "id": "N-resp-05",
+   "type": "img",
+   "stem": "What is the wide white space with thin walls?",
+   "options": [
+    "A lymph vessel",
+    "A gland",
+    "Air space of alveoli and alveolar ducts",
+    "A fat cell",
+    "Lumen of a vein"
+   ],
+   "why": [
+    "It has a thin wall of endothelium.",
+    "It would have secretory cells.",
+    "The walls hold capillaries for gas exchange.",
+    "It is far smaller and has no openings.",
+    "It would have an endothelium and a wall of its own."
+   ],
+   "st": "resp-s3",
+   "im": {
+    "c": "organs_respiratory",
+    "id": "g_bronchus3c",
+    "l": 0
+   },
+   "answer": 2
+  },
+  {
+   "id": "N-resp-06",
+   "type": "img",
+   "stem": "Which cells cover about 95 % of the surface of these spaces?",
+   "options": [
+    "Type I pneumocytes",
+    "Endothelial cells",
+    "Alveolar macrophages",
+    "Type II pneumocytes",
+    "Club cells"
+   ],
+   "why": [
+    "Very thin cells for diffusion.",
+    "They line the capillaries.",
+    "They lie free in the lumen.",
+    "They are as many but cover only about 5 %.",
+    "They belong to bronchioles."
+   ],
+   "st": "resp-s3",
+   "im": {
+    "c": "organs_respiratory",
+    "id": "g_bronchus3c",
+    "l": 0
+   },
+   "answer": 0
+  },
+  {
+   "id": "N-resp-07",
+   "type": "img",
+   "stem": "A large vessel with a thick muscular wall runs beside a bronchus. Which vessel follows the airways?",
+   "options": [
+    "Thoracic duct",
+    "Azygos vein",
+    "Coronary artery",
+    "Branch of the pulmonary artery",
+    "Branch of the pulmonary vein"
+   ],
+   "why": [
+    "It lies in front of the spine.",
+    "It lies in the mediastinum.",
+    "It lies on the heart.",
+    "It carries blood poor in oxygen to the capillaries.",
+    "It runs in the septa, away from the airways."
+   ],
+   "st": "resp-s4",
+   "im": {
+    "c": "organs_respiratory",
+    "id": "g_lung1b",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-resp-08",
+   "type": "img",
+   "stem": "Compared with systemic arteries of the same size, what is the pressure in this vessel?",
+   "options": [
+    "It changes from positive to negative with each beat",
+    "The same",
+    "Zero",
+    "Much lower",
+    "Much higher"
+   ],
+   "why": [
+    "It stays positive.",
+    "The right ventricle works against low resistance.",
+    "Blood would not flow.",
+    "About 25/10 mmHg.",
+    "This would be pulmonary hypertension of an extreme degree."
+   ],
+   "st": "resp-s4",
+   "im": {
+    "c": "organs_respiratory",
+    "id": "g_lung1b",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-resp-09",
+   "type": "sba",
+   "stem": "What do type II pneumocytes store in their lamellar bodies?",
+   "options": [
+    "Glycogen for export",
+    "Mucin",
+    "Melanin",
+    "Surfactant",
+    "Histamine"
+   ],
+   "why": [
+    "It is not a secretion.",
+    "Goblet cells store it.",
+    "It is not found in the lung.",
+    "It lowers surface tension and keeps small alveoli open.",
+    "Mast cells store it."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-resp-10",
+   "type": "sba",
+   "stem": "Which cells of the terminal bronchiole have dome-shaped tips without cilia?",
+   "options": [
+    "Basal cells",
+    "Club cells",
+    "Goblet cells",
+    "Type I pneumocytes",
+    "Neuroendocrine cells"
+   ],
+   "why": [
+    "They are small and do not reach the surface.",
+    "They secrete protective proteins and can renew the epithelium.",
+    "They disappear before the terminal bronchiole.",
+    "They are flat.",
+    "They lie at the base and hold small granules."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-resp-11",
+   "type": "sba",
+   "stem": "Which cartilage forms the epiglottis?",
+   "options": [
+    "Fibrocartilage",
+    "Calcified cartilage",
+    "No cartilage",
+    "Hyaline cartilage",
+    "Elastic cartilage"
+   ],
+   "why": [
+    "It forms discs.",
+    "It is found in growing bone.",
+    "The epiglottis has a plate of it.",
+    "It forms the thyroid cartilage and tracheal rings.",
+    "It bends back over the entrance of the larynx."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-resp-12",
+   "type": "sba",
+   "stem": "Which epithelium covers the true vocal folds?",
+   "options": [
+    "Pseudostratified ciliated epithelium",
+    "Simple squamous epithelium",
+    "Simple columnar epithelium",
+    "Olfactory epithelium",
+    "Stratified squamous epithelium"
+   ],
+   "why": [
+    "It covers most of the larynx.",
+    "It is too weak.",
+    "It is not found there.",
+    "It lies in the roof of the nose.",
+    "It stands the rubbing during speech."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-resp-13",
+   "type": "sba",
+   "stem": "Which layers form the blood–air barrier at its thinnest point?",
+   "options": [
+    "Type II cell, collagen, smooth muscle",
+    "Type I cell, fused basal laminae, endothelium",
+    "Ciliated cell and basement membrane",
+    "Mesothelium and type I cell",
+    "Two endothelial cells"
+   ],
+   "why": [
+    "These are not at the thin part.",
+    "It is only about 0.2–0.5 µm thick.",
+    "This is an airway.",
+    "Mesothelium covers the pleura.",
+    "One side is an alveolar cell."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-resp-14",
+   "type": "sba",
+   "stem": "Which vessels run in the septa between the lung lobules, away from the airways?",
+   "options": [
+    "Coronary veins",
+    "Bronchial arteries",
+    "Branches of the azygos vein",
+    "Branches of the pulmonary artery",
+    "Branches of the pulmonary veins"
+   ],
+   "why": [
+    "They lie on the heart.",
+    "They run in the wall of the bronchi.",
+    "They lie in the chest wall.",
+    "They follow the bronchi and bronchioles.",
+    "They bring blood rich in oxygen to the left atrium."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-resp-15",
+   "type": "sba",
+   "stem": "Which cells of the olfactory mucosa are bipolar neurons?",
+   "options": [
+    "Supporting cells",
+    "Basal cells",
+    "Cells of Bowman glands",
+    "Olfactory receptor cells",
+    "Goblet cells"
+   ],
+   "why": [
+    "They are tall and hold the neurons.",
+    "They are stem cells.",
+    "They make a thin fluid.",
+    "They are renewed throughout life from basal cells.",
+    "They are absent there."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-resp-16",
+   "type": "clin",
+   "stem": "A baby born at 28 weeks breathes fast and its lungs collapse. What is missing?",
+   "options": [
+    "Surfactant",
+    "Alveolar macrophages",
+    "Cartilage of the trachea",
+    "Diaphragm",
+    "Cilia"
+   ],
+   "why": [
+    "Type II cells mature late in pregnancy.",
+    "Their lack does not cause collapse.",
+    "It is formed early.",
+    "A defect of it would show on the radiograph.",
+    "Their failure causes infections."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-resp-17",
+   "type": "clin",
+   "stem": "A smoker has air spaces that are wide and torn, and barrel-shaped lungs. What has been destroyed?",
+   "options": [
+    "Pleura",
+    "Smooth muscle of the trachea",
+    "Type II cells only",
+    "Cartilage of the bronchi",
+    "Elastic fibres of the alveolar walls"
+   ],
+   "why": [
+    "It is stretched but not the first target.",
+    "It is not the target.",
+    "The whole wall is lost.",
+    "This is not emphysema.",
+    "Emphysema: elastase wins over antitrypsin."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-resp-18",
+   "type": "clin",
+   "stem": "A child inhales a peanut. In which bronchus is it most likely to lodge?",
+   "options": [
+    "Oesophagus",
+    "Right main bronchus",
+    "Terminal bronchiole of the left upper lobe",
+    "Left main bronchus",
+    "Middle of the trachea"
+   ],
+   "why": [
+    "This is not an airway.",
+    "It is wider and steeper.",
+    "A nut is too large.",
+    "It leaves at a wider angle and is narrower.",
+    "Small objects pass it."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-resp-19",
+   "type": "clin",
+   "stem": "Sputum of a patient with heart failure holds macrophages that are blue with an iron stain. Where does the iron come from?",
+   "options": [
+    "Red cells that leaked from full capillaries",
+    "Broken cartilage",
+    "Iron tablets in the airway",
+    "Dust of a mine",
+    "Tobacco smoke"
+   ],
+   "why": [
+    "These are heart failure cells with hemosiderin.",
+    "It holds no iron.",
+    "This is not the usual source.",
+    "It would be black or crystalline.",
+    "It gives brown pigment without much iron."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-resp-20",
+   "type": "clin",
+   "stem": "A shipyard worker has a tumour that wraps the whole lung. Which cells does it come from?",
+   "options": [
+    "Chondrocytes",
+    "Neuroendocrine cells",
+    "Mesothelial cells of the pleura",
+    "Goblet cells",
+    "Type I pneumocytes"
+   ],
+   "why": [
+    "They give a hamartoma or chondroma.",
+    "They give small cell carcinoma near the hilum.",
+    "Mesothelioma after contact with asbestos.",
+    "They may give an adenocarcinoma.",
+    "They do not give this tumour."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-resp-21",
+   "type": "clin",
+   "stem": "A heavy smoker has a tumour near the hilum with small blue cells and low sodium in the blood. From which cells does it arise?",
+   "options": [
+    "Club cells",
+    "Smooth muscle cells",
+    "Neuroendocrine cells",
+    "Macrophages",
+    "Type II cells"
+   ],
+   "why": [
+    "They may give peripheral adenocarcinoma.",
+    "They give a leiomyoma.",
+    "Small cell carcinoma may release ADH.",
+    "They do not give carcinoma.",
+    "They may give peripheral adenocarcinoma."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-resp-22",
+   "type": "clin",
+   "stem": "In chronic bronchitis the Reid index is high. What does it compare?",
+   "options": [
+    "Thickness of the pleura with the lung",
+    "Width of the lumen with the body weight",
+    "Thickness of the gland layer with the wall between epithelium and cartilage",
+    "Number of cilia with goblet cells",
+    "Number of alveoli with number of capillaries"
+   ],
+   "why": [
+    "This is not the index.",
+    "This is not the index.",
+    "Mucous glands grow in smokers.",
+    "This is not the index.",
+    "This is not the index."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-resp-23",
+   "type": "adv",
+   "stem": "Two alveoli of different size have the same surface tension. What would happen without surfactant?",
+   "options": [
+    "Both would burst",
+    "Both would fill with blood",
+    "The large one would empty into the small one",
+    "The small one would empty into the large one",
+    "Nothing, as they are joined"
+   ],
+   "why": [
+    "The pressure is not high enough.",
+    "Surface tension draws fluid in but not blood.",
+    "Its pressure is lower.",
+    "Law of Laplace: pressure is higher in the smaller sphere.",
+    "Air flows along the difference in pressure."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-resp-24",
+   "type": "adv",
+   "stem": "Breathing 100 % oxygen for days harms type I cells. Which cells repair the lining?",
+   "options": [
+    "Fibroblasts",
+    "Ciliated cells of the trachea",
+    "Endothelial cells",
+    "Type II pneumocytes",
+    "Alveolar macrophages"
+   ],
+   "why": [
+    "They may form a scar.",
+    "They are too far away.",
+    "They stay in the vessels.",
+    "They divide and change into type I cells.",
+    "They clean but do not form epithelium."
+   ],
+   "answer": 3
   }
  ]
 }

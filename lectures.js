@@ -1,9 +1,9 @@
 /* Lectures: the topics of the histology course as ready pictures with coloured names, notes and tables.
    Notes and tables: original text written for this atlas (data-les/). Pictures: the images of the atlas, each with its own licence and credit. */
-import { t } from './i18n.js?v=ui53';
+import { t } from './i18n.js?v=ui56';
 
 const $ = (s) => document.querySelector(s);
-const VER = 'l6', HV = 'h24', HD = 'data-histo/', LD = 'data-les/';
+const VER = 'l6', HV = 'h24', HJ = 'ui56', HD = 'data-histo/', LD = 'data-les/';
 const COL = ['#ffd23f', '#4cc9f0', '#ff6b6b', '#7ae582', '#f78bd0', '#ff9f43', '#a78bfa', '#2ee6c5', '#f4f1de', '#c5e063', '#ff5da2', '#6ea8ff', '#e0a96d', '#b8f2e6', '#ffb3c1', '#d4bfff'];
 const esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const rich = (x) => esc(x).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
@@ -31,7 +31,7 @@ function step(d) {
 /* ---------------------------------------------------------------- one topic */
 export async function go(l, i, k = 0) {
   const my = ++tr; await index(); if (!IDX[l]) return menu();
-  const d = await lec(l), q = d.topics[i]; TH ||= (await json(`${HD}index.json?v=${HV}`)); if (my !== tr) return; if (!q) return menu();
+  const d = await lec(l), q = d.topics[i]; TH ||= (await json(`${HD}index.json?v=${HJ}`)); if (my !== tr) return; if (!q) return menu();
   cur = { l, i, q, d, k }; document.body.classList.add('lesson'); $('#lesView').hidden = false; hideMenu();
   try { history.replaceState(null, '', `#lecture=${IDX[l].k}.${i + 1}`); } catch { /* framed page */ }
   $('#lesPick').innerHTML = `<small>${esc(t('lectures'))} · L${IDX[l].k}</small><b>${esc(IDX[l].t)}</b>`;
@@ -41,7 +41,7 @@ export async function go(l, i, k = 0) {
 function thumb(x) {
   if (x.f) return `background-image:url(${x.f}?v=${VER});background-size:cover;background-position:center`;
   const T = TH.thumb, n = x[1], r = Math.ceil(TH.chapters.find(c => c.id === x[0]).n / T.cols), w = 84, h = 56;
-  return `background-image:url(${HD}thumb/${x[0]}.webp?v=${HV});background-size:${T.cols * w}px ${r * h}px;background-position:-${(n % T.cols) * w}px -${Math.floor(n / T.cols) * h}px`;
+  return `background-image:url(${HD}thumb/${x[0]}.webp?v=${HJ});background-size:${T.cols * w}px ${r * h}px;background-position:-${(n % T.cols) * w}px -${Math.floor(n / T.cols) * h}px`;
 }
 function strip() { const P = cur.q.im, el = $('#lesStrip'); el.hidden = P.length < 2; el.innerHTML = P.map((x, n) => `<button data-k="${n}" style="${thumb(x)}" aria-label="Picture ${n + 1}"></button>`).join(''); }
 async function show(k) {
@@ -49,7 +49,7 @@ async function show(k) {
   [...$('#lesStrip').children].forEach((b, n) => b.classList.toggle('on', n === k)); $('#lesStrip').children[k]?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
   $('#lesBusy').hidden = false;
   try {
-    let it; if (x.f) it = { t: x.t, desc: x.d || '', own: 1, labels: (x.l || []).map(a => ({ t: a[0], at: [a[1] / 100, a[2] / 100] })) }; else it = (await json(`${HD}${x[0]}.json?v=${HV}`)).items[x[1]];
+    let it; if (x.f) it = { t: x.t, desc: x.d || '', own: 1, labels: (x.l || []).map(a => ({ t: a[0], at: [a[1] / 100, a[2] / 100] })) }; else it = (await json(`${HD}${x[0]}.json?v=${HJ}`)).items[x[1]];
     if (my !== tr) return; cur.it = it; paintCard();
     const [a, s] = await Promise.all([pic(x.f ? `${x.f}?v=${VER}` : `${HD}img/${it.id}.webp?v=${HV}`), !x.f && it.labels.length ? pic(`${HD}lab/${it.id}.webp?v=${HV}`) : null]);
     if (my !== tr) return; im = a; LB = it.src === 'umsl' ? [] : it.labels.map((L, n) => prep(L, n, s)); QA = it.src === 'umsl' ? [it.labels, s] : null; for (let a = 0; a < LB.length; a++) if (LB[a].m && LB[a].pts.length) for (let b = a + 1; b < LB.length; b++) if (LB[b].m && LB[b].pts.length && Math.hypot(LB[b].pts[0][0] - LB[a].pts[0][0], LB[b].pts[0][1] - LB[a].pts[0][1]) < 0.03) LB[b].pts = [];

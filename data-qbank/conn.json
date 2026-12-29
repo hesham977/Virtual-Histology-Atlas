@@ -415,6 +415,534 @@
    "answer": 2,
    "explanation": "Its inner layer gives chondroblasts for appositional growth; articular cartilage has no perichondrium.",
    "links": []
+  },
+  {
+   "id": "N-conn-01",
+   "type": "img",
+   "stem": "What do the large empty-looking spaces represent?",
+   "options": [
+    "Fat droplets dissolved during preparation",
+    "Lacunae of cartilage",
+    "Lumens of capillaries",
+    "Alveoli of the lung",
+    "Follicles of the thyroid"
+   ],
+   "why": [
+    "Each unilocular adipocyte held one droplet; alcohol and xylene wash it out.",
+    "They lie in firm matrix and hold chondrocytes.",
+    "Capillaries are only as wide as one red cell and are lined by endothelium.",
+    "Their walls carry capillaries and two types of pneumocytes.",
+    "They have a cuboidal epithelium and hold colloid."
+   ],
+   "st": "conn-s1",
+   "im": {
+    "c": "tissues_connective",
+    "id": "g_adipose0c",
+    "l": 0
+   },
+   "answer": 0
+  },
+  {
+   "id": "N-conn-02",
+   "type": "img",
+   "stem": "Which hormone is made by these cells and tells the brain how much energy is stored?",
+   "options": [
+    "Gastrin",
+    "Leptin",
+    "Insulin",
+    "Glucagon",
+    "Ghrelin"
+   ],
+   "why": [
+    "It comes from the G cells of the stomach.",
+    "It rises with the mass of fat and lowers appetite.",
+    "It comes from the B cells of the pancreatic islets.",
+    "It comes from the A cells of the islets.",
+    "It comes from the stomach and raises appetite."
+   ],
+   "st": "conn-s1",
+   "im": {
+    "c": "tissues_connective",
+    "id": "g_adipose0c",
+    "l": 0
+   },
+   "answer": 1
+  },
+  {
+   "id": "N-conn-03",
+   "type": "img",
+   "stem": "The marked cells are packed with granules that take on a different colour than the dye (metachromasia). Which cells are these?",
+   "options": [
+    "Adipocytes",
+    "Mast cells",
+    "Plasma cells",
+    "Fibroblasts",
+    "Macrophages"
+   ],
+   "why": [
+    "They hold one large fat droplet.",
+    "Heparin in the granules turns toluidine blue purple.",
+    "They have basophilic cytoplasm and a clock-face nucleus, without such granules.",
+    "They are slender and have no granules.",
+    "They hold vacuoles and debris."
+   ],
+   "st": "conn-s2",
+   "im": {
+    "c": "cells_structures",
+    "id": "h1695",
+    "l": 0
+   },
+   "answer": 1
+  },
+  {
+   "id": "N-conn-04",
+   "type": "img",
+   "stem": "Which substance released from the marked cells causes the wheal of an allergic reaction?",
+   "options": [
+    "Antibody (IgE)",
+    "Lysozyme",
+    "Histamine",
+    "Collagen",
+    "Elastin"
+   ],
+   "why": [
+    "Plasma cells make it; mast cells only carry it.",
+    "It comes from macrophages, neutrophils and glands.",
+    "It makes venules leaky and dilates arterioles.",
+    "It is made by fibroblasts.",
+    "It is made by fibroblasts and smooth muscle cells."
+   ],
+   "st": "conn-s2",
+   "im": {
+    "c": "cells_structures",
+    "id": "h1695",
+    "l": 0
+   },
+   "answer": 2
+  },
+  {
+   "id": "N-conn-05",
+   "type": "img",
+   "stem": "What are the marked groups of cells in the cartilage?",
+   "options": [
+    "Osteons",
+    "Isogenous groups",
+    "Howship lacunae",
+    "Germinal centres",
+    "Acini"
+   ],
+   "why": [
+    "They are rings of bone around a canal.",
+    "Daughter cells of one chondrocyte that lie close together.",
+    "They are pits in bone under osteoclasts.",
+    "They are groups of B cells in lymphoid tissue.",
+    "They are end pieces of glands."
+   ],
+   "st": "conn-s3",
+   "im": {
+    "c": "tissues_connective",
+    "id": "h11602",
+    "l": 1
+   },
+   "answer": 1
+  },
+  {
+   "id": "N-conn-06",
+   "type": "img",
+   "stem": "Which collagen forms the fibrils of the matrix around these cells?",
+   "options": [
+    "Type II",
+    "Type VII",
+    "Type III",
+    "Type I",
+    "Type IV"
+   ],
+   "why": [
+    "It is typical of hyaline and elastic cartilage.",
+    "It forms anchoring fibrils below the epidermis.",
+    "It forms reticular fibres.",
+    "It is typical of bone, tendon and dermis.",
+    "It forms the basal lamina."
+   ],
+   "st": "conn-s3",
+   "im": {
+    "c": "tissues_connective",
+    "id": "h11602",
+    "l": 1
+   },
+   "answer": 0
+  },
+  {
+   "id": "N-conn-07",
+   "type": "img",
+   "stem": "This cartilage was stained for its special fibres, marked by the arrows. Which fibres are they?",
+   "options": [
+    "Reticular fibres",
+    "Elastic fibres",
+    "Nerve fibres",
+    "Keratin filaments",
+    "Bundles of type I collagen"
+   ],
+   "why": [
+    "They are shown by silver and are not a feature of cartilage.",
+    "They form a dense net around the chondrocytes of elastic cartilage.",
+    "Cartilage has no nerves.",
+    "They lie inside epithelial cells.",
+    "They would mark fibrocartilage."
+   ],
+   "st": "conn-s4",
+   "im": {
+    "c": "tissues_connective",
+    "id": "h11780",
+    "l": 4
+   },
+   "answer": 1
+  },
+  {
+   "id": "N-conn-08",
+   "type": "img",
+   "stem": "Where is this type of cartilage found?",
+   "options": [
+    "External ear and epiglottis",
+    "Rings of the trachea",
+    "Surface of a joint",
+    "Growth plate",
+    "Intervertebral disc"
+   ],
+   "why": [
+    "Both bend and spring back.",
+    "They are hyaline cartilage.",
+    "It has hyaline cartilage without perichondrium.",
+    "It is hyaline cartilage.",
+    "It contains fibrocartilage."
+   ],
+   "st": "conn-s4",
+   "im": {
+    "c": "tissues_connective",
+    "id": "h11780",
+    "l": 4
+   },
+   "answer": 0
+  },
+  {
+   "id": "N-conn-09",
+   "type": "sba",
+   "stem": "Which cell makes antibodies?",
+   "options": [
+    "Fibroblast",
+    "Macrophage",
+    "Plasma cell",
+    "Mast cell",
+    "Eosinophil"
+   ],
+   "why": [
+    "It makes fibres and ground substance.",
+    "It takes up and presents antigen.",
+    "It develops from a B lymphocyte and is full of rough endoplasmic reticulum.",
+    "It binds IgE but does not make it.",
+    "It acts against parasites and in allergy."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-conn-10",
+   "type": "sba",
+   "stem": "Which tissue is dense regular connective tissue?",
+   "options": [
+    "Dermis",
+    "Lamina propria of the gut",
+    "Lymph node",
+    "Umbilical cord",
+    "Tendon"
+   ],
+   "why": [
+    "Its bundles run in all directions: dense irregular tissue.",
+    "It is loose connective tissue.",
+    "Its framework is reticular tissue.",
+    "It holds mucous connective tissue.",
+    "Parallel bundles of collagen with rows of fibroblasts."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-conn-11",
+   "type": "sba",
+   "stem": "What makes ground substance hold so much water?",
+   "options": [
+    "The iron of hemoglobin",
+    "The disulfide bonds of keratin",
+    "The triple helix of collagen",
+    "The hydrophobic core of elastin",
+    "The negative charges of glycosaminoglycans"
+   ],
+   "why": [
+    "It lies in erythrocytes.",
+    "Keratin is inside epithelial cells.",
+    "It gives tensile strength.",
+    "It repels water.",
+    "They attract sodium, and water follows."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-conn-12",
+   "type": "sba",
+   "stem": "Which connective tissue fills the umbilical cord?",
+   "options": [
+    "Fibrocartilage",
+    "Dense regular tissue",
+    "Mucous connective tissue (Wharton jelly)",
+    "Elastic tissue",
+    "Brown fat"
+   ],
+   "why": [
+    "It lies in discs and at the insertion of tendons.",
+    "It forms tendons and ligaments.",
+    "It is rich in hyaluronan and poor in fibres.",
+    "It forms the ligamenta flava.",
+    "It lies between the shoulder blades and around the kidneys of newborns."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-conn-13",
+   "type": "sba",
+   "stem": "Which feature sets fibrocartilage apart from hyaline cartilage?",
+   "options": [
+    "Visible bundles of type I collagen and no perichondrium",
+    "A net of elastic fibres",
+    "Many vessels in the matrix",
+    "A glassy, even matrix",
+    "Calcified lamellae around canals"
+   ],
+   "why": [
+    "It is a mix of cartilage and dense connective tissue.",
+    "This is elastic cartilage.",
+    "No cartilage has vessels in its matrix.",
+    "This is hyaline cartilage.",
+    "This is bone."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-conn-14",
+   "type": "sba",
+   "stem": "Which cell of connective tissue develops from the blood monocyte?",
+   "options": [
+    "Fibroblast",
+    "Adipocyte",
+    "Plasma cell",
+    "Macrophage",
+    "Chondroblast"
+   ],
+   "why": [
+    "It comes from mesenchyme.",
+    "It comes from mesenchyme.",
+    "It comes from B lymphocytes.",
+    "Monocytes leave the blood and become macrophages in the tissue.",
+    "It comes from mesenchyme or perichondrium."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-conn-15",
+   "type": "sba",
+   "stem": "What gives brown adipose tissue its colour?",
+   "options": [
+    "Stored iron",
+    "Carotene",
+    "Many mitochondria with cytochromes and many capillaries",
+    "Lipofuscin of old age",
+    "Melanin"
+   ],
+   "why": [
+    "Iron is stored in liver, spleen and bone marrow.",
+    "It gives white fat its yellow tint.",
+    "Its cells burn fat to make heat.",
+    "Brown fat is best developed in newborns.",
+    "This pigment belongs to melanocytes."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-conn-16",
+   "type": "clin",
+   "stem": "A sailor without fresh fruit has bleeding gums and wounds that open again. Which step of collagen formation fails?",
+   "options": [
+    "Glycosylation in the Golgi apparatus",
+    "Hydroxylation of proline and lysine",
+    "Cleavage of the propeptides",
+    "Transcription of the gene",
+    "Cross-linking by lysyl oxidase"
+   ],
+   "why": [
+    "It is not the step that needs vitamin C.",
+    "Vitamin C is the cofactor; without it the triple helix is unstable.",
+    "It takes place outside the cell and needs no vitamin C.",
+    "It does not depend on vitamin C.",
+    "It needs copper."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-conn-17",
+   "type": "clin",
+   "stem": "A tall young man with long fingers has a dislocated lens and a widened aorta. Which protein is defective?",
+   "options": [
+    "Dystrophin",
+    "Collagen type I",
+    "Fibrillin-1",
+    "Keratin 14",
+    "Collagen type IV"
+   ],
+   "why": [
+    "Its loss causes muscular dystrophy.",
+    "Its defects cause brittle bones.",
+    "Marfan syndrome: microfibrils that support elastic fibres are weak.",
+    "Its defects cause blistering of the skin.",
+    "Its defects cause Alport syndrome."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-conn-18",
+   "type": "clin",
+   "stem": "A child has very stretchable skin, loose joints and easy bruising. Which group of diseases fits best?",
+   "options": [
+    "Rickets",
+    "Osteopetrosis",
+    "Psoriasis",
+    "Scurvy",
+    "Ehlers–Danlos syndrome"
+   ],
+   "why": [
+    "Bone is poorly mineralized.",
+    "Bone is too dense because osteoclasts fail.",
+    "It is a scaly skin disease.",
+    "It is acquired, with bleeding gums and poor healing.",
+    "Defects of collagens or the enzymes that shape them."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-conn-19",
+   "type": "clin",
+   "stem": "Minutes after a bee sting a patient has swelling, wheezing and low blood pressure. Which event started this?",
+   "options": [
+    "Deposit of collagen by fibroblasts",
+    "Cross-linking of IgE on mast cells",
+    "Fusion of macrophages to giant cells",
+    "Activation of osteoclasts",
+    "Death of adipocytes"
+   ],
+   "why": [
+    "It belongs to healing over weeks.",
+    "They release histamine and other mediators at once.",
+    "This is part of slow granulomatous inflammation.",
+    "It concerns bone.",
+    "It does not cause these signs."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-conn-20",
+   "type": "clin",
+   "stem": "A keloid grows beyond the edge of an ear piercing. Which cells make too much matrix?",
+   "options": [
+    "Fibroblasts",
+    "Mast cells",
+    "Chondrocytes",
+    "Melanocytes",
+    "Plasma cells"
+   ],
+   "why": [
+    "Keloids are heaps of thick collagen bundles.",
+    "They release mediators.",
+    "The scar lies in the skin, not in the cartilage.",
+    "They make pigment.",
+    "They make antibodies."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-conn-21",
+   "type": "clin",
+   "stem": "An older woman has knee pain that grows with use. The joint cartilage is frayed and thin. Why does it heal so poorly?",
+   "options": [
+    "Its perichondrium grows too fast",
+    "Its cells lack nuclei",
+    "Cartilage has no blood vessels and its cells divide little",
+    "It has too many nerves",
+    "Its matrix is made of keratin"
+   ],
+   "why": [
+    "Joint cartilage has no perichondrium.",
+    "Chondrocytes have nuclei.",
+    "Repair cells and food reach it only by diffusion.",
+    "Cartilage has no nerves.",
+    "The matrix is made of type II collagen and aggrecan."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-conn-22",
+   "type": "clin",
+   "stem": "A biopsy of an inflamed joint shows many cells with an eccentric nucleus like a clock face and a pale area beside it. What does the pale area represent?",
+   "options": [
+    "A fat droplet",
+    "A phagocytosed bacterium",
+    "The large Golgi apparatus",
+    "The nucleolus",
+    "A vacuole of water"
+   ],
+   "why": [
+    "It would be round and empty, not beside the nucleus as a halo.",
+    "This would be seen in a neutrophil or macrophage.",
+    "It does not stain with H&E and shows that the plasma cell secretes much protein.",
+    "It lies inside the nucleus.",
+    "It is not a normal part of this cell."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-conn-23",
+   "type": "adv",
+   "stem": "Lathyrism is caused by an inhibitor of lysyl oxidase in certain peas. Which property of the tissue is lost?",
+   "options": [
+    "Mineral content of bone",
+    "Adhesion of epithelial cells",
+    "Swelling pressure of proteoglycans",
+    "Tensile strength of collagen and recoil of elastin",
+    "Contraction of fibroblasts"
+   ],
+   "why": [
+    "It depends on calcium and phosphate.",
+    "It depends on cadherins.",
+    "It depends on the charged sugars.",
+    "Both need cross-links between lysine residues.",
+    "It depends on actin and myosin."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-conn-24",
+   "type": "adv",
+   "stem": "Why does articular cartilage return to its shape after pressure is taken away?",
+   "options": [
+    "Chondrocytes contract",
+    "Collagen fibrils lengthen and shorten",
+    "Elastic fibres pull it back",
+    "Water squeezed out of the aggrecan gel flows back",
+    "Vessels refill with blood"
+   ],
+   "why": [
+    "They cannot move the matrix.",
+    "They hardly stretch.",
+    "Joint cartilage is hyaline and has hardly any elastic fibres.",
+    "The charged gel swells until collagen fibrils stop it.",
+    "Cartilage has no vessels."
+   ],
+   "answer": 3
   }
  ]
 }

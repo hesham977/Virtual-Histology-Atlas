@@ -1,15 +1,18 @@
 /* Histology atlas: labelled light and electron micrographs, by chapter, with on-demand labels.
    Images, labels and descriptions: Digital Histology (Virginia Commonwealth University; A. S. Pakurar and J. W. Bigbee),
    CC BY-NC-SA 4.0, adapted (resized, labels repacked); plus Michigan SecondLook Histology (M. Hortsch, University of Michigan), CC BY-NC-SA 4.0, adapted. Website-only material (data-histo/): not part of the offline app. */
-import { t } from './i18n.js?v=ui53';
+import { t, lang } from './i18n.js?v=ui56';
+import { ar, expand, load as terms } from './terms.js?v=ui56';
+import { w } from './words2.js?v=ui56';
 
 const $ = (s) => document.querySelector(s);
-const DIR = 'data-histo/', VER = 'h24', JV = 'ui53';     // pictures keep their version; texts and names have their own
+const DIR = 'data-histo/', VER = 'h24', JV = 'ui56';     // pictures keep their version; texts and names have their own
 const esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 /* names stay hidden until the pointer touches a structure; the choice of the reader is kept and is shared by the four atlases */
 const allNames = () => { try { return localStorage.getItem('atlas.names') === 'all'; } catch { return false; } }, keepNames = (on) => { try { localStorage.setItem('atlas.names', on ? 'all' : 'hover'); } catch { /* storage blocked */ } };
 const SECS = ['basics', 'cells', 'tissues', 'organs'];
-let IDX = null;
+let IDX = null, sTurn = 0;
+const say = (k, d) => dispatchEvent(new CustomEvent('atlas:' + k, { detail: d }));   // learn.js adds its parts to the page when it hears these
 const CH = {};                                 // loaded chapter files
 const S = { ch: null, i: -1, list: null, on: new Set(), all: false, hover: -1, zoom: 1, px: 0, py: 0, quiz: null, score: [0, 0], q: '', mod: '', test: false, rev: new Set(), nh: -1, NM: allNames() };
 let cv, g, img = null, spr = null, sprData = null, raf = 0, started = false;
@@ -30,7 +33,7 @@ function buildNav() {
     const h = document.createElement('div'); h.className = 'hSec'; h.textContent = t('hs_' + sec); box.appendChild(h);
     for (const c of cs) {
       const b = document.createElement('button'); b.dataset.c = c.id;
-      b.innerHTML = `<span>${esc(c.name)}</span><small>${c.n}</small>`;
+      b.innerHTML = `<span>${esc(c.name)}${ar(c.name, '<em>', '</em>')}</span><small>${c.n}</small>`;
       b.onclick = () => { S.q = ''; $('#hSearch').value = ''; gallery(c.id); };
       box.appendChild(b);
     }
@@ -43,12 +46,12 @@ function markNav() {
 }
 
 /* top-bar buttons. S.mod: '' = by chapter, 'e' = electron micrographs, 'l' = light micrographs (index field k: e, l, b both, d drawing) */
-const TOP = [['#goHome', 'home'], ['#goEm', 'e'], ['#goLm', 'l'], ['#goSt', 'basics_stains'], ['#goPr', 'basics_tissue_preparation']];
+const TOP = [['#goHome', 'home'], ['#goEm', 'e'], ['#goLm', 'l']];
 const inMod = (c, n) => !S.mod || c.k[n] === S.mod || c.k[n] === 'b';
 const modList = (c, m) => [...c.k].flatMap((k, n) => (k === m || k === 'b' ? [n] : []));
 function wireTop() {
-  const cnt = (m) => IDX.chapters.reduce((a, c) => a + modList(c, m).length, 0), of = (id) => IDX.chapters.find(c => c.id === id).n;
-  const N = [IDX.chapters.reduce((a, c) => a + c.n, 0), cnt('e'), cnt('l'), of('basics_stains'), of('basics_tissue_preparation')];
+  const cnt = (m) => IDX.chapters.reduce((a, c) => a + modList(c, m).length, 0);
+  const N = [IDX.chapters.reduce((a, c) => a + c.n, 0), cnt('e'), cnt('l')];
   TOP.forEach(([id, v], j) => {
     $(id).querySelector('i').textContent = N[j];
     $(id).onclick = () => { S.q = ''; $('#hSearch').value = ''; if (v === 'home') home(); else if (v.length === 1) modGallery(v); else gallery(v); };
@@ -78,7 +81,7 @@ function modGallery(m) {
 /* ---------------------------------------------------------------- gallery */
 const thumbStyle = (cid, n) => {
   const T = IDX.thumb, x = (n % T.cols) * T.w, y = Math.floor(n / T.cols) * T.h;
-  return `background-image:url(${DIR}thumb/${cid}.webp?v=ui53);background-position:-${x}px -${y}px`;
+  return `background-image:url(${DIR}thumb/${cid}.webp?v=ui56);background-position:-${x}px -${y}px`;
 };
 function tile(cid, n, title, sub) {
   const d = document.createElement('button'); d.className = 'hTile';
@@ -90,7 +93,7 @@ function gallery(cid) {
   S.ch = cid; S.i = -1; S.mod = ''; markNav(); stopQuiz(true);
   const c = IDX.chapters.find(x => x.id === cid);
   $('#hViewer').hidden = true; $('#hGal').hidden = false; $('#hLabsBox').hidden = true;
-  const g = $('#hGal'); g.innerHTML = `<header><small>${esc(t('hs_' + c.sec))}</small><h2>${esc(c.name)}</h2><p>${esc(t('h_count', c.n))}</p></header>`;
+  const g = $('#hGal'); g.innerHTML = `<header><small>${esc(t('hs_' + c.sec))}</small><h2>${esc(c.name)}${ar(c.name, ' <em>', '</em>')}</h2><p>${esc(t('h_count', c.n))}</p></header>`;
   for (const tp of c.topics) {
     if (c.topics.length > 1 || tp.name !== c.name) { const h = document.createElement('h3'); h.textContent = tp.name; g.appendChild(h); }
     let grid = null, sub = null;
@@ -104,7 +107,7 @@ function gallery(cid) {
       grid.appendChild(tile(cid, n, c.titles[n]));
     }
   }
-  g.scrollTop = 0;
+  g.scrollTop = 0; say('gallery', { id: cid, c, box: g });
 }
 function home() {
   S.ch = null; S.i = -1; S.mod = ''; markNav(); stopQuiz(true);
@@ -117,24 +120,24 @@ function home() {
     const grid = document.createElement('div'); grid.className = 'hGrid big';
     for (const c of cs) {
       const d = document.createElement('button'); d.className = 'hTile';
-      d.innerHTML = `<i style="${thumbStyle(c.id, c.cover || 0)}"></i><span>${esc(c.name)}</span><small>${esc(t('h_count', c.n))}</small>`;
+      d.innerHTML = `<i style="${thumbStyle(c.id, c.cover || 0)}"></i><span>${esc(c.name)}${ar(c.name, '<em>', '</em>')}</span><small>${esc(t('h_count', c.n))}</small>`;
       d.onclick = () => gallery(c.id); grid.appendChild(d);
     }
     g.appendChild(grid);
   }
-  g.scrollTop = 0;
+  g.scrollTop = 0; say('home', { box: g });
 }
-function search(q) {
+async function search(q) {
   S.q = q.trim().toLowerCase();
   if (!S.q && S.mod) { modGallery(S.mod); return; }
   S.mod = '';
   if (!S.q) { S.ch ? gallery(S.ch) : home(); return; }
-  const words = S.q.split(/\s+/);
+  const my = ++sTurn, alts = (await expand(S.q)).map(x => x.split(/\s+/)); if (my !== sTurn) return;
   $('#hViewer').hidden = true; $('#hGal').hidden = false; $('#hLabsBox').hidden = true; S.i = -1; markNav();
   const g = $('#hGal'); g.innerHTML = '';
   const grid = document.createElement('div'); grid.className = 'hGrid'; let n = 0;
   for (const c of IDX.chapters) c.words.forEach((w, k) => {
-    if (n < 240 && words.every(x => w.includes(x))) { grid.appendChild(tile(c.id, k, c.titles[k], c.name)); n++; }
+    if (n < 240 && alts.some(A => A.every(x => w.includes(x)))) { grid.appendChild(tile(c.id, k, c.titles[k], c.name)); n++; }
   });
   g.innerHTML = `<header><h2>${esc(t('h_results', n))}</h2></header>`;
   if (n) g.appendChild(grid); else g.insertAdjacentHTML('beforeend', `<p class="hint">${esc(t('h_none'))}</p>`);
@@ -142,7 +145,7 @@ function search(q) {
 
 /* ---------------------------------------------------------------- viewer */
 async function openImage(cid, n, keepQuiz) {
-  if (!keepQuiz) stopQuiz(true);
+  if (!keepQuiz) stopQuiz(true); sTurn++;
   const C = await chap(cid), it = C.items[n];
   S.ch = cid; S.i = n; S.on.clear(); S.hover = -1; S.rev.clear(); S.nh = -1; markNav(); testBar(it);
   $('#hGal').hidden = true; $('#hViewer').hidden = false; $('#hBusy').hidden = false;
@@ -150,9 +153,9 @@ async function openImage(cid, n, keepQuiz) {
   $('#hTitle').innerHTML = `<small>${esc(c.name)} › ${esc(it.topic)}${it.sub ? ' › ' + esc(it.sub) : ''}</small><b>${esc(it.t)}</b>`;
   const L = S.mod ? modList(c, S.mod) : null;
   $('#hPos').textContent = L ? `${L.indexOf(n) + 1} / ${L.length}` : `${n + 1} / ${C.items.length}`;
-  const credit = it.src === 'hpa' || it.src === 'um' || it.src === 'oa' ? `${it.by}, ${t('h_adapted')}` : it.src === 'commons' ? `${it.by} · Wikimedia Commons${it.labels.length ? `, ${t('h_adapted')}` : ''}` : it.src === 'umsl' ? (it.by ? `${it.by} · ` : '') + t('h_cred_sl') : it.src === 'michigan' ? t('h_cred_um') : t('h_cred_vcu');
+  const credit = it.src === 'hpa' || it.src === 'gtex' || it.src === 'um' || it.src === 'oa' ? `${it.by}, ${t('h_adapted')}` : it.src === 'commons' ? `${it.by} · Wikimedia Commons${it.labels.length ? `, ${t('h_adapted')}` : ''}` : it.src === 'umsl' ? (it.by ? `${it.by} · ` : '') + t('h_cred_sl') : it.src === 'michigan' ? t('h_cred_um') : t('h_cred_vcu');
   $('#hDesc').innerHTML = `<p>${esc(it.desc)}</p><small>${esc(credit)} · ${!it.lic ? '<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>' : it.lu ? `<a href="${esc(it.lu)}" target="_blank" rel="noopener">${esc(it.lic)}</a>` : esc(it.lic)} · <a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(t('h_source'))}</a></small>`;
-  labelsPanel(it);
+  labelsPanel(it); say('image', { id: cid, n, it, k: c.k[n], quiz: !!S.quiz });
   try {
     const [im, sp] = await Promise.all([loadImg(`${DIR}img/${it.id}.webp?v=${VER}`), it.labels.length ? loadImg(`${DIR}lab/${it.id}.webp?v=${VER}`) : null]);
     if (S.ch !== cid || S.i !== n) return;
@@ -168,7 +171,7 @@ function labelsPanel(it) {
   const ul = $('#hLabs'); ul.innerHTML = '';
   it.labels.forEach((L, k) => {
     const li = document.createElement('li'); li.dataset.k = k; li.style.paddingInlineStart = `${10 + L.l * 14}px`;
-    li.textContent = L.t;
+    li.innerHTML = esc(L.t) + ar(L.t, '<em>', '</em>');
     li.onclick = () => { if (S.quiz) return; S.on.has(k) ? S.on.delete(k) : S.on.add(k); paintList(); draw(); };
     li.onmouseenter = () => { if (S.quiz) return; S.hover = k; draw(); };
     li.onmouseleave = () => { S.hover = -1; draw(); };
@@ -203,7 +206,7 @@ function draw() {
     g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, cv.width, cv.height);
     const B = base(); g.imageSmoothingQuality = 'high';
     g.drawImage(img, B.x, B.y, img.width * B.s, img.height * B.s);
-    const it = CH[S.ch]?.items[S.i]; if (it) covers(it, B); if (!spr || !it) return;
+    const it = CH[S.ch]?.items[S.i]; if (it) covers(it, B); if (it?.mpp) ruler(it, B); if (!spr || !it) return;
     const show = (k) => shown(it.labels[k], k) || S.hover === k || (S.quiz && S.quiz.k === k);
     it.labels.forEach((L, k) => {
       if (!show(k)) return;
@@ -222,6 +225,13 @@ function draw() {
     });
   });
 }
+/* scale bar: only on pictures whose scale is known from the scanner */
+function ruler(it, B) {
+  const d = cv.width / cv.getBoundingClientRect().width, u = it.mpp / B.s, n = nice(u * 150 * d), l = n / u, x = 16 * d, y = cv.height - 18 * d, tx = n >= 1000 ? `${n / 1000} mm` : `${n} µm`;
+  g.font = `700 ${13 * d}px Inter, system-ui, sans-serif`; g.textAlign = 'center'; g.textBaseline = 'bottom'; g.lineJoin = 'round'; g.fillStyle = 'rgba(255,255,255,.86)'; g.beginPath(); if (g.roundRect) g.roundRect(x - 9 * d, y - 25 * d, l + 18 * d, 33 * d, 8 * d); else g.rect(x - 9 * d, y - 25 * d, l + 18 * d, 33 * d); g.fill();
+  g.fillStyle = '#10131c'; g.fillRect(x, y - 4 * d, l, 4 * d); g.fillRect(x, y - 8 * d, 2 * d, 8 * d); g.fillRect(x + l - 2 * d, y - 8 * d, 2 * d, 8 * d); g.fillText(tx, x + l / 2, y - 7 * d);
+}
+const nice = (u) => { const p = 10 ** Math.floor(Math.log10(u)); return [5, 2, 1].map(k => k * p).find(k => k <= u); };
 /* self-test on pictures whose names are printed in them: the names are covered and shown again one by one */
 let mean = null;
 function testBar(it) { $('#hNmBar').hidden = !it.hid; $('#hPrint').textContent = t('rad_names'); $('#hPrint').classList.toggle('on', S.NM && !S.test); $('#hTest').classList.toggle('on', S.test); $('#hDesc').classList.toggle('veil', S.test && !!it.hid); }
@@ -273,7 +283,7 @@ function wire() {
     const nk = coverAt(e); if (nk !== S.nh) { S.nh = nk; draw(); }
     if (nk >= 0) { $('#hTip').hidden = true; cv.style.cursor = 'pointer'; return; }
     let k = hit(e); const tip = $('#hTip'); { const h = k < 0 && !S.quiz ? hit(e, true) : -1; if (h !== S.hover) { S.hover = h; draw(); } if (k < 0) k = h; }
-    if (k >= 0) { const L = CH[S.ch]?.items[S.i].labels[k]; tip.textContent = L.t; tip.hidden = false; const r = $('#histoView').getBoundingClientRect(); tip.style.left = `${e.clientX - r.left + 14}px`; tip.style.top = `${e.clientY - r.top + 14}px`; cv.style.cursor = 'help'; }
+    if (k >= 0) { const L = CH[S.ch]?.items[S.i].labels[k]; tip.innerHTML = esc(L.t) + ar(L.t, '<em>', '</em>'); tip.hidden = false; const r = $('#histoView').getBoundingClientRect(); tip.style.left = `${e.clientX - r.left + 14}px`; tip.style.top = `${e.clientY - r.top + 14}px`; cv.style.cursor = 'help'; }
     else { tip.hidden = true; cv.style.cursor = 'grab'; }
   });
   const up = (e) => { pts.delete(e.pointerId); if (pts.size < 2) pinch = null; if (!pts.size) { drag = null; cv.style.cursor = 'grab'; } };
@@ -369,10 +379,17 @@ async function nextQ() {
 }
 
 /* ---------------------------------------------------------------- entry points */
+export const api = { index: () => IDX, chapter: chap, image: openImage, gallery, home, thumb: thumbStyle, item: () => CH[S.ch]?.items[S.i], here: () => [S.ch, S.i], refresh: () => { if (img && !$('#hViewer').hidden) { fit(); draw(); } } };
+/* direct addresses: #chapter=organs_urinary and #image=organs_urinary.12 (the number counts from 1) */
+function fromHash() {
+  const m = /^#(chapter|image)=([a-z_]+)(?:\.(\d+))?$/.exec(location.hash), c = m && IDX && IDX.chapters.find(x => x.id === m[2]); if (!c) return false;
+  if (m[1] === 'image' && m[3] >= 1 && m[3] <= c.n) openImage(c.id, m[3] - 1); else gallery(c.id); return true;
+}
+addEventListener('hashchange', fromHash);
 export async function openHisto() {
   if (location.protocol === 'app:') return;   // website only
   if (!started) { started = true; wire(); }
-  if (!IDX) { $('#hBusy').hidden = false; IDX = await (await get('index.json')).json(); $('#hBusy').hidden = true; buildNav(); wireTop(); home(); }
+  if (!IDX) { $('#hBusy').hidden = false; const names = lang() === 'ar' ? Promise.race([terms(), new Promise(r => setTimeout(r, 1500))]) : 0; IDX = await (await get('index.json')).json(); await names; $('#hBusy').hidden = true; buildNav(); wireTop(); if (!fromHash()) home(); }
   else if (S.i >= 0 && img) { fit(); draw(); }
 }
 export function histoLang() {
@@ -381,3 +398,4 @@ export function histoLang() {
   if (S.i >= 0) openImage(S.ch, S.i, !!S.quiz); else if (S.mod) modGallery(S.mod); else if (S.q) search(S.q); else if (S.ch) gallery(S.ch); else home();
   $('#hQuiz').textContent = t(S.quiz ? 'h_quiz_stop' : 'h_quiz');
 }
+addEventListener('atlasterms', () => { if (IDX && !S.quiz) histoLang(); });

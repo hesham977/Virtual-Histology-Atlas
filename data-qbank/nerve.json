@@ -419,6 +419,534 @@
    "answer": 0,
    "explanation": "Reactive astrocytes enlarge and form a glial scar (gliosis), except near vessels and meninges.",
    "links": []
+  },
+  {
+   "id": "N-nerve-01",
+   "type": "img",
+   "stem": "Name the large cell marked between the two layers of the cerebellar cortex.",
+   "options": [
+    "Ependymal cell",
+    "Purkinje cell",
+    "Pyramidal cell",
+    "Granule cell",
+    "Motor neuron"
+   ],
+   "why": [
+    "It lines the ventricles.",
+    "A flask-shaped neuron in a single row between molecular and granular layer.",
+    "It belongs to the cerebral cortex and hippocampus.",
+    "It is very small and packed in the granular layer.",
+    "It lies in the ventral horn of the spinal cord."
+   ],
+   "st": "nerve-s1",
+   "im": {
+    "c": "tissues_nervous",
+    "id": "g_cerebellum5c",
+    "l": 0
+   },
+   "answer": 1
+  },
+  {
+   "id": "N-nerve-02",
+   "type": "img",
+   "stem": "Which effect does this neuron have on its targets in the deep cerebellar nuclei?",
+   "options": [
+    "Excitation by glutamate",
+    "Excitation by acetylcholine",
+    "Release of dopamine",
+    "Inhibition by glycine",
+    "Inhibition by GABA"
+   ],
+   "why": [
+    "Granule cells use glutamate.",
+    "It is used by motor neurons.",
+    "It is used by neurons of the substantia nigra.",
+    "It is used mainly in the spinal cord and brain stem.",
+    "Its axon is the only output of the cerebellar cortex."
+   ],
+   "st": "nerve-s1",
+   "im": {
+    "c": "tissues_nervous",
+    "id": "g_cerebellum5c",
+    "l": 0
+   },
+   "answer": 4
+  },
+  {
+   "id": "N-nerve-03",
+   "type": "img",
+   "stem": "The marked area is part of a nerve fascicle. What do the small clear rings with a dot represent?",
+   "options": [
+    "Adipocytes",
+    "Myelin sheaths dissolved by the solvents, with the axon in the centre",
+    "Capillaries with a red cell",
+    "Nuclei of fibroblasts",
+    "Cell bodies of neurons"
+   ],
+   "why": [
+    "They are much larger and have no central dot.",
+    "The lipid is lost during embedding in paraffin.",
+    "They are fewer and have endothelial nuclei.",
+    "They are dark and solid.",
+    "They lie in the spinal cord or in ganglia."
+   ],
+   "st": "nerve-s2",
+   "im": {
+    "c": "tissues_nervous",
+    "id": "g_nerve0c",
+    "l": 0
+   },
+   "answer": 1
+  },
+  {
+   "id": "N-nerve-04",
+   "type": "img",
+   "stem": "Which cells make the sheaths seen here?",
+   "options": [
+    "Schwann cells",
+    "Oligodendrocytes",
+    "Fibroblasts",
+    "Microglia",
+    "Astrocytes"
+   ],
+   "why": [
+    "One cell makes one internode of one axon in peripheral nerves.",
+    "They do this in the central nervous system.",
+    "They make the collagen of the sheaths around the nerve.",
+    "They are phagocytes of the brain.",
+    "They support neurons and form part of the blood–brain barrier."
+   ],
+   "st": "nerve-s2",
+   "im": {
+    "c": "tissues_nervous",
+    "id": "g_nerve0c",
+    "l": 0
+   },
+   "answer": 0
+  },
+  {
+   "id": "N-nerve-05",
+   "type": "img",
+   "stem": "The mark lies at the edge of a nerve fascicle. Which sheath surrounds each fascicle?",
+   "options": [
+    "Epineurium",
+    "Endoneurium",
+    "Perineurium",
+    "Perimysium",
+    "Dura mater"
+   ],
+   "why": [
+    "It surrounds the whole nerve and fills the space between the fascicles.",
+    "It surrounds single fibres.",
+    "Several layers of flat cells with tight junctions.",
+    "It surrounds a fascicle of muscle fibres.",
+    "It surrounds brain and spinal cord."
+   ],
+   "st": "nerve-s3",
+   "im": {
+    "c": "tissues_nervous",
+    "id": "g_nerve2c",
+    "l": 0
+   },
+   "answer": 2
+  },
+  {
+   "id": "N-nerve-06",
+   "type": "img",
+   "stem": "What does this sheath add to the nerve?",
+   "options": [
+    "Neurotransmitter",
+    "A barrier that controls what reaches the fibres",
+    "New axons after an injury",
+    "Cerebrospinal fluid",
+    "Myelin"
+   ],
+   "why": [
+    "Neurons make it.",
+    "With the capillaries of the endoneurium it forms the blood–nerve barrier.",
+    "Axons grow from the cell body.",
+    "The choroid plexus makes it.",
+    "Schwann cells make it."
+   ],
+   "st": "nerve-s3",
+   "im": {
+    "c": "tissues_nervous",
+    "id": "g_nerve2c",
+    "l": 0
+   },
+   "answer": 1
+  },
+  {
+   "id": "N-nerve-07",
+   "type": "img",
+   "stem": "The marked cells in the cerebral cortex are triangular with a process towards the surface. Name them.",
+   "options": [
+    "Astrocytes",
+    "Pyramidal cells",
+    "Oligodendrocytes",
+    "Purkinje cells",
+    "Bipolar cells"
+   ],
+   "why": [
+    "They are star-shaped glia with pale nuclei.",
+    "Their apical dendrite points towards the pia.",
+    "They are small round glial cells.",
+    "They lie in the cerebellum.",
+    "They lie in the retina and olfactory mucosa."
+   ],
+   "st": "nerve-s4",
+   "im": {
+    "c": "tissues_nervous",
+    "id": "g_cortex1c",
+    "l": 0
+   },
+   "answer": 1
+  },
+  {
+   "id": "N-nerve-08",
+   "type": "img",
+   "stem": "In which layer of the motor cortex do the largest of these cells (Betz cells) lie?",
+   "options": [
+    "Layer I",
+    "Layer II",
+    "White matter",
+    "Layer V",
+    "Layer IV"
+   ],
+   "why": [
+    "It has few cell bodies.",
+    "It holds small neurons.",
+    "It has no layers of neurons.",
+    "The inner pyramidal layer sends the corticospinal tract.",
+    "It receives fibres of the thalamus and is thin in the motor cortex."
+   ],
+   "st": "nerve-s4",
+   "im": {
+    "c": "tissues_nervous",
+    "id": "g_cortex1c",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-nerve-09",
+   "type": "sba",
+   "stem": "Which glial cells send end feet to the capillaries of the brain?",
+   "options": [
+    "Ependymal cells",
+    "Microglia",
+    "Schwann cells",
+    "Oligodendrocytes",
+    "Astrocytes"
+   ],
+   "why": [
+    "They line the ventricles.",
+    "They are phagocytes.",
+    "They lie outside the brain.",
+    "They make myelin.",
+    "Their end feet cover the vessels and help the endothelium to keep its tight junctions."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-nerve-10",
+   "type": "sba",
+   "stem": "Where is Nissl substance absent?",
+   "options": [
+    "Motor neurons",
+    "Large dendrites",
+    "Cell body",
+    "Around the nucleus",
+    "Axon and axon hillock"
+   ],
+   "why": [
+    "They have large clumps of it.",
+    "They contain it.",
+    "It is rich in Nissl substance.",
+    "It lies there.",
+    "This helps to find the axon in a section."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-nerve-11",
+   "type": "sba",
+   "stem": "Which cells line the ventricles of the brain?",
+   "options": [
+    "Schwann cells",
+    "Mesothelial cells",
+    "Endothelial cells",
+    "Pia cells",
+    "Ependymal cells"
+   ],
+   "why": [
+    "They wrap peripheral axons.",
+    "They line the body cavities.",
+    "They line vessels.",
+    "They cover the outer surface.",
+    "A ciliated cuboidal to columnar layer without a basal lamina."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-nerve-12",
+   "type": "sba",
+   "stem": "Which neurons are pseudounipolar?",
+   "options": [
+    "Sensory neurons of the dorsal root ganglia",
+    "Cells of the retina between receptors and ganglion cells",
+    "Motor neurons of the ventral horn",
+    "Purkinje cells",
+    "Neurons of autonomic ganglia"
+   ],
+   "why": [
+    "One process splits into a peripheral and a central branch.",
+    "They are bipolar.",
+    "They are multipolar.",
+    "They are multipolar.",
+    "They are multipolar."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-nerve-13",
+   "type": "sba",
+   "stem": "What are the satellite cells of a ganglion?",
+   "options": [
+    "Stem cells of muscle",
+    "Small neurons",
+    "Fibroblasts of the capsule",
+    "Glial cells around the cell body of the neuron",
+    "Macrophages of the brain"
+   ],
+   "why": [
+    "They share the name but lie on muscle fibres.",
+    "They do not carry signals as neurons do.",
+    "They lie outside the ganglion.",
+    "They form a complete ring in sensory ganglia.",
+    "These are microglia."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-nerve-14",
+   "type": "sba",
+   "stem": "What is a node of Ranvier?",
+   "options": [
+    "A group of neurons outside the brain",
+    "The point where an axon leaves the cell body",
+    "A fold of the dura",
+    "A gap between two myelin segments",
+    "A swelling with vesicles"
+   ],
+   "why": [
+    "This is a ganglion.",
+    "This is the axon hillock.",
+    "This is a septum such as the falx.",
+    "Sodium channels are crowded there.",
+    "This is a bouton."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-nerve-15",
+   "type": "sba",
+   "stem": "Which layer of the meninges follows every fold of the brain?",
+   "options": [
+    "Pia mater",
+    "Ependyma",
+    "Arachnoid mater",
+    "Dura mater",
+    "Epineurium"
+   ],
+   "why": [
+    "It lies directly on the surface.",
+    "It lines the ventricles.",
+    "It bridges the sulci.",
+    "It is the tough outer layer.",
+    "It belongs to peripheral nerves."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-nerve-16",
+   "type": "clin",
+   "stem": "A young woman has blurred vision, then numb legs months later. Plaques without myelin lie in the white matter. Which cell is attacked?",
+   "options": [
+    "Ependymal cell",
+    "Schwann cell",
+    "Fibroblast",
+    "Purkinje cell",
+    "Oligodendrocyte"
+   ],
+   "why": [
+    "It is not the target.",
+    "Its myelin is attacked in Guillain–Barré syndrome.",
+    "It is not the target.",
+    "It is not the main target.",
+    "Multiple sclerosis is an attack on central myelin."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-nerve-17",
+   "type": "clin",
+   "stem": "After an infection of the gut a man develops weakness that climbs from legs to arms. What is damaged?",
+   "options": [
+    "Myelin of the brain",
+    "Ventral horn cells",
+    "Muscle fibres",
+    "Myelin of peripheral nerves",
+    "Motor end plates only"
+   ],
+   "why": [
+    "This would suggest multiple sclerosis.",
+    "Poliomyelitis attacks them.",
+    "The creatine kinase would be raised.",
+    "Guillain–Barré syndrome.",
+    "This would suggest myasthenia."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-nerve-18",
+   "type": "clin",
+   "stem": "A nerve in the arm is cut and stitched. What happens in the part beyond the cut?",
+   "options": [
+    "Neurons divide in the stump",
+    "Axons and myelin break down, Schwann cells stay and guide new growth",
+    "The cut axons join again end to end",
+    "Oligodendrocytes move in",
+    "Schwann cells die and never return"
+   ],
+   "why": [
+    "Neurons do not divide.",
+    "This is Wallerian degeneration.",
+    "New axons must grow from the stump near the cell body.",
+    "They stay in the central nervous system.",
+    "They multiply and form guiding columns."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-nerve-19",
+   "type": "clin",
+   "stem": "A brain tumour in an adult shows cells positive for glial fibrillary acidic protein. From which line does it come?",
+   "options": [
+    "Microglia",
+    "Schwann cells of the skull nerves",
+    "Neurons",
+    "Meningeal cells",
+    "Astrocytes"
+   ],
+   "why": [
+    "They come from the monocyte line and lack GFAP.",
+    "Their tumours are usually S-100 positive and lie on nerves.",
+    "They contain neurofilaments.",
+    "Meningiomas lack GFAP.",
+    "GFAP is their intermediate filament."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-nerve-20",
+   "type": "clin",
+   "stem": "In an old man with loss of memory the cortex shows plaques outside the neurons and tangles inside them. Which protein forms the tangles?",
+   "options": [
+    "Myelin basic protein",
+    "Prion protein",
+    "Amyloid β",
+    "α-Synuclein",
+    "Tau"
+   ],
+   "why": [
+    "It is part of myelin.",
+    "It causes spongiform disease.",
+    "It forms the plaques outside the cells.",
+    "It forms Lewy bodies.",
+    "It leaves the microtubules and clumps together."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-nerve-21",
+   "type": "clin",
+   "stem": "A neuron has a swollen body, a nucleus at the edge and faded Nissl substance. What has most likely happened?",
+   "options": [
+    "It stores melanin",
+    "It has been short of blood for hours",
+    "Its axon has been cut",
+    "It is normal",
+    "It is about to divide"
+   ],
+   "why": [
+    "Melanin is seen as dark granules.",
+    "Such neurons are shrunken and red.",
+    "Chromatolysis: the cell turns to repair.",
+    "A normal motor neuron has a central nucleus and clear Nissl bodies.",
+    "Neurons do not divide."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-nerve-22",
+   "type": "clin",
+   "stem": "A baby has a large head because cerebrospinal fluid cannot drain. Which structure makes this fluid?",
+   "options": [
+    "Pineal gland",
+    "Astrocytes of the cortex",
+    "Pia mater",
+    "Arachnoid granulations",
+    "Choroid plexus"
+   ],
+   "why": [
+    "It makes melatonin.",
+    "They do not make the bulk of the fluid.",
+    "It covers the brain.",
+    "They return the fluid to the blood.",
+    "Cuboidal epithelium over fenestrated capillaries in the ventricles."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-nerve-23",
+   "type": "adv",
+   "stem": "Why does an infection that destroys the perineurium threaten nerve fibres more than one that stays in the epineurium?",
+   "options": [
+    "The barrier and the pressure inside the fascicle are lost",
+    "The perineurium makes the myelin",
+    "The epineurium has no vessels",
+    "The perineurium holds the cell bodies",
+    "The epineurium conducts the impulse"
+   ],
+   "why": [
+    "Tight junctions of the perineurium protect the endoneurial space.",
+    "Schwann cells make it.",
+    "It has many, the vasa nervorum.",
+    "They lie in ganglia and in the spinal cord.",
+    "Axons do."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-nerve-24",
+   "type": "adv",
+   "stem": "Axons of equal diameter conduct much faster when myelinated. Which property changes?",
+   "options": [
+    "Higher resistance and lower capacitance of the membrane between the nodes",
+    "More mitochondria in the axon",
+    "Higher concentration of potassium outside",
+    "More sodium channels under the myelin",
+    "Faster axonal transport"
+   ],
+   "why": [
+    "Current spreads to the next node with little loss.",
+    "They give energy but do not speed up conduction.",
+    "This would disturb the potential.",
+    "They are crowded at the nodes.",
+    "It moves proteins and not the action potential."
+   ],
+   "answer": 0
   }
  ]
 }

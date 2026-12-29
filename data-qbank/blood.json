@@ -405,6 +405,534 @@
    "answer": 4,
    "explanation": "The polychromatophilic stage has both colours.",
    "links": []
+  },
+  {
+   "id": "N-blood-01",
+   "type": "img",
+   "stem": "Which leukocyte is shown four times, with arrows on the lobes of its nucleus?",
+   "options": [
+    "Monocyte",
+    "Eosinophil",
+    "Lymphocyte",
+    "Neutrophil",
+    "Basophil"
+   ],
+   "why": [
+    "Its nucleus is kidney-shaped and the cytoplasm grey-blue.",
+    "Its nucleus has two lobes and the granules are large and red.",
+    "Its nucleus is round and dense.",
+    "Two to five lobes joined by thin threads and fine pale granules.",
+    "Dark blue granules hide the nucleus."
+   ],
+   "st": "blood-s1",
+   "im": {
+    "c": "tissues_connective",
+    "id": "h6057",
+    "l": 0
+   },
+   "answer": 3
+  },
+  {
+   "id": "N-blood-02",
+   "type": "img",
+   "stem": "Which share of the leukocytes in the blood of a healthy adult belongs to this cell?",
+   "options": [
+    "About 1–4 %",
+    "About 2–8 %",
+    "About 50–70 %",
+    "Below 1 %",
+    "About 20–40 %"
+   ],
+   "why": [
+    "This is the share of eosinophils.",
+    "This is the share of monocytes.",
+    "It is the most common white blood cell.",
+    "This is the share of basophils.",
+    "This is the share of lymphocytes."
+   ],
+   "st": "blood-s1",
+   "im": {
+    "c": "tissues_connective",
+    "id": "h6057",
+    "l": 0
+   },
+   "answer": 2
+  },
+  {
+   "id": "N-blood-03",
+   "type": "img",
+   "stem": "The arrows point to large red granules. Name the cell.",
+   "options": [
+    "Monocyte",
+    "Neutrophil",
+    "Basophil",
+    "Plasma cell",
+    "Eosinophil"
+   ],
+   "why": [
+    "It has only fine dust-like granules.",
+    "Its granules are fine and pale.",
+    "Its granules are dark blue.",
+    "It has no granules and is rare in blood.",
+    "A nucleus with two lobes and many bright red granules."
+   ],
+   "st": "blood-s2",
+   "im": {
+    "c": "tissues_connective",
+    "id": "h6061",
+    "l": 1
+   },
+   "answer": 4
+  },
+  {
+   "id": "N-blood-04",
+   "type": "img",
+   "stem": "In which condition does the number of these cells typically rise?",
+   "options": [
+    "Viral infection",
+    "Acute bacterial infection",
+    "Lack of vitamin K",
+    "Lack of iron",
+    "Infection with worms and allergy"
+   ],
+   "why": [
+    "Lymphocytes rise in many of them.",
+    "Neutrophils rise.",
+    "It affects clotting factors.",
+    "It affects red cells.",
+    "The proteins of the granules damage parasites."
+   ],
+   "st": "blood-s2",
+   "im": {
+    "c": "tissues_connective",
+    "id": "h6061",
+    "l": 1
+   },
+   "answer": 4
+  },
+  {
+   "id": "N-blood-05",
+   "type": "img",
+   "stem": "Name the cell whose dark granules nearly hide the nucleus.",
+   "options": [
+    "Erythroblast",
+    "Small lymphocyte",
+    "Basophil",
+    "Eosinophil",
+    "Megakaryocyte"
+   ],
+   "why": [
+    "It has a round dense nucleus and no such granules.",
+    "It has no granules, only a dense round nucleus.",
+    "The granules contain histamine and heparin.",
+    "Its granules are red.",
+    "It is a giant cell of the bone marrow."
+   ],
+   "st": "blood-s3",
+   "im": {
+    "c": "tissues_connective",
+    "id": "h6063",
+    "l": 0
+   },
+   "answer": 2
+  },
+  {
+   "id": "N-blood-06",
+   "type": "img",
+   "stem": "With which cell of the tissues does it share its function in allergy?",
+   "options": [
+    "Fibroblast",
+    "Osteoclast",
+    "Mast cell",
+    "Macrophage",
+    "Schwann cell"
+   ],
+   "why": [
+    "It makes fibres.",
+    "It removes bone.",
+    "Both carry IgE and release histamine.",
+    "It is a phagocyte.",
+    "It makes myelin."
+   ],
+   "st": "blood-s3",
+   "im": {
+    "c": "tissues_connective",
+    "id": "h6063",
+    "l": 0
+   },
+   "answer": 2
+  },
+  {
+   "id": "N-blood-07",
+   "type": "img",
+   "stem": "Which giant cell of the bone marrow is circled?",
+   "options": [
+    "Macrophage",
+    "Plasma cell",
+    "Megakaryocyte",
+    "Adipocyte",
+    "Osteoclast"
+   ],
+   "why": [
+    "It is smaller and has one nucleus of normal size.",
+    "It is small, with an eccentric nucleus.",
+    "One large lobed nucleus with many sets of chromosomes.",
+    "It holds one fat droplet.",
+    "It has many separate nuclei and lies on bone."
+   ],
+   "st": "blood-s4",
+   "im": {
+    "c": "tissues_connective",
+    "id": "h6683",
+    "l": 0
+   },
+   "answer": 2
+  },
+  {
+   "id": "N-blood-08",
+   "type": "img",
+   "stem": "What does this cell release into the blood?",
+   "options": [
+    "Fibrinogen",
+    "Histamine",
+    "Antibodies",
+    "Erythrocytes",
+    "Platelets"
+   ],
+   "why": [
+    "It comes from the liver.",
+    "It comes from basophils and mast cells.",
+    "They come from plasma cells.",
+    "They come from erythroblasts.",
+    "They bud from long processes that reach into the sinusoids."
+   ],
+   "st": "blood-s4",
+   "im": {
+    "c": "tissues_connective",
+    "id": "h6683",
+    "l": 0
+   },
+   "answer": 4
+  },
+  {
+   "id": "N-blood-09",
+   "type": "sba",
+   "stem": "How long does an erythrocyte live in the blood?",
+   "options": [
+    "About 8–10 days",
+    "Some hours",
+    "About 120 days",
+    "Many years",
+    "About one year"
+   ],
+   "why": [
+    "This is the life of a platelet.",
+    "This is the time a neutrophil spends in the blood.",
+    "Macrophages of spleen, liver and marrow then remove it.",
+    "Memory lymphocytes may live so long.",
+    "No red cell lives so long."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-blood-10",
+   "type": "sba",
+   "stem": "Which stage of red cell formation has lost its nucleus but still holds some RNA?",
+   "options": [
+    "Reticulocyte",
+    "Erythrocyte",
+    "Proerythroblast",
+    "Orthochromatic erythroblast",
+    "Basophilic erythroblast"
+   ],
+   "why": [
+    "It matures within one to two days in the blood.",
+    "It has no RNA left.",
+    "It is the first recognisable stage, with a large nucleus.",
+    "It is about to push out its nucleus.",
+    "It has a nucleus and many ribosomes."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-blood-11",
+   "type": "sba",
+   "stem": "Which hormone drives the formation of red cells, and where is it made?",
+   "options": [
+    "Thrombopoietin, in the liver",
+    "Renin, in the kidney",
+    "Calcitonin, in the thyroid",
+    "Hepcidin, in the liver",
+    "Erythropoietin, in the kidney"
+   ],
+   "why": [
+    "It drives platelet formation.",
+    "It raises blood pressure.",
+    "It acts on bone.",
+    "It lowers the uptake of iron.",
+    "Lack of oxygen raises its release."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-blood-12",
+   "type": "sba",
+   "stem": "What is a band cell?",
+   "options": [
+    "A lymphocyte with a cleaved nucleus",
+    "An immature platelet",
+    "A young neutrophil with a nucleus like a horseshoe",
+    "A red cell of oval form",
+    "A monocyte in tissue"
+   ],
+   "why": [
+    "It is another cell.",
+    "Platelets have no nucleus.",
+    "Its number rises in the blood in bacterial infection.",
+    "It is an elliptocyte.",
+    "It is a macrophage."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-blood-13",
+   "type": "sba",
+   "stem": "Where does blood formation take place in a healthy adult?",
+   "options": [
+    "Liver and spleen",
+    "Yolk sac",
+    "Thymus",
+    "Lymph nodes",
+    "Red marrow of flat bones and the ends of long bones"
+   ],
+   "why": [
+    "They do this in the fetus, and in disease of the adult.",
+    "It is the first site in the embryo.",
+    "T cells mature there.",
+    "Lymphocytes multiply there, but red cells do not form.",
+    "Yellow marrow fills most of the shafts."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-blood-14",
+   "type": "sba",
+   "stem": "What is the difference between plasma and serum?",
+   "options": [
+    "Plasma lacks salts",
+    "Serum lacks fibrinogen and other factors used up in clotting",
+    "Plasma has no proteins",
+    "Serum contains the cells",
+    "They are the same"
+   ],
+   "why": [
+    "Both contain salts.",
+    "It is what remains after a clot has formed.",
+    "It holds albumin, globulins and fibrinogen.",
+    "Neither contains cells.",
+    "They differ by the clotting factors."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-blood-15",
+   "type": "sba",
+   "stem": "Which cell has a kidney-shaped nucleus and is the largest leukocyte of normal blood?",
+   "options": [
+    "Neutrophil",
+    "Basophil",
+    "Eosinophil",
+    "Monocyte",
+    "Small lymphocyte"
+   ],
+   "why": [
+    "It has a lobed nucleus.",
+    "It is of medium size with dark granules.",
+    "It has two lobes and red granules.",
+    "It leaves the blood to become a macrophage.",
+    "It is hardly larger than a red cell."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-blood-16",
+   "type": "clin",
+   "stem": "A woman with heavy periods is tired and pale. Her red cells are small and pale. What is missing?",
+   "options": [
+    "Iron",
+    "Vitamin B12",
+    "Folate",
+    "Vitamin K",
+    "Erythropoietin"
+   ],
+   "why": [
+    "Too little hemoglobin is made: microcytic, hypochromic anaemia.",
+    "The red cells would be large.",
+    "The red cells would be large.",
+    "Clotting would fail.",
+    "The cells would be of normal size."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "N-blood-17",
+   "type": "clin",
+   "stem": "A strict vegan has anaemia with very large red cells and neutrophils with six or more lobes. Which vitamin is lacking?",
+   "options": [
+    "Vitamin A",
+    "Vitamin B12",
+    "Vitamin D",
+    "Vitamin C",
+    "Vitamin K"
+   ],
+   "why": [
+    "Night vision would fail.",
+    "DNA synthesis is slow, so cells grow but divide late.",
+    "Bone would be soft.",
+    "Collagen would be weak.",
+    "Clotting would fail."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-blood-18",
+   "type": "clin",
+   "stem": "An African child has attacks of bone pain. A smear shows curved, pointed red cells. What is the cause?",
+   "options": [
+    "Lack of spectrin in the membrane",
+    "Too little α-globin",
+    "One changed amino acid in β-globin",
+    "Antibodies against red cells",
+    "Lack of an enzyme (G6PD)"
+   ],
+   "why": [
+    "This gives round spherocytes.",
+    "This is α-thalassemia.",
+    "Hemoglobin S forms rods when oxygen is low: sickle cell disease.",
+    "This gives immune hemolysis.",
+    "This gives attacks after certain drugs or beans."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "N-blood-19",
+   "type": "clin",
+   "stem": "A blood count shows 90 % of the white cells to be large, immature cells with fine chromatin and Auer rods. What is the diagnosis?",
+   "options": [
+    "Infectious mononucleosis",
+    "Acute myeloid leukemia",
+    "Normal reaction to infection",
+    "Chronic lymphocytic leukemia",
+    "Acute lymphoblastic leukemia"
+   ],
+   "why": [
+    "Activated T cells are seen and not blasts.",
+    "Auer rods are fused granules of the myeloid line.",
+    "Blasts do not appear in such numbers.",
+    "The cells are small and mature.",
+    "Lymphoblasts have no Auer rods."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-blood-20",
+   "type": "clin",
+   "stem": "A patient has tiny red spots in the skin and bleeds from the gums. Which cell count is probably low?",
+   "options": [
+    "Monocytes",
+    "Platelets",
+    "Eosinophils",
+    "Lymphocytes",
+    "Red cells"
+   ],
+   "why": [
+    "Their lack causes infections.",
+    "Small vessels leak when platelets do not close the gaps.",
+    "Their lack does not cause bleeding.",
+    "Their lack causes infections.",
+    "Their lack causes pallor and tiredness."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "N-blood-21",
+   "type": "clin",
+   "stem": "A bone marrow smear of a man with back pain shows sheets of plasma cells. What fills his blood?",
+   "options": [
+    "Immature red cells",
+    "Histamine",
+    "Erythropoietin",
+    "One single type of antibody",
+    "Many kinds of antibodies"
+   ],
+   "why": [
+    "This is not the feature of myeloma.",
+    "It would suggest a disease of mast cells.",
+    "It would raise red cells.",
+    "Multiple myeloma: all plasma cells come from one clone.",
+    "This is seen in chronic inflammation."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-blood-22",
+   "type": "clin",
+   "stem": "A newborn has yellow skin on the first day. The mother is Rh negative and the child Rh positive. What is happening?",
+   "options": [
+    "The child makes antibodies against its own cells",
+    "The liver makes too much bile acid",
+    "The marrow makes no red cells",
+    "IgM of the mother crosses the placenta",
+    "Maternal IgG destroys the red cells of the child"
+   ],
+   "why": [
+    "The immune system of the newborn does not do this so early.",
+    "It is not the cause.",
+    "It works very hard.",
+    "IgM is too large.",
+    "IgG crosses the placenta."
+   ],
+   "answer": 4
+  },
+  {
+   "id": "N-blood-23",
+   "type": "adv",
+   "stem": "Neutrophils of a boy can take up bacteria but cannot kill them, and granulomas form. Which enzyme is defective?",
+   "options": [
+    "Histaminase",
+    "Elastase",
+    "Myeloperoxidase",
+    "NADPH oxidase",
+    "Lysozyme"
+   ],
+   "why": [
+    "It does not kill bacteria.",
+    "Its defects lower the number of neutrophils.",
+    "Its lack usually causes few complaints.",
+    "Chronic granulomatous disease: no oxidative burst.",
+    "Its lack does not give this disease."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "N-blood-24",
+   "type": "adv",
+   "stem": "At high altitude the hematocrit rises within weeks. Which cells respond first to the lack of oxygen?",
+   "options": [
+    "Megakaryocytes",
+    "Macrophages of the spleen",
+    "Podocytes",
+    "Stem cells of the marrow",
+    "Interstitial cells of the renal cortex"
+   ],
+   "why": [
+    "They make platelets.",
+    "They remove old red cells.",
+    "They are part of the filter.",
+    "They respond later, to the hormone.",
+    "They make erythropoietin when a hypoxia-inducible factor is stable."
+   ],
+   "answer": 4
   }
  ]
 }

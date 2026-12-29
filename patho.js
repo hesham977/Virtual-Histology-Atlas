@@ -1,6 +1,6 @@
 /* Normal and pathology: each picture of a disease beside the normal tissue of the atlas, with the differences and a test.
    Texts, comparisons and named points: original, written for this atlas (data-patho/). Pictures: open licences, credit under each one. */
-import { t } from './i18n.js?v=ui53';
+import { t } from './i18n.js?v=ui56';
 
 const $ = (s) => document.querySelector(s), VER = 'p1', DIR = 'data-patho/', HV = 'h24', JV = 'ui48', HD = 'data-histo/';
 const esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -118,4 +118,4 @@ function paint() {
   for (const b of $('#pvL .ch')?.children || []) b.classList.toggle('on', on.has(+b.dataset.k));
 }
 $('#goPt').onclick = () => isOpen() ? close() : open();
-for (const id of ['#goHome', '#lesOpen', '#goEm', '#goLm', '#goSt', '#goPr', '#goQb', '#goCs']) $(id)?.addEventListener('click', () => { if (isOpen()) close(); }, true);
+for (const id of ['#goHome', '#lesOpen', '#goEm', '#goLm', '#goQb', '#goCs']) $(id)?.addEventListener('click', () => { if (isOpen()) close(); }, true);

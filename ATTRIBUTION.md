@@ -143,7 +143,7 @@ The 57 pathology pictures in `data-patho/` come from Wikimedia Commons. All were
 - Hydatidiform mole: KGH, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Hydatidiform_mole_(1)_complete_type.jpg>
 - Invasive ductal carcinoma of the breast: Mikael Häggström, CC0, <https://commons.wikimedia.org/wiki/File:Histopathology_of_invasive_ductal_carcinoma_of_the_breast.jpg>
 
-The question bank has 416 questions; 96 were added in ui49.
+The question bank had 416 questions in ui49; since ui55 it has 800.
 
 ## 3D models (ui51)
 
@@ -152,3 +152,17 @@ The question bank has 416 questions; 96 were added in ui49.
 ## Additions of ui53
 
 3D models of the blood–air barrier and of the hepatic sinusoid, topics 11.22 (lung lobule, acinus and lymphatics, with its drawing `data-les/img/lung-lobule.webp`) and 12b.25 (portal canal, bile ductule and sublobular vein). Models and drawing were made for this atlas by formulas (`tools/m3d/`); they are schematic and not to scale between parts. All rights reserved. A part of a model can be opened by address, for example `#model=sinus.stel`; the 3D Anatomy Atlas uses these addresses.
+
+## Additions of ui55
+
+**Whole slides and calibrated pictures.** 43 whole slides of human tissue (`data-wsi/`, shown in the virtual microscope) and 631 pictures cut from them (`data-histo/img/g_*.webp`): Genotype-Tissue Expression (GTEx) Project, distributed by the National Cancer Institute Imaging Data Commons, collection GTEx, **CC BY 4.0**, <https://doi.org/10.5281/zenodo.11099099>. The full slides are read at viewing time from the public archive of the Imaging Data Commons; this site keeps an overview of each slide and an index of its tiles. Changes: fields chosen, cut out, reduced and compressed; names and pointers added. The scale bars use the pixel size stored with each slide. Other pictures have no scale bar, because their sources give no calibration. GTEx, the NIH and the NCI have not reviewed or endorsed this atlas.
+
+**Virtual microscope.** OpenSeadragon, BSD 3-Clause licence (`vendor/openseadragon-LICENSE.txt`).
+
+**Made for this atlas:** 22 further schematic 3D models (`data-m3d/`, now 30; not to scale), 384 further questions with a reason for every option (now 800), 39 further clinical cases (now 80), 64 OSPE stations, 39 comparisons, learning objectives, and the Arabic names and texts. They were written with the help of an AI assistant under the direction of Prof. Hesham N. Mustafa. All rights reserved.
+
+## Additions of ui56
+
+**University of Michigan virtual slides.** The slide box of the virtual microscope lists 403 more slides (263 light, 140 electron microscope; `data-wsi/michigan.json`). They are shown live from the server of the University of Michigan (<https://histologyslides.med.umich.edu/>), in its own viewer inside a frame; the slide files are not copied. Small previews (`data-wsi/box/`) and the short lists of structures were made from the slides and from the Michigan Histology Laboratory Manual (M. Hortsch, 2026). © Regents of the University of Michigan, **CC BY-NC-SA 4.0**, <https://histology.medicine.umich.edu/>. Some slides come from the University of California San Francisco, Duke University, Drexel University and Western University through the same collection. Changes: names shortened, Arabic names added, previews reduced and cropped. These previews and lists are shared under the same licence. Commercial use and the training of commercial AI models need permission of the University of Michigan.
+
+The slide box also links to other collections, which open on their own websites.

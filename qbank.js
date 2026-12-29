@@ -1,9 +1,10 @@
 /* Question bank: single-best-answer MCQs and clinical cases with explanations, by topic.
    Questions are original, written for this atlas (data-qbank/, English). Self-contained: wires its own panel. */
-import { t } from './i18n.js?v=ui53';
+import { t } from './i18n.js?v=ui56';
+import { marked, credit } from './ospe.js?v=ui56';
 
 const $ = (s) => document.querySelector(s);
-const DIR = 'data-qbank/', VER = 'q4';
+const DIR = 'data-qbank/', VER = 'q5';
 let INDEX = null, CASES = null, api = null;
 const S = { list: [], i: 0, score: 0, missed: [], answered: false, order: [], case: null };
 const esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -37,7 +38,7 @@ export function qbLang() {
 export async function qbStart(len) {
   const ids = [...document.querySelectorAll('#qbSets .on')].map(b => b.dataset.s);
   const sets = await Promise.all(ids.map(id => get(INDEX.sets.find(s => s.id === id).file)));
-  const all = sets.flatMap(s => s.questions);
+  const all = sets.flatMap(s => s.questions.map(q => ({ ...q, set: s.id })));
   S.case = null;
   S.list = shuffle(all).slice(0, len); S.i = 0; S.score = 0; S.missed = [];
   $('#qbEnd').hidden = true; $('#qbCard').hidden = false;
@@ -81,18 +82,20 @@ function render() {
   $('#qbScore').textContent = t('score', S.score);
   $('#qbCase').hidden = !S.case;
   if (S.case) { $('#qbCaseT').textContent = `${t('cs_case', CASES.indexOf(S.case) + 1)} · ${S.case.title}`; $('#qbCaseS').textContent = S.case.scenario; }
+  const cv = $('#qbPic'); cv.parentElement.hidden = !q.im;
+  if (q.im && cv.dataset.id !== q.id) { cv.dataset.id = q.id; cv.width = 800; cv.height = 600; marked(cv, q.im).then(it => { $('#qbCr').innerHTML = credit(it); }).catch((e) => { console.error(e); cv.parentElement.hidden = true; }); }
   $('#qbStem').textContent = q.stem;
   const box = $('#qbOpts'); box.innerHTML = '';
   S.order.forEach((k) => {
     const b = document.createElement('button'); b.textContent = q.options[k]; b.dataset.k = k;
     b.onclick = () => answer(k);
-    if (S.answered) { b.disabled = true; if (k === q.answer) b.classList.add('ok'); else if (k === S.picked) b.classList.add('bad'); }
+    if (S.answered) { b.disabled = true; if (k === q.answer) b.classList.add('ok'); else if (k === S.picked) b.classList.add('bad'); if (q.why) { const w = document.createElement('small'); w.textContent = q.why[k]; b.appendChild(w); } }
     box.appendChild(b);
   });
   const fb = $('#qbFb');
   if (S.answered) {
     const ok = S.picked === q.answer;
-    fb.innerHTML = `<b class="${ok ? 'ok' : 'bad'}">${esc(ok ? t('correct') : t('qb_wrong', q.options[q.answer]))}</b><p>${esc(q.explanation)}</p>`;
+    fb.innerHTML = `<b class="${ok ? 'ok' : 'bad'}">${esc(ok ? t('correct') : t('qb_wrong', q.options[q.answer]))}</b>${q.explanation ? `<p>${esc(q.explanation)}</p>` : ''}`;
     if (q.links && q.links.length) {
       const s3 = document.createElement('button'); s3.className = 'link'; s3.textContent = t('qb_showimg');
       s3.onclick = () => { const i = $('#hSearch'); i.value = q.links[0]; i.dispatchEvent(new Event('input')); qbClose(); };
@@ -107,6 +110,7 @@ function answer(k) {
   const q = S.list[S.i];
   S.answered = true; S.picked = k;
   if (k === q.answer) S.score++; else S.missed.push(q);
+  dispatchEvent(new CustomEvent('atlasanswer', { detail: [q.set || S.case?.region || 'case', k === q.answer] }));
   render();
   $('#qbFb').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
 }
@@ -117,7 +121,7 @@ function end() {
   const ul = $('#qbMissed'); ul.innerHTML = '';
   for (const q of S.missed) {
     const li = document.createElement('li');
-    li.innerHTML = `<p>${esc(q.stem)}</p><b>${esc(q.options[q.answer])}</b><p class="hint">${esc(q.explanation)}</p>`;
+    li.innerHTML = `<p>${esc(q.stem)}</p><b>${esc(q.options[q.answer])}</b><p class="hint">${esc(q.explanation || q.why[q.answer])}</p>`;
     ul.appendChild(li);
   }
   $('#qbRetry').hidden = !S.missed.length || !!S.case;
@@ -166,6 +170,7 @@ function focusQb(m) {
 const pressed = (m) => document.body.classList.contains('qbMode') && $('#quizMode .on').dataset.m === m && !$('#side').classList.contains('closed') && $('#qbCard').hidden;
 $('#goQb').onclick = () => focusQb(pressed('mcq') ? null : 'mcq');
 $('#goCs').onclick = () => focusQb(pressed('case') ? null : 'case');
+addEventListener('atlasquiz', async (e) => { await load(); focusQb('mcq'); for (const b of $('#qbSets').children) b.classList.toggle('on', b.dataset.s === e.detail); qbStart(+$('#quizLen .on').dataset.n); });   // from the learning path
 $('#qbBack').onclick = () => { qbClose(); focusQb(null); };
 $('#quizMode').addEventListener('click', (e) => { const m = e.target.closest('button')?.dataset.m; if (m) focusQb(m); });
 // on a phone the panel covers the page: put it away once a question is open
