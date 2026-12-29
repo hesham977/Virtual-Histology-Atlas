@@ -1,5 +1,5 @@
 // Virtual Histology Atlas - (c) Prof. Hesham N. Mustafa - program code: AGPL-3.0
-/* Texts of the models added in version ui56 (bone, muscle, nerve, vessels). Shapes: tools/m3d/more2.py. All are schematic and not to scale. */
+/* Texts of the models added in version ui57 (bone, muscle, nerve, vessels). Shapes: tools/m3d/more2.py. All are schematic and not to scale. */
 const F = (d, y = 0, x = 0) => ({ v_front: [0, 4, d, x, y, -1], v_angle: [-32, 18, d * 1.05, x, y, -1] });
 const R = '#e0463e', B = '#4a6cc0', Y = '#f2cf4a';
 export const MD = {

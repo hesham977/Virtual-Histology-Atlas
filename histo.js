@@ -1,12 +1,12 @@
 /* Histology atlas: labelled light and electron micrographs, by chapter, with on-demand labels.
    Images, labels and descriptions: Digital Histology (Virginia Commonwealth University; A. S. Pakurar and J. W. Bigbee),
    CC BY-NC-SA 4.0, adapted (resized, labels repacked); plus Michigan SecondLook Histology (M. Hortsch, University of Michigan), CC BY-NC-SA 4.0, adapted. Website-only material (data-histo/): not part of the offline app. */
-import { t, lang } from './i18n.js?v=ui56';
-import { ar, expand, load as terms } from './terms.js?v=ui56';
-import { w } from './words2.js?v=ui56';
+import { t, lang } from './i18n.js?v=ui57';
+import { ar, expand, load as terms } from './terms.js?v=ui57';
+import { w } from './words2.js?v=ui57';
 
 const $ = (s) => document.querySelector(s);
-const DIR = 'data-histo/', VER = 'h24', JV = 'ui56';     // pictures keep their version; texts and names have their own
+const DIR = 'data-histo/', VER = 'h24', JV = 'ui57';     // pictures keep their version; texts and names have their own
 const esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 /* names stay hidden until the pointer touches a structure; the choice of the reader is kept and is shared by the four atlases */
 const allNames = () => { try { return localStorage.getItem('atlas.names') === 'all'; } catch { return false; } }, keepNames = (on) => { try { localStorage.setItem('atlas.names', on ? 'all' : 'hover'); } catch { /* storage blocked */ } };
@@ -81,7 +81,7 @@ function modGallery(m) {
 /* ---------------------------------------------------------------- gallery */
 const thumbStyle = (cid, n) => {
   const T = IDX.thumb, x = (n % T.cols) * T.w, y = Math.floor(n / T.cols) * T.h;
-  return `background-image:url(${DIR}thumb/${cid}.webp?v=ui56);background-position:-${x}px -${y}px`;
+  return `background-image:url(${DIR}thumb/${cid}.webp?v=ui57);background-position:-${x}px -${y}px`;
 };
 function tile(cid, n, title, sub) {
   const d = document.createElement('button'); d.className = 'hTile';

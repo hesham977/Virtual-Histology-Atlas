@@ -1,7 +1,7 @@
 /* OSPE stations: a marked structure to name and a question about it, with a clock. The questions are the picture questions of the question bank (data-qbank/). Address: #ospe */
-import { t } from './i18n.js?v=ui56';
-import { w } from './words2.js?v=ui56';
-import { ar } from './terms.js?v=ui56';
+import { t } from './i18n.js?v=ui57';
+import { w } from './words2.js?v=ui57';
+import { ar } from './terms.js?v=ui57';
 
 const $ = (s) => document.querySelector(s), HD = 'data-histo/', QV = 'q5', JS = {};
 const esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -11,7 +11,7 @@ const mix = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = Math.flo
 
 /* a picture with one structure marked and no name on it: im = { c: chapter, id: picture, l: number of the label } */
 export async function marked(cv, im) {
-  const it = (await json(`${HD}${im.c}.json?v=ui56`)).items.find(x => x.id === im.id), L = it.labels[im.l], [a, s] = await Promise.all([pic(`${HD}img/${it.id}.webp?v=h24`), pic(`${HD}lab/${it.id}.webp?v=h24`)]);
+  const it = (await json(`${HD}${im.c}.json?v=ui57`)).items.find(x => x.id === im.id), L = it.labels[im.l], [a, s] = await Promise.all([pic(`${HD}img/${it.id}.webp?v=h24`), pic(`${HD}lab/${it.id}.webp?v=h24`)]);
   cv.width = a.width; cv.height = a.height; const g = cv.getContext('2d'); g.drawImage(a, 0, 0); g.drawImage(s, L.sx, L.sy, L.sw, L.sh, L.x, L.y, L.w, L.h); cv.setAttribute('role', 'img'); cv.setAttribute('aria-label', t('h_which')); return it;
 }
 export const credit = (it) => `${esc(it.by || t(it.src === 'michigan' || it.src === 'umsl' ? 'h_cred_um' : 'h_cred_vcu'))} · ${esc(it.lic || 'CC BY-NC-SA 4.0')}`;
@@ -45,7 +45,7 @@ function station() {
 function next() { if (!S) return; clearInterval(clock); S.i++; if (S.i < S.L.length) station(); else end(); }
 function end() {
   const all = S.L.flatMap(x => x.q.map((q, n) => [x, q, n])), ok = all.filter(([x, q, n]) => x.a[n] === q.answer).length; $('#osP').textContent = $('#osC').textContent = '';
-  for (const [x, q, n] of all) dispatchEvent(new CustomEvent('atlasanswer', { detail: [q.set || q.st.split('-')[0], x.a[n] === q.answer] })); import('./learn.js?v=ui56').then(m => m.progress.ospe(ok, all.length));
+  for (const [x, q, n] of all) dispatchEvent(new CustomEvent('atlasanswer', { detail: [q.set || q.st.split('-')[0], x.a[n] === q.answer] })); import('./learn.js?v=ui57').then(m => m.progress.ospe(ok, all.length));
   $('#osB').innerHTML = `<div class="osE"><h2>${w('os_end', ok, all.length)}</h2><button class="gold" id="osR">${w('again')}</button><h3>${w('os_rev')}</h3>${S.L.map((x, k) => `<article><canvas data-k="${k}"></canvas><div>${x.q.map((q, n) => `<p><b>${esc(q.stem)}</b></p><ul>${x.o[n].map(o => `<li class="${o === q.answer ? 'ok' : o === x.a[n] ? 'bad' : ''}">${esc(q.options[o])}<small>${esc(q.why[o])}</small></li>`).join('')}</ul>`).join('')}</div></article>`).join('')}</div>`;
   $('#osB').scrollTop = 0; $('#osB').onchange = null; const L = S.L; S = null; for (const c of $('#osB').querySelectorAll('canvas')) marked(c, L[c.dataset.k].q[0].im).catch(console.error); $('#osR').onclick = () => start();
 }

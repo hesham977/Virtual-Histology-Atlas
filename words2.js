@@ -1,5 +1,5 @@
 /* Words of the virtual microscope, the learning path, the comparisons and the OSPE stations, in the ten languages of the page */
-import { lang } from './i18n.js?v=ui56';
+import { lang } from './i18n.js?v=ui57';
 const ORDER = ['en', 'fr', 'es', 'pt', 'de', 'ar', 'zh', 'ja', 'ko', 'hi'];
 const W = {
   ws: ['Virtual microscope', 'Microscope virtuel', 'Microscopio virtual', 'Microscópio virtual', 'Virtuelles Mikroskop', 'الميكروسكوب الافتراضي', '虚拟显微镜', 'バーチャル顕微鏡', '가상 현미경', 'आभासी सूक्ष्मदर्शी'],

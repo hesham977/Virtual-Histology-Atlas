@@ -1,6 +1,6 @@
 /* Normal and pathology: each picture of a disease beside the normal tissue of the atlas, with the differences and a test.
    Texts, comparisons and named points: original, written for this atlas (data-patho/). Pictures: open licences, credit under each one. */
-import { t } from './i18n.js?v=ui56';
+import { t } from './i18n.js?v=ui57';
 
 const $ = (s) => document.querySelector(s), VER = 'p1', DIR = 'data-patho/', HV = 'h24', JV = 'ui48', HD = 'data-histo/';
 const esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));

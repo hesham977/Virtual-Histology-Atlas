@@ -1,7 +1,7 @@
 /* Arabic names beside the English ones, and the search: other names, British spelling, abbreviations and Arabic words lead to the same pictures */
-import { lang } from './i18n.js?v=ui56';
+import { lang } from './i18n.js?v=ui57';
 let T = null, REV = null; const key = (s) => s.trim().toLowerCase().replace(/s$/, '');
-export const load = async () => { if (T) return; try { T = await (await fetch('data-learn/terms-ar.json?v=ui56')).json(); dispatchEvent(new Event('atlasterms')); dispatchEvent(new Event('atlaslang')); } catch { /* the English names stay */ } };
+export const load = async () => { if (T) return; try { T = await (await fetch('data-learn/terms-ar.json?v=ui57')).json(); dispatchEvent(new Event('atlasterms')); dispatchEvent(new Event('atlaslang')); } catch { /* the English names stay */ } };
 if (lang() === 'ar') load(); new MutationObserver(() => { if (lang() === 'ar') load(); }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
 /* the Arabic name, or nothing in another language */
 export const ar = (s, a = '', b = '') => { const x = T && lang() === 'ar' && T[key(s)]; return x ? a + x + b : ''; };

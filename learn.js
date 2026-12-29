@@ -1,11 +1,11 @@
 /* Around the pictures: facts of each picture (organ, stain, technique, magnification, species, scale), side-by-side comparison, learning path with objectives,
    progress kept in this browser, student and teaching mode, and the way to the other atlases. Data: data-learn/. Addresses: #path, #compare, #compare=5 */
-import { t, lang } from './i18n.js?v=ui56';
-import { w, fill } from './words2.js?v=ui56';
-import { ar } from './terms.js?v=ui56';
-import { api } from './histo.js?v=ui56';
+import { t, lang } from './i18n.js?v=ui57';
+import { w, fill } from './words2.js?v=ui57';
+import { ar } from './terms.js?v=ui57';
+import { api } from './histo.js?v=ui57';
 
-const $ = (s) => document.querySelector(s), V = 'ui56', KEY = 'histo.progress', JS = {};
+const $ = (s) => document.querySelector(s), V = 'ui57', KEY = 'histo.progress', JS = {};
 const esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const json = (u) => JS[u] ||= fetch(`${u}?v=${V}`).then(r => { if (!r.ok) throw new Error(u); return r.json(); }).catch(e => { delete JS[u]; throw e; });
 const el = (h) => { const d = document.createElement('div'); d.innerHTML = h; return d.firstElementChild; };
@@ -40,7 +40,7 @@ addEventListener('atlas:image', ({ detail: d }) => {
   try { history.replaceState(null, '', `#image=${d.id}.${d.n + 1}`); } catch { /* framed page */ }
   box.insertAdjacentHTML('afterbegin', `<div class="facts">${factRow(facts(d.it, d.k, c.name))}</div>`);
   const r = el(`<div class="acts">${d.it.ws ? `<button data-a="ws">${w('ws_open')}</button>` : ''}<button data-a="cmp">${w('cmp')}</button></div>`); box.firstElementChild.after(r);
-  r.onclick = async (e) => { const a = e.target.dataset.a; if (a === 'ws') { const m = await import('./slides.js?v=ui56'), s = (await m.slides()).find(x => x.id === d.it.ws[0]); m.open(s.id, s.pi.indexOf(d.it.ws[1]), { a: 5, b: 10, c: 20 }[d.it.id.slice(-1)]); } else if (a === 'cmp') pair([d.id, d.n]); };
+  r.onclick = async (e) => { const a = e.target.dataset.a; if (a === 'ws') { const m = await import('./slides.js?v=ui57'), s = (await m.slides()).find(x => x.id === d.it.ws[0]); m.open(s.id, s.pi.indexOf(d.it.ws[1]), { a: 5, b: 10, c: 20 }[d.it.id.slice(-1)]); } else if (a === 'cmp') pair([d.id, d.n]); };
 });
 
 /* ---------------------------------------------------------------- learning path */
@@ -60,8 +60,8 @@ async function goals(id, c, box) {
   const n = el(`<details class="lp" ${innerWidth > 760 && !teaching() ? 'open' : ''}><summary>${w('goals')}<span class="pr">${w('seen', seen, c.n)}${bar(seen, c.n)}</span>${q[1] ? `<span class="pr">${w('right', q[0], q[1])}${bar(q[0], q[1])}</span>` : ''}</summary>
     <div class="lpB"><ol>${D.o.map((o, k) => `<li>${esc(A ? D.a[k] : o)}</li>`).join('')}</ol><dl>${les ? `<dt>${t('lectures')}</dt><dd>${les}</dd>` : ''}${sl || BX.has(id) ? `<dt>${w('ws')}</dt><dd>${sl}${BX.has(id) ? `<a href="#slides=${id}">${w('bx_back')}: ${esc(c.name)}</a>` : ''}</dd>` : ''}${md ? `<dt>${t('m3_btn')}</dt><dd>${md}</dd>` : ''}<dt>${t('h_test')}</dt><dd><button data-q="${D.q}">${t('mode_mcq')}</button><button data-o="${D.q}">${w('os')}</button></dd>${ot ? `<dt>${w('others')}</dt><dd>${ot}</dd>` : ''}</dl></div></details>`);
   box.querySelector('header').after(n);
-  import('./m3d/words-of.js?v=ui56').then(async m => { await m.load(); for (const a of n.querySelectorAll('[data-md]')) a.textContent = m.t(`m_${a.dataset.md}`); }).catch(() => {});
-  n.onclick = (e) => { const b = e.target.closest('button'); if (b?.dataset.q) dispatchEvent(new CustomEvent('atlasquiz', { detail: b.dataset.q })); else if (b?.dataset.o) import('./ospe.js?v=ui56').then(m => m.open(b.dataset.o)); };
+  import('./m3d/words-of.js?v=ui57').then(async m => { await m.load(); for (const a of n.querySelectorAll('[data-md]')) a.textContent = m.t(`m_${a.dataset.md}`); }).catch(() => {});
+  n.onclick = (e) => { const b = e.target.closest('button'); if (b?.dataset.q) dispatchEvent(new CustomEvent('atlasquiz', { detail: b.dataset.q })); else if (b?.dataset.o) import('./ospe.js?v=ui57').then(m => m.open(b.dataset.o)); };
 }
 addEventListener('atlas:home', ({ detail: { box } }) => {
   try { if (/^#(image|chapter)=/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search); } catch { /* framed page */ }

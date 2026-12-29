@@ -166,7 +166,8 @@ em{font-style:normal;font-family:Tahoma,Arial,sans-serif;opacity:.82} #hNav em,.
 @media (max-height:480px) and (orientation:landscape){ #wsView{grid-template:auto minmax(0,1fr)/minmax(0,1fr) 34%;padding:4px;gap:4px} #wsCard{width:auto} .vb{flex-wrap:nowrap;overflow-x:auto} }
 .wsP,.wsP.on,.wsP:hover{background:none!important;transform:none;color:#fff} .wsP.on{box-shadow:0 0 0 2px #14181f,inset 0 0 0 2px #14181f}
 @media (min-width:1381px) and (max-width:1700px){ .top3d{gap:5px} .top3d button.b3d{gap:6px;padding:0 9px 0 5px;font-size:13px} .top3d button.b3d svg{width:25px;height:25px} .top3d button.b3d i{font-size:10.5px} }
-@media (min-width:761px) and (max-width:1380px){ .top3d button.b3d i{display:none} }
+/* laptop screens: the count stands under the name, so nine buttons fit in one row and no count is lost */
+@media (min-width:761px) and (max-width:1380px){ .top3d button.b3d:has(i){display:inline-grid;grid-template-columns:auto auto;grid-template-rows:auto auto;column-gap:6px;row-gap:0;align-content:center;justify-content:center;align-items:center} .top3d button.b3d:has(i) svg{grid-row:1/3} .top3d button.b3d:has(i) span{line-height:1.15;align-self:end} .top3d button.b3d i{display:block;font-size:10.5px;line-height:1.1;align-self:start;text-align:start} }
 
 #wsCard h2 small{display:block;font-size:13px;font-weight:500;color:var(--mut,#a9adb5)} .facts i{margin-inline-end:6px} #wsMag{direction:ltr}
 @media(max-width:760px){#modes .b3d span,.b3d span{overflow-wrap:normal;word-break:keep-all;hyphens:none} html[lang=ar] .b3d span{font-size:10.5px;letter-spacing:0}}

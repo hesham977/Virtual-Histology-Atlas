@@ -1,11 +1,11 @@
 /* Slide box: every whole slide of the virtual microscope in one place. 43 human slides (GTEx) open in our own viewer (slides.js). The slides of the
    University of Michigan (CC BY-NC-SA 4.0) are shown live from its server, in its own viewer inside a frame; nothing of them is stored here but a small preview.
    Addresses: #slides, #slides=organs_eye, #slide=m150 */
-import { w, fill } from './words2.js?v=ui56';
-import { ar } from './terms.js?v=ui56';
-import { lang } from './i18n.js?v=ui56';
-import * as own from './slides.js?v=ui56';
-const $ = (s) => document.querySelector(s), A = () => lang() === 'ar', V = 'ui56', esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+import { w, fill } from './words2.js?v=ui57';
+import { ar } from './terms.js?v=ui57';
+import { lang } from './i18n.js?v=ui57';
+import * as own from './slides.js?v=ui57';
+const $ = (s) => document.querySelector(s), A = () => lang() === 'ar', V = 'ui57', esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const ORD = ['cells_structures', 'tissues_epithelium', 'tissues_connective', 'tissues_muscle', 'tissues_nervous', 'organs_cardiovascular', 'organs_lymphoid', 'organs_skin', 'organs_respiratory', 'organs_digestive', 'organs_urinary', 'organs_endocrine', 'organs_reproductive', 'organs_eye', 'organs_ear'];
 let ALL = null, base = '', cur = null, flt = 'all', q = '', chap = '';
 export async function load() {
