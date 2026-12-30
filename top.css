@@ -1,0 +1,135 @@
+/* Shared top bar of the four atlases (same file in each site). (c) Prof. Hesham N. Mustafa
+   One order everywhere: panel, name, the four atlases, search, tools, theme, sign-in, language; then the sections of the atlas. */
+:root{--a1:#ef7b6c;--a2:#c23b34;--a3:#7d1f1c}
+:root[data-atlas=histology]{--a1:#dd86cf;--a2:#a63c93;--a3:#5f1c56}
+:root[data-atlas=embryology]{--a1:#6fd3a8;--a2:#17795a;--a3:#0b4433}
+:root[data-atlas=radiology]{--a1:#7fb2f7;--a2:#2b63c6;--a3:#143a80}
+#top.tb{padding:10px 16px 8px;gap:9px 10px;align-items:center;flex-wrap:wrap;height:auto}
+#top.tb::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(60% 150% at 12% 0,color-mix(in srgb,var(--a2) 34%,transparent),transparent 70%),linear-gradient(180deg,#201f27f5,#17171df2);
+  border-bottom:1px solid color-mix(in srgb,var(--a1) 42%,transparent);box-shadow:0 8px 24px rgba(0,0,0,.28)}
+:root[data-theme=light] #top.tb::before{background:radial-gradient(60% 150% at 12% 0,color-mix(in srgb,var(--a1) 30%,transparent),transparent 70%),linear-gradient(180deg,#fffdfafa,#faf6f0f7);box-shadow:0 6px 18px rgba(30,40,60,.12)}
+#top.tb>*{margin:0;order:0;flex:none}
+/* round and pill buttons */
+#top.tb :is(button.icon,button.pill,a.pill,.search,#langBtn,#signBtn){height:40px;border-radius:14px;border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.06);box-shadow:none;color:#e9ecf3;font-size:14px;transform:none}
+#top.tb button.icon{width:40px}
+#top.tb :is(button.icon,button.pill,a.pill):hover{background:rgba(255,255,255,.13);filter:none}
+:root[data-theme=light] #top.tb :is(button.icon,button.pill,a.pill,.search,#langBtn){background:#fff;border-color:#d5d9e3;color:#2a2f3a}
+:root[data-theme=light] #top.tb :is(button.icon,button.pill,a.pill):hover{background:#eef1f7}
+#top.tb a.pill.offl{width:40px;padding:0;justify-content:center;color:#f0cd8f} #top.tb a.pill.offl span{display:none}
+:root[data-theme=light] #top.tb a.pill.offl{color:#8a5a00}
+/* name */
+#top.tb .brand{display:flex;gap:11px;margin-inline-end:8px}
+#top.tb .logo{width:42px;height:42px;border-radius:13px;border:0;background:linear-gradient(145deg,var(--a1),var(--a2) 55%,var(--a3));box-shadow:0 6px 16px color-mix(in srgb,var(--a2) 45%,transparent),inset 0 1px 0 rgba(255,255,255,.35)}
+#top.tb .logo svg{width:27px;height:27px;stroke:#fff;fill:none;stroke-width:1.8} #top.tb .logo svg .f{fill:#fff}
+#top.tb .bt b{font-size:16px;line-height:1.2;font-weight:750;letter-spacing:-.1px;color:#fff}
+#top.tb .bt span{font-size:14px!important;line-height:1.3;font-weight:700;letter-spacing:0;color:#ffd488!important;text-shadow:none}
+:root[data-theme=light] #top.tb .bt b{color:#171b26} :root[data-theme=light] #top.tb .bt span{color:#80540a!important}
+/* the four atlases */
+#top.tb .seg{padding:4px;gap:3px;border-radius:16px;border:1px solid rgba(255,255,255,.12);background:rgba(0,0,0,.24);box-shadow:none;backdrop-filter:none}
+:root[data-theme=light] #top.tb .seg{background:#eceff5;border-color:#d5d9e3}
+#top.tb .seg :is(a.tab,button){height:32px;min-height:0;padding:0 13px;border-radius:12px;border:0;font-size:14px;font-weight:650;color:#c6ccd8;display:inline-flex;align-items:center;justify-content:center;gap:7px;box-shadow:none;transform:none;background:none}
+:root[data-theme=light] #top.tb .seg :is(a.tab,button){color:#434a58}
+#top.tb .seg :is(a.tab,button):hover{color:#fff;background:rgba(255,255,255,.09)} :root[data-theme=light] #top.tb .seg :is(a.tab,button):hover{color:#171b26;background:#fff}
+#top.tb a.tab svg{width:17px;height:17px;stroke:var(--t1);stroke-width:2} #top.tb a.tab svg .f{fill:var(--t1);stroke:none}
+#top.tb a.tab{--t1:#f28d80;--t2:#c23b34;--t3:#992a25} #top.tb a.tab.his{--t1:#e39ad7;--t2:#a63c93;--t3:#7d2a6f} #top.tb a.tab.emb{--t1:#7ad9b0;--t2:#17795a;--t3:#0e5c43} #top.tb a.tab.rdl{--t1:#8dbbf9;--t2:#2b63c6;--t3:#1d4a9b}
+:root[data-theme=light] #top.tb a.tab:not(.on){--t1:var(--t2)} 
+:root[data-theme=light] #top.tb a.tab:not(.on) svg{stroke:var(--t2)} :root[data-theme=light] #top.tb a.tab:not(.on) svg .f{fill:var(--t2)}
+#top.tb .seg a.tab.on,:root[data-theme=light] #top.tb .seg a.tab.on{color:#fff;background:linear-gradient(180deg,var(--t2),var(--t3));box-shadow:0 4px 12px color-mix(in srgb,var(--t2) 45%,transparent),inset 0 1px 0 rgba(255,255,255,.25)}
+#top.tb a.tab.on svg{stroke:#fff} #top.tb a.tab.on svg .f{fill:#fff}
+#top.tb #bodySeg button.on{color:#fff;background:linear-gradient(180deg,#3d6fd0,#27509f)} #top.tb #bodySeg button[data-b=female].on{background:linear-gradient(180deg,#c9447f,#982c5c)}
+/* search: a field in the anatomy atlas, a button that opens the search of the other atlases */
+#top.tb .search{flex:1 1 150px;min-width:110px;max-width:420px;margin-inline:auto 0;padding:0 13px;gap:8px}
+#top.tb button.search{display:flex;align-items:center;justify-content:flex-start;font-weight:500;cursor:pointer;width:auto}
+#top.tb button.search span{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;text-align:start;white-space:nowrap;color:#b4bbc8} :root[data-theme=light] #top.tb button.search span{color:#596071}
+#top.tb button.search kbd{font:600 11px/1 inherit;font-size:11px;padding:4px 6px;border-radius:6px;border:1px solid currentColor;opacity:.6}
+#top.tb .search #q{font-size:14px;min-width:0}
+/* sign in */
+#top.tb #signBtn,:root[data-theme=light] #top.tb .acct #signBtn:not(.in){padding:0 17px;border:0;font-weight:750;color:#2a1d07;background:linear-gradient(180deg,#f8dfa8,#e2b765);box-shadow:0 4px 14px rgba(226,183,101,.28)}
+#top.tb #signBtn:hover{background:linear-gradient(180deg,#fde8b9,#ebc277)}
+#top.tb #signBtn.in{width:40px;padding:0;background:none;box-shadow:none} #top.tb #signBtn .av{width:38px;height:38px;color:#fff;font-size:16px;background:linear-gradient(145deg,var(--a1),var(--a2));box-shadow:0 0 0 2px #f3d79f}
+#top.tb .acct,#top.tb .lang{position:relative} #top.tb #langBtn{padding:0 9px;display:flex;align-items:center;gap:5px}
+#top.tb #langMenu{z-index:40}
+/* the sections of the atlas */
+#top.tb .top3d{order:10;flex:1 1 100%;display:flex;flex-wrap:nowrap;gap:7px;margin:0;min-width:0}
+#top.tb button.b3d{--j1:#f3cf8a;--j2:#b07a24;--j3:#7c5210;position:relative;flex:1 1 auto;min-width:0;height:46px;padding:0 10px 0 7px;gap:0 9px;display:inline-grid;grid-template-columns:auto auto;align-content:center;justify-content:center;align-items:center;border-radius:16px;letter-spacing:0;
+  font-size:14px;font-weight:650;color:#f1f3f8;text-shadow:none;transform:none;border:1px solid color-mix(in srgb,var(--j1) 30%,transparent);background:linear-gradient(180deg,color-mix(in srgb,var(--j2) 34%,#24242d),color-mix(in srgb,var(--j2) 20%,#1b1b22));box-shadow:none;transition:background .15s,border-color .15s,box-shadow .15s}
+[dir=rtl] #top.tb button.b3d{padding:0 7px 0 10px}
+#top.tb button.b3d::before{content:none}
+#top.tb button.b3d svg{grid-row:1/3;width:31px;height:31px;padding:6px;border-radius:11px;stroke:#fff;stroke-width:1.9;background:linear-gradient(145deg,var(--j1) -20%,var(--j2) 55%,var(--j3));box-shadow:inset 0 1px 0 rgba(255,255,255,.3);filter:none;display:block}
+#top.tb button.b3d span{grid-row:1/3;align-self:center;line-height:1.12;white-space:nowrap;text-align:start}
+#top.tb button.b3d:not(#goHome):has(i:not(:empty)) span{grid-row:1;align-self:end}
+#top.tb button.b3d i{grid-column:2;grid-row:2;position:static;display:block;align-self:start;font-size:11.5px;line-height:1.25;font-weight:700;text-align:start;color:var(--j1);opacity:1} #top.tb button.b3d i:empty,#top.tb #goHome i{display:none}
+#top.tb button.b3d:hover{border-color:var(--j1);background:linear-gradient(180deg,color-mix(in srgb,var(--j2) 58%,#24242d),color-mix(in srgb,var(--j2) 38%,#1b1b22))}
+#top.tb button.b3d.on,:root[data-theme=light] #top.tb button.b3d.on{color:#fff;border-color:color-mix(in srgb,var(--j1) 75%,#fff);background:linear-gradient(180deg,var(--j2),var(--j3));box-shadow:0 5px 16px color-mix(in srgb,var(--j2) 45%,transparent),inset 0 1px 0 rgba(255,255,255,.28)}
+#top.tb button.b3d.on svg{background:rgba(255,255,255,.2)} #top.tb button.b3d.on i,:root[data-theme=light] #top.tb button.b3d.on i{color:#fff}
+:root[data-theme=light] #top.tb button.b3d:not(.on){color:#20242e;border-color:color-mix(in srgb,var(--j2) 32%,transparent);background:linear-gradient(180deg,color-mix(in srgb,var(--j1) 16%,#fff),color-mix(in srgb,var(--j1) 30%,#fff))}
+:root[data-theme=light] #top.tb button.b3d:not(.on):hover{background:color-mix(in srgb,var(--j1) 46%,#fff)} :root[data-theme=light] #top.tb button.b3d:not(.on) i{color:var(--j3)}
+/* one colour for one kind of section, in every atlas */
+#top.tb button.b3d.emr{--j1:#86dcae;--j2:#23805a;--j3:#125239} #top.tb button.b3d.gar{--j1:#f4a3bb;--j2:#b43f6b;--j3:#7c2546} #top.tb button.b3d.sap{--j1:#9dbdf6;--j2:#3763bd;--j3:#223f82}
+#top.tb button.b3d.ame{--j1:#cbb2f4;--j2:#7450b8;--j3:#4c327f} #top.tb button.b3d.tea{--j1:#8adbe0;--j2:#22808c;--j3:#125560} #top.tb button.b3d.cop{--j1:#f7b893;--j2:#b75a30;--j3:#7f3a1b}
+#top.tb button.b3d.oli{--j1:#cfdc86;--j2:#6d7c22;--j3:#485312} #top.tb button.b3d.ind{--j1:#b3b8fa;--j2:#5158bd;--j3:#343a85}
+#top.tb :is(button,a,input):focus-visible{outline:2px solid #ffd488;outline-offset:2px} :root[data-theme=light] #top.tb :is(button,a,input):focus-visible{outline-color:#80540a}
+
+/* sign-in window */
+#authDlg .card{background:linear-gradient(180deg,color-mix(in srgb,var(--a2) 16%,#1c1d25),#1a1b23 45%);border:1px solid rgba(255,255,255,.14);border-radius:26px;padding:26px 28px;color:#eef0f5} :root[data-theme=light] #authDlg .card{background:linear-gradient(180deg,color-mix(in srgb,var(--a1) 14%,#fffdfa),#fffdfa 45%);color:#1d1b20;border-color:#e2dcd4}
+#authDlg .au4{display:flex;gap:8px;margin:0 0 14px} #authDlg .au4 span{width:38px;height:38px;border-radius:13px;display:grid;place-items:center} #authDlg .au4 svg{width:23px;height:23px;stroke:#fff;fill:none;stroke-width:1.9} #authDlg .au4 svg .f{fill:#fff}
+#authDlg .ana{background:linear-gradient(145deg,#ef7b6c,#c23b34)} #authDlg .his{background:linear-gradient(145deg,#dd86cf,#a63c93)} #authDlg .emb{background:linear-gradient(145deg,#5cc598,#17795a)} #authDlg .rdl{background:linear-gradient(145deg,#7fb2f7,#2b63c6)}
+#authDlg h2{margin:0 0 6px;font-size:25px;line-height:1.25;letter-spacing:-.2px} #authDlg .au1{margin:0 0 16px;font-size:13.5px;line-height:1.45;color:#b8bfcc} :root[data-theme=light] #authDlg .au1{color:#4d5462}
+#authDlg .gwide{height:46px;background:#fff;color:#1f2430;border:1px solid #d5d9e3;box-shadow:none;font-size:15px} #authDlg .gwide:hover{background:#f1f4fa;filter:none}
+#authDlg #auForm input::placeholder{color:#949cab;opacity:1} :root[data-theme=light] #authDlg #auForm input{background:#fff;border-color:#c3c9d6;box-shadow:none} :root[data-theme=light] #authDlg #auForm input::placeholder{color:#666e7d}
+#authDlg #auGo{border:0;box-shadow:0 4px 14px rgba(226,183,101,.28);background:linear-gradient(180deg,#f8dfa8,#e2b765);color:#2a1d07} #authDlg .aul{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap} #authDlg .link{color:#c6ccd8} :root[data-theme=light] #authDlg .link{color:#434a58} #authDlg .hint{color:#a3abb9} :root[data-theme=light] #authDlg .hint{color:#596071}
+#userMenu[hidden],#authDlg[hidden]{display:none!important}
+
+/* narrower computers */
+@media (min-width:761px) and (max-width:1700px){
+  #top.tb .many button.b3d{font-size:13px;padding:0 7px 0 5px;gap:0 6px} [dir=rtl] #top.tb .many button.b3d{padding:0 5px 0 7px} #top.tb .many button.b3d svg{width:26px;height:26px;padding:5px;border-radius:8px} #top.tb .many{gap:5px}
+  #top.tb .many button.b3d span{white-space:normal}
+}
+@media (min-width:761px) and (max-width:1480px){
+  #top.tb{padding:8px 12px 7px;gap:8px 7px} #top.tb .seg :is(a.tab,button){padding:0 10px;font-size:13.5px} #top.tb .seg a.tab svg{display:none} #top.tb .search kbd{display:none} #top.tb .brand{margin-inline-end:2px}
+  #top.tb button.b3d{font-size:13px;padding:0 7px 0 6px;gap:0 7px} #top.tb button.b3d svg{width:27px;height:27px;padding:5px} #top.tb .top3d{gap:6px} #top.tb button.b3d span{white-space:normal}
+  #top.tb .many button.b3d{font-size:11.8px} #top.tb .many button.b3d span{hyphens:auto} #top.tb .many button.b3d svg{width:23px;height:23px;padding:4px}
+}
+@media (min-width:761px) and (max-width:1200px){
+  #top.tb .brand{margin-inline-end:auto} #top.tb .tabs{order:5} #top.tb .search{order:6;max-width:none;margin:0} #top.tb #bodySeg{order:7} #top.tb .seg :is(a.tab,button){height:30px} 
+  #top.tb::after{content:"";order:4;flex:1 1 100%;height:0;margin-top:-8px}
+}
+@media (min-width:761px) and (max-width:1100px) and (min-height:481px){
+  #top.tb .top3d{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))} #top.tb .top3d.many{grid-template-columns:repeat(30,minmax(0,1fr))} #top.tb .top3d.nine{grid-template-columns:repeat(9,minmax(0,1fr))}
+  #top.tb .top3d button.b3d:nth-child(n){grid-column:auto;height:42px;font-size:12px;padding:0 4px} #top.tb .top3d.many button.b3d:nth-child(n){grid-column:span 5} #top.tb .top3d.many button.b3d:nth-child(n+7){grid-column:span 6} #top.tb button.b3d i:nth-child(n){display:none} #top.tb .top3d button.b3d span:nth-child(n){grid-row:1/3!important;align-self:center!important;line-height:1.1}
+  #top.tb .top3d.nine button.b3d:nth-child(n){display:flex;flex-direction:column;gap:3px;height:52px;font-size:11.5px} #top.tb .top3d.nine button.b3d svg{width:21px;height:21px;padding:4px;border-radius:7px} #top.tb .top3d.nine button.b3d span{align-self:center;text-align:center;line-height:1.02;max-width:100%;hyphens:auto;overflow-wrap:anywhere}
+}
+/* phones, upright */
+@media (max-width:760px){
+  #top.tb{padding:7px 8px 7px;gap:6px}
+  #top.tb :is(button.icon,button.pill,a.pill,#langBtn,#signBtn,.search){height:36px;border-radius:11px} #top.tb button.icon,#top.tb a.pill.offl{width:36px} #top.tb #signBtn{padding:0 11px;font-size:13px} #top.tb #signBtn.in{width:36px;padding:0} #top.tb #signBtn .av{width:34px;height:34px}
+  #top.tb .brand{display:flex!important;flex:1 1 auto;min-width:0;margin:0;gap:8px;order:-2} #top.tb .brand .logo{display:grid;width:36px;height:36px;border-radius:11px} #top.tb .brand .bt{display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:center;order:0;flex:0 1 auto;min-width:0;gap:0} #top.tb .bt b{font-size:14px;white-space:nowrap} #top.tb .bt span{font-size:12.5px!important}
+  #top.tb #menuBtn{order:-3} #top.tb .lang{order:-1} #top.tb #langBtn .chev{display:none}
+  #top.tb::after{content:none}
+  #top.tb .tabs{order:1;flex:1 1 100%;display:flex} #top.tb .seg{padding:3px} #top.tb .seg a.tab{flex:1 1 auto;height:32px;padding:0 4px;font-size:12.5px} #top.tb .seg a.tab svg{display:none}
+  #top.tb .search{order:2;flex:1 1 56px;min-width:0;max-width:none;margin:0;padding:0 10px} #top.tb .search kbd{display:none} #top.tb #bodySeg{order:3} #top.tb #bodySeg button{height:28px;padding:0 8px;font-size:12.5px}
+  #top.tb>:is(#dispBtn,#offBtn,.acct,#modeBtn){order:4;margin:0} #top.tb>#themeBtn{order:-1;margin:0} #top.tb #modeBtn{padding:0;width:36px;justify-content:center} #top.tb #modeBtn span{display:none}
+  #top.tb .top3d{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px} #top.tb .top3d.nine{grid-template-columns:repeat(20,minmax(0,1fr))} #top.tb .top3d.many{grid-template-columns:repeat(12,minmax(0,1fr))}
+  #top.tb .top3d button.b3d:nth-child(n){grid-column:auto;height:36px;padding:0 5px;gap:0 6px;font-size:12px;border-radius:10px} #top.tb .top3d button.b3d svg{display:block;width:22px;height:22px;padding:4px;border-radius:7px}
+  #top.tb .top3d button.b3d span{grid-row:1/3!important;align-self:center!important;white-space:normal;line-height:1.08;overflow-wrap:normal;word-break:normal;hyphens:auto} #top.tb .top3d button.b3d i{display:none!important}
+  /* many sections: the icon above its name */
+  #top.tb .top3d:is(.nine,.many) button.b3d:nth-child(n){grid-column:span 4;height:50px;padding:0 2px;font-size:10.6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px} #top.tb .top3d.nine button.b3d:nth-child(n+6){grid-column:span 5} #top.tb .top3d.many button.b3d:nth-child(n){grid-column:span 3} #top.tb .top3d.many button.b3d:nth-child(n+9){grid-column:span 4}
+  #top.tb .top3d:is(.nine,.many) button.b3d svg{flex:none;width:21px;height:21px} #top.tb .top3d:is(.nine,.many) button.b3d span{flex:none;align-self:center!important;text-align:center;max-width:100%;line-height:1.02}
+}
+@media (max-width:520px){ #top.tb a.pill.offl{display:none} }
+@media (max-width:380px){ #top.tb .top3d button.b3d:nth-child(n){font-size:11px;padding:0 3px;gap:0 4px} #top.tb .top3d:is(.nine,.many) button.b3d:nth-child(n){font-size:9.6px;padding:0 1px} #top.tb .seg a.tab{font-size:11.5px;padding:0 2px} #top.tb .bt b{font-size:13px} #top.tb .bt span{font-size:11.5px!important} #top.tb #signBtn{padding:0 8px;font-size:12px} #top.tb #bodySeg button{padding:0 6px;font-size:12px} }
+/* phones, on their side */
+@media (max-height:480px) and (orientation:landscape){
+  #top.tb{padding:4px 8px 4px;gap:4px 6px;flex-wrap:wrap} #top.tb::after{content:none}
+  #top.tb :is(button.icon,button.pill,a.pill,button.search,#langBtn,#signBtn){height:30px;border-radius:10px} #top.tb #langBtn .chev{display:none} #top.tb>#themeBtn{order:0} #top.tb button.icon{width:30px} #top.tb a.pill.offl{display:none} #top.tb #signBtn{padding:0 9px;font-size:12px} #top.tb #signBtn.in{width:30px;padding:0} #top.tb #signBtn .av{width:28px;height:28px;font-size:13px}
+  #top.tb div.search{display:none} #top.tb button.search{flex:none;width:30px;height:30px;min-width:0;padding:0;justify-content:center;border-radius:9px;margin:0} #top.tb button.search :is(span,kbd){display:none} #top.tb .brand{order:0;flex:none;margin:0} #top.tb .brand .logo{width:30px;height:30px} #top.tb .brand .bt{display:none!important} #top.tb .lang,#top.tb .acct,#top.tb>*{order:0} #top.tb #menuBtn{order:-3}
+  #top.tb .tabs{order:0;flex:1 1 auto;display:flex} #top.tb .seg{padding:2px} #top.tb .seg :is(a.tab,button){height:25px;padding:0 6px;font-size:12px;flex:1 1 auto} #top.tb .seg a.tab svg{display:none}
+  #top.tb .top3d,#top.tb .top3d:is(.nine,.many){order:10;display:flex;flex-wrap:nowrap;gap:4px;overflow-x:auto;scrollbar-width:none} #top.tb .top3d button.b3d:nth-child(n),#top.tb .top3d:is(.nine,.many) button.b3d:nth-child(n){flex:1 0 auto;flex-direction:row;height:28px;padding:0 6px;font-size:10.8px;border-radius:9px} #top.tb .top3d button.b3d svg{display:none!important} #top.tb .top3d button.b3d span,#top.tb .top3d:is(.nine,.many) button.b3d span{white-space:nowrap;grid-row:1/3!important;align-self:center!important} #top.tb .top3d button.b3d i{display:none!important}
+}
+@media (max-height:480px) and (max-width:740px) and (orientation:landscape){ #top.tb .brand{display:none!important} #top.tb{gap:4px} #top.tb .tabs{order:-2} #top.tb .seg :is(a.tab,button){padding:0 4px;font-size:11.3px} #top.tb #signBtn{padding:0 7px;font-size:11.5px} #top.tb #langBtn{padding:0 6px} }
+@media (prefers-reduced-motion:reduce){ #top.tb *{transition:none!important} }
+/* views that need the whole screen hide the sections */
+:root[data-atlas=histology] body.teach #top.tb .top3d{display:none!important}
+@media (max-width:760px){ :root[data-atlas=embryology] body:is(:has(#e3d:not([hidden])),:has(#anim:not([hidden]))) #top.tb .top3d{display:none!important} }
+@media (max-height:480px) and (orientation:landscape){ body:is(.brainView,:has(#hViewer:not([hidden])),:has(#e3d:not([hidden])),:has(#anim:not([hidden]))) #top.tb .top3d{display:none!important} }
