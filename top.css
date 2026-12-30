@@ -81,6 +81,77 @@
 #authDlg #auGo{border:0;box-shadow:0 4px 14px rgba(226,183,101,.28);background:linear-gradient(180deg,#f8dfa8,#e2b765);color:#2a1d07} #authDlg .aul{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap} #authDlg .link{color:#c6ccd8} :root[data-theme=light] #authDlg .link{color:#434a58} #authDlg .hint{color:#a3abb9} :root[data-theme=light] #authDlg .hint{color:#596071}
 #userMenu[hidden],#authDlg[hidden]{display:none!important}
 
+/* raised 3D buttons: light on the upper edge, a solid darker side below, a soft shadow; a press pushes the button down */
+#top.tb{--k:4px} #top.tb :is(button.b3d,a.tab,#bodySeg button,button.icon,button.pill,a.pill,#langBtn,#signBtn),#authDlg :is(#auGo,.gwide){transition:transform .1s,box-shadow .1s,background .15s,filter .15s}
+#top.tb button.b3d,:root[data-theme=light] #top.tb button.b3d:not(.on){border:0;box-shadow:inset 0 1.5px 0 rgba(255,255,255,.34),inset 0 -1px 0 rgba(0,0,0,.18),0 var(--k) 0 var(--e),0 calc(var(--k) + 1px) 0 rgba(0,0,0,.55),0 calc(var(--k) + 5px) 10px rgba(0,0,0,.45)}
+#top.tb button.b3d{--e:color-mix(in srgb,var(--j3) 74%,#000);background:linear-gradient(180deg,color-mix(in srgb,var(--j2) 80%,#77778a) 0,color-mix(in srgb,var(--j2) 72%,#24242d) 46%,color-mix(in srgb,var(--j2) 62%,#1b1b22) 100%)}
+#top.tb button.b3d:hover{background:linear-gradient(180deg,color-mix(in srgb,var(--j2) 82%,#a0a0b4) 0,color-mix(in srgb,var(--j2) 90%,#24242d) 50%,color-mix(in srgb,var(--j2) 78%,#1b1b22) 100%)}
+:root[data-theme=light] #top.tb button.b3d:not(.on){--e:color-mix(in srgb,var(--j2) 58%,#d9d3cb);background:linear-gradient(180deg,#fff 0,color-mix(in srgb,var(--j1) 26%,#fff) 46%,color-mix(in srgb,var(--j1) 52%,#fff) 100%);box-shadow:inset 0 1.5px 0 #fff,inset 0 0 0 1px color-mix(in srgb,var(--j2) 22%,transparent),0 var(--k) 0 var(--e),0 calc(var(--k) + 4px) 9px rgba(50,40,30,.22)}
+:root[data-theme=light] #top.tb button.b3d:not(.on):hover{background:linear-gradient(180deg,#fff 0,color-mix(in srgb,var(--j1) 44%,#fff) 46%,color-mix(in srgb,var(--j1) 72%,#fff) 100%)}
+#top.tb button.b3d.on,:root[data-theme=light] #top.tb button.b3d.on{--e:color-mix(in srgb,var(--j3) 78%,#000);border:0;background:linear-gradient(180deg,color-mix(in srgb,var(--j2) 82%,#fff) 0,var(--j2) 42%,var(--j3) 100%);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.55),inset 0 0 0 1.5px color-mix(in srgb,var(--j1) 80%,transparent),0 var(--k) 0 var(--e),0 calc(var(--k) + 5px) 16px color-mix(in srgb,var(--j2) 55%,transparent)}
+#top.tb button.b3d svg{box-shadow:inset 0 1px 0 rgba(255,255,255,.5),inset 0 -1.5px 0 rgba(0,0,0,.25),0 2px 4px rgba(0,0,0,.35)}
+#top.tb button.b3d i{color:color-mix(in srgb,var(--j1) 78%,#fff)}
+/* small buttons */
+#top.tb :is(button.icon,button.pill,a.pill,#langBtn),#top.tb .seg :is(a.tab,button){border:0;background:linear-gradient(180deg,#6d6d7a 0,#4c4c58 48%,#3d3d48 100%);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.36),inset 0 -1px 0 rgba(0,0,0,.2),0 var(--k) 0 #23232b,0 calc(var(--k) + 1px) 0 rgba(0,0,0,.6),0 calc(var(--k) + 4px) 8px rgba(0,0,0,.4)}
+#top.tb :is(button.icon,button.pill,a.pill,#langBtn):hover,#top.tb .seg :is(a.tab,button):not(.on):hover{background:linear-gradient(180deg,#80808e 0,#5b5b68 48%,#494955 100%)}
+:root[data-theme=light] #top.tb :is(button.icon,button.pill,a.pill,#langBtn),:root[data-theme=light] #top.tb .seg :is(a.tab,button):not(.on){border:0;background:linear-gradient(180deg,#fff 0,#f7f4f0 48%,#e8e3dc 100%);box-shadow:inset 0 1.5px 0 #fff,inset 0 0 0 1px rgba(80,65,45,.12),0 var(--k) 0 #bdb4a8,0 calc(var(--k) + 3px) 8px rgba(50,40,30,.18)}
+:root[data-theme=light] #top.tb :is(button.icon,button.pill,a.pill,#langBtn):hover,:root[data-theme=light] #top.tb .seg :is(a.tab,button):not(.on):hover{background:linear-gradient(180deg,#fff 0,#fffdfa 48%,#f3eee7 100%)}
+#top.tb .seg,:root[data-theme=light] #top.tb .seg{--k:3.5px;border:0;background:none;padding:0;gap:6px} #top.tb .seg :is(a.tab,button){height:38px;color:#e3e6ee}
+#top.tb .seg a.tab.on,:root[data-theme=light] #top.tb .seg a.tab.on{background:linear-gradient(180deg,color-mix(in srgb,var(--t2) 80%,#fff) 0,var(--t2) 45%,var(--t3) 100%);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.5),0 var(--k) 0 color-mix(in srgb,var(--t3) 62%,#000),0 calc(var(--k) + 4px) 13px color-mix(in srgb,var(--t2) 55%,transparent)}
+#top.tb #bodySeg button.on,:root[data-theme=light] #top.tb #bodySeg button.on{color:#fff;background:linear-gradient(180deg,#7093dd 0,#3a69c4 45%,#254b97 100%);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.5),0 var(--k) 0 #14295a,0 calc(var(--k) + 4px) 12px rgba(58,105,196,.45)} #top.tb #bodySeg button[data-b=female].on,:root[data-theme=light] #top.tb #bodySeg button[data-b=female].on{background:linear-gradient(180deg,#dd7ba6 0,#bd3f75 45%,#8f2a56 100%);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.5),0 var(--k) 0 #561431,0 calc(var(--k) + 4px) 12px rgba(189,63,117,.45)}
+#top.tb #signBtn:not(.in),:root[data-theme=light] #top.tb .acct #signBtn:not(.in),#authDlg #auGo{border:0;color:#2a1d07;background:linear-gradient(180deg,#fff0cc 0,#f0cd86 45%,#d7a549 100%);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.85),0 4px 0 #916722,0 5px 0 rgba(0,0,0,.4),0 9px 15px rgba(226,183,101,.34)}
+#top.tb #signBtn:not(.in):hover,#authDlg #auGo:hover{background:linear-gradient(180deg,#fff7e1 0,#f7dba0 45%,#e2b45c 100%);filter:none}
+#authDlg .gwide{border:0;background:linear-gradient(180deg,#fff 0,#f7f7fa 48%,#e3e5ec 100%);box-shadow:inset 0 1.5px 0 #fff,inset 0 0 0 1px rgba(40,45,60,.1),0 4px 0 #9a9eab,0 9px 15px rgba(0,0,0,.25)} #authDlg .gwide:hover{background:linear-gradient(180deg,#fff 0,#fff 48%,#eef0f5 100%)}
+#top.tb .logo,#authDlg .au4 span{box-shadow:inset 0 1.5px 0 rgba(255,255,255,.55),inset 0 -2px 0 rgba(0,0,0,.2),0 3px 8px rgba(0,0,0,.35)}
+/* the search is a field to write in, so it is sunk, not raised */
+#top.tb .search,:root[data-theme=light] #top.tb .search{box-shadow:inset 0 2px 5px rgba(0,0,0,.28);background:rgba(0,0,0,.24)} :root[data-theme=light] #top.tb .search{background:#fff;box-shadow:inset 0 2px 4px rgba(50,40,30,.14)}
+/* pressed */
+#top.tb :is(button.b3d,button.b3d.on,button.icon,button.pill,a.pill,#langBtn,#signBtn):active:active,#top.tb .seg :is(a.tab,button):active:active,#authDlg :is(#auGo,.gwide):active:active{transform:translateY(3px);box-shadow:inset 0 2px 5px rgba(0,0,0,.4),0 0 0 transparent!important}
+#top.tb .top3d{padding-bottom:4px}
+#top.tb .search #q:focus-visible,:root[data-theme=light] #top.tb .search #q:focus-visible{outline:0}
+/* buttons inside the pages that were flat */
+:is(#plBar>button,#e3dStages>button,#e3dBar .seg>button,#viewSeg>button,.lk>button,#lesMenu section>div>button,#bxF>button,#bxB .bxG>button,.k4,#moreMenu>button,button.x){border:0;background:linear-gradient(180deg,#5f5f6b 0,#41414c 48%,#34343d 100%);color:#eef0f5;box-shadow:inset 0 1.5px 0 rgba(255,255,255,.32),0 3px 0 #1e1e25,0 4px 0 rgba(0,0,0,.55),0 7px 9px rgba(0,0,0,.35);transition:transform .1s,box-shadow .1s,filter .15s}
+:is(#lesMenu section>div>button,#bxB .bxG>button,.k4,#moreMenu>button){background:linear-gradient(180deg,#3f3f49 0,#30303a 48%,#292931 100%)} :is(#lesMenu section>div>button,#moreMenu>button){margin-bottom:5px} #plBar,#e3dStages,#e3dBar .seg,#viewSeg{padding-bottom:7px}
+:root[data-theme=light] :is(#e3dStages>button,#e3dBar .seg>button,#viewSeg>button,.lk>button,#lesMenu section>div>button,#bxF>button,#bxB .bxG>button,.k4,#moreMenu>button,button.x){color:#23252d;background:linear-gradient(180deg,#fff 0,#f8f5f1 48%,#eae5de 100%);box-shadow:inset 0 1.5px 0 #fff,inset 0 0 0 1px rgba(80,65,45,.12),0 3px 0 #bdb4a8,0 7px 9px rgba(50,40,30,.16)}
+:is(#plBar>button,#e3dStages>button,#e3dBar .seg>button,#viewSeg>button,.lk>button,#bxF>button):is(.on,.on:hover),:root[data-theme=light] :is(#plBar>button,#e3dStages>button,#e3dBar .seg>button,#viewSeg>button,.lk>button,#bxF>button).on{color:#2a1d07;background:linear-gradient(180deg,#fff0cc 0,#f0cd86 45%,#d7a549 100%);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.8),0 3px 0 #8a6120,0 4px 0 rgba(0,0,0,.35),0 7px 10px rgba(226,183,101,.25)}
+:is(#plBar>button,#e3dStages>button,#e3dBar .seg>button,#viewSeg>button,.lk>button,#lesMenu section>div>button,#bxF>button,#bxB .bxG>button,.k4,#moreMenu>button,button.x):active:active{transform:translateY(3px);box-shadow:inset 0 2px 5px rgba(0,0,0,.35)!important}
+
+/* every other button of the atlas: the same raised look */
+:root:not([data-theme=light]),:root:not([data-theme=light]) :is(#secView,#stView,#bmView,.tm) button,:is(#secView,#stView) button{--b-top:#666673;--b-bot:#3a3a45;--b-edge:#202027;--b-hi:rgba(255,255,255,.36);--b-txt:#f0f2f7}
+:root[data-theme=light]{--b-top:#fff;--b-bot:#ebe6df;--b-edge:#b9b0a4;--b-hi:#fff;--b-txt:#23252d}
+button{box-shadow:inset 0 1.5px 0 var(--b-hi),inset 0 -1px 0 rgba(0,0,0,.14),0 3px 0 var(--b-edge),0 4px 0 rgba(0,0,0,.3),0 7px 10px rgba(0,0,0,.28)}
+button.on,button.gold{background:linear-gradient(180deg,#fff0cc 0,#f0cd86 45%,#d7a549 100%);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.85),0 3px 0 #8a6120,0 4px 0 rgba(0,0,0,.35),0 8px 13px rgba(226,183,101,.28)}
+button:active,button.press{transform:translateY(3px);box-shadow:inset 0 2px 5px rgba(0,0,0,.35)}
+
+#infoGo>a,.bxL>li>a,.sis a,#e3dInfo .stx .on{border:0!important;color:var(--b-txt)!important;background:linear-gradient(180deg,var(--b-top),var(--b-bot))!important;box-shadow:inset 0 1.5px 0 var(--b-hi),0 3px 0 var(--b-edge),0 4px 0 rgba(0,0,0,.3),0 7px 9px rgba(0,0,0,.25)} #infoGo{padding-bottom:6px;row-gap:9px}
+#infoGo>a:active,.bxL>li>a:active{transform:translateY(3px);box-shadow:inset 0 2px 5px rgba(0,0,0,.35)}
+select{box-shadow:inset 0 1.5px 0 var(--b-hi),0 3px 0 var(--b-edge),0 4px 0 rgba(0,0,0,.3),0 7px 9px rgba(0,0,0,.22)} select:not(.st3s){background-color:var(--b-bot);color:var(--b-txt)}
+
+/* anatomy atlas, computer: the tools stand in one column at the side of the picture */
+@media (min-width:761px) and (min-height:481px){
+  :root[data-atlas=site]{--rb:166px} :root[data-atlas=site]:has(body:is(.brainView,.bigView,.lesson,.rad,.mot)){--rb:0px}
+  [data-atlas=site] #sceneBar.vert{top:calc(var(--top) + 10px)!important;right:14px!important;left:auto!important;margin:0;width:152px;max-width:none;flex-direction:column;align-items:stretch;gap:11px;padding:0 0 8px;border:0;background:none;box-shadow:none;backdrop-filter:none;overflow:visible;border-radius:0}
+  [dir=rtl][data-atlas=site] #sceneBar.vert{left:14px!important;right:auto!important}
+  [data-atlas=site] #sceneBar.vert .cmpBtn{margin:0;width:100%;min-height:46px;height:auto;padding:6px 11px 6px 8px;gap:10px;border-radius:15px;font-size:14px;font-weight:650;white-space:normal;text-align:start;line-height:1.15;box-shadow:inset 0 1.5px 0 var(--b-hi),0 4px 0 var(--b-edge),0 5px 0 rgba(0,0,0,.35),0 10px 13px rgba(0,0,0,.32)}
+  [dir=rtl][data-atlas=site] #sceneBar.vert .cmpBtn{padding:6px 8px 6px 11px}
+  [data-atlas=site] #sceneBar.vert .cmpBtn.on{color:#2a1d07;box-shadow:inset 0 1.5px 0 rgba(255,255,255,.85),0 4px 0 #8a6120,0 5px 0 rgba(0,0,0,.35),0 10px 14px rgba(226,183,101,.3)}
+  [data-atlas=site] #sceneBar.vert .cmpBtn:active{transform:translateY(4px);box-shadow:inset 0 2px 5px rgba(0,0,0,.35)}
+  [data-atlas=site] #sceneBar.vert .cmpBtn svg{width:32px;height:32px;padding:7px;border-radius:11px;flex:none;stroke:#fff;stroke-width:2;background:linear-gradient(145deg,var(--s1),var(--s2));box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 2px 4px rgba(0,0,0,.35)}
+  #sceneBar #sliceBtn{--s1:#8f97f0;--s2:#434aa8} #sceneBar #nameBtn{--s1:#f0bd62;--s2:#9b6a1b} #sceneBar #testBtn{--s1:#62c6cd;--s2:#1b6f7a} #sceneBar #disBtn{--s1:#ec86a4;--s2:#a23560} #sceneBar #cmpBtn{--s1:#b394ec;--s2:#6340a6}
+  [data-atlas=site]:not([dir=rtl]) :is(#studyBar,#hints){right:calc(20px + var(--rb))} [data-atlas=site][dir=rtl] :is(#studyBar,#hints){left:calc(20px + var(--rb))}
+  /* the cards and the slider keep clear of the column */
+  [data-atlas=site]:not([dir=rtl]) :is(#info,#cmp,#quizBar){right:calc(16px + var(--rb))} [data-atlas=site]:not([dir=rtl]) #sliceCtl{right:calc(18px + var(--rb))}
+  [data-atlas=site][dir=rtl] :is(#info,#cmp,#quizBar){left:calc(16px + var(--rb))} [data-atlas=site][dir=rtl] #sliceCtl{left:calc(18px + var(--rb))}
+  [data-atlas=site] body.hasInfo:not(.bigView):not(.lesson):not(.brainView) #viewCtl{top:auto;bottom:18px} [data-atlas=site] body:not(.brainView) :is(#cmp,#quizBar,#sliceAxis){top:calc(var(--top) + 10px)}
+  [data-atlas=site] body:not(.bigView):not(.lesson):not(.brainView) #viewCtl{flex-wrap:wrap;width:152px;right:14px;justify-content:space-between;gap:11px 6px} [data-atlas=site][dir=rtl] body:not(.bigView):not(.lesson):not(.brainView) #viewCtl{right:auto;left:14px} [data-atlas=site] body:not(.bigView):not(.lesson):not(.brainView) #viewCtl .wide{flex:1 1 100%;justify-content:center;height:40px;border-radius:14px}
+}
+
+:root[data-theme=light] #moreMenu{background:#fbf8f4!important;border-color:#dcd4c9!important} :root[data-theme=light] #moreMenu>button b{color:#1f2129!important} :root[data-theme=light] #moreMenu>button small{color:#565d6b!important} :root[data-theme=light] #moreMenu>button svg{color:#8a5a00!important}
+#e3dInfo button:not(.icon):not(.stx span>button):not(.on){border:0;background:linear-gradient(180deg,var(--b-top),var(--b-bot));color:var(--b-txt);box-shadow:inset 0 1.5px 0 var(--b-hi),0 3px 0 var(--b-edge),0 4px 0 rgba(0,0,0,.3),0 7px 9px rgba(0,0,0,.25);margin-bottom:4px}
+
+/* one bone alone: the choice, the arrows to the bones before and after */
+#stView .st3t.att{gap:10px;padding-bottom:13px} @media (min-width:1000px){ #stView .st3t.att{width:max-content;flex-wrap:nowrap} #stView .st3t.att :is(button,select){white-space:nowrap} } #stView .st3t.att .pick{height:40px;max-width:230px;border-radius:13px;padding:0 10px;font:inherit;font-weight:700;color:#2a1d07;background:linear-gradient(180deg,#fff0cc 0,#f0cd86 45%,#d7a549 100%);border:0;box-shadow:inset 0 1.5px 0 rgba(255,255,255,.85),0 3px 0 #8a6120,0 4px 0 rgba(0,0,0,.35),0 8px 13px rgba(0,0,0,.3)} #stView .st3t.att .pick option{background:#24242d;color:#f0f2f7} #stView .st3t.att .ar{width:40px;min-width:40px;height:38px;padding:0;font-size:22px;line-height:1;display:grid;place-items:center} [dir=rtl] #stView .st3t.att .ar{transform:scaleX(-1)}
+
 /* narrower computers */
 @media (min-width:761px) and (max-width:1700px){
   #top.tb .many button.b3d{font-size:13px;padding:0 7px 0 5px;gap:0 6px} [dir=rtl] #top.tb .many button.b3d{padding:0 5px 0 7px} #top.tb .many button.b3d svg{width:26px;height:26px;padding:5px;border-radius:8px} #top.tb .many{gap:5px}
@@ -92,7 +163,7 @@
   #top.tb .many button.b3d{font-size:11.8px} #top.tb .many button.b3d span{hyphens:auto} #top.tb .many button.b3d svg{width:23px;height:23px;padding:4px}
 }
 @media (min-width:761px) and (max-width:1200px){
-  #top.tb .brand{margin-inline-end:auto} #top.tb .tabs{order:5} #top.tb .search{order:6;max-width:none;margin:0} #top.tb #bodySeg{order:7} #top.tb .seg :is(a.tab,button){height:30px} 
+  #top.tb .brand{margin-inline-end:auto} #top.tb .tabs{order:5} #top.tb .search{order:6;max-width:none;margin:0} #top.tb #bodySeg{order:7} 
   #top.tb::after{content:"";order:4;flex:1 1 100%;height:0;margin-top:-8px}
 }
 @media (min-width:761px) and (max-width:1100px) and (min-height:481px){
@@ -107,8 +178,8 @@
   #top.tb .brand{display:flex!important;flex:1 1 auto;min-width:0;margin:0;gap:8px;order:-2} #top.tb .brand .logo{display:grid;width:36px;height:36px;border-radius:11px} #top.tb .brand .bt{display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:center;order:0;flex:0 1 auto;min-width:0;gap:0} #top.tb .bt b{font-size:14px;white-space:nowrap} #top.tb .bt span{font-size:12.5px!important}
   #top.tb #menuBtn{order:-3} #top.tb .lang{order:-1} #top.tb #langBtn .chev{display:none}
   #top.tb::after{content:none}
-  #top.tb .tabs{order:1;flex:1 1 100%;display:flex} #top.tb .seg{padding:3px} #top.tb .seg a.tab{flex:1 1 auto;height:32px;padding:0 4px;font-size:12.5px} #top.tb .seg a.tab svg{display:none}
-  #top.tb .search{order:2;flex:1 1 56px;min-width:0;max-width:none;margin:0;padding:0 10px} #top.tb .search kbd{display:none} #top.tb #bodySeg{order:3} #top.tb #bodySeg button{height:28px;padding:0 8px;font-size:12.5px}
+  #top.tb .tabs{order:1;flex:1 1 100%;display:flex} #top.tb .seg,:root[data-theme=light] #top.tb .seg{gap:4px} #top.tb .seg a.tab{flex:1 1 auto;height:33px;padding:0 4px;font-size:12.5px} #top.tb .seg a.tab svg{display:none}
+  #top.tb .search{order:2;flex:1 1 56px;min-width:0;max-width:none;margin:0;padding:0 10px} #top.tb .search kbd{display:none} #top.tb #bodySeg{order:3} #top.tb #bodySeg button{height:34px;padding:0 8px;font-size:12.5px}
   #top.tb>:is(#dispBtn,#offBtn,.acct,#modeBtn){order:4;margin:0} #top.tb>#themeBtn{order:-1;margin:0} #top.tb #modeBtn{padding:0;width:36px;justify-content:center} #top.tb #modeBtn span{display:none}
   #top.tb .top3d{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px} #top.tb .top3d.nine{grid-template-columns:repeat(20,minmax(0,1fr))} #top.tb .top3d.many{grid-template-columns:repeat(12,minmax(0,1fr))}
   #top.tb .top3d button.b3d:nth-child(n){grid-column:auto;height:36px;padding:0 5px;gap:0 6px;font-size:12px;border-radius:10px} #top.tb .top3d button.b3d svg{display:block;width:22px;height:22px;padding:4px;border-radius:7px}
@@ -124,8 +195,8 @@
   #top.tb{padding:4px 8px 4px;gap:4px 6px;flex-wrap:wrap} #top.tb::after{content:none}
   #top.tb :is(button.icon,button.pill,a.pill,button.search,#langBtn,#signBtn){height:30px;border-radius:10px} #top.tb #langBtn .chev{display:none} #top.tb>#themeBtn{order:0} #top.tb button.icon{width:30px} #top.tb a.pill.offl{display:none} #top.tb #signBtn{padding:0 9px;font-size:12px} #top.tb #signBtn.in{width:30px;padding:0} #top.tb #signBtn .av{width:28px;height:28px;font-size:13px}
   #top.tb div.search{display:none} #top.tb button.search{flex:none;width:30px;height:30px;min-width:0;padding:0;justify-content:center;border-radius:9px;margin:0} #top.tb button.search :is(span,kbd){display:none} #top.tb .brand{order:0;flex:none;margin:0} #top.tb .brand .logo{width:30px;height:30px} #top.tb .brand .bt{display:none!important} #top.tb .lang,#top.tb .acct,#top.tb>*{order:0} #top.tb #menuBtn{order:-3}
-  #top.tb .tabs{order:0;flex:1 1 auto;display:flex} #top.tb .seg{padding:2px} #top.tb .seg :is(a.tab,button){height:25px;padding:0 6px;font-size:12px;flex:1 1 auto} #top.tb .seg a.tab svg{display:none}
-  #top.tb .top3d,#top.tb .top3d:is(.nine,.many){order:10;display:flex;flex-wrap:nowrap;gap:4px;overflow-x:auto;scrollbar-width:none} #top.tb .top3d button.b3d:nth-child(n),#top.tb .top3d:is(.nine,.many) button.b3d:nth-child(n){flex:1 0 auto;flex-direction:row;height:28px;padding:0 6px;font-size:10.8px;border-radius:9px} #top.tb .top3d button.b3d svg{display:none!important} #top.tb .top3d button.b3d span,#top.tb .top3d:is(.nine,.many) button.b3d span{white-space:nowrap;grid-row:1/3!important;align-self:center!important} #top.tb .top3d button.b3d i{display:none!important}
+  #top.tb .tabs{order:0;flex:1 1 auto;display:flex} #top.tb .seg,:root[data-theme=light] #top.tb .seg{--k:2px;gap:3px} #top.tb{--k:2px} #top.tb .seg :is(a.tab,button){height:28px;padding:0 6px;font-size:12px;flex:1 1 auto} #top.tb .seg a.tab svg{display:none}
+  #top.tb .top3d,#top.tb .top3d:is(.nine,.many){order:10;display:flex;flex-wrap:nowrap;gap:4px;padding:1px 0 5px;overflow-x:auto;scrollbar-width:none} #top.tb .top3d button.b3d:nth-child(n),#top.tb .top3d:is(.nine,.many) button.b3d:nth-child(n){flex:1 0 auto;flex-direction:row;height:28px;padding:0 6px;font-size:10.8px;border-radius:9px} #top.tb .top3d button.b3d svg{display:none!important} #top.tb .top3d button.b3d span,#top.tb .top3d:is(.nine,.many) button.b3d span{white-space:nowrap;grid-row:1/3!important;align-self:center!important} #top.tb .top3d button.b3d i{display:none!important}
 }
 @media (max-height:480px) and (max-width:740px) and (orientation:landscape){ #top.tb .brand{display:none!important} #top.tb{gap:4px} #top.tb .tabs{order:-2} #top.tb .seg :is(a.tab,button){padding:0 4px;font-size:11.3px} #top.tb #signBtn{padding:0 7px;font-size:11.5px} #top.tb #langBtn{padding:0 6px} }
 @media (prefers-reduced-motion:reduce){ #top.tb *{transition:none!important} }
