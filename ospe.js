@@ -4,7 +4,7 @@ import { w } from './words2.js?v=ui58';
 import { ar } from './terms.js?v=ui58';
 import { store } from './store.js?v=ui58';
 
-const $ = (s) => document.querySelector(s), HD = 'data-histo/', QV = 'q5', JS = {};
+const $ = (s) => document.querySelector(s), HD = 'data-histo/', QV = 'q6', JS = {};
 const esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const json = (u) => JS[u] ||= fetch(u).then(r => { if (!r.ok) throw new Error(u); return r.json(); }).catch(e => { delete JS[u]; throw e; });
 const pic = (src) => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => no(new Error(src)); i.src = src; });

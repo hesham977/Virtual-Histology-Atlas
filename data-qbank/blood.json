@@ -91,13 +91,13 @@
    "stem": "Reticulocytes are recognised by staining residual:",
    "options": [
     "DNA",
-    "Ribosomal RNA with supravital dyes",
+    "Ribosomal RNA",
     "Haemoglobin",
     "Iron",
     "Glycogen"
    ],
    "answer": 1,
-   "explanation": "New cresyl blue shows a reticulum of ribosomes. A high reticulocyte count signals active marrow, as after haemorrhage or haemolysis.",
+   "explanation": "New cresyl blue shows a reticulum of ribosomes. A high reticulocyte count signals active marrow, as after haemorrhage or haemolysis. In full: ribosomal RNA with supravital dyes.",
    "links": []
   },
   {
@@ -106,13 +106,13 @@
    "stem": "Sickle cell anaemia results from a single amino acid substitution in:",
    "options": [
     "Alpha-globin",
-    "Beta-globin (valine for glutamic acid)",
+    "Beta-globin",
     "Spectrin",
     "Band 3",
     "Haem synthase"
    ],
    "answer": 1,
-   "explanation": "HbS polymerises when deoxygenated, deforming red cells, which block small vessels and are destroyed early.",
+   "explanation": "HbS polymerises when deoxygenated, deforming red cells, which block small vessels and are destroyed early. In full: Beta-globin (valine for glutamic acid).",
    "links": []
   },
   {
@@ -121,13 +121,13 @@
    "stem": "Hereditary spherocytosis is due to defects in:",
    "options": [
     "Haemoglobin",
-    "Red cell membrane cytoskeleton proteins such as spectrin and ankyrin",
+    "Spectrin or ankyrin",
     "Glycolysis",
     "Folate",
-    "Iron uptake"
+    "Uptake of dietary iron"
    ],
    "answer": 1,
-   "explanation": "Loss of membrane makes red cells spherical and rigid; the spleen removes them, causing haemolysis and splenomegaly.",
+   "explanation": "Loss of membrane makes red cells spherical and rigid; the spleen removes them, causing haemolysis and splenomegaly. In full: red cell membrane cytoskeleton proteins such as spectrin and ankyrin.",
    "links": []
   },
   {
@@ -168,13 +168,13 @@
    "stem": "The hormone that drives red cell production is secreted mainly by:",
    "options": [
     "The liver",
-    "Peritubular interstitial cells of the renal cortex",
+    "The kidney",
     "The bone marrow",
     "The spleen",
     "The thyroid"
    ],
    "answer": 1,
-   "explanation": "Erythropoietin from the kidney responds to hypoxia; renal failure therefore causes anaemia.",
+   "explanation": "Erythropoietin from the kidney responds to hypoxia; renal failure therefore causes anaemia. In full: peritubular interstitial cells of the renal cortex.",
    "links": []
   },
   {
@@ -182,14 +182,14 @@
    "type": "sba",
    "stem": "Megaloblastic anaemia from vitamin B12 or folate deficiency shows:",
    "options": [
-    "Small pale red cells",
-    "Large red cells and hypersegmented neutrophils",
+    "Small, pale red blood cells",
+    "Hypersegmented neutrophils",
     "Target cells",
     "Spherocytes",
     "Sickle cells"
    ],
    "answer": 1,
-   "explanation": "Impaired DNA synthesis delays nuclear maturation: macrocytes and neutrophils with six or more lobes.",
+   "explanation": "Impaired DNA synthesis delays nuclear maturation: macrocytes and neutrophils with six or more lobes. In full: large red cells and hypersegmented neutrophils.",
    "links": []
   },
   {
@@ -229,14 +229,14 @@
    "type": "sba",
    "stem": "A small lymphocyte has:",
    "options": [
-    "Abundant cytoplasm with granules",
-    "A round dense nucleus and a thin rim of pale blue cytoplasm",
+    "Abundant cytoplasm with many coarse granules",
+    "A dense nucleus and a thin rim of cytoplasm",
     "A bilobed nucleus",
     "Multiple lobes",
     "No nucleus"
    ],
    "answer": 1,
-   "explanation": "Small lymphocytes are about the size of a red cell; activated lymphocytes are larger with more cytoplasm.",
+   "explanation": "Small lymphocytes are about the size of a red cell; activated lymphocytes are larger with more cytoplasm. In full: A round dense nucleus and a thin rim of pale blue cytoplasm.",
    "links": [
     "lymphocyte"
    ]
@@ -262,9 +262,9 @@
    "stem": "Thrombocytopenia most directly impairs:",
    "options": [
     "Oxygen transport",
-    "Formation of the primary platelet plug",
+    "The primary platelet plug",
     "Antibody production",
-    "Phagocytosis",
+    "Phagocytosis of bacteria",
     "Clotting factor synthesis"
    ],
    "answer": 1,
@@ -276,14 +276,14 @@
    "type": "sba",
    "stem": "Red bone marrow in an adult is found mainly in:",
    "options": [
-    "Shafts of long bones",
-    "Flat bones, vertebrae, sternum, ribs, pelvis and proximal ends of femur and humerus",
+    "Shafts of the long bones only",
+    "Vertebrae, sternum and pelvis",
     "Skull only",
-    "Small bones of hands and feet",
+    "Small bones of the hands and feet",
     "None; adults only have yellow marrow"
    ],
    "answer": 1,
-   "explanation": "Red marrow retreats to the axial skeleton with age; bone marrow biopsy is taken from the iliac crest.",
+   "explanation": "Red marrow retreats to the axial skeleton with age; bone marrow biopsy is taken from the iliac crest. In full: flat bones, vertebrae, sternum, ribs, pelvis and proximal ends of femur and humerus.",
    "links": []
   },
   {
@@ -322,13 +322,13 @@
    "stem": "In a Wright or Giemsa stained film, the granules of a basophil are:",
    "options": [
     "Absent",
-    "Large and orange-red",
+    "Large, uniform and orange-red",
     "Pale green",
-    "Large, dark blue-purple and often hide the nucleus",
+    "Large and dark blue-purple",
     "Fine and lilac"
    ],
    "answer": 3,
-   "explanation": "Basophil granules hold heparin and histamine.",
+   "explanation": "Basophil granules hold heparin and histamine. In full: large, dark blue-purple and often hide the nucleus.",
    "links": []
   },
   {
@@ -337,13 +337,13 @@
    "stem": "A shift to the left in a blood film means:",
    "options": [
     "More lymphocytes with vacuoles",
-    "More band forms and other young neutrophils",
+    "More band forms of neutrophils",
     "More hypersegmented neutrophils",
     "More eosinophils",
     "Fewer platelets"
    ],
    "answer": 1,
-   "explanation": "It is usual in acute bacterial infection.",
+   "explanation": "It is usual in acute bacterial infection. In full: more band forms and other young neutrophils.",
    "links": []
   },
   {
@@ -353,12 +353,12 @@
    "options": [
     "Iron granules",
     "Malaria parasites",
-    "Remnants of nuclear DNA, seen when the spleen is absent",
+    "Remnants of nuclear DNA",
     "Ribosomal RNA",
     "Denatured haemoglobin"
    ],
    "answer": 2,
-   "explanation": "A working spleen removes them.",
+   "explanation": "A working spleen removes them. In full: remnants of nuclear DNA, seen when the spleen is absent.",
    "links": []
   },
   {
@@ -383,8 +383,8 @@
    "options": [
     "Acute bleeding",
     "Polycythaemia vera",
-    "Sickle cell disease",
-    "Megaloblastic anaemia",
+    "Sickle cell disease in crisis",
+    "Megaloblastic anaemia of pregnancy",
     "Chronic lymphocytic leukaemia"
    ],
    "answer": 4,
@@ -397,13 +397,13 @@
    "stem": "As a red cell precursor matures, its cytoplasm changes colour from blue to pink because:",
    "options": [
     "Granules disappear",
-    "DNA leaks into the cytoplasm",
+    "DNA leaks out into the cytoplasm",
     "The nucleus grows",
     "Glycogen is stored",
-    "Ribosomes decrease and haemoglobin increases"
+    "Haemoglobin replaces the ribosomes"
    ],
    "answer": 4,
-   "explanation": "The polychromatophilic stage has both colours.",
+   "explanation": "The polychromatophilic stage has both colours. In full: ribosomes decrease and haemoglobin increases.",
    "links": []
   },
   {
@@ -493,7 +493,7 @@
     "Acute bacterial infection",
     "Lack of vitamin K",
     "Lack of iron",
-    "Infection with worms and allergy"
+    "Infection with worms"
    ],
    "why": [
     "Lymphocytes rise in many of them.",
@@ -681,14 +681,14 @@
    "options": [
     "A lymphocyte with a cleaved nucleus",
     "An immature platelet",
-    "A young neutrophil with a nucleus like a horseshoe",
+    "A young neutrophil",
     "A red cell of oval form",
     "A monocyte in tissue"
    ],
    "why": [
     "It is another cell.",
     "Platelets have no nucleus.",
-    "Its number rises in the blood in bacterial infection.",
+    "Its number rises in the blood in bacterial infection. In full: A young neutrophil with a nucleus like a horseshoe.",
     "It is an elliptocyte.",
     "It is a macrophage."
    ],
@@ -699,18 +699,18 @@
    "type": "sba",
    "stem": "Where does blood formation take place in a healthy adult?",
    "options": [
-    "Liver and spleen",
+    "Liver and splenic red pulp",
     "Yolk sac",
     "Thymus",
     "Lymph nodes",
-    "Red marrow of flat bones and the ends of long bones"
+    "Red marrow of flat bones"
    ],
    "why": [
     "They do this in the fetus, and in disease of the adult.",
     "It is the first site in the embryo.",
     "T cells mature there.",
     "Lymphocytes multiply there, but red cells do not form.",
-    "Yellow marrow fills most of the shafts."
+    "Yellow marrow fills most of the shafts. In full: red marrow of flat bones and the ends of long bones."
    ],
    "answer": 4
   },
@@ -720,14 +720,14 @@
    "stem": "What is the difference between plasma and serum?",
    "options": [
     "Plasma lacks salts",
-    "Serum lacks fibrinogen and other factors used up in clotting",
+    "Serum lacks fibrinogen",
     "Plasma has no proteins",
     "Serum contains the cells",
     "They are the same"
    ],
    "why": [
     "Both contain salts.",
-    "It is what remains after a clot has formed.",
+    "It is what remains after a clot has formed. In full: serum lacks fibrinogen and other factors used up in clotting.",
     "It holds albumin, globulins and fibrinogen.",
     "Neither contains cells.",
     "They differ by the clotting factors."
@@ -920,17 +920,17 @@
    "stem": "At high altitude the hematocrit rises within weeks. Which cells respond first to the lack of oxygen?",
    "options": [
     "Megakaryocytes",
-    "Macrophages of the spleen",
+    "Macrophages of the splenic cords",
     "Podocytes",
     "Stem cells of the marrow",
-    "Interstitial cells of the renal cortex"
+    "Interstitial cells of the kidney"
    ],
    "why": [
     "They make platelets.",
     "They remove old red cells.",
     "They are part of the filter.",
     "They respond later, to the hormone.",
-    "They make erythropoietin when a hypoxia-inducible factor is stable."
+    "They make erythropoietin when a hypoxia-inducible factor is stable. In full: Interstitial cells of the renal cortex."
    ],
    "answer": 4
   }

@@ -25,10 +25,10 @@
    "stem": "Simple cuboidal epithelium is typical of:",
    "options": [
     "Oesophagus",
-    "Thyroid follicles and kidney tubules",
+    "Thyroid follicles",
     "Trachea",
     "Urinary bladder",
-    "Epidermis"
+    "Epidermis of thin skin"
    ],
    "answer": 1,
    "explanation": "Simple cuboidal epithelium lines thyroid follicles, renal tubules and small ducts.",
@@ -58,8 +58,8 @@
    "type": "sba",
    "stem": "Transitional epithelium (urothelium) is characterised by:",
    "options": [
-    "Keratin layer",
-    "Dome-shaped umbrella cells that flatten when the organ is stretched",
+    "A thick surface layer of keratin",
+    "Dome-shaped umbrella cells",
     "Cilia",
     "Goblet cells",
     "Microvilli forming a brush border"
@@ -75,8 +75,8 @@
    "type": "sba",
    "stem": "Non-keratinised stratified squamous epithelium lines the:",
    "options": [
-    "Skin",
-    "Oesophagus and vagina",
+    "Skin of the palm",
+    "Oesophagus",
     "Small intestine",
     "Trachea",
     "Kidney tubules"
@@ -93,7 +93,7 @@
    "stem": "In a smoker, the bronchial epithelium changes into stratified squamous epithelium. This is:",
    "options": [
     "Hyperplasia",
-    "Squamous metaplasia",
+    "Metaplasia",
     "Dysplasia",
     "Atrophy",
     "Anaplasia"
@@ -107,10 +107,10 @@
    "type": "sba",
    "stem": "Stratified columnar epithelium is found in:",
    "options": [
-    "Large excretory ducts and the conjunctiva",
-    "Alveoli",
+    "Large excretory ducts",
+    "Alveoli of the lung",
     "Stomach",
-    "Bladder",
+    "Relaxed urinary bladder",
     "Epidermis"
    ],
    "answer": 0,
@@ -140,13 +140,13 @@
    "stem": "Serous acini, compared with mucous acini, have:",
    "options": [
     "Pale, foamy cytoplasm and flattened basal nuclei",
-    "Basophilic basal cytoplasm, round central nuclei and apical zymogen granules",
+    "Basophilic cytoplasm and round nuclei",
     "No lumen",
     "Ciliated cells",
     "Keratin"
    ],
    "answer": 1,
-   "explanation": "Serous cells make protein (enzymes) and stain darkly; mucous cells look pale and foamy with nuclei pushed to the base.",
+   "explanation": "Serous cells make protein (enzymes) and stain darkly; mucous cells look pale and foamy with nuclei pushed to the base. In full: basophilic basal cytoplasm, round central nuclei and apical zymogen granules.",
    "links": [
     "serous acini"
    ]
@@ -157,13 +157,13 @@
    "stem": "Myoepithelial cells:",
    "options": [
     "Are derived from mesoderm and lie outside the basal lamina",
-    "Lie between the gland cells and the basal lamina and contract to expel secretion",
+    "Lie inside the basal lamina and contract to expel secretion",
     "Secrete mucus",
     "Are found only in the skin",
     "Form the duct lining"
    ],
    "answer": 1,
-   "explanation": "Myoepithelial cells are epithelial cells with actin and myosin that lie inside the basal lamina of salivary, sweat, lacrimal and mammary glands.",
+   "explanation": "Myoepithelial cells are epithelial cells with actin and myosin that lie inside the basal lamina of salivary, sweat, lacrimal and mammary glands. In full: lie between the gland cells and the basal lamina and contract to expel secretion.",
    "links": []
   },
   {
@@ -223,9 +223,9 @@
    "stem": "The epithelium covering the free surface of the ovary is called germinal epithelium, but it is actually:",
    "options": [
     "Germ cells",
-    "Simple cuboidal modified mesothelium",
-    "Stratified squamous",
-    "Transitional",
+    "Modified mesothelium",
+    "Stratified squamous epithelium",
+    "Transitional epithelium",
     "Pseudostratified"
    ],
    "answer": 1,
@@ -252,9 +252,9 @@
    "type": "sba",
    "stem": "Mesothelium lines the:",
    "options": [
-    "Blood vessels",
-    "Pleural, pericardial and peritoneal cavities",
-    "Alveoli",
+    "Lumen of arteries and veins",
+    "Pleural and peritoneal cavities",
+    "Alveoli and respiratory bronchioles",
     "Lymphatics",
     "Skin"
    ],
@@ -268,13 +268,13 @@
    "stem": "Epithelium is nourished by:",
    "options": [
     "Capillaries running between epithelial cells",
-    "Diffusion from capillaries in the underlying connective tissue",
+    "Diffusion from the connective tissue below",
     "Its own lymphatics",
     "Absorbed luminal content only",
     "Nerve endings"
    ],
    "answer": 1,
-   "explanation": "Epithelia are avascular and receive nutrients by diffusion across the basement membrane from the lamina propria.",
+   "explanation": "Epithelia are avascular and receive nutrients by diffusion across the basement membrane from the lamina propria. In full: diffusion from capillaries in the underlying connective tissue.",
    "links": []
   },
   {
@@ -283,8 +283,8 @@
    "stem": "Striated ducts of salivary glands have basal striations due to:",
    "options": [
     "Microvilli",
-    "Infoldings of the basal membrane with many mitochondria",
-    "Myoepithelial cells",
+    "Basal infoldings with many mitochondria",
+    "Myoepithelial cells with bundles of actin",
     "Cilia",
     "Keratin"
    ],
@@ -333,12 +333,12 @@
    "options": [
     "Are joined only by gap junctions",
     "Are dead and keratinised",
-    "Contain many cilia",
+    "Contain many cilia that lie flat when stretched",
     "Have long microvilli",
-    "Fold their membrane plaques into fusiform vesicles when the bladder is empty"
+    "Store membrane plaques in fusiform vesicles"
    ],
    "answer": 4,
-   "explanation": "Umbrella cells add or remove rigid membrane plaques (uroplakins), so the surface area changes with the volume of urine.",
+   "explanation": "Umbrella cells add or remove rigid membrane plaques (uroplakins), so the surface area changes with the volume of urine. In full: fold their membrane plaques into fusiform vesicles when the bladder is empty.",
    "links": []
   },
   {
@@ -362,13 +362,13 @@
    "stem": "Eccrine and merocrine secretion means that the product leaves the cell by:",
    "options": [
     "Loss of the top of the cell",
-    "Exocytosis, without loss of cytoplasm",
-    "Diffusion of steroid hormone",
+    "Exocytosis",
+    "Diffusion through the membrane",
     "Rupture of the whole cell",
     "Phagocytosis"
    ],
    "answer": 1,
-   "explanation": "Merocrine glands release granules by exocytosis; apocrine glands lose apical cytoplasm and holocrine glands the whole cell.",
+   "explanation": "Merocrine glands release granules by exocytosis; apocrine glands lose apical cytoplasm and holocrine glands the whole cell. In full: exocytosis, without loss of cytoplasm.",
    "links": []
   },
   {
@@ -377,10 +377,10 @@
    "stem": "Which stain shows the basement membrane and the brush border in magenta?",
    "options": [
     "Prussian blue",
-    "Luxol fast blue",
+    "Luxol fast blue stain",
     "Congo red",
     "Sudan black",
-    "Periodic acid-Schiff (PAS)"
+    "Periodic acid-Schiff"
    ],
    "answer": 4,
    "explanation": "PAS stains carbohydrate-rich material such as glycoproteins, glycogen and mucins.",
@@ -406,7 +406,7 @@
    "type": "sba",
    "stem": "A sign that an epithelial tumour has become invasive is:",
    "options": [
-    "Tumour cells have crossed the basement membrane",
+    "Cells have crossed the basement membrane",
     "Mitoses are present in the basal layer",
     "The cells contain keratin",
     "The epithelium is thicker than normal",
@@ -424,7 +424,7 @@
     "Transitional epithelium",
     "Stratified squamous epithelium",
     "Stratified cuboidal epithelium",
-    "Simple columnar epithelium with ciliated cells",
+    "Simple columnar epithelium",
     "Simple squamous epithelium"
    ],
    "why": [
@@ -552,10 +552,10 @@
    "stem": "What protects the cells of this epithelium from the contents of the lumen?",
    "options": [
     "A thick layer of keratin",
-    "Mucus of goblet cells",
+    "Mucus secreted by goblet cells",
     "A layer of surfactant",
     "A brush border",
-    "Uroplakin plaques in the surface membrane"
+    "Uroplakin plaques of the membrane"
    ],
    "why": [
     "This epithelium is not keratinized.",
@@ -710,7 +710,7 @@
    "stem": "What feeds the cells of an epithelium?",
    "options": [
     "Canaliculi between the cells",
-    "Diffusion from the vessels of the connective tissue below",
+    "Diffusion from connective tissue vessels",
     "Lymph vessels inside the epithelium",
     "Fluid of the lumen alone",
     "Capillaries between the epithelial cells"
@@ -929,10 +929,10 @@
    "type": "adv",
    "stem": "Which experiment would show that a layer of cells is polarized?",
    "options": [
-    "Finding the sodium pump only in the basolateral membrane",
+    "Finding the sodium pump only basolaterally",
     "Counting mitotic figures",
     "Finding actin in all cells",
-    "Measuring the height of the cells",
+    "Measuring the height of the cells in sections",
     "Finding a nucleus in each cell"
    ],
    "why": [

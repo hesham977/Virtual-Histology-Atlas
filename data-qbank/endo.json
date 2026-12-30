@@ -8,7 +8,7 @@
    "stem": "Acidophils of the anterior pituitary secrete:",
    "options": [
     "ACTH and TSH",
-    "Growth hormone and prolactin",
+    "Growth hormone",
     "LH and FSH",
     "Oxytocin",
     "ADH"
@@ -25,13 +25,13 @@
    "stem": "Herring bodies in the posterior pituitary are:",
    "options": [
     "Pituicytes",
-    "Axon swellings storing oxytocin and ADH from hypothalamic neurons",
+    "Axon swellings that store hormone",
     "Colloid cysts",
     "Basophils",
-    "Capillaries"
+    "Capillaries filled with colloid"
    ],
    "answer": 1,
-   "explanation": "Neurosecretory axons from supraoptic and paraventricular nuclei store hormone in Herring bodies.",
+   "explanation": "Neurosecretory axons from supraoptic and paraventricular nuclei store hormone in Herring bodies. In full: axon swellings storing oxytocin and ADH from hypothalamic neurons.",
    "links": [
     "posterior pituitary"
    ]
@@ -57,13 +57,13 @@
    "stem": "Thyroid follicles store thyroglobulin in:",
    "options": [
     "Parafollicular cells",
-    "The colloid within the follicle lumen",
+    "The colloid",
     "The stroma",
     "Capillaries",
     "Chief cells"
    ],
    "answer": 1,
-   "explanation": "Active follicles have tall cells, little colloid and resorption vacuoles; inactive ones are flat with abundant colloid.",
+   "explanation": "Active follicles have tall cells, little colloid and resorption vacuoles; inactive ones are flat with abundant colloid. In full: the colloid within the follicle lumen.",
    "links": [
     "thyroid gland"
    ]
@@ -91,7 +91,7 @@
    "stem": "Graves disease histology shows:",
    "options": [
     "Atrophic follicles with lymphoid follicles",
-    "Tall hyperplastic follicular cells with scalloped pale colloid",
+    "Tall cells with scalloped colloid",
     "Granulomas",
     "Fibrosis only",
     "Psammoma bodies"
@@ -106,13 +106,13 @@
    "stem": "Papillary thyroid carcinoma is recognised by:",
    "options": [
     "Amyloid stroma",
-    "Orphan Annie eye nuclei, nuclear grooves and psammoma bodies",
+    "Orphan Annie eye nuclei",
     "Vascular invasion only",
     "Anaplastic giant cells",
     "Calcitonin"
    ],
    "answer": 1,
-   "explanation": "It is the commonest thyroid cancer, with good prognosis and lymphatic spread.",
+   "explanation": "It is the commonest thyroid cancer, with good prognosis and lymphatic spread. In full: orphan Annie eye nuclei, nuclear grooves and psammoma bodies.",
    "links": []
   },
   {
@@ -123,7 +123,7 @@
     "Calcitonin",
     "Parathyroid hormone",
     "Aldosterone",
-    "Thyroxine",
+    "Thyroxine (T4) and T3",
     "Vitamin D"
    ],
    "answer": 1,
@@ -188,14 +188,14 @@
    "type": "sba",
    "stem": "The adrenal medulla receives blood rich in cortisol, which:",
    "options": [
-    "Inhibits catecholamines",
-    "Induces PNMT to convert noradrenaline to adrenaline",
+    "Inhibits the release of all catecholamines",
+    "Induces the enzyme that makes adrenaline",
     "Has no effect",
     "Destroys chromaffin cells",
     "Stimulates aldosterone"
    ],
    "answer": 1,
-   "explanation": "Corticomedullary portal flow carries cortisol that induces phenylethanolamine N-methyltransferase.",
+   "explanation": "Corticomedullary portal flow carries cortisol that induces phenylethanolamine N-methyltransferase. In full: induces PNMT to convert noradrenaline to adrenaline.",
    "links": []
   },
   {
@@ -236,13 +236,13 @@
    "stem": "Cushing syndrome from long-term steroid therapy causes the adrenal cortex to:",
    "options": [
     "Hypertrophy",
-    "Atrophy of fasciculata and reticularis",
+    "Atrophy",
     "Become fibrotic in the medulla",
     "Develop tumours",
     "Stay unchanged"
    ],
    "answer": 1,
-   "explanation": "Exogenous steroids suppress ACTH, so the ACTH-dependent zones atrophy; glomerulosa (renin-angiotensin) is spared.",
+   "explanation": "Exogenous steroids suppress ACTH, so the ACTH-dependent zones atrophy; glomerulosa (renin-angiotensin) is spared. In full: atrophy of fasciculata and reticularis.",
    "links": []
   },
   {
@@ -251,7 +251,7 @@
    "stem": "Hypophyseal portal vessels carry releasing hormones from the:",
    "options": [
     "Posterior pituitary to the anterior pituitary",
-    "Median eminence of the hypothalamus to the anterior pituitary",
+    "Hypothalamus to the anterior pituitary",
     "Anterior pituitary to the hypothalamus",
     "Pineal gland to the pituitary",
     "Thyroid to the pituitary"
@@ -266,13 +266,13 @@
    "stem": "Thyroid hormone synthesis involves iodination of tyrosine residues on thyroglobulin:",
    "options": [
     "Inside the cell nucleus",
-    "At the apical surface of follicular cells in the colloid by thyroid peroxidase",
+    "At the apical surface of follicular cells",
     "In the bloodstream",
     "In the C cells",
-    "In the liver"
+    "In the cytoplasm of the cells of the liver"
    ],
    "answer": 1,
-   "explanation": "Thyroglobulin is then endocytosed and digested in lysosomes to release T4 and T3.",
+   "explanation": "Thyroglobulin is then endocytosed and digested in lysosomes to release T4 and T3. In full: at the apical surface of follicular cells in the colloid by thyroid peroxidase.",
    "links": []
   },
   {
@@ -281,8 +281,8 @@
    "stem": "Addison disease (primary adrenal insufficiency) causes skin hyperpigmentation because:",
    "options": [
     "Melanocytes multiply",
-    "Raised ACTH (from POMC) stimulates melanocytes",
-    "Cortisol stimulates melanin",
+    "Raised ACTH stimulates melanocytes",
+    "Cortisol stimulates melanin synthesis",
     "Aldosterone excess",
     "Iron deposition"
    ],
@@ -296,13 +296,13 @@
    "stem": "Pituicytes are:",
    "options": [
     "Hormone-secreting cells",
-    "Glial cells of the posterior pituitary",
+    "Glial cells",
     "Acidophils",
     "Chromophobes",
     "Folliculostellate cells"
    ],
    "answer": 1,
-   "explanation": "The neurohypophysis contains unmyelinated axons, pituicytes and fenestrated capillaries.",
+   "explanation": "The neurohypophysis contains unmyelinated axons, pituicytes and fenestrated capillaries. In full: Glial cells of the posterior pituitary.",
    "links": []
   },
   {
@@ -310,14 +310,14 @@
    "type": "sba",
    "stem": "The thyroid develops from:",
    "options": [
-    "Third pharyngeal pouch",
-    "An endodermal diverticulum at the foramen caecum of the tongue",
+    "The third pharyngeal pouch endoderm",
+    "The foramen caecum of the tongue",
     "Rathke pouch",
     "Neural crest only",
     "Fourth pharyngeal arch"
    ],
    "answer": 1,
-   "explanation": "It descends along the thyroglossal duct; remnants form thyroglossal cysts in the midline.",
+   "explanation": "It descends along the thyroglossal duct; remnants form thyroglossal cysts in the midline. In full: an endodermal diverticulum at the foramen caecum of the tongue.",
    "links": []
   },
   {
@@ -326,13 +326,13 @@
    "stem": "Hashimoto thyroiditis shows:",
    "options": [
     "Papillae with clear nuclei",
-    "Lymphoid follicles with germinal centres and Hürthle cells",
+    "Lymphoid follicles and Hürthle cells",
     "Normal follicles",
     "Tall cells with scalloped colloid only",
     "Amyloid with C cells"
    ],
    "answer": 1,
-   "explanation": "Autoimmune destruction leads to hypothyroidism.",
+   "explanation": "Autoimmune destruction leads to hypothyroidism. In full: lymphoid follicles with germinal centres and Hürthle cells.",
    "links": []
   },
   {
@@ -357,7 +357,7 @@
    "options": [
     "Lymphoid tissue",
     "Many Herring bodies",
-    "One cell type in sheets and loss of the reticulin network",
+    "One cell type and loss of reticulin",
     "Colloid in follicles",
     "A mixture of all cell types in small acini"
    ],
@@ -371,13 +371,13 @@
    "stem": "The zona reticularis produces mainly:",
    "options": [
     "Calcitonin",
-    "Aldosterone",
+    "Aldosterone and renin",
     "Melatonin",
-    "Weak androgens such as DHEA",
+    "Weak androgens",
     "Adrenaline"
    ],
    "answer": 3,
-   "explanation": "From outside to inside: mineralocorticoids, glucocorticoids, androgens.",
+   "explanation": "From outside to inside: mineralocorticoids, glucocorticoids, androgens. In full: weak androgens such as DHEA.",
    "links": []
   },
   {
@@ -387,12 +387,12 @@
    "options": [
     "Lipid",
     "Keratin",
-    "Amyloid derived from calcitonin",
+    "Amyloid",
     "Colloid",
     "Psammoma bodies"
    ],
    "answer": 2,
-   "explanation": "It may be part of multiple endocrine neoplasia type 2.",
+   "explanation": "It may be part of multiple endocrine neoplasia type 2. In full: amyloid derived from calcitonin.",
    "links": []
   },
   {
@@ -416,7 +416,7 @@
    "stem": "Rounded groups of cells lie just below the capsule of this gland. Name the zone.",
    "options": [
     "Adrenal medulla",
-    "Zona glomerulosa of the adrenal cortex",
+    "Zona glomerulosa",
     "Zona fasciculata",
     "Zona reticularis",
     "Parathyroid gland"
@@ -441,7 +441,7 @@
    "type": "img",
    "stem": "Which hormone does this zone make, and what controls it?",
    "options": [
-    "Aldosterone, controlled by angiotensin II and potassium",
+    "Aldosterone, controlled by angiotensin II",
     "Calcitonin, controlled by calcium",
     "Cortisol, controlled by ACTH",
     "Adrenaline, controlled by sympathetic nerves",
@@ -521,14 +521,14 @@
    "options": [
     "Milk",
     "Mucus",
-    "Colloid with thyroglobulin",
+    "Colloid",
     "Amyloid",
     "Blood plasma"
    ],
    "why": [
     "It is found in the lactating breast.",
     "The thyroid makes none.",
-    "The store of thyroid hormone outside the cells.",
+    "The store of thyroid hormone outside the cells. In full: colloid with thyroglobulin.",
     "It is found in one type of thyroid tumour.",
     "It lies in vessels."
    ],
@@ -627,14 +627,14 @@
     "Granules of the thyroid",
     "Dead cells of the thymus",
     "Cysts of the pars intermedia",
-    "Swellings of axons that store oxytocin and ADH"
+    "Swellings of hormone-storing axons"
    ],
    "why": [
     "These are brain sand.",
     "They are not called so.",
     "These are Hassall corpuscles.",
     "These are remnants of Rathke pouch.",
-    "They lie in the posterior lobe of the pituitary."
+    "They lie in the posterior lobe of the pituitary. In full: swellings of axons that store oxytocin and ADH."
    ],
    "answer": 4
   },
@@ -643,7 +643,7 @@
    "type": "sba",
    "stem": "Which cells of the thyroid make calcitonin?",
    "options": [
-    "C (parafollicular) cells",
+    "Parafollicular cells",
     "Follicular cells",
     "Endothelial cells",
     "Oxyphil cells",
@@ -704,14 +704,14 @@
    "stem": "How do releasing hormones of the hypothalamus reach the anterior pituitary?",
    "options": [
     "By ducts",
-    "By portal veins between two nets of capillaries",
+    "By portal veins",
     "By axons",
     "By lymph vessels",
     "By the cerebrospinal fluid"
    ],
    "why": [
     "Endocrine glands have none.",
-    "They keep a high level in a small volume of blood.",
+    "They keep a high level in a small volume of blood. In full: by portal veins between two nets of capillaries.",
     "Axons lead to the posterior lobe.",
     "The brain has no such way to the gland.",
     "It is not the main way."
@@ -724,14 +724,14 @@
    "stem": "What tells a parathyroid gland from a thyroid gland?",
    "options": [
     "Cortex and medulla",
-    "Packed small cells with fat between them and no follicles with colloid",
-    "Lobules with Hassall corpuscles",
+    "Packed small cells and no colloid",
+    "Lobules that hold Hassall corpuscles",
     "Large follicles",
     "Ducts and acini"
    ],
    "why": [
     "They belong to the adrenal gland.",
-    "Chief cells and a few pink oxyphil cells.",
+    "Chief cells and a few pink oxyphil cells. In full: packed small cells with fat between them and no follicles with colloid.",
     "They belong to the thymus.",
     "They belong to the thyroid.",
     "They belong to exocrine glands."
@@ -763,7 +763,7 @@
    "type": "clin",
    "stem": "A woman is nervous, loses weight and has bulging eyes. Her thyroid shows tall cells and scalloped colloid. What stimulates it?",
    "options": [
-    "Antibodies that act on the TSH receptor",
+    "Antibodies to the TSH receptor",
     "Destruction by lymphocytes",
     "Too much TSH of the pituitary",
     "Lack of iodine",
@@ -804,14 +804,14 @@
    "stem": "A man has dark skin folds, low blood pressure and low sodium. His adrenal cortex is destroyed. Why is his skin dark?",
    "options": [
     "Melanocytes have become tumours",
-    "The precursor of ACTH also gives a hormone that acts on melanocytes",
+    "The ACTH precursor also acts on melanocytes",
     "Iron is stored in the skin",
     "His thyroid is overactive",
-    "He makes too much cortisol"
+    "His adrenal cortex makes far too much cortisol"
    ],
    "why": [
     "They have not.",
-    "ACTH is high in Addison disease.",
+    "ACTH is high in Addison disease. In full: the precursor of ACTH also gives a hormone that acts on melanocytes.",
     "This is another disease.",
     "It does not cause this.",
     "He makes too little."
@@ -844,7 +844,7 @@
    "stem": "After removal of the thyroid a patient has cramps and tingling of the lips. What was removed by mistake?",
    "options": [
     "Vagus nerve",
-    "Lymph nodes",
+    "Deep cervical lymph nodes",
     "C cells",
     "Thymus",
     "Parathyroid glands"
@@ -884,7 +884,7 @@
    "stem": "A young man with new diabetes has weight loss and thirst. What would a biopsy of the pancreas show?",
    "options": [
     "Amyloid in the islets",
-    "Islets with lymphocytes and few B cells",
+    "Islets with few B cells",
     "Loss of all acini",
     "Normal islets and normal insulin",
     "Large islets with many B cells"
@@ -925,14 +925,14 @@
    "options": [
     "ACTH is made in the cortex",
     "The cortex makes noradrenaline",
-    "Much cortisol raises the enzyme that turns noradrenaline into adrenaline",
-    "The medulla gets more oxygen",
+    "Cortisol raises the enzyme that makes it",
+    "The medulla gets more oxygen from the cortex",
     "Aldosterone is changed into adrenaline"
    ],
    "why": [
     "It comes from the pituitary.",
     "It makes steroids.",
-    "PNMT is induced by cortisol.",
+    "PNMT is induced by cortisol. In full: much cortisol raises the enzyme that turns noradrenaline into adrenaline.",
     "Blood from the cortex has less.",
     "One is a steroid, the other an amine."
    ],

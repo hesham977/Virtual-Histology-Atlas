@@ -7,11 +7,11 @@
    "type": "sba",
    "stem": "The four layers of the gut wall from the lumen outward are:",
    "options": [
-    "Serosa, muscularis, submucosa, mucosa",
-    "Mucosa, submucosa, muscularis externa, serosa or adventitia",
+    "Serosa, muscularis externa, submucosa, mucosa",
+    "Mucosa, submucosa, muscularis externa, serosa",
     "Epithelium, muscle, fat, serosa",
-    "Mucosa, muscularis, submucosa, adventitia",
-    "Submucosa, mucosa, muscularis, serosa"
+    "Mucosa, muscularis externa, submucosa, serosa",
+    "Submucosa, mucosa, muscularis externa, serosa"
    ],
    "answer": 1,
    "explanation": "The mucosa itself has epithelium, lamina propria and muscularis mucosae.",
@@ -55,13 +55,13 @@
    "stem": "Parietal cells of the gastric glands secrete:",
    "options": [
     "Pepsinogen",
-    "Hydrochloric acid and intrinsic factor",
+    "Hydrochloric acid",
     "Gastrin",
-    "Mucus",
+    "Alkaline mucus",
     "Lipase only"
    ],
    "answer": 1,
-   "explanation": "Parietal (oxyntic) cells are eosinophilic with many mitochondria and intracellular canaliculi; they are lost in autoimmune gastritis, causing B12 deficiency.",
+   "explanation": "Parietal (oxyntic) cells are eosinophilic with many mitochondria and intracellular canaliculi; they are lost in autoimmune gastritis, causing B12 deficiency. In full: hydrochloric acid and intrinsic factor.",
    "links": [
     "parietal cells"
    ]
@@ -103,14 +103,14 @@
    "type": "sba",
    "stem": "Barrett oesophagus is the replacement of oesophageal epithelium by:",
    "options": [
-    "Stratified squamous keratinised",
-    "Intestinal-type columnar epithelium with goblet cells",
+    "Stratified squamous keratinised epithelium",
+    "Columnar epithelium with goblet cells",
     "Transitional epithelium",
     "Ciliated columnar",
     "Gastric chief cells only"
    ],
    "answer": 1,
-   "explanation": "Chronic acid reflux causes this metaplasia, which predisposes to adenocarcinoma.",
+   "explanation": "Chronic acid reflux causes this metaplasia, which predisposes to adenocarcinoma. In full: Intestinal-type columnar epithelium with goblet cells.",
    "links": []
   },
   {
@@ -153,7 +153,7 @@
    "stem": "Paneth cells at the base of intestinal crypts secrete:",
    "options": [
     "Mucus",
-    "Lysozyme and defensins",
+    "Lysozyme",
     "Secretin",
     "Bicarbonate",
     "Gastrin"
@@ -170,7 +170,7 @@
    "stem": "Lacteals in the core of a villus carry:",
    "options": [
     "Amino acids",
-    "Chylomicrons (absorbed fat)",
+    "Chylomicrons",
     "Glucose",
     "Bile salts",
     "Water only"
@@ -187,13 +187,13 @@
    "stem": "Coeliac disease causes:",
    "options": [
     "Hypertrophy of villi",
-    "Villous atrophy, crypt hyperplasia and intraepithelial lymphocytes",
+    "Villous atrophy",
     "Loss of Paneth cells only",
     "Granulomas",
     "Transmural inflammation"
    ],
    "answer": 1,
-   "explanation": "An immune response to gluten flattens the mucosa, mainly in the duodenum and jejunum, causing malabsorption.",
+   "explanation": "An immune response to gluten flattens the mucosa, mainly in the duodenum and jejunum, causing malabsorption. In full: villous atrophy, crypt hyperplasia and intraepithelial lymphocytes.",
    "links": []
   },
   {
@@ -202,13 +202,13 @@
    "stem": "The colon differs from the small intestine in having:",
    "options": [
     "Villi",
-    "No villi, straight crypts rich in goblet cells and taeniae coli",
-    "Paneth cells in abundance",
+    "No villi and many goblet cells",
+    "Abundant Paneth cells in crypts",
     "Brunner glands",
     "Plicae circulares"
    ],
    "answer": 1,
-   "explanation": "The colon absorbs water and salt; its outer longitudinal muscle forms three taeniae.",
+   "explanation": "The colon absorbs water and salt; its outer longitudinal muscle forms three taeniae. In full: no villi, straight crypts rich in goblet cells and taeniae coli.",
    "links": [
     "colon"
    ]
@@ -234,13 +234,13 @@
    "stem": "Enteroendocrine cells that release cholecystokinin and secretin are found mainly in the:",
    "options": [
     "Stomach",
-    "Duodenum and upper jejunum",
+    "Duodenum",
     "Colon",
     "Oesophagus",
     "Rectum"
    ],
    "answer": 1,
-   "explanation": "I cells (CCK) and S cells (secretin) respond to fat, protein and acid entering the duodenum.",
+   "explanation": "I cells (CCK) and S cells (secretin) respond to fat, protein and acid entering the duodenum. In full: duodenum and upper jejunum.",
    "links": []
   },
   {
@@ -249,13 +249,13 @@
    "stem": "Crohn disease, unlike ulcerative colitis, is characterised by:",
    "options": [
     "Continuous mucosal disease from the rectum",
-    "Transmural inflammation, skip lesions and non-caseating granulomas",
+    "Transmural inflammation and skip lesions",
     "Crypt abscesses only in the colon",
     "No fistulae",
     "Involvement limited to mucosa"
    ],
    "answer": 1,
-   "explanation": "Ulcerative colitis is mucosal and continuous from the rectum; Crohn disease can affect any part of the tract.",
+   "explanation": "Ulcerative colitis is mucosal and continuous from the rectum; Crohn disease can affect any part of the tract. In full: transmural inflammation, skip lesions and non-caseating granulomas.",
    "links": []
   },
   {
@@ -264,7 +264,7 @@
    "stem": "The muscularis externa of the stomach has an extra layer of:",
    "options": [
     "Longitudinal muscle",
-    "Inner oblique smooth muscle",
+    "Oblique smooth muscle",
     "Skeletal muscle",
     "Elastic tissue",
     "Cartilage"
@@ -281,13 +281,13 @@
    "stem": "Helicobacter pylori lives:",
    "options": [
     "In the gastric glands' base",
-    "In the mucus layer on the surface of the gastric epithelium",
+    "In the mucus on the gastric epithelium",
     "In the submucosa",
     "In the duodenal lumen only",
-    "Inside parietal cells"
+    "Inside the cytoplasm of parietal cells"
    ],
    "answer": 1,
-   "explanation": "It neutralises acid with urease and causes chronic gastritis, peptic ulcers, gastric adenocarcinoma and MALT lymphoma.",
+   "explanation": "It neutralises acid with urease and causes chronic gastritis, peptic ulcers, gastric adenocarcinoma and MALT lymphoma. In full: in the mucus layer on the surface of the gastric epithelium.",
    "links": []
   },
   {
@@ -296,13 +296,13 @@
    "stem": "The tongue's filiform papillae:",
    "options": [
     "Contain most taste buds",
-    "Are the most numerous, keratinised and have no taste buds",
+    "Are keratinised and have no taste buds",
     "Lie in a V-shaped row",
-    "Are on the lateral margins only",
+    "Are found on the lateral margins only",
     "Are mushroom-shaped"
    ],
    "answer": 1,
-   "explanation": "Circumvallate papillae have many taste buds and von Ebner serous glands; fungiform papillae carry a few taste buds.",
+   "explanation": "Circumvallate papillae have many taste buds and von Ebner serous glands; fungiform papillae carry a few taste buds. In full: are the most numerous, keratinised and have no taste buds.",
    "links": [
     "tongue"
    ]
@@ -375,13 +375,13 @@
    "stem": "A signet ring cell in gastric carcinoma has:",
    "options": [
     "A brush border",
-    "Many zymogen granules",
+    "Many zymogen granules at its apex",
     "Keratin filaments",
-    "A mucin vacuole that pushes the nucleus to the side",
+    "A mucin vacuole beside the nucleus",
     "Two nuclei"
    ],
    "answer": 3,
-   "explanation": "Single infiltrating cells may give a rigid stomach wall (linitis plastica).",
+   "explanation": "Single infiltrating cells may give a rigid stomach wall (linitis plastica). In full: A mucin vacuole that pushes the nucleus to the side.",
    "links": []
   },
   {
@@ -472,7 +472,7 @@
    "stem": "The marked structure projects into the lumen and carries pale goblet cells. Name it.",
    "options": [
     "Papilla of the tongue",
-    "Fold of the gallbladder",
+    "Fold of the gallbladder mucosa",
     "Crypt of the colon",
     "Gastric pit",
     "Villus of the small intestine"
@@ -601,14 +601,14 @@
    "type": "img",
    "stem": "What is the main task of the pale-topped cells and their neighbours in this organ?",
    "options": [
-    "Mucus for sliding and uptake of water and salt",
+    "Mucus and uptake of water",
     "Uptake of vitamin B12",
     "Uptake of iron",
     "Release of bile",
     "Digestion of protein by pepsin"
    ],
    "why": [
-    "The absorbing cells lie between the goblet cells.",
+    "The absorbing cells lie between the goblet cells. In full: mucus for sliding and uptake of water and salt.",
     "It takes place in the ileum.",
     "It takes place in the duodenum.",
     "It comes from the liver.",
@@ -729,7 +729,7 @@
    "options": [
     "On the hard palate only",
     "In the submucosa of the tongue",
-    "In the walls of the circumvallate papillae",
+    "In the circumvallate papillae",
     "On filiform papillae",
     "On the gums"
    ],
@@ -829,8 +829,8 @@
    "options": [
     "Arteries of the tongue",
     "Capillaries of the colon",
-    "Lacteals",
-    "Veins of the submucosa of the lower oesophagus",
+    "Lacteals of the small bowel",
+    "Veins of the lower oesophagus",
     "Arteries of the serosa"
    ],
    "why": [

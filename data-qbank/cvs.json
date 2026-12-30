@@ -8,13 +8,13 @@
    "stem": "The tunica media of the aorta consists mainly of:",
    "options": [
     "Smooth muscle only",
-    "Fenestrated elastic laminae with smooth muscle",
+    "Fenestrated elastic laminae",
     "Skeletal muscle",
-    "Loose connective tissue",
+    "Loose connective tissue with fat",
     "Adipose tissue"
    ],
    "answer": 1,
-   "explanation": "Elastic arteries have 40 to 70 concentric elastic lamellae, storing energy in systole and recoiling in diastole.",
+   "explanation": "Elastic arteries have 40 to 70 concentric elastic lamellae, storing energy in systole and recoiling in diastole. In full: fenestrated elastic laminae with smooth muscle.",
    "links": [
     "elastic artery"
    ]
@@ -24,8 +24,8 @@
    "type": "sba",
    "stem": "Muscular (distributing) arteries are distinguished by:",
    "options": [
-    "Thin wall and large lumen",
-    "A prominent internal elastic lamina and a thick smooth muscle media",
+    "A thin wall and a large lumen",
+    "A thick smooth muscle media",
     "Valves",
     "No adventitia",
     "Fenestrated endothelium"
@@ -42,13 +42,13 @@
    "stem": "Compared with an artery of similar size, a vein has:",
    "options": [
     "A thicker media",
-    "A thinner wall, larger collapsed lumen and the adventitia as its thickest layer",
+    "A thinner wall and larger lumen",
     "No valves",
-    "More elastic laminae",
+    "More elastic laminae in the media",
     "A thicker intima"
    ],
    "answer": 1,
-   "explanation": "Large veins have a thick adventitia, sometimes with longitudinal smooth muscle; many limb veins have valves.",
+   "explanation": "Large veins have a thick adventitia, sometimes with longitudinal smooth muscle; many limb veins have valves. In full: A thinner wall, larger collapsed lumen and the adventitia as its thickest layer.",
    "links": [
     "vein"
    ]
@@ -76,13 +76,13 @@
    "stem": "Discontinuous (sinusoidal) capillaries with large gaps are found in the:",
    "options": [
     "Brain",
-    "Liver, spleen and bone marrow",
-    "Muscle",
+    "Liver and spleen",
+    "Skeletal muscle",
     "Lung",
     "Kidney glomerulus"
    ],
    "answer": 1,
-   "explanation": "Sinusoids have wide lumens and gaps that let cells and large molecules pass.",
+   "explanation": "Sinusoids have wide lumens and gaps that let cells and large molecules pass. In full: liver, spleen and bone marrow.",
    "links": [
     "sinusoids"
    ]
@@ -93,13 +93,13 @@
    "stem": "Fenestrated capillaries are typical of:",
    "options": [
     "Brain and muscle",
-    "Endocrine glands, intestinal villi and renal glomeruli",
+    "Endocrine glands",
     "Liver sinusoids",
     "Skin only",
     "Tendon"
    ],
    "answer": 1,
-   "explanation": "Fenestrae allow rapid exchange; glomerular fenestrae lack diaphragms.",
+   "explanation": "Fenestrae allow rapid exchange; glomerular fenestrae lack diaphragms. In full: endocrine glands, intestinal villi and renal glomeruli.",
    "links": []
   },
   {
@@ -123,13 +123,13 @@
    "stem": "Pericytes are:",
    "options": [
     "Glial cells",
-    "Contractile cells that surround capillaries within their basal lamina",
+    "Contractile cells around capillaries",
     "Macrophages",
     "Endothelial cells",
     "Fibroblasts outside the adventitia"
    ],
    "answer": 1,
-   "explanation": "Pericytes regulate capillary flow and can give rise to new vessel cells and fibroblasts.",
+   "explanation": "Pericytes regulate capillary flow and can give rise to new vessel cells and fibroblasts. In full: Contractile cells that surround capillaries within their basal lamina.",
    "links": []
   },
   {
@@ -138,9 +138,9 @@
    "stem": "Weibel-Palade bodies in endothelial cells store:",
    "options": [
     "Glycogen",
-    "Von Willebrand factor and P-selectin",
-    "Histamine",
-    "Renin",
+    "Von Willebrand factor",
+    "Histamine and heparin",
+    "Renin and angiotensin",
     "Lipid"
    ],
    "answer": 1,
@@ -153,10 +153,10 @@
    "stem": "The early lesion of atherosclerosis, the fatty streak, consists of:",
    "options": [
     "Calcium deposits",
-    "Lipid-laden macrophages (foam cells) in the intima",
+    "Lipid-laden macrophages",
     "Thrombus",
     "Fibrous scar",
-    "Elastic fibre loss in the media"
+    "Loss of elastic fibres in the media"
    ],
    "answer": 1,
    "explanation": "LDL enters the intima, is oxidised and taken up by macrophages; smooth muscle cells later form a fibrous cap.",
@@ -167,14 +167,14 @@
    "type": "sba",
    "stem": "Vasa vasorum supply:",
    "options": [
-    "The intima of all arteries",
-    "The outer media and adventitia of large vessels",
+    "The intima of all of the arteries",
+    "The outer wall of large vessels",
     "Capillaries",
     "The endocardium",
     "The heart valves"
    ],
    "answer": 1,
-   "explanation": "Thick vessel walls cannot be nourished from the lumen; syphilitic aortitis affects the vasa vasorum.",
+   "explanation": "Thick vessel walls cannot be nourished from the lumen; syphilitic aortitis affects the vasa vasorum. In full: the outer media and adventitia of large vessels.",
    "links": []
   },
   {
@@ -183,13 +183,13 @@
    "stem": "Lymphatic capillaries differ from blood capillaries in being:",
    "options": [
     "Thick-walled",
-    "Blind-ended with discontinuous or absent basal lamina and anchoring filaments",
+    "Blind-ended with a poor basal lamina",
     "Fenestrated with diaphragms",
     "Lined by cuboidal cells",
-    "Surrounded by smooth muscle"
+    "Surrounded by layers of smooth muscle"
    ],
    "answer": 1,
-   "explanation": "Overlapping endothelial cells act as valves that let interstitial fluid enter; anchoring filaments hold them open.",
+   "explanation": "Overlapping endothelial cells act as valves that let interstitial fluid enter; anchoring filaments hold them open. In full: Blind-ended with discontinuous or absent basal lamina and anchoring filaments.",
    "links": []
   },
   {
@@ -197,14 +197,14 @@
    "type": "sba",
    "stem": "The endocardium consists of:",
    "options": [
-    "Myocardium and pericardium",
-    "Endothelium and subendothelial connective tissue, with Purkinje fibres in its deeper layer",
+    "Myocardium and parietal pericardium",
+    "Endothelium and connective tissue",
     "Mesothelium",
     "Elastic cartilage",
     "Epicardial fat"
    ],
    "answer": 1,
-   "explanation": "The subendocardial layer carries the conduction system's Purkinje fibres.",
+   "explanation": "The subendocardial layer carries the conduction system's Purkinje fibres. In full: endothelium and subendothelial connective tissue, with Purkinje fibres in its deeper layer.",
    "links": []
   },
   {
@@ -213,8 +213,8 @@
    "stem": "Atrial myocytes differ from ventricular myocytes in containing:",
    "options": [
     "More myofibrils",
-    "Granules of atrial natriuretic peptide",
-    "T tubules in abundance",
+    "Granules of a natriuretic peptide",
+    "T tubules in great abundance",
     "Intercalated discs",
     "Satellite cells"
    ],
@@ -228,13 +228,13 @@
    "stem": "Heart valves are composed of:",
    "options": [
     "Cardiac muscle",
-    "Dense connective tissue covered by endothelium",
+    "Dense connective tissue",
     "Hyaline cartilage",
-    "Smooth muscle",
+    "Smooth muscle bundles",
     "Elastic cartilage"
    ],
    "answer": 1,
-   "explanation": "Valves are avascular folds of endocardium with a fibrous core; rheumatic fever scars them.",
+   "explanation": "Valves are avascular folds of endocardium with a fibrous core; rheumatic fever scars them. In full: dense connective tissue covered by endothelium.",
    "links": []
   },
   {
@@ -243,13 +243,13 @@
    "stem": "The epicardium is the:",
    "options": [
     "Parietal pericardium",
-    "Visceral layer of serous pericardium with underlying fat and coronary vessels",
-    "Inner lining of the heart",
+    "Visceral layer of serous pericardium",
+    "Inner lining of the heart chambers",
     "Fibrous pericardium",
     "Myocardium"
    ],
    "answer": 1,
-   "explanation": "Coronary arteries run in subepicardial fat.",
+   "explanation": "Coronary arteries run in subepicardial fat. In full: visceral layer of serous pericardium with underlying fat and coronary vessels.",
    "links": []
   },
   {
@@ -273,13 +273,13 @@
    "stem": "A portal system is one in which:",
    "options": [
     "Arteries drain directly into veins",
-    "Capillaries drain into a vein that leads to a second capillary bed",
+    "Capillaries lead to a second capillary bed",
     "Lymph enters veins",
     "Two arteries join",
     "Arterioles connect directly to venules"
    ],
    "answer": 1,
-   "explanation": "Examples are the hepatic portal and hypothalamo-hypophyseal portal systems.",
+   "explanation": "Examples are the hepatic portal and hypothalamo-hypophyseal portal systems. In full: capillaries drain into a vein that leads to a second capillary bed.",
    "links": []
   },
   {
@@ -302,8 +302,8 @@
    "type": "sba",
    "stem": "Arteriovenous anastomoses in the skin of the fingers are important for:",
    "options": [
-    "Gas exchange",
-    "Temperature regulation",
+    "Exchange of gases",
+    "Temperature control",
     "Immune defence",
     "Absorption",
     "Hormone release"
@@ -333,13 +333,13 @@
    "stem": "In an advanced atherosclerotic plaque the needle-shaped clear spaces are due to:",
    "options": [
     "Bacteria",
-    "Cut collagen fibres",
+    "Collagen fibres that were cut across",
     "Air bubbles",
     "Calcium salts",
-    "Cholesterol crystals dissolved during processing"
+    "Cholesterol crystals lost in processing"
    ],
    "answer": 4,
-   "explanation": "They lie in the necrotic lipid core under the fibrous cap.",
+   "explanation": "They lie in the necrotic lipid core under the fibrous cap. In full: cholesterol crystals dissolved during processing.",
    "links": []
   },
   {
@@ -347,14 +347,14 @@
    "type": "sba",
    "stem": "Lines of Zahn show that a clot:",
    "options": [
-    "Formed in flowing blood during life",
+    "Formed in flowing blood",
     "Consists of fat",
     "Is a normal finding in veins",
     "Is an infected embolus",
     "Formed after death"
    ],
    "answer": 0,
-   "explanation": "Pale layers of platelets and fibrin alternate with dark layers of red cells.",
+   "explanation": "Pale layers of platelets and fibrin alternate with dark layers of red cells. In full: formed in flowing blood during life.",
    "links": []
   },
   {
@@ -365,11 +365,11 @@
     "Foam cells in the intima only",
     "Calcification of the media without inflammation",
     "A normal wall with a thrombus",
-    "Granulomatous inflammation with destruction of the internal elastic lamina",
+    "Granulomas and a broken elastic lamina",
     "Loss of the adventitia"
    ],
    "answer": 3,
-   "explanation": "The temporal artery is the usual biopsy site; the changes are patchy.",
+   "explanation": "The temporal artery is the usual biopsy site; the changes are patchy. In full: granulomatous inflammation with destruction of the internal elastic lamina.",
    "links": []
   },
   {
@@ -377,14 +377,14 @@
    "type": "sba",
    "stem": "Valves are a feature of:",
    "options": [
-    "Medium-sized veins and lymphatic vessels",
+    "Medium-sized veins",
     "Arterioles",
     "Elastic arteries",
     "The aorta along its length",
     "Capillaries"
    ],
    "answer": 0,
-   "explanation": "They are folds of intima that keep flow towards the heart.",
+   "explanation": "They are folds of intima that keep flow towards the heart. In full: Medium-sized veins and lymphatic vessels.",
    "links": []
   },
   {
@@ -396,10 +396,10 @@
     "Striated without mitochondria",
     "Lined by endothelium",
     "Larger and rich in glycogen",
-    "Smaller, with few myofibrils, in dense connective tissue"
+    "Smaller, with few myofibrils"
    ],
    "answer": 4,
-   "explanation": "Purkinje fibres, in contrast, are large and pale with much glycogen.",
+   "explanation": "Purkinje fibres, in contrast, are large and pale with much glycogen. In full: smaller, with few myofibrils, in dense connective tissue.",
    "links": []
   },
   {
@@ -486,17 +486,17 @@
    "stem": "What do these lamellae do during diastole?",
    "options": [
     "They make the heart sound",
-    "They contract actively",
+    "They contract actively on nerve signals",
     "They close the valve",
     "They feed the media",
-    "They recoil and keep the blood flowing"
+    "They recoil and push the blood on"
    ],
    "why": [
     "The sounds come from the valves.",
     "Only muscle cells contract.",
     "The valve is closed by the pressure of the blood.",
     "Diffusion and vasa vasorum feed it.",
-    "The wall stored energy in systole."
+    "The wall stored energy in systole. In full: they recoil and keep the blood flowing."
    ],
    "st": "cvs-s2",
    "im": {
@@ -538,16 +538,16 @@
    "stem": "Which part of the heart wall suffers first when flow in such a vessel falls?",
    "options": [
     "The endocardium itself",
-    "The pericardium",
+    "The parietal pericardium",
     "The epicardium",
-    "The muscle below the endocardium",
+    "The subendocardial muscle",
     "The valves"
    ],
    "why": [
     "It is fed by diffusion from the cavity.",
     "It has its own vessels.",
     "It lies closest to the large arteries.",
-    "It lies farthest from the epicardial arteries and is pressed most in systole.",
+    "It lies farthest from the epicardial arteries and is pressed most in systole. In full: the muscle below the endocardium.",
     "They live by diffusion."
    ],
    "st": "cvs-s3",
@@ -563,14 +563,14 @@
    "type": "img",
    "stem": "The mark lies in the outer coat of an artery. What is this coat mainly made of?",
    "options": [
-    "Collagen and elastic fibres with fibroblasts",
+    "Collagen and elastic fibres",
     "Cardiac muscle",
     "Hyaline cartilage",
     "Endothelial cells",
-    "Smooth muscle in rings"
+    "Smooth muscle in ring layers"
    ],
    "why": [
-    "This is the adventitia, which joins the vessel to its surroundings.",
+    "This is the adventitia, which joins the vessel to its surroundings. In full: collagen and elastic fibres with fibroblasts.",
     "It belongs to the heart wall.",
     "It is not found in arteries.",
     "They line the lumen.",
@@ -657,7 +657,7 @@
    "options": [
     "Aorta",
     "Lymph vessels",
-    "Postcapillary venules",
+    "Venules",
     "Elastic arteries",
     "Arterioles"
    ],
@@ -839,7 +839,7 @@
     "Fatty streak",
     "Amyloid by definition",
     "Hyaline arteriolosclerosis",
-    "Vasculitis"
+    "Vasculitis of small vessels"
    ],
    "why": [
     "It is thin and wavy.",
@@ -856,10 +856,10 @@
    "stem": "A child has a strawberry-red lump of the skin that slowly fades. It is made of which cells?",
    "options": [
     "Keratinocytes",
-    "Smooth muscle",
+    "Smooth muscle cells",
     "Adipocytes",
     "Melanocytes",
-    "Endothelial cells of capillaries"
+    "Endothelial cells"
    ],
    "why": [
     "They form a wart or a cyst.",

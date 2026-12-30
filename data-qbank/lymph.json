@@ -42,13 +42,13 @@
    "stem": "T lymphocytes in a lymph node are concentrated in the:",
    "options": [
     "Germinal centres",
-    "Paracortex (deep cortex)",
+    "Paracortex",
     "Medullary cords",
     "Subcapsular sinus",
     "Capsule"
    ],
    "answer": 1,
-   "explanation": "The paracortex is the T-cell zone with high endothelial venules; it is poorly developed in DiGeorge syndrome, where the thymus fails to form.",
+   "explanation": "The paracortex is the T-cell zone with high endothelial venules; it is poorly developed in DiGeorge syndrome, where the thymus fails to form. In full: paracortex (deep cortex).",
    "links": [
     "lymph node"
    ]
@@ -59,13 +59,13 @@
    "stem": "Germinal centres in secondary lymphoid follicles are sites of:",
    "options": [
     "T cell maturation",
-    "B cell proliferation, somatic hypermutation and class switching",
+    "B cell proliferation",
     "Red cell destruction",
     "Platelet production",
     "Lymph production"
    ],
    "answer": 1,
-   "explanation": "Antigen-activated B cells proliferate in germinal centres with follicular dendritic cells and helper T cells.",
+   "explanation": "Antigen-activated B cells proliferate in germinal centres with follicular dendritic cells and helper T cells. In full: B cell proliferation, somatic hypermutation and class switching.",
    "links": [
     "lymphoid follicle"
    ]
@@ -75,14 +75,14 @@
    "type": "sba",
    "stem": "Lymph enters a lymph node through:",
    "options": [
-    "Efferent lymphatics at the hilum",
-    "Afferent lymphatics on the convex surface into the subcapsular sinus",
+    "Efferent lymphatics that leave at the hilum",
+    "Afferent lymphatics on the convex surface",
     "High endothelial venules",
     "The medullary cords",
     "The trabecular arteries"
    ],
    "answer": 1,
-   "explanation": "Afferent vessels pierce the capsule; lymph flows through cortical and medullary sinuses to efferent vessels at the hilum.",
+   "explanation": "Afferent vessels pierce the capsule; lymph flows through cortical and medullary sinuses to efferent vessels at the hilum. In full: afferent lymphatics on the convex surface into the subcapsular sinus.",
    "links": [
     "lymph node"
    ]
@@ -93,7 +93,7 @@
    "stem": "Lymphocytes enter a lymph node from blood through:",
    "options": [
     "Sinusoids",
-    "High endothelial venules in the paracortex",
+    "High endothelial venules",
     "Afferent lymphatics only",
     "The capsule",
     "Arterioles"
@@ -108,13 +108,13 @@
    "stem": "The white pulp of the spleen consists of:",
    "options": [
     "Splenic cords and sinusoids",
-    "Periarteriolar lymphoid sheaths (T cells) and lymphoid follicles (B cells)",
+    "Lymphoid sheaths and follicles",
     "Trabeculae",
     "The capsule",
     "Red cells only"
    ],
    "answer": 1,
-   "explanation": "PALS surround central arterioles; follicles may sit beside them with germinal centres.",
+   "explanation": "PALS surround central arterioles; follicles may sit beside them with germinal centres. In full: periarteriolar lymphoid sheaths (T cells) and lymphoid follicles (B cells).",
    "links": [
     "spleen"
    ]
@@ -125,7 +125,7 @@
    "stem": "Old and damaged red cells are removed in the spleen mainly in the:",
    "options": [
     "White pulp",
-    "Red pulp cords (of Billroth) and sinusoids",
+    "Red pulp cords",
     "Capsule",
     "Trabecular veins",
     "Marginal zone only"
@@ -141,14 +141,14 @@
    "type": "sba",
    "stem": "Splenic sinusoid endothelial cells are unusual because they are:",
    "options": [
-    "Fenestrated",
-    "Elongated rod-like cells with slits between them and a ring-like basement membrane",
+    "Fenestrated and closed by diaphragms",
+    "Rod-shaped with slits between them",
     "Cuboidal",
     "Ciliated",
     "Absent"
    ],
    "answer": 1,
-   "explanation": "The stave cells and incomplete hoop-like basement membrane form a filter for red cells.",
+   "explanation": "The stave cells and incomplete hoop-like basement membrane form a filter for red cells. In full: elongated rod-like cells with slits between them and a ring-like basement membrane.",
    "links": []
   },
   {
@@ -156,14 +156,14 @@
    "type": "sba",
    "stem": "After splenectomy, patients are most at risk of overwhelming infection by:",
    "options": [
-    "Viruses",
-    "Encapsulated bacteria such as pneumococcus",
+    "Viruses of the airway",
+    "Encapsulated bacteria",
     "Fungi only",
     "Protozoa",
-    "Mycobacteria"
+    "Mycobacteria of the lung"
    ],
    "answer": 1,
-   "explanation": "The spleen clears opsonised encapsulated bacteria and makes antibodies to them; patients are vaccinated before elective splenectomy.",
+   "explanation": "The spleen clears opsonised encapsulated bacteria and makes antibodies to them; patients are vaccinated before elective splenectomy. In full: encapsulated bacteria such as pneumococcus.",
    "links": []
   },
   {
@@ -172,13 +172,13 @@
    "stem": "The palatine tonsils are covered by:",
    "options": [
     "Pseudostratified ciliated epithelium",
-    "Non-keratinised stratified squamous epithelium that dips into crypts",
+    "Stratified squamous epithelium",
     "Simple columnar epithelium",
     "Transitional epithelium",
     "No epithelium"
    ],
    "answer": 1,
-   "explanation": "Palatine tonsils have deep crypts; the pharyngeal tonsil (adenoid) is covered by respiratory epithelium.",
+   "explanation": "Palatine tonsils have deep crypts; the pharyngeal tonsil (adenoid) is covered by respiratory epithelium. In full: Non-keratinised stratified squamous epithelium that dips into crypts.",
    "links": [
     "palatine tonsil"
    ]
@@ -189,13 +189,13 @@
    "stem": "M cells overlying Peyer patches function to:",
    "options": [
     "Secrete mucus",
-    "Transport luminal antigens to underlying lymphoid tissue",
-    "Secrete IgA",
+    "Transport luminal antigens",
+    "Secrete IgA into the lumen",
     "Absorb fat",
     "Produce hormones"
    ],
    "answer": 1,
-   "explanation": "M (microfold) cells transcytose antigens to dendritic cells and lymphocytes in the dome region.",
+   "explanation": "M (microfold) cells transcytose antigens to dendritic cells and lymphocytes in the dome region. In full: transport luminal antigens to underlying lymphoid tissue.",
    "links": [
     "Peyer patches"
    ]
@@ -223,7 +223,7 @@
    "stem": "The thymus derives from:",
    "options": [
     "First pharyngeal pouch",
-    "Third pharyngeal pouch endoderm",
+    "Third pharyngeal pouch",
     "Fourth pharyngeal arch",
     "Neural crest only",
     "Mesonephros"
@@ -238,7 +238,7 @@
    "stem": "In an adult, the thymus is largely replaced by:",
    "options": [
     "Cartilage",
-    "Adipose tissue (involution)",
+    "Adipose tissue",
     "Bone",
     "Lymph nodes",
     "Smooth muscle"
@@ -268,13 +268,13 @@
    "stem": "The marginal zone of the spleen:",
    "options": [
     "Is the capsule",
-    "Lies between white and red pulp and traps blood-borne antigens",
-    "Contains megakaryocytes",
+    "Traps blood-borne antigens",
+    "Contains many megakaryocytes",
     "Is part of the thymus",
     "Is a lymph node sinus"
    ],
    "answer": 1,
-   "explanation": "Blood from central arteriole branches opens into the marginal sinuses; marginal zone B cells respond quickly to polysaccharides.",
+   "explanation": "Blood from central arteriole branches opens into the marginal sinuses; marginal zone B cells respond quickly to polysaccharides. In full: lies between white and red pulp and traps blood-borne antigens.",
    "links": []
   },
   {
@@ -314,8 +314,8 @@
    "type": "sba",
    "stem": "The thymic cortex stains darker than the medulla because:",
    "options": [
-    "It contains Hassall corpuscles",
-    "It is densely packed with immature T cells (thymocytes)",
+    "It contains many Hassall corpuscles",
+    "It is packed with immature T cells",
     "It has more blood vessels",
     "It is calcified",
     "It has more epithelial cells"
@@ -349,11 +349,11 @@
     "Contain many mitoses and macrophages",
     "Have a sharp dark and light zone",
     "Are few and lie only in the cortex",
-    "Are crowded, uniform and lack tingible body macrophages",
+    "Are crowded, uniform and lack macrophages",
     "Contain Reed-Sternberg cells"
    ],
    "answer": 3,
-   "explanation": "BCL2 is expressed because of the t(14;18) translocation.",
+   "explanation": "BCL2 is expressed because of the t(14;18) translocation. In full: are crowded, uniform and lack tingible body macrophages.",
    "links": []
   },
   {
@@ -364,11 +364,11 @@
     "Thymocytes",
     "Megakaryocytes",
     "Germinal centres",
-    "Plasma cells in the cords, macrophages in the sinuses",
-    "Naive T cells"
+    "Plasma cells and macrophages",
+    "Naive T cells and dendritic cells"
    ],
    "answer": 3,
-   "explanation": "Antibody leaves the node with the efferent lymph.",
+   "explanation": "Antibody leaves the node with the efferent lymph. In full: Plasma cells in the cords, macrophages in the sinuses.",
    "links": []
   },
   {
@@ -380,10 +380,10 @@
     "Neutrophils only",
     "Plasma cells only",
     "Eosinophils and mast cells",
-    "Epithelioid macrophages, Langhans giant cells and lymphocytes"
+    "Epithelioid macrophages"
    ],
    "answer": 4,
-   "explanation": "The classic cause is Mycobacterium tuberculosis.",
+   "explanation": "The classic cause is Mycobacterium tuberculosis. In full: epithelioid macrophages, Langhans giant cells and lymphocytes.",
    "links": []
   },
   {
@@ -408,12 +408,12 @@
    "options": [
     "The flow of afferent lymph",
     "The number of cilia",
-    "The surface through which antigens meet lymphoid tissue",
+    "The surface that meets antigens",
     "The amount of keratin",
     "The secretion of mucus"
    ],
    "answer": 2,
-   "explanation": "Ten to twenty deep crypts are lined by epithelium infiltrated with lymphocytes.",
+   "explanation": "Ten to twenty deep crypts are lined by epithelium infiltrated with lymphocytes. In full: the surface through which antigens meet lymphoid tissue.",
    "links": []
   },
   {
@@ -525,7 +525,7 @@
    "type": "img",
    "stem": "The arrows show pink whorls of flat cells. What are they?",
    "options": [
-    "Thymic (Hassall) corpuscles",
+    "Thymic corpuscles",
     "Lamellar corpuscles",
     "Renal corpuscles",
     "Islets of Langerhans",
@@ -554,7 +554,7 @@
     "Mesoderm of the somites",
     "Neural crest",
     "Bone marrow stem cells",
-    "Endoderm of the third pharyngeal pouch",
+    "Endoderm of a pharyngeal pouch",
     "Surface ectoderm of the limb"
    ],
    "why": [
@@ -629,14 +629,14 @@
    "type": "sba",
    "stem": "What do high endothelial venules do?",
    "options": [
-    "Let lymphocytes pass from the blood into the lymph node",
+    "Let blood lymphocytes enter the node",
     "Drain lymph from the node",
     "Make antibodies",
     "Filter old red cells",
-    "Bring antigen from the tissues"
+    "Bring antigen to the node from the tissues"
    ],
    "why": [
-    "Their cuboidal endothelium carries adhesion molecules.",
+    "Their cuboidal endothelium carries adhesion molecules. In full: let lymphocytes pass from the blood into the lymph node.",
     "The efferent vessel does this.",
     "Plasma cells do this.",
     "The spleen does this.",
@@ -672,7 +672,7 @@
     "Pseudostratified ciliated epithelium",
     "Simple cuboidal epithelium",
     "Simple columnar epithelium",
-    "Nonkeratinized stratified squamous epithelium",
+    "Stratified squamous epithelium",
     "Transitional epithelium"
    ],
    "why": [
@@ -690,14 +690,14 @@
    "stem": "What do M cells of the ileum do?",
    "options": [
     "Make mucus",
-    "Carry antigen from the lumen to lymphocytes",
+    "Carry antigen to lymphocytes",
     "Make gastrin",
-    "Release lysozyme",
+    "Release lysozyme into the crypt",
     "Absorb fat"
    ],
    "why": [
     "Goblet cells do this.",
-    "They lie in the epithelium over Peyer patches.",
+    "They lie in the epithelium over Peyer patches. In full: carry antigen from the lumen to lymphocytes.",
     "G cells do this.",
     "Paneth cells do this.",
     "Enterocytes do this."
@@ -709,7 +709,7 @@
    "type": "sba",
    "stem": "What happens to the thymus after puberty?",
    "options": [
-    "It shrinks and is replaced largely by fat",
+    "It is largely replaced by fat",
     "It changes into a lymph node",
     "It disappears completely",
     "It grows until old age",
@@ -771,14 +771,14 @@
    "options": [
     "Worms",
     "Prions",
-    "Bacteria with a capsule, such as pneumococci",
+    "Bacteria with a capsule",
     "Viruses of the common cold",
     "Fungi of the skin"
    ],
    "why": [
     "Eosinophils defend against them.",
     "There is no immune defence against them.",
-    "The marginal zone makes the antibodies against them.",
+    "The marginal zone makes the antibodies against them. In full: bacteria with a capsule, such as pneumococci.",
     "Defence does not depend on the spleen.",
     "T cells and skin defend against them."
    ],
@@ -829,8 +829,8 @@
    "type": "clin",
    "stem": "A woman has a hard lump in the breast. Which lymph node should be examined first for spread?",
    "options": [
-    "A node of the mesentery",
-    "The first (sentinel) node in the armpit",
+    "A mesenteric node in the abdomen",
+    "The sentinel node in the armpit",
     "A node of the groin",
     "The palatine tonsil",
     "The spleen"
@@ -869,14 +869,14 @@
    "type": "clin",
    "stem": "A smear of a person without a spleen shows small dark dots inside red cells. What are they?",
    "options": [
-    "Remains of the nucleus (Howell–Jolly bodies)",
+    "Remains of the nucleus",
     "Ribosomes in clumps",
     "Malaria parasites",
     "Granules of iron",
     "Platelets on top"
    ],
    "why": [
-    "The spleen normally removes them.",
+    "The spleen normally removes them. In full: remains of the nucleus (Howell–Jolly bodies).",
     "They are seen as fine blue stippling.",
     "They form rings and other stages.",
     "They need an iron stain.",
@@ -890,7 +890,7 @@
    "stem": "A patient with myasthenia gravis has a mass in the front of the chest. From which cells does it usually come?",
    "options": [
     "B cells of the marrow",
-    "Cells of the thyroid",
+    "Follicular cells of the thyroid",
     "Fat cells of the heart",
     "Cartilage of the ribs",
     "Epithelial cells of the thymus"
@@ -909,7 +909,7 @@
    "type": "adv",
    "stem": "Mice without the chemokine receptor CCR7 have T cells but a poor first response to antigen. What fails?",
    "options": [
-    "T cells and dendritic cells do not meet in the paracortex",
+    "T cells do not meet dendritic cells",
     "Macrophages do not take up particles",
     "Red cells are not removed",
     "B cells do not make antibodies at all",
@@ -930,16 +930,16 @@
    "stem": "Why are old red cells caught in the cords of the splenic red pulp?",
    "options": [
     "They are too small",
-    "They still have nuclei",
+    "They still have nuclei that block their way",
     "They stick to the capsule",
-    "They are too stiff to pass the slits between the sinus endothelial cells",
+    "They are too stiff to pass the sinus slits",
     "They change into platelets"
    ],
    "why": [
     "Old cells are not trapped because of size.",
     "They lost them in the marrow.",
     "The capsule is not reached by the blood stream.",
-    "Macrophages of the cords then remove them.",
+    "Macrophages of the cords then remove them. In full: they are too stiff to pass the slits between the sinus endothelial cells.",
     "Platelets come from megakaryocytes."
    ],
    "answer": 3

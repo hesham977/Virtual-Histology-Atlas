@@ -7,14 +7,14 @@
    "type": "sba",
    "stem": "Nissl bodies in the neuron cell body are:",
    "options": [
-    "Neurofilament bundles",
-    "Clumps of rough endoplasmic reticulum and ribosomes",
+    "Bundles of neurofilaments",
+    "Rough endoplasmic reticulum",
     "Lysosomes",
     "Synaptic vesicles",
     "Mitochondria"
    ],
    "answer": 1,
-   "explanation": "Nissl substance (RER) is absent from the axon hillock and axon. After axonal injury it disperses (chromatolysis).",
+   "explanation": "Nissl substance (RER) is absent from the axon hillock and axon. After axonal injury it disperses (chromatolysis). In full: clumps of rough endoplasmic reticulum and ribosomes.",
    "links": [
     "Nissl bodies"
    ]
@@ -42,7 +42,7 @@
    "stem": "Multiple sclerosis is an immune-mediated destruction of:",
    "options": [
     "Schwann cell myelin",
-    "CNS myelin and oligodendrocytes",
+    "CNS myelin",
     "Motor neurons",
     "Astrocytes only",
     "Peripheral axons"
@@ -57,9 +57,9 @@
    "stem": "Astrocytes are identified by staining for:",
    "options": [
     "Cytokeratin",
-    "Glial fibrillary acidic protein (GFAP)",
+    "Glial fibrillary acidic protein",
     "Desmin",
-    "Neurofilament",
+    "Neurofilament protein of axons",
     "S-100 only"
    ],
    "answer": 1,
@@ -73,14 +73,14 @@
    "type": "sba",
    "stem": "The blood-brain barrier is formed mainly by:",
    "options": [
-    "Fenestrated capillaries",
-    "Tight junctions between endothelial cells of CNS capillaries",
+    "Fenestrated capillaries of the brain",
+    "Tight junctions of the endothelium",
     "Microglia",
     "Ependyma",
     "The pia mater"
    ],
    "answer": 1,
-   "explanation": "Continuous endothelium with tight junctions, supported by pericytes and astrocyte end-feet, restricts entry into the brain.",
+   "explanation": "Continuous endothelium with tight junctions, supported by pericytes and astrocyte end-feet, restricts entry into the brain. In full: tight junctions between endothelial cells of CNS capillaries.",
    "links": []
   },
   {
@@ -89,13 +89,13 @@
    "stem": "Microglia derive from:",
    "options": [
     "Neuroectoderm",
-    "Yolk-sac derived myeloid precursors (mesoderm)",
+    "Yolk-sac myeloid precursors",
     "Neural crest",
-    "Ectoderm of the skin",
+    "Surface ectoderm of the skin",
     "Endoderm"
    ],
    "answer": 1,
-   "explanation": "Microglia are the resident macrophages of the CNS and arise from yolk-sac myeloid cells; other glia come from neuroectoderm.",
+   "explanation": "Microglia are the resident macrophages of the CNS and arise from yolk-sac myeloid cells; other glia come from neuroectoderm. In full: Yolk-sac derived myeloid precursors (mesoderm).",
    "links": [
     "microglia"
    ]
@@ -105,14 +105,14 @@
    "type": "sba",
    "stem": "Nodes of Ranvier are:",
    "options": [
-    "Gaps between Schwann cells or myelin internodes where voltage-gated Na+ channels cluster",
-    "Swellings at synapses",
+    "Gaps between myelin internodes",
+    "Swellings at the ends of axons",
     "Cell bodies in ganglia",
     "Myelin incisures",
     "Dendritic spines"
    ],
    "answer": 0,
-   "explanation": "Saltatory conduction jumps from node to node, speeding conduction in myelinated fibres.",
+   "explanation": "Saltatory conduction jumps from node to node, speeding conduction in myelinated fibres. In full: gaps between Schwann cells or myelin internodes where voltage-gated Na+ channels cluster.",
    "links": [
     "node of Ranvier"
    ]
@@ -140,7 +140,7 @@
    "stem": "Dorsal root ganglion neurons are:",
    "options": [
     "Multipolar",
-    "Pseudounipolar, surrounded by satellite cells",
+    "Pseudounipolar",
     "Bipolar",
     "Anaxonic",
     "Motor neurons"
@@ -156,14 +156,14 @@
    "type": "sba",
    "stem": "Bipolar neurons are found in the:",
    "options": [
-    "Spinal cord ventral horn",
-    "Retina, olfactory epithelium and vestibulocochlear ganglia",
+    "Ventral horn",
+    "Retina",
     "Cerebral cortex",
     "Dorsal root ganglia",
     "Sympathetic ganglia"
    ],
    "answer": 1,
-   "explanation": "Bipolar neurons have one dendrite and one axon and serve special senses.",
+   "explanation": "Bipolar neurons have one dendrite and one axon and serve special senses. In full: retina, olfactory epithelium and vestibulocochlear ganglia.",
    "links": []
   },
   {
@@ -171,14 +171,14 @@
    "type": "sba",
    "stem": "Purkinje cells are found in the:",
    "options": [
-    "Cerebral cortex layer V",
-    "Cerebellar cortex between the molecular and granular layers",
+    "Cerebral cortex, layer V",
+    "Cerebellar cortex",
     "Spinal cord",
     "Retina",
     "Hippocampus"
    ],
    "answer": 1,
-   "explanation": "Purkinje cells are the only output neurons of the cerebellar cortex and use GABA.",
+   "explanation": "Purkinje cells are the only output neurons of the cerebellar cortex and use GABA. In full: cerebellar cortex between the molecular and granular layers.",
    "links": [
     "cerebellum"
    ]
@@ -206,13 +206,13 @@
    "stem": "After a peripheral axon is cut, regeneration is guided by:",
    "options": [
     "Oligodendrocytes",
-    "Schwann cells forming bands of Büngner within the endoneurial tubes",
+    "Schwann cells",
     "Astrocytes",
     "Microglia",
     "Fibroblasts only"
    ],
    "answer": 1,
-   "explanation": "Distal Wallerian degeneration is followed by Schwann cell proliferation that guides sprouting axons, about 1 to 3 mm a day.",
+   "explanation": "Distal Wallerian degeneration is followed by Schwann cell proliferation that guides sprouting axons, about 1 to 3 mm a day. In full: Schwann cells forming bands of Büngner within the endoneurial tubes.",
    "links": []
   },
   {
@@ -352,8 +352,8 @@
    "options": [
     "Pyramidal cells",
     "Basket cells",
-    "Small, densely packed granule cells",
-    "Motor neurons",
+    "Densely packed small cells",
+    "Large multipolar motor neurons",
     "Purkinje cell bodies"
    ],
    "answer": 2,
@@ -366,8 +366,8 @@
    "stem": "Neurofibrillary tangles are made of:",
    "options": [
     "Myelin debris",
-    "Hyperphosphorylated tau protein inside neurons",
-    "Alpha-synuclein",
+    "Tau protein inside neurons",
+    "Alpha-synuclein inside neurons",
     "Prion protein plaques",
     "Amyloid beta outside cells"
    ],
@@ -397,12 +397,12 @@
    "options": [
     "A lumen with red cells",
     "Smooth muscle in rings",
-    "Wavy fibres with Schwann cell nuclei inside a perineurium",
+    "Wavy fibres inside a perineurium",
     "A lining of endothelium around a lumen",
     "An internal elastic lamina"
    ],
    "answer": 2,
-   "explanation": "Nerve fibres run a wavy course; the clear rings in cross-section are where myelin lipid was dissolved.",
+   "explanation": "Nerve fibres run a wavy course; the clear rings in cross-section are where myelin lipid was dissolved. In full: wavy fibres with Schwann cell nuclei inside a perineurium.",
    "links": []
   },
   {
@@ -478,14 +478,14 @@
    "stem": "The marked area is part of a nerve fascicle. What do the small clear rings with a dot represent?",
    "options": [
     "Adipocytes",
-    "Myelin sheaths dissolved by the solvents, with the axon in the centre",
-    "Capillaries with a red cell",
+    "Dissolved myelin around an axon",
+    "Capillaries that hold a red cell",
     "Nuclei of fibroblasts",
     "Cell bodies of neurons"
    ],
    "why": [
     "They are much larger and have no central dot.",
-    "The lipid is lost during embedding in paraffin.",
+    "The lipid is lost during embedding in paraffin. In full: myelin sheaths dissolved by the solvents, with the axon in the centre.",
     "They are fewer and have endothelial nuclei.",
     "They are dark and solid.",
     "They lie in the spinal cord or in ganglia."
@@ -556,14 +556,14 @@
    "stem": "What does this sheath add to the nerve?",
    "options": [
     "Neurotransmitter",
-    "A barrier that controls what reaches the fibres",
+    "A barrier around the fibres",
     "New axons after an injury",
     "Cerebrospinal fluid",
     "Myelin"
    ],
    "why": [
     "Neurons make it.",
-    "With the capillaries of the endoneurium it forms the blood–nerve barrier.",
+    "With the capillaries of the endoneurium it forms the blood–nerve barrier. In full: A barrier that controls what reaches the fibres.",
     "Axons grow from the cell body.",
     "The choroid plexus makes it.",
     "Schwann cells make it."
@@ -716,14 +716,14 @@
     "Stem cells of muscle",
     "Small neurons",
     "Fibroblasts of the capsule",
-    "Glial cells around the cell body of the neuron",
+    "Glial cells around the neuron",
     "Macrophages of the brain"
    ],
    "why": [
     "They share the name but lie on muscle fibres.",
     "They do not carry signals as neurons do.",
     "They lie outside the ganglion.",
-    "They form a complete ring in sensory ganglia.",
+    "They form a complete ring in sensory ganglia. In full: Glial cells around the cell body of the neuron.",
     "These are microglia."
    ],
    "answer": 3
@@ -794,7 +794,7 @@
    "stem": "After an infection of the gut a man develops weakness that climbs from legs to arms. What is damaged?",
    "options": [
     "Myelin of the brain",
-    "Ventral horn cells",
+    "Motor cells of the ventral horn",
     "Muscle fibres",
     "Myelin of peripheral nerves",
     "Motor end plates only"
@@ -814,14 +814,14 @@
    "stem": "A nerve in the arm is cut and stitched. What happens in the part beyond the cut?",
    "options": [
     "Neurons divide in the stump",
-    "Axons and myelin break down, Schwann cells stay and guide new growth",
-    "The cut axons join again end to end",
+    "Axons break down and Schwann cells guide regrowth",
+    "The cut ends of the axons join again within a few days",
     "Oligodendrocytes move in",
     "Schwann cells die and never return"
    ],
    "why": [
     "Neurons do not divide.",
-    "This is Wallerian degeneration.",
+    "This is Wallerian degeneration. In full: axons and myelin break down, Schwann cells stay and guide new growth.",
     "New axons must grow from the stump near the cell body.",
     "They stay in the central nervous system.",
     "They multiply and form guiding columns."
@@ -913,14 +913,14 @@
    "type": "adv",
    "stem": "Why does an infection that destroys the perineurium threaten nerve fibres more than one that stays in the epineurium?",
    "options": [
-    "The barrier and the pressure inside the fascicle are lost",
+    "The barrier around the fascicle is lost",
     "The perineurium makes the myelin",
     "The epineurium has no vessels",
     "The perineurium holds the cell bodies",
     "The epineurium conducts the impulse"
    ],
    "why": [
-    "Tight junctions of the perineurium protect the endoneurial space.",
+    "Tight junctions of the perineurium protect the endoneurial space. In full: the barrier and the pressure inside the fascicle are lost.",
     "Schwann cells make it.",
     "It has many, the vasa nervorum.",
     "They lie in ganglia and in the spinal cord.",
@@ -933,14 +933,14 @@
    "type": "adv",
    "stem": "Axons of equal diameter conduct much faster when myelinated. Which property changes?",
    "options": [
-    "Higher resistance and lower capacitance of the membrane between the nodes",
+    "Lower capacitance between the nodes",
     "More mitochondria in the axon",
     "Higher concentration of potassium outside",
     "More sodium channels under the myelin",
     "Faster axonal transport"
    ],
    "why": [
-    "Current spreads to the next node with little loss.",
+    "Current spreads to the next node with little loss. In full: higher resistance and lower capacitance of the membrane between the nodes.",
     "They give energy but do not speed up conduction.",
     "This would disturb the potential.",
     "They are crowded at the nodes.",

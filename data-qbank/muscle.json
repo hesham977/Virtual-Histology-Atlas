@@ -8,7 +8,7 @@
    "stem": "The A band of skeletal muscle corresponds to the length of the:",
    "options": [
     "Thin filaments",
-    "Thick (myosin) filaments",
+    "Thick filaments",
     "Z disc",
     "Titin molecule",
     "Sarcomere"
@@ -40,13 +40,13 @@
    "stem": "The triad of skeletal muscle consists of:",
    "options": [
     "Two T tubules and one terminal cisterna",
-    "One T tubule flanked by two terminal cisternae of the sarcoplasmic reticulum",
+    "One T tubule and two terminal cisternae",
     "Three myofibrils",
     "Two Z discs and an M line",
     "Intercalated discs"
    ],
    "answer": 1,
-   "explanation": "In skeletal muscle triads lie at the A-I junction. Cardiac muscle has dyads at the Z line.",
+   "explanation": "In skeletal muscle triads lie at the A-I junction. Cardiac muscle has dyads at the Z line. In full: one T tubule flanked by two terminal cisternae of the sarcoplasmic reticulum.",
    "links": []
   },
   {
@@ -132,7 +132,7 @@
    "stem": "Cardiac muscle cells are joined end to end by:",
    "options": [
     "Triads",
-    "Intercalated discs containing gap junctions, desmosomes and fasciae adherentes",
+    "Intercalated discs",
     "Dense bodies",
     "Tight junctions",
     "Neuromuscular junctions"
@@ -149,7 +149,7 @@
    "stem": "Cardiac myocytes differ from skeletal muscle fibres in having:",
    "options": [
     "Many peripheral nuclei",
-    "One or two central nuclei and branching cells",
+    "One or two central nuclei",
     "No striations",
     "Satellite cells for repair",
     "No T tubules"
@@ -183,13 +183,13 @@
    "stem": "Smooth muscle contraction is triggered when calcium binds:",
    "options": [
     "Troponin C",
-    "Calmodulin, which activates myosin light chain kinase",
+    "Calmodulin",
     "Tropomyosin",
     "Titin",
     "Dystrophin"
    ],
    "answer": 1,
-   "explanation": "Smooth muscle lacks troponin; Ca2+-calmodulin activates MLCK, which phosphorylates myosin.",
+   "explanation": "Smooth muscle lacks troponin; Ca2+-calmodulin activates MLCK, which phosphorylates myosin. In full: calmodulin, which activates myosin light chain kinase.",
    "links": []
   },
   {
@@ -197,14 +197,14 @@
    "type": "sba",
    "stem": "Purkinje fibres of the heart conduction system are:",
    "options": [
-    "Neurons",
-    "Modified cardiac muscle cells, large and pale with few myofibrils and much glycogen",
+    "Large myelinated nerve fibres",
+    "Modified cardiac muscle cells",
     "Smooth muscle",
     "Skeletal muscle",
     "Fibroblasts"
    ],
    "answer": 1,
-   "explanation": "Purkinje fibres conduct quickly; they lie in the subendocardium and are rich in glycogen and gap junctions.",
+   "explanation": "Purkinje fibres conduct quickly; they lie in the subendocardium and are rich in glycogen and gap junctions. In full: modified cardiac muscle cells, large and pale with few myofibrils and much glycogen.",
    "links": [
     "Purkinje fibers"
    ]
@@ -215,7 +215,7 @@
    "stem": "In myasthenia gravis, autoantibodies are directed against:",
    "options": [
     "Voltage-gated calcium channels",
-    "Postsynaptic acetylcholine receptors",
+    "Acetylcholine receptors",
     "Ryanodine receptors",
     "Dystrophin",
     "Myelin"
@@ -229,8 +229,8 @@
    "type": "sba",
    "stem": "Muscle spindles are sensory receptors that detect:",
    "options": [
-    "Tension in tendons",
-    "Changes in muscle length",
+    "Tendon tension",
+    "Muscle length",
     "Pain",
     "Temperature",
     "Joint position only"
@@ -245,13 +245,13 @@
    "stem": "Hypertrophy of skeletal muscle with exercise is due to:",
    "options": [
     "Increase in the number of fibres",
-    "Increase in the size of fibres by adding myofibrils",
+    "Increase in the size of fibres",
     "Fat deposition",
     "Satellite cells becoming fibroblasts",
     "More nuclei only"
    ],
    "answer": 1,
-   "explanation": "Adult skeletal muscle enlarges mainly by hypertrophy of existing fibres.",
+   "explanation": "Adult skeletal muscle enlarges mainly by hypertrophy of existing fibres. In full: increase in the size of fibres by adding myofibrils.",
    "links": []
   },
   {
@@ -259,8 +259,8 @@
    "type": "sba",
    "stem": "Rigor mortis occurs because:",
    "options": [
-    "Calcium is lacking",
-    "ATP is lacking, so myosin heads cannot detach from actin",
+    "Calcium is lost from the cytosol after death",
+    "Myosin heads cannot detach without ATP",
     "Troponin is broken down",
     "Nerves fire continuously",
     "Lactic acid relaxes muscle"
@@ -352,13 +352,13 @@
    "stem": "The first microscopic change in cardiac muscle after infarction seen on H&E, within the first day, is:",
    "options": [
     "Regeneration of myocytes",
-    "Many fibroblasts",
-    "Wavy fibres and coagulative necrosis with hypereosinophilia",
+    "Many fibroblasts and new vessels",
+    "Wavy, hypereosinophilic fibres",
     "Granulation tissue",
     "A dense collagen scar"
    ],
    "answer": 2,
-   "explanation": "Neutrophils dominate at about 1 to 3 days, granulation tissue from about a week, and scar after several weeks.",
+   "explanation": "Neutrophils dominate at about 1 to 3 days, granulation tissue from about a week, and scar after several weeks. In full: wavy fibres and coagulative necrosis with hypereosinophilia.",
    "links": []
   },
   {
@@ -492,14 +492,14 @@
     "By acetylcholine at a motor end plate",
     "By T tubules that join two cells",
     "By hormones of the blood",
-    "Through gap junctions of the intercalated discs",
+    "Through gap junctions",
     "By desmosomes"
    ],
    "why": [
     "This is how a nerve excites skeletal muscle.",
     "T tubules lead the potential into one cell.",
     "They change rate and force but do not carry the beat.",
-    "They make the muscle work as one unit.",
+    "They make the muscle work as one unit. In full: through gap junctions of the intercalated discs.",
     "They hold the cells together but have no channels."
    ],
    "st": "muscle-s2",
@@ -518,14 +518,14 @@
     "Tendon",
     "Peripheral nerve",
     "Cardiac muscle",
-    "Smooth muscle in longitudinal section",
+    "Smooth muscle",
     "Skeletal muscle"
    ],
    "why": [
     "Its nuclei are thin lines between collagen bundles.",
     "It is paler, wavy and wrapped in perineurium.",
     "It is found in the heart and the roots of its great veins.",
-    "Spindle cells, one long central nucleus each, no striations.",
+    "Spindle cells, one long central nucleus each, no striations. In full: smooth muscle in longitudinal section.",
     "It would show striations and nuclei at the edge."
    ],
    "st": "muscle-s3",
@@ -568,9 +568,9 @@
    "stem": "The marked smooth muscle is cut across. Why do only some profiles show a nucleus?",
    "options": [
     "The other profiles are capillaries",
-    "The cells are long spindles cut at different levels",
+    "The spindle cells are cut at different levels",
     "The nuclei lie outside the cells",
-    "Most of the cells have lost their nuclei",
+    "Most of the cells have lost their nuclei with age",
     "The stain has not reached them"
    ],
    "why": [
@@ -597,14 +597,14 @@
     "Many motor end plates",
     "Fusion of cells into long fibres",
     "A large store of creatine phosphate",
-    "The latch state of slowly cycling cross-bridges"
+    "The latch state of slow cross-bridges"
    ],
    "why": [
     "Smooth muscle has caveolae and no T tubules.",
     "Smooth muscle has none.",
     "Smooth muscle cells stay single.",
     "It feeds short bursts of skeletal muscle.",
-    "Myosin stays bound to actin with little use of ATP."
+    "Myosin stays bound to actin with little use of ATP. In full: the latch state of slowly cycling cross-bridges."
    ],
    "st": "muscle-s4",
    "im": {
@@ -699,14 +699,14 @@
    "type": "sba",
    "stem": "What does a muscle spindle measure?",
    "options": [
-    "Length of the muscle and the speed of its change",
+    "Length of the muscle",
     "Tension of the tendon",
     "Pressure of the joint fluid",
     "Oxygen in the blood",
     "Temperature of the muscle"
    ],
    "why": [
-    "It starts the stretch reflex.",
+    "It starts the stretch reflex. In full: length of the muscle and the speed of its change.",
     "The tendon organ measures this.",
     "It is not a joint receptor.",
     "The carotid body measures this.",
@@ -799,14 +799,14 @@
    "type": "clin",
    "stem": "Under anaesthesia a patient becomes stiff and very hot. Which channel lets too much calcium into the cytosol?",
    "options": [
-    "Ryanodine receptor of the terminal cisternae",
+    "Ryanodine receptor",
     "Porin",
     "Aquaporin",
     "Connexon",
     "Acetylcholine receptor"
    ],
    "why": [
-    "Malignant hyperthermia; dantrolene closes the channel.",
+    "Malignant hyperthermia; dantrolene closes the channel. In full: ryanodine receptor of the terminal cisternae.",
     "It lies in the outer mitochondrial membrane.",
     "It lets water pass.",
     "It joins cells in the heart.",
@@ -863,14 +863,14 @@
     "Calcium in the cytosol",
     "Actin",
     "Myosin",
-    "ATP to release the myosin heads from actin"
+    "ATP"
    ],
    "why": [
     "Its lack would relax the muscle.",
     "It leaks into the cytosol after death.",
     "It is still there.",
     "It is bound to actin.",
-    "The cross-bridges stay fixed until the proteins break down."
+    "The cross-bridges stay fixed until the proteins break down. In full: ATP to release the myosin heads from actin."
    ],
    "answer": 4
   },
@@ -919,16 +919,16 @@
    "type": "adv",
    "stem": "The heart stops soon after calcium is removed from the fluid around it, but a skeletal muscle goes on twitching for some time. Why?",
    "options": [
-    "Cardiac muscle has no sarcoplasmic reticulum",
+    "Cardiac muscle has no sarcoplasmic reticulum at all",
     "Skeletal muscle needs no calcium",
-    "Entry of calcium from outside triggers release in cardiac muscle",
+    "Calcium entry triggers release in cardiac muscle",
     "Cardiac muscle has no troponin",
     "Skeletal muscle uses calmodulin only"
    ],
    "why": [
     "It has one, though less developed.",
     "It needs calcium from its own stores.",
-    "Skeletal muscle releases calcium by a direct link of voltage sensor and ryanodine receptor.",
+    "Skeletal muscle releases calcium by a direct link of voltage sensor and ryanodine receptor. In full: entry of calcium from outside triggers release in cardiac muscle.",
     "It has cardiac troponin.",
     "It uses troponin C."
    ],

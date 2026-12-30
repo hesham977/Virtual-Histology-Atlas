@@ -8,7 +8,7 @@
    "stem": "In the classic hepatic lobule, blood flows from:",
    "options": [
     "Central vein to portal triad",
-    "Portal triad through sinusoids to the central vein",
+    "Portal triad to central vein",
     "Bile duct to portal vein",
     "Hepatic artery to bile canaliculi",
     "Central vein to bile duct"
@@ -25,13 +25,13 @@
    "stem": "A portal triad contains:",
    "options": [
     "Central vein, artery, nerve",
-    "Branches of the portal vein, hepatic artery and a bile ductule",
+    "Portal vein, hepatic artery and bile duct",
     "Lymph node, vein, nerve",
     "Sinusoids only",
-    "Hepatic vein, artery and duct"
+    "Hepatic vein, hepatic artery and lymph node"
    ],
    "answer": 1,
-   "explanation": "Lymphatics and nerves also run in the portal tract.",
+   "explanation": "Lymphatics and nerves also run in the portal tract. In full: branches of the portal vein, hepatic artery and a bile ductule.",
    "links": [
     "portal triad"
    ]
@@ -59,7 +59,7 @@
    "stem": "Hepatic stellate (Ito) cells in the space of Disse store vitamin A and, when activated, cause:",
    "options": [
     "Hepatitis",
-    "Liver fibrosis and cirrhosis",
+    "Liver fibrosis",
     "Bile duct proliferation",
     "Gallstones",
     "Steatosis"
@@ -73,14 +73,14 @@
    "type": "sba",
    "stem": "Bile canaliculi are:",
    "options": [
-    "Lined by cholangiocytes",
-    "Small channels formed between adjacent hepatocytes, sealed by tight junctions",
+    "Channels lined by cuboidal cholangiocytes",
+    "Channels between adjacent hepatocytes",
     "Branches of the portal vein",
     "Lymphatic vessels",
     "Lined by endothelium"
    ],
    "answer": 1,
-   "explanation": "Canaliculi drain to the canals of Hering and bile ductules at the portal tract.",
+   "explanation": "Canaliculi drain to the canals of Hering and bile ductules at the portal tract. In full: small channels formed between adjacent hepatocytes, sealed by tight junctions.",
    "links": []
   },
   {
@@ -89,7 +89,7 @@
    "stem": "Zone 3 (centrilobular) hepatocytes of the liver acinus are most susceptible to:",
    "options": [
     "Portal hypertension",
-    "Ischaemia and paracetamol toxicity",
+    "Ischaemia",
     "Viral hepatitis only",
     "Bile duct obstruction",
     "Haemochromatosis"
@@ -104,7 +104,7 @@
    "stem": "The space of Disse lies between:",
    "options": [
     "Two hepatocytes",
-    "Sinusoidal endothelium and hepatocytes",
+    "Endothelium and hepatocytes",
     "Central vein and sinusoid",
     "Bile duct and artery",
     "Capsule and parenchyma"
@@ -119,13 +119,13 @@
    "stem": "The gallbladder epithelium is:",
    "options": [
     "Stratified squamous",
-    "Simple tall columnar with microvilli, and no muscularis mucosae or submucosa",
+    "Simple tall columnar",
     "Transitional",
     "Pseudostratified",
-    "Simple cuboidal with goblet cells"
+    "Simple cuboidal"
    ],
    "answer": 1,
-   "explanation": "It concentrates bile by absorbing water; Rokitansky-Aschoff sinuses are outpouchings of the mucosa.",
+   "explanation": "It concentrates bile by absorbing water; Rokitansky-Aschoff sinuses are outpouchings of the mucosa. In full: simple tall columnar with microvilli, and no muscularis mucosae or submucosa.",
    "links": [
     "gallbladder"
    ]
@@ -135,8 +135,8 @@
    "type": "sba",
    "stem": "Centroacinar cells of the pancreas are the beginning of the:",
    "options": [
-    "Islets",
-    "Intercalated ducts, secreting bicarbonate",
+    "Islets of Langerhans",
+    "Intercalated ducts",
     "Blood supply",
     "Lymphatics",
     "Nerve supply"
@@ -153,13 +153,13 @@
    "stem": "Pancreatic acinar cells are stimulated to release enzymes mainly by:",
    "options": [
     "Secretin",
-    "Cholecystokinin and vagal acetylcholine",
+    "Cholecystokinin",
     "Gastrin only",
     "Insulin",
     "Somatostatin"
    ],
    "answer": 1,
-   "explanation": "CCK from duodenal I cells triggers zymogen release; secretin drives duct bicarbonate.",
+   "explanation": "CCK from duodenal I cells triggers zymogen release; secretin drives duct bicarbonate. In full: cholecystokinin and vagal acetylcholine.",
    "links": [
     "pancreatic acinus"
    ]
@@ -187,7 +187,7 @@
    "stem": "Type 1 diabetes results from:",
    "options": [
     "Insulin resistance in muscle",
-    "Autoimmune destruction of beta cells",
+    "Destruction of beta cells",
     "Alpha cell tumour",
     "Pancreatic duct obstruction",
     "Excess somatostatin"
@@ -202,13 +202,13 @@
    "stem": "The submandibular gland is:",
    "options": [
     "Purely serous",
-    "Mixed, mainly serous, with serous demilunes on mucous acini",
+    "Mixed, but mainly serous",
     "Purely mucous",
-    "Mainly mucous",
+    "Mixed, but mainly mucous",
     "Holocrine"
    ],
    "answer": 1,
-   "explanation": "It produces about 70 percent of resting saliva.",
+   "explanation": "It produces about 70 percent of resting saliva. In full: mixed, mainly serous, with serous demilunes on mucous acini.",
    "links": [
     "submandibular gland"
    ]
@@ -218,14 +218,14 @@
    "type": "sba",
    "stem": "Saliva becomes hypotonic because:",
    "options": [
-    "Acini secrete hypotonic fluid",
-    "Striated ducts reabsorb Na+ and Cl- more than water",
+    "Acini secrete a fluid that is hypotonic",
+    "Striated ducts reabsorb sodium chloride",
     "Myoepithelial cells add water",
     "Plasma is hypotonic",
     "Intercalated ducts add potassium only"
    ],
    "answer": 1,
-   "explanation": "Acini make an isotonic primary secretion; ducts modify it.",
+   "explanation": "Acini make an isotonic primary secretion; ducts modify it. In full: striated ducts reabsorb Na+ and Cl- more than water.",
    "links": [
     "striated duct"
    ]
@@ -236,13 +236,13 @@
    "stem": "Cirrhosis is characterised histologically by:",
    "options": [
     "Fatty change only",
-    "Diffuse fibrosis with regenerative nodules that disrupt the lobular architecture",
+    "Fibrosis with regenerative nodules",
     "Granulomas",
     "Bile duct proliferation only",
-    "Hepatocyte ballooning only"
+    "Hepatocyte ballooning without fibrosis"
    ],
    "answer": 1,
-   "explanation": "Cirrhosis causes portal hypertension and liver failure.",
+   "explanation": "Cirrhosis causes portal hypertension and liver failure. In full: diffuse fibrosis with regenerative nodules that disrupt the lobular architecture.",
    "links": []
   },
   {
@@ -251,13 +251,13 @@
    "stem": "Mallory-Denk bodies seen in alcoholic hepatitis are:",
    "options": [
     "Lipid droplets",
-    "Clumps of damaged keratin intermediate filaments in hepatocytes",
-    "Bile plugs",
+    "Clumps of keratin filaments",
+    "Plugs of bile in canaliculi",
     "Iron deposits",
     "Viral inclusions"
    ],
    "answer": 1,
-   "explanation": "They are eosinophilic cytoplasmic inclusions, with neutrophils around ballooned hepatocytes.",
+   "explanation": "They are eosinophilic cytoplasmic inclusions, with neutrophils around ballooned hepatocytes. In full: clumps of damaged keratin intermediate filaments in hepatocytes.",
    "links": []
   },
   {
@@ -266,13 +266,13 @@
    "stem": "Hepatocytes are polygonal cells that often contain:",
    "options": [
     "No nucleus",
-    "One or two nuclei, often polyploid, abundant mitochondria and glycogen",
+    "Two nuclei",
     "Cilia",
     "Keratin",
     "Myofilaments"
    ],
    "answer": 1,
-   "explanation": "Hepatocytes perform metabolism, plasma protein synthesis and detoxification.",
+   "explanation": "Hepatocytes perform metabolism, plasma protein synthesis and detoxification. In full: one or two nuclei, often polyploid, abundant mitochondria and glycogen.",
    "links": [
     "hepatocytes"
    ]
@@ -283,7 +283,7 @@
    "stem": "The pancreas lacks which feature present in salivary glands?",
    "options": [
     "Serous acini",
-    "Striated ducts and myoepithelial cells",
+    "Striated ducts",
     "Intercalated ducts",
     "Connective tissue septa",
     "A duct system"
@@ -298,7 +298,7 @@
    "stem": "In haemochromatosis, iron accumulates in hepatocytes and is stained by:",
    "options": [
     "PAS",
-    "Prussian blue (Perls)",
+    "Prussian blue",
     "Congo red",
     "Sudan black",
     "Masson trichrome"
@@ -327,14 +327,14 @@
    "type": "sba",
    "stem": "Macrovesicular steatosis is seen as:",
    "options": [
-    "A single large clear vacuole that displaces the nucleus of the hepatocyte",
-    "Brown granules at the canaliculi",
+    "A clear vacuole that displaces the nucleus",
+    "Brown pigment granules at the bile canaliculi",
     "Loss of all nuclei",
     "Pink globules in the sinusoids",
     "Fibrous bands between nodules"
    ],
    "answer": 0,
-   "explanation": "Alcohol, obesity and diabetes are common causes; it is reversible.",
+   "explanation": "Alcohol, obesity and diabetes are common causes; it is reversible. In full: A single large clear vacuole that displaces the nucleus of the hepatocyte.",
    "links": []
   },
   {
@@ -359,12 +359,12 @@
    "options": [
     "Many new acini",
     "Caseating granulomas",
-    "Large islets with amyloid only",
-    "Loss of acini, fibrosis and dilated ducts, with islets kept longer",
+    "Large islets that hold amyloid and no fibrosis",
+    "Loss of acini, fibrosis and dilated ducts",
     "Normal lobules with fat only"
    ],
    "answer": 3,
-   "explanation": "Acinar loss gives malabsorption; diabetes comes later.",
+   "explanation": "Acinar loss gives malabsorption; diabetes comes later. In full: loss of acini, fibrosis and dilated ducts, with islets kept longer.",
    "links": []
   },
   {
@@ -373,7 +373,7 @@
    "stem": "Serous demilunes are:",
    "options": [
     "Ducts lined by cuboidal cells",
-    "Groups of myoepithelial cells",
+    "Groups of contractile myoepithelial cells",
     "Mucous cells in the parotid",
     "Caps of serous cells on mucous acini",
     "Lymphoid follicles"
@@ -499,14 +499,14 @@
     "The basal lamina is thick",
     "It holds mucin",
     "It holds many mitochondria",
-    "It is packed with rough endoplasmic reticulum"
+    "It is rich in rough ER"
    ],
    "why": [
     "It does not stain blue with H&E.",
     "It is too thin to be seen.",
     "Mucin stains weakly with H&E.",
     "They would make it pink.",
-    "The RNA of the ribosomes binds hematoxylin."
+    "The RNA of the ribosomes binds hematoxylin. In full: it is packed with rough endoplasmic reticulum."
    ],
    "st": "glands-s2",
    "im": {
@@ -629,7 +629,7 @@
     "Central vein, artery and lymph node",
     "Sinusoid, bile canaliculus and hepatocyte",
     "Three branches of the hepatic artery",
-    "Branch of the portal vein, hepatic artery and bile duct"
+    "Portal vein, hepatic artery and bile duct"
    ],
    "why": [
     "Hepatic veins leave the liver on their own.",
@@ -688,7 +688,7 @@
     "It has villi with lacteals",
     "It has three regular layers of muscle",
     "It has goblet cells in great number",
-    "It has no muscularis mucosae and no submucosa",
+    "It has no muscularis mucosae",
     "It has stratified squamous epithelium"
    ],
    "why": [
@@ -769,7 +769,7 @@
     "Kupffer cells",
     "Endothelial cells",
     "Hepatocytes",
-    "Hepatic stellate cells"
+    "Stellate cells"
    ],
    "why": [
     "They form ductules.",
@@ -787,14 +787,14 @@
    "options": [
     "Bacteria from the mouth",
     "Antibodies against islets",
-    "Its own enzymes, activated too early",
+    "Its own enzymes",
     "Virus of hepatitis B",
     "Acid of the stomach"
    ],
    "why": [
     "They may infect it later.",
     "They cause type 1 diabetes.",
-    "Trypsin starts the chain in acute pancreatitis.",
+    "Trypsin starts the chain in acute pancreatitis. In full: its own enzymes, activated too early.",
     "It attacks the liver.",
     "It is neutralized in the duodenum."
    ],
@@ -846,7 +846,7 @@
    "stem": "A woman has colicky pain after fatty food. Which hormone made her gallbladder contract against a stone?",
    "options": [
     "Motilin",
-    "Secretin",
+    "Secretin from S cells",
     "Gastrin",
     "Insulin",
     "Cholecystokinin"
@@ -867,14 +867,14 @@
    "options": [
     "Bile is thickest there",
     "These cells have no nuclei",
-    "Enzymes that make the toxic product are most active there",
+    "The enzymes that make the toxin are there",
     "Kupffer cells attack them",
     "The drug enters by the central vein"
    ],
    "why": [
     "Bile flows towards the portal area.",
     "They have.",
-    "Zone 3 is rich in cytochrome P450 and poor in glutathione.",
+    "Zone 3 is rich in cytochrome P450 and poor in glutathione. In full: enzymes that make the toxic product are most active there.",
     "This is not the cause.",
     "It arrives by the portal vein and artery."
    ],
@@ -887,7 +887,7 @@
    "options": [
     "Bile ducts outside the liver",
     "Lacteals",
-    "Central veins",
+    "Central veins of the lobules",
     "Pancreatic duct",
     "Hepatic artery"
    ],
@@ -909,14 +909,14 @@
     "They have no mitochondria",
     "They form bile only",
     "They make no protein",
-    "They specialise in work that needs less oxygen"
+    "They work with less oxygen"
    ],
    "why": [
     "They are mature cells.",
     "They have fewer, not none.",
     "All hepatocytes form bile.",
     "They do, though less of some kinds.",
-    "Glycolysis, fat synthesis and drug metabolism."
+    "Glycolysis, fat synthesis and drug metabolism. In full: they specialise in work that needs less oxygen."
    ],
    "answer": 4
   },

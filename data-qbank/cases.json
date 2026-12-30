@@ -9,7 +9,7 @@
      "stem": "Which structure is most likely defective?",
      "options": [
       "Microvilli",
-      "Dynein arms of the ciliary axoneme",
+      "Dynein arms",
       "Tight junctions",
       "Desmosomes",
       "Basal lamina"
@@ -25,9 +25,9 @@
      "stem": "The normal ciliary axoneme has which arrangement of microtubules?",
      "options": [
       "9 triplets",
-      "9 doublets around 2 central singlets",
+      "9 doublets around 2 singlets",
       "13 protofilaments only",
-      "9 doublets with no centre",
+      "9 doublets without a central pair",
       "Actin core"
      ],
      "answer": 1,
@@ -39,13 +39,13 @@
      "stem": "Why is the heart on the right?",
      "options": [
       "Lung collapse",
-      "Nodal cilia that set left-right asymmetry in the embryo do not beat",
+      "Nodal cilia of the embryo do not beat",
       "Pericardial effusion",
-      "Diaphragmatic hernia",
+      "Diaphragmatic hernia pushes it to the right",
       "Pulmonary fibrosis"
      ],
      "answer": 1,
-     "explanation": "Without nodal flow, laterality is random, so about half have situs inversus (Kartagener syndrome).",
+     "explanation": "Without nodal flow, laterality is random, so about half have situs inversus (Kartagener syndrome). In full: nodal cilia that set left-right asymmetry in the embryo do not beat.",
      "links": [],
      "id": "C01c"
     }
@@ -76,13 +76,13 @@
      "stem": "What explains the large calves?",
      "options": [
       "True muscle hypertrophy",
-      "Replacement of muscle by fat and fibrous tissue (pseudohypertrophy)",
+      "Fat and fibrous tissue",
       "Oedema",
       "Tumour",
       "Haematoma"
      ],
      "answer": 1,
-     "explanation": "Degenerated fibres are replaced by fat and connective tissue.",
+     "explanation": "Degenerated fibres are replaced by fat and connective tissue. In full: replacement of muscle by fat and fibrous tissue (pseudohypertrophy).",
      "links": [],
      "id": "C02b"
     },
@@ -112,8 +112,8 @@
     {
      "stem": "Which step in protein targeting is faulty?",
      "options": [
-      "Signal peptide recognition",
-      "Adding mannose-6-phosphate in the Golgi",
+      "Recognition of the signal peptide",
+      "Adding mannose-6-phosphate",
       "Ubiquitination",
       "Nuclear import",
       "Peroxisome import"
@@ -129,13 +129,13 @@
      "stem": "The inclusions are:",
      "options": [
       "Mitochondria",
-      "Lysosomes filled with undigested material",
+      "Overfilled lysosomes",
       "Glycogen",
-      "Lipid droplets",
+      "Large lipid droplets",
       "Nuclei"
      ],
      "answer": 1,
-     "explanation": "Undegraded substrates accumulate, giving inclusion cells.",
+     "explanation": "Undegraded substrates accumulate, giving inclusion cells. In full: lysosomes filled with undigested material.",
      "links": [],
      "id": "C03b"
     },
@@ -143,7 +143,7 @@
      "stem": "The disease is named:",
      "options": [
       "Tay-Sachs disease",
-      "I-cell disease (mucolipidosis II)",
+      "I-cell disease",
       "Zellweger syndrome",
       "Pompe disease",
       "Gaucher disease"
@@ -217,8 +217,8 @@
      "stem": "What are the red clumps below the sarcolemma?",
      "options": [
       "Glycogen",
-      "Lipofuscin",
-      "Masses of abnormal mitochondria",
+      "Lipofuscin granules",
+      "Abnormal mitochondria",
       "Collagen",
       "Nuclei"
      ],
@@ -234,7 +234,7 @@
       "Autosomal recessive",
       "It is not inherited",
       "From the father only",
-      "From the mother, by mitochondrial DNA"
+      "From the mother"
      ],
      "answer": 4,
      "explanation": "Mitochondria of the embryo come from the oocyte.",
@@ -321,10 +321,10 @@
      "stem": "Antibodies are directed against:",
      "options": [
       "Hemidesmosomes",
-      "Desmoglein in desmosomes",
+      "Desmoglein",
       "Tight junctions",
       "Type VII collagen",
-      "Gap junctions"
+      "Connexin of gap junctions"
      ],
      "answer": 1,
      "explanation": "Pemphigus vulgaris antibodies target desmoglein 3 (and 1).",
@@ -335,13 +335,13 @@
      "stem": "Immunofluorescence shows:",
      "options": [
       "Linear staining at the basement membrane",
-      "Net-like intercellular staining around keratinocytes",
+      "Net-like staining between cells",
       "Granular deposits in dermal papillae",
       "No staining",
       "Staining of melanocytes"
      ],
      "answer": 1,
-     "explanation": "IgG coats keratinocyte surfaces in a fishnet pattern.",
+     "explanation": "IgG coats keratinocyte surfaces in a fishnet pattern. In full: Net-like intercellular staining around keratinocytes.",
      "links": [],
      "id": "C05b"
     },
@@ -371,14 +371,14 @@
     {
      "stem": "The normal bronchial epithelium is:",
      "options": [
-      "Stratified squamous",
-      "Pseudostratified ciliated columnar with goblet cells",
+      "Stratified squamous, non-keratinised",
+      "Pseudostratified ciliated",
       "Simple squamous",
       "Transitional",
       "Simple cuboidal"
      ],
      "answer": 1,
-     "explanation": "Respiratory epithelium clears mucus by ciliary action.",
+     "explanation": "Respiratory epithelium clears mucus by ciliary action. In full: pseudostratified ciliated columnar with goblet cells.",
      "links": [
       "pseudostratified columnar epithelium"
      ],
@@ -402,7 +402,7 @@
      "stem": "If not stopped, this sequence may lead to:",
      "options": [
       "Adenocarcinoma of the stomach",
-      "Squamous cell carcinoma of the bronchus",
+      "Squamous cell carcinoma",
       "Mesothelioma",
       "Lymphoma",
       "Sarcoma"
@@ -452,8 +452,8 @@
     {
      "stem": "Why does the lack of microvilli cause diarrhoea?",
      "options": [
-      "Too much mucus",
-      "Too little surface and too few enzymes for uptake",
+      "Too much mucus in the lumen",
+      "Too little surface for uptake",
       "Too much bile",
       "Loss of goblet cells",
       "Too much gastrin"
@@ -492,7 +492,7 @@
       "Desmin",
       "Actin",
       "Vimentin",
-      "Keratin 5 and 14",
+      "Keratin",
       "Lamin"
      ],
      "answer": 3,
@@ -541,7 +541,7 @@
      "stem": "The vitamin is a cofactor for:",
      "options": [
       "Lysyl oxidase",
-      "Prolyl and lysyl hydroxylase",
+      "Prolyl hydroxylase",
       "Procollagen peptidase",
       "Collagenase",
       "Glycosyl transferase"
@@ -555,13 +555,13 @@
      "stem": "Why do vessels bleed easily?",
      "options": [
       "Platelets are absent",
-      "Weak collagen in vessel walls and perivascular tissue",
+      "Weak collagen in vessel walls",
       "Clotting factors are missing",
       "Endothelium is absent",
       "Hypertension"
      ],
      "answer": 1,
-     "explanation": "Poorly hydroxylated collagen is weak, so capillaries break.",
+     "explanation": "Poorly hydroxylated collagen is weak, so capillaries break. In full: weak collagen in vessel walls and perivascular tissue.",
      "links": [],
      "id": "C07c"
     }
@@ -608,7 +608,7 @@
      "stem": "The lens dislocates because the suspensory ligament is made of:",
      "options": [
       "Collagen",
-      "Fibrillin microfibrils",
+      "Fibrillin",
       "Keratin",
       "Actin",
       "Elastin alone"
@@ -646,14 +646,14 @@
     {
      "stem": "Why does damaged cartilage heal poorly?",
      "options": [
-      "Too many blood vessels",
-      "It is avascular and chondrocytes divide little",
+      "It has too many vessels",
+      "It is avascular",
       "It is calcified",
       "It has nerves",
       "It lacks collagen"
      ],
      "answer": 1,
-     "explanation": "Nutrients diffuse from synovial fluid; repair produces fibrocartilage.",
+     "explanation": "Nutrients diffuse from synovial fluid; repair produces fibrocartilage. In full: it is avascular and chondrocytes divide little.",
      "links": [],
      "id": "C09b"
     },
@@ -661,7 +661,7 @@
      "stem": "Which matrix component is lost early, reducing resistance to compression?",
      "options": [
       "Type I collagen",
-      "Aggrecan proteoglycan",
+      "Aggrecan",
       "Elastin",
       "Fibrillin",
       "Keratin"
@@ -699,8 +699,8 @@
      "options": [
       "Collagen",
       "Melanin",
-      "Histamine and heparin",
-      "Zymogen",
+      "Histamine",
+      "Zymogen granules",
       "Surfactant"
      ],
      "answer": 2,
@@ -750,7 +750,7 @@
      "options": [
       "Lymphoid follicles",
       "Elastic lamellae",
-      "Cartilage",
+      "Nodules of hyaline cartilage",
       "Thick bundles of collagen",
       "Fat"
      ],
@@ -764,12 +764,12 @@
      "options": [
       "Transcription",
       "Translation",
-      "Cutting off the propeptides and cross-linking",
-      "Forming the triple helix",
+      "Cutting off the propeptides",
+      "Forming the triple helix of chains",
       "Hydroxylation of proline"
      ],
      "answer": 2,
-     "explanation": "Only then can the molecules join to fibrils.",
+     "explanation": "Only then can the molecules join to fibrils. In full: cutting off the propeptides and cross-linking.",
      "links": [],
      "id": "C47c"
     }
@@ -799,9 +799,9 @@
     {
      "stem": "How do its cells look?",
      "options": [
-      "Many small droplets, central nucleus, many mitochondria",
+      "Many small droplets, central nucleus",
       "Metachromatic granules",
-      "One droplet and a flat nucleus",
+      "One large droplet and a flat nucleus",
       "No fat",
       "Large lobed nucleus"
      ],
@@ -813,11 +813,11 @@
     {
      "stem": "Which protein turns the energy into heat?",
      "options": [
-      "Thermogenin (UCP1)",
+      "Thermogenin",
       "Insulin",
       "Leptin",
       "Myosin",
-      "Porin"
+      "Mitochondrial porin"
      ],
      "answer": 0,
      "explanation": "It lets protons flow back without making ATP.",
@@ -836,14 +836,14 @@
     {
      "stem": "What is the main change in bone?",
      "options": [
-      "Defective mineralisation",
-      "Reduced bone mass with thin trabeculae but normal mineralisation",
+      "Normal trabeculae, poorly mineralised",
+      "Thin trabeculae, normally mineralised",
       "Abnormal collagen",
       "Dense brittle bone",
       "Woven bone"
      ],
      "answer": 1,
-     "explanation": "Osteoporosis reduces the quantity of normally mineralised bone.",
+     "explanation": "Osteoporosis reduces the quantity of normally mineralised bone. In full: reduced bone mass with thin trabeculae but normal mineralisation.",
      "links": [
       "spongy bone"
      ],
@@ -853,13 +853,13 @@
      "stem": "Loss of oestrogen after menopause increases:",
      "options": [
       "Osteoblast activity",
-      "Osteoclast formation through more RANKL",
+      "Osteoclast formation",
       "Calcitonin",
       "Bone collagen",
       "Vitamin D"
      ],
      "answer": 1,
-     "explanation": "Oestrogen normally restrains osteoclasts.",
+     "explanation": "Oestrogen normally restrains osteoclasts. In full: osteoclast formation through more RANKL.",
      "links": [],
      "id": "C10b"
     },
@@ -867,13 +867,13 @@
      "stem": "Which bone type is lost fastest?",
      "options": [
       "Compact bone of long bone shafts",
-      "Trabecular (spongy) bone, as in vertebrae and the distal radius",
+      "Trabecular bone of the vertebrae",
       "Skull bones",
       "Ear ossicles",
       "Teeth"
      ],
      "answer": 1,
-     "explanation": "Trabecular bone has a larger surface for remodelling.",
+     "explanation": "Trabecular bone has a larger surface for remodelling. In full: trabecular (spongy) bone, as in vertebrae and the distal radius.",
      "links": [],
      "id": "C10c"
     }
@@ -890,13 +890,13 @@
      "stem": "What is the underlying defect?",
      "options": [
       "Too little collagen",
-      "Failure to mineralise osteoid and cartilage due to vitamin D deficiency",
-      "Overactive osteoclasts",
+      "Failure to mineralise osteoid",
+      "Overactivity of the osteoclasts",
       "Defective FGFR3",
       "Infection"
      ],
      "answer": 1,
-     "explanation": "This is rickets.",
+     "explanation": "This is rickets. In full: failure to mineralise osteoid and cartilage due to vitamin D deficiency.",
      "links": [],
      "id": "C11a"
     },
@@ -904,13 +904,13 @@
      "stem": "Which zone of the growth plate is expanded?",
      "options": [
       "Reserve zone",
-      "Zone of hypertrophy, because cartilage does not calcify",
+      "Zone of hypertrophy",
       "Ossification zone",
       "Periosteum",
       "Articular cartilage"
      ],
      "answer": 1,
-     "explanation": "Unmineralised hypertrophic cartilage accumulates and the plate widens.",
+     "explanation": "Unmineralised hypertrophic cartilage accumulates and the plate widens. In full: zone of hypertrophy, because cartilage does not calcify.",
      "links": [
       "epiphyseal plate"
      ],
@@ -957,13 +957,13 @@
      "stem": "Why are the sclerae blue?",
      "options": [
       "Jaundice",
-      "Thin sclera lets the underlying choroid show through",
+      "The choroid shows through",
       "Melanin",
-      "Haemorrhage",
+      "Haemorrhage below the sclera",
       "Inflammation"
      ],
      "answer": 1,
-     "explanation": "The sclera is made largely of type I collagen.",
+     "explanation": "The sclera is made largely of type I collagen. In full: thin sclera lets the underlying choroid show through.",
      "links": [],
      "id": "C12b"
     },
@@ -971,13 +971,13 @@
      "stem": "Which other tissue may be affected?",
      "options": [
       "Cartilage of the ear",
-      "Dentine (dentinogenesis imperfecta) and hearing",
+      "Dentine",
       "Liver",
       "Kidney",
       "Skeletal muscle"
      ],
      "answer": 1,
-     "explanation": "Dentine and the ossicles are rich in type I collagen.",
+     "explanation": "Dentine and the ossicles are rich in type I collagen. In full: dentine (dentinogenesis imperfecta) and hearing.",
      "links": [],
      "id": "C12c"
     }
@@ -1147,7 +1147,7 @@
      "stem": "The autoantibodies target:",
      "options": [
       "Presynaptic calcium channels",
-      "Postsynaptic nicotinic acetylcholine receptors",
+      "Nicotinic acetylcholine receptors",
       "Dystrophin",
       "Myelin",
       "Ryanodine receptors"
@@ -1216,13 +1216,13 @@
      "stem": "Why can't cardiac muscle regenerate like skeletal muscle?",
      "options": [
       "It has too many nuclei",
-      "It lacks a significant satellite cell population",
+      "It lacks satellite cells",
       "It has no blood supply",
       "It has no mitochondria",
       "It is not striated"
      ],
      "answer": 1,
-     "explanation": "Skeletal muscle has satellite cells; cardiac myocytes rarely divide.",
+     "explanation": "Skeletal muscle has satellite cells; cardiac myocytes rarely divide. In full: it lacks a significant satellite cell population.",
      "links": [],
      "id": "C14b"
     },
@@ -1230,13 +1230,13 @@
      "stem": "Which junctions conduct the action potential between healthy cardiac cells?",
      "options": [
       "Desmosomes",
-      "Gap junctions in intercalated discs",
+      "Gap junctions",
       "Tight junctions",
       "Hemidesmosomes",
       "Triads"
      ],
      "answer": 1,
-     "explanation": "Gap junctions couple myocytes into a functional syncytium.",
+     "explanation": "Gap junctions couple myocytes into a functional syncytium. In full: gap junctions in intercalated discs.",
      "links": [
       "intercalated disc"
      ],
@@ -1283,7 +1283,7 @@
      "stem": "Why is the urine dark?",
      "options": [
       "Melanin",
-      "Myoglobin from broken fibres",
+      "Myoglobin from fibres",
       "Blood from the bladder",
       "Too little water only",
       "Bile"
@@ -1308,8 +1308,8 @@
       "Normal fibres",
       "Fat in place of nerve",
       "Ragged red fibres only",
-      "Grouped atrophy of single motor units",
-      "Thin fibres at the edge of the fascicles and lymphocytes"
+      "Grouped atrophy of motor units",
+      "Thin fibres and lymphocytes"
      ],
      "answer": 4,
      "explanation": "Atrophy around the fascicle is typical of dermatomyositis.",
@@ -1333,14 +1333,14 @@
     {
      "stem": "Why does creatine kinase rise?",
      "options": [
-      "It leaks from damaged fibres",
-      "The liver makes it",
+      "Damaged fibres leak it",
+      "The inflamed liver makes it",
       "It is taken with food",
       "Bone makes it",
       "It comes from nerves"
      ],
      "answer": 0,
-     "explanation": "It is an enzyme of the sarcoplasm.",
+     "explanation": "It is an enzyme of the sarcoplasm. In full: it leaks from damaged fibres.",
      "links": [],
      "id": "C53c"
     }
@@ -1423,14 +1423,14 @@
     {
      "stem": "Why does conduction slow or fail in demyelinated axons?",
      "options": [
-      "Axons are cut",
-      "Loss of saltatory conduction between nodes of Ranvier",
+      "The axons are cut across at once",
+      "Saltatory conduction is lost",
       "Too many sodium channels",
       "Neurotransmitter loss",
       "Synapse destruction"
      ],
      "answer": 1,
-     "explanation": "Demyelinated segments cannot conduct impulses quickly.",
+     "explanation": "Demyelinated segments cannot conduct impulses quickly. In full: loss of saltatory conduction between nodes of Ranvier.",
      "links": [
       "node of Ranvier"
      ],
@@ -1481,13 +1481,13 @@
      "stem": "Which cells guide regenerating axons?",
      "options": [
       "Oligodendrocytes",
-      "Schwann cells within the endoneurial tubes",
+      "Schwann cells",
       "Astrocytes",
       "Microglia",
       "Osteoblasts"
      ],
      "answer": 1,
-     "explanation": "Schwann cells form bands of Büngner.",
+     "explanation": "Schwann cells form bands of Büngner. In full: Schwann cells within the endoneurial tubes.",
      "links": [],
      "id": "C16b"
     },
@@ -1598,7 +1598,7 @@
     {
      "stem": "What are the round pink bodies in the neurons that are left?",
      "options": [
-      "Lewy bodies of α-synuclein",
+      "Lewy bodies",
       "Herring bodies",
       "Barr bodies",
       "Negri bodies",
@@ -1650,10 +1650,10 @@
      "stem": "Why does he burn his fingers without noticing?",
      "options": [
       "His muscles are weak",
-      "His epidermis is too thick",
+      "His epidermis has become far too thick",
       "His reflexes are too fast",
       "His skin has no vessels",
-      "Fibres for pain and temperature are lost"
+      "Pain and temperature fibres are lost"
      ],
      "answer": 4,
      "explanation": "Thin fibres in the cool parts of the body suffer first.",
@@ -1673,8 +1673,8 @@
      "stem": "The disease is caused by:",
      "options": [
       "Spectrin defect",
-      "Beta-globin mutation producing HbS",
-      "Iron deficiency",
+      "Beta-globin mutation",
+      "Severe iron deficiency",
       "B12 deficiency",
       "G6PD deficiency"
      ],
@@ -1686,8 +1686,8 @@
     {
      "stem": "Howell-Jolly bodies indicate:",
      "options": [
-      "Iron overload",
-      "Loss of splenic function (autosplenectomy)",
+      "Iron overload of the marrow",
+      "Loss of splenic function",
       "Lead poisoning",
       "Liver disease",
       "Leukaemia"
@@ -1701,13 +1701,13 @@
      "stem": "Which infections is this child at particular risk of?",
      "options": [
       "Viral warts",
-      "Encapsulated bacteria such as pneumococcus and Salmonella osteomyelitis",
+      "Encapsulated bacteria",
       "Fungal nail infection",
-      "Malaria",
+      "Malaria parasites of the liver",
       "Tuberculosis only"
      ],
      "answer": 1,
-     "explanation": "Asplenia predisposes to encapsulated organisms.",
+     "explanation": "Asplenia predisposes to encapsulated organisms. In full: encapsulated bacteria such as pneumococcus and Salmonella osteomyelitis.",
      "links": [],
      "id": "C17c"
     }
@@ -1740,7 +1740,7 @@
      "stem": "Where is vitamin B12 absorbed?",
      "options": [
       "Duodenum",
-      "Terminal ileum",
+      "Ileum",
       "Jejunum",
       "Colon",
       "Stomach"
@@ -1756,7 +1756,7 @@
      "stem": "The anaemia is called:",
      "options": [
       "Iron deficiency anaemia",
-      "Pernicious (megaloblastic) anaemia",
+      "Pernicious anaemia",
       "Haemolytic anaemia",
       "Aplastic anaemia",
       "Sideroblastic anaemia"
@@ -1795,20 +1795,20 @@
      "stem": "Their granules contain:",
      "options": [
       "Myeloperoxidase only",
-      "Major basic protein and eosinophil cationic protein",
+      "Major basic protein",
       "Histamine and heparin",
       "Lysozyme only",
       "Perforin"
      ],
      "answer": 1,
-     "explanation": "These proteins are toxic to helminths and damage airway epithelium.",
+     "explanation": "These proteins are toxic to helminths and damage airway epithelium. In full: major basic protein and eosinophil cationic protein.",
      "links": [],
      "id": "C19b"
     },
     {
      "stem": "Which crystals in sputum come from eosinophils?",
      "options": [
-      "Calcium oxalate",
+      "Calcium oxalate crystals",
       "Charcot-Leyden crystals",
       "Urate",
       "Cholesterol",
@@ -1898,12 +1898,12 @@
      "options": [
       "No nucleus",
       "Kidney-shaped nucleus",
-      "Eccentric nucleus like a clock face and a pale zone",
+      "Eccentric nucleus and a pale zone",
       "Giant lobed nucleus",
       "Lobed nucleus with red granules"
      ],
      "answer": 2,
-     "explanation": "The pale zone is the Golgi apparatus.",
+     "explanation": "The pale zone is the Golgi apparatus. In full: eccentric nucleus like a clock face and a pale zone.",
      "links": [],
      "id": "C59b"
     },
@@ -1937,7 +1937,7 @@
       "Lipase",
       "Hexosaminidase",
       "Carbonic anhydrase",
-      "Pyruvate dehydrogenase"
+      "Pyruvate dehydrogenase complex E1"
      ],
      "answer": 0,
      "explanation": "It keeps glutathione able to fight oxidants.",
@@ -1947,14 +1947,14 @@
     {
      "stem": "What are the blue clumps?",
      "options": [
-      "Platelets",
+      "Platelets on top",
       "Pieces of nucleus",
       "Iron granules",
-      "Heinz bodies of damaged hemoglobin",
+      "Heinz bodies",
       "Parasites"
      ],
      "answer": 3,
-     "explanation": "They stick to the membrane.",
+     "explanation": "They stick to the membrane. In full: Heinz bodies of damaged hemoglobin.",
      "links": [],
      "id": "C60b"
     },
@@ -2001,27 +2001,27 @@
      "stem": "The foam cells in the plaque are mainly:",
      "options": [
       "Neutrophils",
-      "Lipid-laden macrophages and smooth muscle cells",
+      "Macrophages",
       "Fibroblasts",
       "Endothelial cells",
       "Lymphocytes"
      ],
      "answer": 1,
-     "explanation": "Macrophages take up oxidised LDL.",
+     "explanation": "Macrophages take up oxidised LDL. In full: Lipid-laden macrophages and smooth muscle cells.",
      "links": [],
      "id": "C20b"
     },
     {
      "stem": "Thrombus formed after rupture because:",
      "options": [
-      "Collagen and tissue factor were exposed to blood",
+      "Collagen was exposed to blood",
       "Blood flow stopped",
       "The vessel dilated",
       "Endothelium increased",
-      "Elastic laminae broke"
+      "Elastic laminae broke into pieces"
      ],
      "answer": 0,
-     "explanation": "Exposure of subendothelial collagen and lipid core activates platelets and coagulation.",
+     "explanation": "Exposure of subendothelial collagen and lipid core activates platelets and coagulation. In full: collagen and tissue factor were exposed to blood.",
      "links": [],
      "id": "C20c"
     }
@@ -2052,13 +2052,13 @@
      "stem": "Type III collagen forms:",
      "options": [
       "Basement membranes",
-      "Reticular fibres in vessel walls and hollow organs",
+      "Reticular fibres",
       "Cartilage",
       "Bone matrix",
       "Tendons"
      ],
      "answer": 1,
-     "explanation": "Vessels, intestines and uterus depend on type III collagen.",
+     "explanation": "Vessels, intestines and uterus depend on type III collagen. In full: reticular fibres in vessel walls and hollow organs.",
      "links": [
       "reticular fibers"
      ],
@@ -2067,14 +2067,14 @@
     {
      "stem": "Which other complication is common?",
      "options": [
-      "Lens dislocation",
-      "Rupture of the intestine or pregnant uterus",
+      "Dislocation of the lens",
+      "Rupture of the intestine",
       "Fractures",
       "Blue sclera",
       "Achondroplasia"
      ],
      "answer": 1,
-     "explanation": "Hollow organs containing type III collagen may rupture.",
+     "explanation": "Hollow organs containing type III collagen may rupture. In full: rupture of the intestine or pregnant uterus.",
      "links": [],
      "id": "C21c"
     }
@@ -2091,8 +2091,8 @@
      "stem": "What does the biopsy of the temporal artery show?",
      "options": [
       "Bacteria",
-      "Giant cells at a broken internal elastic lamina",
-      "A normal wall",
+      "Giant cells at a broken elastic lamina",
+      "A normal wall with a fresh, loose thrombus",
       "Lipid in the intima only",
       "Clear cells of a tumour"
      ],
@@ -2159,7 +2159,7 @@
       "Hyaline cartilage",
       "Skeletal muscle",
       "Mesothelium",
-      "Elastic lamellae with smooth muscle"
+      "Elastic lamellae with muscle"
      ],
      "answer": 4,
      "explanation": "There are about 50 lamellae in the thoracic aorta.",
@@ -2210,7 +2210,7 @@
       "Bronchial artery",
       "Cerebral artery",
       "Pulmonary vein",
-      "Branch of a pulmonary artery"
+      "Pulmonary artery"
      ],
      "answer": 4,
      "explanation": "It passed through the right heart.",
@@ -2224,7 +2224,7 @@
       "No endothelium",
       "Two clear elastic laminae",
       "Thick media",
-      "Thin media and thick adventitia"
+      "Thin media, thick adventitia"
      ],
      "answer": 4,
      "explanation": "So it is wide and easily pressed flat.",
@@ -2243,14 +2243,14 @@
     {
      "stem": "Which embryonic structures failed to develop?",
      "options": [
-      "First pharyngeal arch",
-      "Third and fourth pharyngeal pouches",
+      "Pharyngeal arches one and two",
+      "Pharyngeal pouches three and four",
       "Rathke pouch",
       "Neural tube",
       "Mesonephros"
      ],
      "answer": 1,
-     "explanation": "DiGeorge syndrome (22q11 deletion).",
+     "explanation": "DiGeorge syndrome (22q11 deletion). In full: third and fourth pharyngeal pouches.",
      "links": [],
      "id": "C22a"
     },
@@ -2258,13 +2258,13 @@
      "stem": "Which area of the lymph nodes is depleted?",
      "options": [
       "Germinal centres",
-      "Paracortex (T cell zone)",
+      "Paracortex",
       "Medullary cords",
       "Capsule",
       "Subcapsular sinus"
      ],
      "answer": 1,
-     "explanation": "Without a thymus, T cells do not mature.",
+     "explanation": "Without a thymus, T cells do not mature. In full: paracortex (T cell zone).",
      "links": [
       "lymph node"
      ],
@@ -2312,7 +2312,7 @@
     {
      "stem": "Reed-Sternberg cells originate from:",
      "options": [
-      "T cells",
+      "T cells of the paracortex",
       "Germinal centre B cells",
       "Macrophages",
       "Neutrophils",
@@ -2329,13 +2329,13 @@
      "stem": "Normal lymph flow enters the node through:",
      "options": [
       "Hilum",
-      "Afferent lymphatics into the subcapsular sinus",
+      "Afferent lymphatics",
       "High endothelial venules",
       "Medullary cords",
       "Arteries"
      ],
      "answer": 1,
-     "explanation": "Lymph flows from cortex to medulla and out at the hilum.",
+     "explanation": "Lymph flows from cortex to medulla and out at the hilum. In full: afferent lymphatics into the subcapsular sinus.",
      "links": [
       "lymph node"
      ],
@@ -2354,8 +2354,8 @@
      "stem": "Which splenic region normally filters bacteria from blood?",
      "options": [
       "Capsule",
-      "Red pulp and marginal zone macrophages",
-      "Trabecular veins",
+      "Red pulp",
+      "Trabeculae",
       "Hilum",
       "Central artery"
      ],
@@ -2370,27 +2370,27 @@
      "stem": "Which blood film finding is expected after splenectomy?",
      "options": [
       "Spherocytes",
-      "Howell-Jolly bodies and target cells",
-      "Schistocytes",
+      "Howell-Jolly bodies",
+      "Schistocytes and blasts",
       "Blasts",
       "Sickle cells"
      ],
      "answer": 1,
-     "explanation": "The spleen normally removes these inclusions.",
+     "explanation": "The spleen normally removes these inclusions. In full: Howell-Jolly bodies and target cells.",
      "links": [],
      "id": "C24b"
     },
     {
      "stem": "Prevention includes:",
      "options": [
-      "Iron tablets",
-      "Vaccination against encapsulated bacteria and antibiotic prophylaxis",
+      "Iron tablets and folic acid",
+      "Vaccination and antibiotics",
       "Steroids",
       "B12 injections",
       "Blood transfusion"
      ],
      "answer": 1,
-     "explanation": "Pneumococcal, meningococcal and Haemophilus vaccines.",
+     "explanation": "Pneumococcal, meningococcal and Haemophilus vaccines. In full: vaccination against encapsulated bacteria and antibiotic prophylaxis.",
      "links": [],
      "id": "C24c"
     }
@@ -2438,10 +2438,10 @@
       "Store iron",
       "Present antigen",
       "Take up carbon",
-      "Release antibodies into the lymph"
+      "Release antibodies"
      ],
      "answer": 4,
-     "explanation": "The antibodies leave by the efferent vessel.",
+     "explanation": "The antibodies leave by the efferent vessel. In full: release antibodies into the lymph.",
      "links": [],
      "id": "C64c"
     }
@@ -2485,9 +2485,9 @@
     {
      "stem": "Why must he avoid contact sport?",
      "options": [
-      "His bones are brittle",
+      "His bones have become brittle",
       "His heart is large",
-      "His spleen is swollen and may burst",
+      "His swollen spleen may burst",
       "His skin is thin",
       "His muscles are weak"
      ],
@@ -2541,13 +2541,13 @@
      "stem": "The most important prognostic factor is:",
      "options": [
       "Colour",
-      "Depth of invasion (Breslow thickness)",
+      "Depth of invasion",
       "Size of the patient",
       "Location",
       "Patient age"
      ],
      "answer": 1,
-     "explanation": "Thicker melanomas metastasise more.",
+     "explanation": "Thicker melanomas metastasise more. In full: depth of invasion (Breslow thickness).",
      "links": [],
      "id": "C25c"
     }
@@ -2594,13 +2594,13 @@
      "stem": "The pinpoint bleeding (Auspitz sign) is due to:",
      "options": [
       "Melanocyte loss",
-      "Dilated capillaries in elongated dermal papillae close to the surface",
+      "Dilated capillaries near the surface",
       "Vasculitis",
-      "Clotting defect",
+      "A defect in the clotting of the blood",
       "Thin dermis"
      ],
      "answer": 1,
-     "explanation": "Suprapapillary epidermis is thin over dilated vessels.",
+     "explanation": "Suprapapillary epidermis is thin over dilated vessels. In full: dilated capillaries in elongated dermal papillae close to the surface.",
      "links": [],
      "id": "C26c"
     }
@@ -2619,7 +2619,7 @@
       "Its nerve endings are destroyed",
       "It is healed",
       "It has no fat",
-      "Its horny layer is thick",
+      "Its horny layer has become thick",
       "It has more vessels"
      ],
      "answer": 0,
@@ -2631,9 +2631,9 @@
      "stem": "Why will it not close by itself from below?",
      "options": [
       "Melanocytes are lost",
-      "Hair follicles and sweat ducts are lost",
+      "Hair follicles and ducts are lost",
       "Keratin blocks it",
-      "There is no blood in the body",
+      "There is no blood left in the body",
       "The horny layer is missing"
      ],
      "answer": 1,
@@ -2645,9 +2645,9 @@
      "stem": "Which layers does a thin skin graft contain?",
      "options": [
       "Hypodermis only",
-      "Whole dermis and fat",
+      "Whole dermis and subcutaneous fat",
       "Horny layer only",
-      "Epidermis and part of the papillary dermis",
+      "Epidermis and part of the dermis",
       "Muscle"
      ],
      "answer": 3,
@@ -2697,12 +2697,12 @@
      "options": [
       "From fat",
       "From sweat",
-      "From the blood",
-      "From stem cells of the hair follicles",
+      "From the blood plasma",
+      "From the hair follicles",
       "From the nail"
      ],
      "answer": 3,
-     "explanation": "Spots of pigment first appear around hairs.",
+     "explanation": "Spots of pigment first appear around hairs. In full: from stem cells of the hair follicles.",
      "links": [],
      "id": "C67c"
     }
@@ -2722,10 +2722,10 @@
       "Malignant melanocytes",
       "Fat cells",
       "Granulomas",
-      "Nests of basal-like cells with a palisade at the edge"
+      "Nests of basal-like cells"
      ],
      "answer": 4,
-     "explanation": "Gaps between nests and stroma are typical.",
+     "explanation": "Gaps between nests and stroma are typical. In full: nests of basal-like cells with a palisade at the edge.",
      "links": [],
      "id": "C68a"
     },
@@ -2786,9 +2786,9 @@
      "stem": "Histology of the lungs at death would show:",
      "options": [
       "Emphysema",
-      "Collapsed alveoli and hyaline membranes",
+      "Hyaline membranes",
       "Granulomas",
-      "Fibrosis",
+      "Dense, old fibrosis",
       "Pus"
      ],
      "answer": 1,
@@ -2853,8 +2853,8 @@
      "stem": "Why is the liver affected?",
      "options": [
       "Viral infection",
-      "Misfolded protein accumulates in hepatocyte ER",
-      "Iron overload",
+      "Misfolded protein accumulates",
+      "Iron overload of hepatocytes",
       "Copper overload",
       "Alcohol"
      ],
@@ -2875,7 +2875,7 @@
     {
      "stem": "Which airways become narrow?",
      "options": [
-      "Bronchi and bronchioles",
+      "Bronchioles",
       "Larynx only",
       "Nasal cavity",
       "Trachea only",
@@ -2890,13 +2890,13 @@
      "stem": "What happens to the wall over the years?",
      "options": [
       "Loss of all muscle",
-      "Thicker muscle, more goblet cells, thick basement membrane",
-      "Growth of cartilage into alveoli",
+      "Thicker muscle and more goblet cells",
+      "Growth of cartilage into the alveoli",
       "Keratinization",
       "Loss of epithelium for good"
      ],
      "answer": 1,
-     "explanation": "This is called remodelling.",
+     "explanation": "This is called remodelling. In full: thicker muscle, more goblet cells, thick basement membrane.",
      "links": [],
      "id": "C69b"
     },
@@ -2927,7 +2927,7 @@
      "stem": "What is seen in his bronchi?",
      "options": [
       "Normal epithelium with many cilia",
-      "Large mucous glands and many goblet cells",
+      "Large glands, many goblet cells",
       "Lymphoid follicles only",
       "No glands",
       "Cartilage in the lumen"
@@ -2955,7 +2955,7 @@
      "stem": "Why does his right heart fail?",
      "options": [
       "His pericardium is thick",
-      "He has too few red cells",
+      "He has too few red cells in his blood",
       "Narrow lung arteries raise the pressure",
       "His coronary arteries are absent",
       "The aortic valve is tight"
@@ -2993,12 +2993,12 @@
      "options": [
       "Make surfactant",
       "Make cartilage",
-      "Make a thin fluid so that the lung slides",
-      "Move mucus",
+      "Make a thin lubricating fluid",
+      "Move mucus towards the pharynx",
       "Exchange gas"
      ],
      "answer": 2,
-     "explanation": "They are a simple squamous epithelium.",
+     "explanation": "They are a simple squamous epithelium. In full: make a thin fluid so that the lung slides.",
      "links": [],
      "id": "C71b"
     },
@@ -3029,13 +3029,13 @@
      "stem": "The expected biopsy finding is:",
      "options": [
       "Normal villi",
-      "Villous atrophy, crypt hyperplasia and increased intraepithelial lymphocytes",
+      "Villous atrophy",
       "Granulomas",
       "Transmural inflammation",
       "Paneth cell metaplasia"
      ],
      "answer": 1,
-     "explanation": "Coeliac disease flattens the mucosa.",
+     "explanation": "Coeliac disease flattens the mucosa. In full: villous atrophy, crypt hyperplasia and increased intraepithelial lymphocytes.",
      "links": [
       "small intestine villi"
      ],
@@ -3061,7 +3061,7 @@
      "stem": "Treatment is:",
      "options": [
       "Antibiotics",
-      "Lifelong gluten-free diet",
+      "Gluten-free diet",
       "Steroids for life",
       "Surgery",
       "Antacids"
@@ -3100,13 +3100,13 @@
      "stem": "Normal colonic mucosa has:",
      "options": [
       "Villi",
-      "Straight crypts with many goblet cells and no villi",
+      "Straight crypts but no villi",
       "Brunner glands",
-      "Paneth cells throughout",
+      "Paneth cells in all its crypts",
       "Plicae circulares"
      ],
      "answer": 1,
-     "explanation": "The colon absorbs water and secretes mucus.",
+     "explanation": "The colon absorbs water and secretes mucus. In full: straight crypts with many goblet cells and no villi.",
      "links": [
       "colon"
      ],
@@ -3116,7 +3116,7 @@
      "stem": "Long-standing disease increases the risk of:",
      "options": [
       "Lymphoma",
-      "Colorectal adenocarcinoma",
+      "Colorectal cancer",
       "Gastric cancer",
       "Carcinoid",
       "Leiomyosarcoma"
@@ -3138,11 +3138,11 @@
     {
      "stem": "The organism is:",
      "options": [
-      "E. coli",
+      "Escherichia coli",
       "Helicobacter pylori",
       "Candida",
       "Giardia",
-      "Clostridium"
+      "Clostridioides difficile"
      ],
      "answer": 1,
      "explanation": "H. pylori causes antral gastritis and most duodenal ulcers.",
@@ -3153,13 +3153,13 @@
      "stem": "Which duodenal glands normally protect against acid?",
      "options": [
       "Paneth cells",
-      "Brunner glands secreting alkaline mucus",
+      "Brunner glands",
       "Crypts of Lieberkühn only",
       "Goblet cells only",
       "Parietal cells"
      ],
      "answer": 1,
-     "explanation": "Brunner glands lie in the duodenal submucosa.",
+     "explanation": "Brunner glands lie in the duodenal submucosa. In full: brunner glands secreting alkaline mucus.",
      "links": [
       "duodenum"
      ],
@@ -3168,8 +3168,8 @@
     {
      "stem": "Antral gastritis increases acid by affecting:",
      "options": [
-      "Chief cells",
-      "Somatostatin-secreting D cells, so gastrin rises",
+      "Pepsinogen-secreting chief cells",
+      "Somatostatin-secreting D cells",
       "Parietal cell number only",
       "Mucous cells",
       "ECL cells directly"
@@ -3242,10 +3242,10 @@
     {
      "stem": "What is lost in the lower oesophagus?",
      "options": [
-      "Glands of the submucosa",
+      "Mucous glands of the submucosa",
       "Elastic fibres",
       "Squamous epithelium",
-      "Inhibitory neurons of the myenteric plexus",
+      "Neurons of the myenteric plexus",
       "Skeletal muscle"
      ],
      "answer": 3,
@@ -3258,12 +3258,12 @@
      "options": [
       "Two layers of the media",
       "Mucosa and submucosa",
-      "Epithelium and lamina propria",
-      "Inner circular and outer longitudinal muscle",
+      "Epithelium and the lamina propria",
+      "Circular and longitudinal muscle",
       "Serosa and fat"
      ],
      "answer": 3,
-     "explanation": "It is also called the Auerbach plexus.",
+     "explanation": "It is also called the Auerbach plexus. In full: inner circular and outer longitudinal muscle.",
      "links": [],
      "id": "C73b"
     },
@@ -3296,7 +3296,7 @@
       "Bile acids",
       "Secretin",
       "Lactase",
-      "Pepsin",
+      "Pepsinogen of chief cells",
       "Intrinsic factor"
      ],
      "answer": 4,
@@ -3345,13 +3345,13 @@
      "stem": "Histology would show:",
      "options": [
       "Normal lobules",
-      "Fibrous septa surrounding regenerative nodules",
+      "Regenerative nodules",
       "Granulomas",
       "Normal portal tracts",
       "Bile duct atresia"
      ],
      "answer": 1,
-     "explanation": "This is cirrhosis: bands of fibrous tissue replace the normal lobular pattern and enclose nodules of regenerating hepatocytes.",
+     "explanation": "This is cirrhosis: bands of fibrous tissue replace the normal lobular pattern and enclose nodules of regenerating hepatocytes. In full: fibrous septa surrounding regenerative nodules.",
      "links": [
       "liver lobule"
      ],
@@ -3361,10 +3361,10 @@
      "stem": "Which cells produce the collagen in fibrosis?",
      "options": [
       "Kupffer cells",
-      "Activated hepatic stellate (Ito) cells",
+      "Hepatic stellate cells",
       "Hepatocytes",
       "Cholangiocytes",
-      "Endothelial cells"
+      "Sinusoidal endothelial cells"
      ],
      "answer": 1,
      "explanation": "Stellate cells in the space of Disse become myofibroblasts.",
@@ -3375,7 +3375,7 @@
      "stem": "Ascites results partly from portal hypertension and reduced synthesis of:",
      "options": [
       "Insulin",
-      "Albumin by hepatocytes",
+      "Albumin",
       "Bile",
       "Glycogen",
       "Urea"
@@ -3416,8 +3416,8 @@
      "stem": "Early islet histology shows:",
      "options": [
       "Amyloid",
-      "Lymphocytic infiltration (insulitis)",
-      "Granulomas",
+      "Lymphocytic infiltration",
+      "Caseating granulomas",
       "Hyperplasia",
       "Fibrosis only"
      ],
@@ -3430,7 +3430,7 @@
      "stem": "In type 2 diabetes, islets typically contain:",
      "options": [
       "Insulitis",
-      "Amyloid deposits (amylin)",
+      "Amyloid",
       "Viral inclusions",
       "Abscesses",
       "Calcification"
@@ -3452,14 +3452,14 @@
     {
      "stem": "What will it show?",
      "options": [
-      "Groups of lymphocytes around ducts and few acini",
-      "Many eosinophils only",
+      "Many lymphocytes and few acini",
+      "Many eosinophils and mast cells",
       "Granules of iron",
       "Normal acini",
       "Cartilage"
      ],
      "answer": 0,
-     "explanation": "This is Sjögren syndrome.",
+     "explanation": "This is Sjögren syndrome. In full: groups of lymphocytes around ducts and few acini.",
      "links": [],
      "id": "C75a"
     },
@@ -3482,7 +3482,7 @@
      "options": [
       "Sarcoma of bone",
       "Thyroid cancer",
-      "Lymphoma of the salivary gland",
+      "Lymphoma",
       "Colon cancer",
       "Melanoma"
      ],
@@ -3519,12 +3519,12 @@
      "options": [
       "Muscle",
       "Serosa",
-      "Muscularis mucosae and submucosa",
+      "Submucosa",
       "Mucosa",
       "Lamina propria"
      ],
      "answer": 2,
-     "explanation": "The muscle lies right below the lamina propria.",
+     "explanation": "The muscle lies right below the lamina propria. In full: muscularis mucosae and submucosa.",
      "links": [],
      "id": "C76b"
     },
@@ -3571,13 +3571,13 @@
      "stem": "Podocytes are:",
      "options": [
       "Endothelial cells",
-      "Visceral epithelial cells of Bowman capsule",
+      "Visceral epithelial cells",
       "Mesangial cells",
       "Tubular cells",
-      "JG cells"
+      "Juxtaglomerular cells"
      ],
      "answer": 1,
-     "explanation": "Their foot processes and slit diaphragms form the last filtration barrier.",
+     "explanation": "Their foot processes and slit diaphragms form the last filtration barrier. In full: visceral epithelial cells of Bowman capsule.",
      "links": [
       "podocytes"
      ],
@@ -3610,13 +3610,13 @@
      "stem": "Which tubule segments are most damaged by ischaemia?",
      "options": [
       "Collecting ducts",
-      "Proximal straight tubule and thick ascending limb",
-      "Thin limbs",
+      "Proximal straight tubule",
+      "Thin descending limbs",
       "Glomeruli",
       "Ureter"
      ],
      "answer": 1,
-     "explanation": "These segments use much oxygen and lie in the poorly oxygenated outer medulla.",
+     "explanation": "These segments use much oxygen and lie in the poorly oxygenated outer medulla. In full: proximal straight tubule and thick ascending limb.",
      "links": [
       "proximal convoluted tubule"
      ],
@@ -3626,13 +3626,13 @@
      "stem": "Proximal tubule cells are recognised by:",
      "options": [
       "Clear cytoplasm and no brush border",
-      "Eosinophilic cytoplasm with a brush border",
+      "Pink cytoplasm and a brush border",
       "Squamous shape",
       "Cilia",
       "Transitional epithelium"
      ],
      "answer": 1,
-     "explanation": "Microvilli and mitochondria serve reabsorption.",
+     "explanation": "Microvilli and mitochondria serve reabsorption. In full: eosinophilic cytoplasm with a brush border.",
      "links": [
       "proximal convoluted tubule"
      ],
@@ -3642,13 +3642,13 @@
      "stem": "Recovery is possible because:",
      "options": [
       "Glomeruli regenerate",
-      "Surviving tubular epithelial cells can proliferate and re-line the basement membrane",
-      "Nephrons grow anew",
+      "Surviving tubular cells proliferate",
+      "Whole new nephrons grow in the cortex",
       "Collecting ducts take over",
       "Fibrosis restores function"
      ],
      "answer": 1,
-     "explanation": "If the basement membrane is intact, tubules can regenerate.",
+     "explanation": "If the basement membrane is intact, tubules can regenerate. In full: surviving tubular epithelial cells can proliferate and re-line the basement membrane.",
      "links": [],
      "id": "C35c"
     }
@@ -3682,7 +3682,7 @@
       "Mesangium and macula densa",
       "Two parietal layers",
       "Two layers of endothelium",
-      "Fenestrated endothelium and podocytes"
+      "Endothelium and podocytes"
      ],
      "answer": 4,
      "explanation": "Together they are the filter.",
@@ -3695,8 +3695,8 @@
       "The eardrum is torn",
       "The ossicles are missing",
       "Earwax blocks it",
-      "The same collagen lies in the cochlea",
-      "The nerve has no myelin"
+      "The cochlea has the same collagen",
+      "The auditory nerve has no myelin"
      ],
      "answer": 3,
      "explanation": "It supports the basilar membrane and stria vascularis.",
@@ -3730,10 +3730,10 @@
      "stem": "Which finding decides most about treatment?",
      "options": [
       "Its colour",
-      "Whether it has reached the detrusor muscle",
+      "Whether it has reached the muscle",
       "The patient's blood group",
       "The amount of mucus",
-      "The number of umbrella cells"
+      "The number of its umbrella cells"
      ],
      "answer": 1,
      "explanation": "Tumours in the muscle need larger surgery.",
@@ -3745,12 +3745,12 @@
      "options": [
       "Goblet form",
       "Cilia",
-      "Plaques of uroplakin and a dome shape",
+      "Plaques of uroplakin",
       "Stereocilia",
       "Keratin without nuclei"
      ],
      "answer": 2,
-     "explanation": "They seal the urine from the tissue.",
+     "explanation": "They seal the urine from the tissue. In full: plaques of uroplakin and a dome shape.",
      "links": [],
      "id": "C78c"
     }
@@ -3783,13 +3783,13 @@
      "stem": "The opposite (right) adrenal gland will show:",
      "options": [
       "Hyperplasia",
-      "Atrophy of the fasciculata and reticularis",
+      "Atrophy of the cortex",
       "A tumour",
       "Normal size",
-      "Medullary hyperplasia"
+      "Hyperplasia of the medulla"
      ],
      "answer": 1,
-     "explanation": "Low ACTH causes atrophy of ACTH-dependent zones.",
+     "explanation": "Low ACTH causes atrophy of ACTH-dependent zones. In full: atrophy of the fasciculata and reticularis.",
      "links": [],
      "id": "C36b"
     },
@@ -3797,7 +3797,7 @@
      "stem": "Fasciculata cells look:",
      "options": [
       "Dark with secretory granules",
-      "Pale and foamy with lipid droplets",
+      "Pale with lipid droplets",
       "Ciliated",
       "Like neurons",
       "Squamous"
@@ -3838,13 +3838,13 @@
      "stem": "Thyroid histology shows:",
      "options": [
       "Flat cells and abundant dense colloid",
-      "Tall columnar hyperplastic follicular cells with scalloped colloid",
+      "Tall cells with scalloped colloid",
       "Granulomas",
       "Lymphoid follicles only",
       "Amyloid"
      ],
      "answer": 1,
-     "explanation": "Active follicles resorb colloid quickly.",
+     "explanation": "Active follicles resorb colloid quickly. In full: tall columnar hyperplastic follicular cells with scalloped colloid.",
      "links": [
       "thyroid gland"
      ],
@@ -3983,13 +3983,13 @@
      "stem": "Where does cervical neoplasia usually begin?",
      "options": [
       "Endocervical glands deep in the stroma",
-      "The transformation zone where columnar and squamous epithelium meet",
+      "The transformation zone",
       "The uterine body",
       "The vagina",
       "The ovary"
      ],
      "answer": 1,
-     "explanation": "Metaplastic cells in the transformation zone are vulnerable to HPV.",
+     "explanation": "Metaplastic cells in the transformation zone are vulnerable to HPV. In full: the transformation zone where columnar and squamous epithelium meet.",
      "links": [
       "cervix"
      ],
@@ -4013,13 +4013,13 @@
      "stem": "HPV E6 and E7 proteins inactivate:",
      "options": [
       "Collagen and elastin",
-      "p53 and Rb tumour suppressors",
+      "p53 and Rb proteins",
       "Keratin",
       "Desmosomes",
       "Oestrogen receptors"
      ],
      "answer": 1,
-     "explanation": "This drives uncontrolled proliferation.",
+     "explanation": "This drives uncontrolled proliferation. In full: p53 and Rb tumour suppressors.",
      "links": [],
      "id": "C39c"
     }
@@ -4068,7 +4068,7 @@
      "stem": "Prostate carcinoma usually arises in the:",
      "options": [
       "Transition zone",
-      "Peripheral zone, palpable on rectal examination",
+      "Peripheral zone",
       "Urethra",
       "Bladder neck",
       "Central zone only"
@@ -4091,13 +4091,13 @@
      "stem": "Testicular biopsy shows:",
      "options": [
       "Normal spermatogenesis",
-      "Hyalinised seminiferous tubules with few germ cells and clumps of Leydig cells",
+      "Hyalinised tubules with few germ cells",
       "Seminoma",
       "Orchitis",
       "Normal Sertoli cells only with full spermatogenesis"
      ],
      "answer": 1,
-     "explanation": "Klinefelter syndrome causes tubular fibrosis.",
+     "explanation": "Klinefelter syndrome causes tubular fibrosis. In full: hyalinised seminiferous tubules with few germ cells and clumps of Leydig cells.",
      "links": [
       "seminiferous tubules"
      ],
@@ -4147,14 +4147,14 @@
     {
      "stem": "What do the villi look like?",
      "options": [
-      "Swollen and without vessels, with much trophoblast",
-      "Slender with many vessels",
+      "Swollen and without vessels",
+      "Slender and with many vessels",
       "Absent",
       "Full of fat",
       "Made of cartilage"
      ],
      "answer": 0,
-     "explanation": "This is a complete hydatidiform mole.",
+     "explanation": "This is a complete hydatidiform mole. In full: swollen and without vessels, with much trophoblast.",
      "links": [],
      "id": "C80a"
     },

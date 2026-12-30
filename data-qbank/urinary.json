@@ -8,13 +8,13 @@
    "stem": "The glomerular filtration barrier consists of:",
    "options": [
     "Endothelium only",
-    "Fenestrated endothelium, glomerular basement membrane and podocyte slit diaphragms",
-    "Mesangial cells and macula densa",
+    "Endothelium, basement membrane, slit diaphragm",
+    "Endothelium, mesangial cells and macula densa",
     "Proximal tubule cells",
     "Parietal Bowman capsule"
    ],
    "answer": 1,
-   "explanation": "The negatively charged GBM and nephrin-containing slit diaphragms limit passage of albumin.",
+   "explanation": "The negatively charged GBM and nephrin-containing slit diaphragms limit passage of albumin. In full: fenestrated endothelium, glomerular basement membrane and podocyte slit diaphragms.",
    "links": [
     "glomerulus"
    ]
@@ -25,13 +25,13 @@
    "stem": "Podocytes are the:",
    "options": [
     "Parietal cells of Bowman capsule",
-    "Visceral epithelial cells of Bowman capsule with interdigitating foot processes",
+    "Visceral cells of Bowman capsule",
     "Mesangial cells",
     "Juxtaglomerular cells",
     "Macula densa cells"
    ],
    "answer": 1,
-   "explanation": "Effacement of foot processes is the key change of minimal change disease, causing nephrotic syndrome.",
+   "explanation": "Effacement of foot processes is the key change of minimal change disease, causing nephrotic syndrome. In full: visceral epithelial cells of Bowman capsule with interdigitating foot processes.",
    "links": [
     "podocytes"
    ]
@@ -41,14 +41,14 @@
    "type": "sba",
    "stem": "The proximal convoluted tubule is recognised by:",
    "options": [
-    "Clear cells with few organelles",
-    "Eosinophilic cuboidal cells with a brush border and a small irregular lumen",
+    "Clear cuboidal cells with few organelles",
+    "Pink cuboidal cells with a brush border",
     "Thin squamous cells",
     "Ciliated cells",
     "Transitional epithelium"
    ],
    "answer": 1,
-   "explanation": "It reabsorbs about two thirds of filtered sodium and water, all glucose and amino acids; microvilli and basal mitochondria fill the cells.",
+   "explanation": "It reabsorbs about two thirds of filtered sodium and water, all glucose and amino acids; microvilli and basal mitochondria fill the cells. In full: eosinophilic cuboidal cells with a brush border and a small irregular lumen.",
    "links": [
     "proximal convoluted tubule"
    ]
@@ -59,13 +59,13 @@
    "stem": "The macula densa is a group of specialised cells in the wall of the:",
    "options": [
     "Proximal tubule",
-    "Distal tubule where it touches its own glomerulus",
+    "Distal tubule",
     "Afferent arteriole",
     "Collecting duct",
     "Loop of Henle thin limb"
    ],
    "answer": 1,
-   "explanation": "Macula densa cells sense tubular NaCl and signal renin release and tubuloglomerular feedback.",
+   "explanation": "Macula densa cells sense tubular NaCl and signal renin release and tubuloglomerular feedback. In full: distal tubule where it touches its own glomerulus.",
    "links": [
     "juxtaglomerular apparatus"
    ]
@@ -76,13 +76,13 @@
    "stem": "Renin is secreted by:",
    "options": [
     "Macula densa cells",
-    "Juxtaglomerular cells, modified smooth muscle of the afferent arteriole",
+    "Juxtaglomerular cells",
     "Podocytes",
     "Mesangial cells",
     "Proximal tubule cells"
    ],
    "answer": 1,
-   "explanation": "JG cells contain renin granules and respond to low perfusion pressure and sympathetic stimulation.",
+   "explanation": "JG cells contain renin granules and respond to low perfusion pressure and sympathetic stimulation. In full: Juxtaglomerular cells, modified smooth muscle of the afferent arteriole.",
    "links": [
     "juxtaglomerular apparatus"
    ]
@@ -93,13 +93,13 @@
    "stem": "Mesangial cells:",
    "options": [
     "Form the filtration slits",
-    "Support capillary loops, phagocytose trapped proteins and can contract",
+    "Support the capillary loops",
     "Secrete renin",
     "Line Bowman space",
     "Reabsorb glucose"
    ],
    "answer": 1,
-   "explanation": "IgA nephropathy deposits IgA in the mesangium.",
+   "explanation": "IgA nephropathy deposits IgA in the mesangium. In full: support capillary loops, phagocytose trapped proteins and can contract.",
    "links": []
   },
   {
@@ -108,13 +108,13 @@
    "stem": "Aquaporin-2 channels inserted under ADH control are located in the:",
    "options": [
     "Proximal tubule",
-    "Collecting duct principal cells",
+    "Collecting duct",
     "Thin descending limb",
     "Macula densa",
     "Podocytes"
    ],
    "answer": 1,
-   "explanation": "ADH (vasopressin) drives AQP2 into the apical membrane, concentrating urine.",
+   "explanation": "ADH (vasopressin) drives AQP2 into the apical membrane, concentrating urine. In full: collecting duct principal cells.",
    "links": [
     "collecting duct"
    ]
@@ -125,9 +125,9 @@
    "stem": "Intercalated cells of the collecting duct mainly:",
    "options": [
     "Reabsorb sodium",
-    "Regulate acid-base balance by secreting H+ or bicarbonate",
+    "Regulate acid-base balance",
     "Secrete renin",
-    "Make erythropoietin",
+    "Make erythropoietin for the marrow",
     "Filter blood"
    ],
    "answer": 1,
@@ -173,14 +173,14 @@
    "type": "sba",
    "stem": "Medullary rays in the cortex contain:",
    "options": [
-    "Glomeruli",
-    "Straight tubules and collecting ducts",
+    "Renal corpuscles",
+    "Straight tubules",
     "Arcuate arteries",
     "Calyces",
     "Fat"
    ],
    "answer": 1,
-   "explanation": "Medullary rays extend from the medulla into the cortex and form the centre of a renal lobule.",
+   "explanation": "Medullary rays extend from the medulla into the cortex and form the centre of a renal lobule. In full: straight tubules and collecting ducts.",
    "links": []
   },
   {
@@ -188,14 +188,14 @@
    "type": "sba",
    "stem": "The ureter wall has a muscle coat arranged in its upper part as:",
    "options": [
-    "Outer circular, inner longitudinal",
-    "Inner longitudinal and outer circular, with a third outer longitudinal layer in the lower third",
+    "Inner circular, outer longitudinal",
+    "Inner longitudinal, outer circular",
     "Skeletal muscle",
     "Single oblique layer",
     "No muscle"
    ],
    "answer": 1,
-   "explanation": "Peristalsis carries urine to the bladder; the lumen is star-shaped and lined by urothelium.",
+   "explanation": "Peristalsis carries urine to the bladder; the lumen is star-shaped and lined by urothelium. In full: inner longitudinal and outer circular, with a third outer longitudinal layer in the lower third.",
    "links": [
     "ureter"
    ]
@@ -205,14 +205,14 @@
    "type": "sba",
    "stem": "The urinary bladder trigone differs in that its mucosa is:",
    "options": [
-    "Rugose when empty",
-    "Smooth whether full or empty",
+    "Folded when empty",
+    "Smooth when empty",
     "Keratinised",
     "Columnar",
     "Ciliated"
    ],
    "answer": 1,
-   "explanation": "The mucosa of the trigone is firmly attached to the muscle beneath it, so it does not fold when the bladder empties. The region is classically traced to the mesonephric ducts taken into the bladder wall; its lining is later replaced by endodermal epithelium.",
+   "explanation": "The mucosa of the trigone is firmly attached to the muscle beneath it, so it does not fold when the bladder empties. The region is classically traced to the mesonephric ducts taken into the bladder wall; its lining is later replaced by endodermal epithelium. In full: smooth whether full or empty.",
    "links": []
   },
   {
@@ -221,13 +221,13 @@
    "stem": "Erythropoietin is produced by:",
    "options": [
     "Podocytes",
-    "Peritubular interstitial fibroblast-like cells in the cortex",
-    "Proximal tubule cells",
+    "Interstitial cells of the cortex",
+    "Cells of the proximal tubule",
     "Juxtaglomerular cells",
     "Macula densa"
    ],
    "answer": 1,
-   "explanation": "Hypoxia sensed in the cortex increases EPO; it is lost in chronic kidney disease.",
+   "explanation": "Hypoxia sensed in the cortex increases EPO; it is lost in chronic kidney disease. In full: peritubular interstitial fibroblast-like cells in the cortex.",
    "links": []
   },
   {
@@ -236,13 +236,13 @@
    "stem": "Acute tubular necrosis most often damages the:",
    "options": [
     "Glomeruli",
-    "Proximal tubule and thick ascending limb",
+    "Proximal tubule",
     "Collecting ducts only",
     "Renal pelvis",
     "Ureters"
    ],
    "answer": 1,
-   "explanation": "These metabolically active segments are vulnerable to ischaemia and toxins such as aminoglycosides.",
+   "explanation": "These metabolically active segments are vulnerable to ischaemia and toxins such as aminoglycosides. In full: proximal tubule and thick ascending limb.",
    "links": []
   },
   {
@@ -266,13 +266,13 @@
    "stem": "The female urethra is lined near the bladder by:",
    "options": [
     "Keratinised epithelium",
-    "Urothelium, changing to stratified squamous near the external orifice",
+    "Urothelium",
     "Simple columnar only",
     "Ciliated epithelium",
     "Simple squamous"
    ],
    "answer": 1,
-   "explanation": "Urethral epithelium changes along its length in both sexes.",
+   "explanation": "Urethral epithelium changes along its length in both sexes. In full: urothelium, changing to stratified squamous near the external orifice.",
    "links": []
   },
   {
@@ -283,7 +283,7 @@
     "Crescents",
     "Kimmelstiel-Wilson nodules",
     "Spike and dome",
-    "Wire loops",
+    "Wire loops of the capillaries",
     "Tram-tracks"
    ],
    "answer": 1,
@@ -299,7 +299,7 @@
     "Rapidly progressive glomerulonephritis",
     "Membranous nephropathy",
     "Diabetic nephropathy",
-    "IgA nephropathy always"
+    "IgA nephropathy with minor change only"
    ],
    "answer": 1,
    "explanation": "Crescents are proliferating parietal cells and macrophages with fibrin, signalling severe glomerular injury.",
@@ -310,14 +310,14 @@
    "type": "sba",
    "stem": "Distal convoluted tubule cells compared with proximal ones are:",
    "options": [
-    "Taller with a brush border",
-    "Smaller, paler, with more nuclei per section and no brush border, giving a wider clear lumen",
+    "Taller, pinker and with a dense brush border",
+    "Smaller, paler and without a brush border",
     "Squamous",
     "Ciliated",
     "Transitional"
    ],
    "answer": 1,
-   "explanation": "The DCT reabsorbs NaCl (thiazide target) and calcium under PTH.",
+   "explanation": "The DCT reabsorbs NaCl (thiazide target) and calcium under PTH. In full: smaller, paler, with more nuclei per section and no brush border, giving a wider clear lumen.",
    "links": [
     "distal convoluted tubule"
    ]
@@ -331,10 +331,10 @@
     "Normal thin membranes",
     "Nodules in the mesangium only",
     "Loss of tubules only",
-    "Spikes along a thick glomerular basement membrane"
+    "Spikes along the basement membrane"
    ],
    "answer": 4,
-   "explanation": "Subepithelial immune deposits lie between the spikes; it is a common cause of nephrotic syndrome in adults.",
+   "explanation": "Subepithelial immune deposits lie between the spikes; it is a common cause of nephrotic syndrome in adults. In full: spikes along a thick glomerular basement membrane.",
    "links": []
   },
   {
@@ -357,7 +357,7 @@
    "type": "sba",
    "stem": "The cells of clear cell renal carcinoma look empty because they contained:",
    "options": [
-    "Water only",
+    "Water and salt only",
     "Mucin",
     "Melanin",
     "Glycogen and lipid",
@@ -372,14 +372,14 @@
    "type": "sba",
    "stem": "In acute tubular necrosis the tubular lumen contains:",
    "options": [
-    "Dead epithelial cells and granular casts",
+    "Dead epithelial cells",
     "Normal urine only",
     "Red cell casts only",
     "Lymphoid follicles",
     "Crystals of cholesterol"
    ],
    "answer": 0,
-   "explanation": "The epithelium is flat and many nuclei are lost; it can regenerate if the basement membrane survives.",
+   "explanation": "The epithelium is flat and many nuclei are lost; it can regenerate if the basement membrane survives. In full: dead epithelial cells and granular casts.",
    "links": []
   },
   {
@@ -403,13 +403,13 @@
    "stem": "Collecting ducts are recognised by:",
    "options": [
     "A tall brush border",
-    "Pale cells with clear lateral borders and a regular lumen",
+    "Pale cells with clear lateral borders",
     "Many basal striations and pink cytoplasm",
     "Very flat cells",
     "Goblet cells"
    ],
    "answer": 1,
-   "explanation": "They join to form the papillary ducts (of Bellini).",
+   "explanation": "They join to form the papillary ducts (of Bellini). In full: Pale cells with clear lateral borders and a regular lumen.",
    "links": []
   },
   {
@@ -599,7 +599,7 @@
    "type": "img",
    "stem": "Which hormone puts water channels into the collecting ducts of this region?",
    "options": [
-    "Antidiuretic hormone (vasopressin)",
+    "Antidiuretic hormone",
     "Erythropoietin",
     "Atrial natriuretic peptide",
     "Parathyroid hormone",
@@ -626,17 +626,17 @@
    "stem": "Which cells release renin?",
    "options": [
     "Podocytes",
-    "Cells of the proximal tubule",
+    "Proximal tubule cells",
     "Cells of the macula densa",
     "Intercalated cells",
-    "Juxtaglomerular cells of the afferent arteriole"
+    "Juxtaglomerular cells"
    ],
    "why": [
     "They are part of the filter.",
     "They take back most of the filtrate.",
     "They sense sodium chloride.",
     "They control acid.",
-    "Changed smooth muscle cells with granules."
+    "Changed smooth muscle cells with granules. In full: Juxtaglomerular cells of the afferent arteriole."
    ],
    "answer": 4
   },
@@ -646,16 +646,16 @@
    "stem": "What tells a proximal from a distal convoluted tubule in H&E?",
    "options": [
     "Cilia that beat",
-    "A muscle layer",
+    "A coat of smooth muscle",
     "Stratified epithelium",
-    "Brush border, pinker cells and fewer nuclei per section",
+    "A brush border",
     "Goblet cells"
    ],
    "why": [
     "They have single primary cilia at most.",
     "Neither has one.",
     "Both have a single layer.",
-    "The distal tubule has a wide clear lumen and more nuclei.",
+    "The distal tubule has a wide clear lumen and more nuclei. In full: brush border, pinker cells and fewer nuclei per section.",
     "Neither has them."
    ],
    "answer": 3
@@ -688,7 +688,7 @@
     "Principal cells",
     "Umbrella cells",
     "Mesangial cells",
-    "Intercalated cells of type A",
+    "Intercalated cells",
     "Podocytes"
    ],
    "why": [
@@ -709,7 +709,7 @@
     "Arteries of the capsule",
     "Veins of the bladder",
     "Lymph vessels of the cortex",
-    "Straight vessels beside the loops of Henle"
+    "Vessels beside the loops of Henle"
    ],
    "why": [
     "They have a similar name.",
@@ -728,14 +728,14 @@
     "It becomes keratinized",
     "The cells divide quickly",
     "Goblet cells appear",
-    "The layers become fewer and the surface cells flatten",
+    "The surface cells flatten",
     "It loses its basement membrane"
    ],
    "why": [
     "It does not in health.",
     "Renewal is slow.",
     "They do not in health.",
-    "Vesicles of membrane are added to the surface.",
+    "Vesicles of membrane are added to the surface. In full: the layers become fewer and the surface cells flatten.",
     "It stays."
    ],
    "answer": 3
@@ -749,14 +749,14 @@
     "Three layers of elastic lamellae",
     "Only a muscularis mucosae",
     "No muscle",
-    "Inner longitudinal, middle circular, outer longitudinal"
+    "Three layers of smooth muscle"
    ],
    "why": [
     "The ureter has smooth muscle.",
     "These belong to arteries.",
     "It has none.",
     "Peristalsis needs muscle.",
-    "The upper part lacks the outer layer."
+    "The upper part lacks the outer layer. In full: inner longitudinal, middle circular, outer longitudinal."
    ],
    "answer": 4
   },
@@ -806,9 +806,9 @@
    "stem": "A man coughs blood and has kidney failure. A smooth line of IgG covers the glomerular basement membrane. What is the disease?",
    "options": [
     "Infection of the bladder",
-    "Diabetic disease",
+    "Diabetic nephropathy",
     "Lupus",
-    "Goodpasture (anti-GBM) disease",
+    "Goodpasture disease",
     "IgA nephropathy"
    ],
    "why": [
@@ -845,14 +845,14 @@
    "type": "clin",
    "stem": "After a long fall in blood pressure a patient passes little urine. Brown casts fill the tubules. Which cells died first?",
    "options": [
-    "Cells of the proximal tubule and thick ascending limb",
+    "Cells of the proximal tubule",
     "Podocytes",
     "Fibroblasts",
     "Endothelial cells of the capsule",
     "Cells of the renal pelvis"
    ],
    "why": [
-    "They need the most ATP.",
+    "They need the most ATP. In full: cells of the proximal tubule and thick ascending limb.",
     "They need less.",
     "They stand lack of oxygen well.",
     "They are not the first.",

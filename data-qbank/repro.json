@@ -7,14 +7,14 @@
    "type": "sba",
    "stem": "Sertoli cells:",
    "options": [
-    "Secrete testosterone",
-    "Support spermatogenesis, form the blood-testis barrier and secrete androgen-binding protein and inhibin",
+    "Secrete testosterone into the blood",
+    "Support the developing germ cells",
     "Are germ cells",
     "Lie in the interstitium",
     "Secrete LH"
    ],
    "answer": 1,
-   "explanation": "Tight junctions between Sertoli cells divide the epithelium into basal and adluminal compartments.",
+   "explanation": "Tight junctions between Sertoli cells divide the epithelium into basal and adluminal compartments. In full: support spermatogenesis, form the blood-testis barrier and secrete androgen-binding protein and inhibin.",
    "links": [
     "Sertoli cells"
    ]
@@ -25,13 +25,13 @@
    "stem": "Leydig cells:",
    "options": [
     "Are in the seminiferous tubules",
-    "Lie in the interstitium and secrete testosterone in response to LH",
+    "Lie in the interstitium",
     "Make sperm",
     "Respond to FSH",
     "Secrete inhibin"
    ],
    "answer": 1,
-   "explanation": "They are eosinophilic steroid-secreting cells, sometimes with Reinke crystals.",
+   "explanation": "They are eosinophilic steroid-secreting cells, sometimes with Reinke crystals. In full: lie in the interstitium and secrete testosterone in response to LH.",
    "links": [
     "Leydig cells"
    ]
@@ -42,13 +42,13 @@
    "stem": "Spermiogenesis is:",
    "options": [
     "Mitosis of spermatogonia",
-    "The transformation of spermatids into spermatozoa without division",
+    "Change of spermatids into spermatozoa",
     "Meiosis I",
     "Release of sperm into the lumen",
-    "Maturation in the epididymis"
+    "Maturation of sperm in the epididymis"
    ],
    "answer": 1,
-   "explanation": "Acrosome formation, nuclear condensation, flagellum growth and loss of cytoplasm.",
+   "explanation": "Acrosome formation, nuclear condensation, flagellum growth and loss of cytoplasm. In full: the transformation of spermatids into spermatozoa without division.",
    "links": []
   },
   {
@@ -57,7 +57,7 @@
    "stem": "Spermatozoa gain motility and the ability to fertilise during:",
    "options": [
     "Spermiogenesis",
-    "Passage through the epididymis (maturation) and capacitation in the female tract",
+    "Passage through the epididymis",
     "Meiosis",
     "Mixing with seminal vesicle fluid only",
     "Storage in the vas deferens"
@@ -123,13 +123,13 @@
    "stem": "Primordial follicles consist of:",
    "options": [
     "Oocyte with multiple layers of granulosa",
-    "Primary oocyte surrounded by a single layer of flat follicular cells",
+    "Oocyte with one layer of flat cells",
     "Antrum and corona radiata",
     "Corpus luteum",
     "Theca cells only"
    ],
    "answer": 1,
-   "explanation": "Primary oocytes are arrested in prophase of meiosis I from before birth.",
+   "explanation": "Primary oocytes are arrested in prophase of meiosis I from before birth. In full: primary oocyte surrounded by a single layer of flat follicular cells.",
    "links": [
     "primordial follicle"
    ]
@@ -140,13 +140,13 @@
    "stem": "The zona pellucida is:",
    "options": [
     "Granulosa cells",
-    "A glycoprotein layer between the oocyte and granulosa cells",
+    "A glycoprotein layer",
     "The theca",
     "The antrum",
-    "Cumulus oophorus"
+    "The cumulus oophorus"
    ],
    "answer": 1,
-   "explanation": "It is secreted around the growing oocyte. Its ZP glycoproteins (ZP3 in the classical description) bind sperm and take part in triggering the acrosome reaction.",
+   "explanation": "It is secreted around the growing oocyte. Its ZP glycoproteins (ZP3 in the classical description) bind sperm and take part in triggering the acrosome reaction. In full: A glycoprotein layer between the oocyte and granulosa cells.",
    "links": [
     "zona pellucida"
    ]
@@ -157,13 +157,13 @@
    "stem": "Theca interna cells produce:",
    "options": [
     "Oestrogen directly",
-    "Androgens that granulosa cells convert to oestrogen by aromatase",
+    "Androgens",
     "Progesterone only",
     "Inhibin",
     "FSH"
    ],
    "answer": 1,
-   "explanation": "This is the two-cell model: LH stimulates theca, FSH stimulates granulosa aromatase.",
+   "explanation": "This is the two-cell model: LH stimulates theca, FSH stimulates granulosa aromatase. In full: androgens that granulosa cells convert to oestrogen by aromatase.",
    "links": [
     "theca"
    ]
@@ -174,7 +174,7 @@
    "stem": "The corpus luteum secretes mainly:",
    "options": [
     "Oestrogen only",
-    "Progesterone and oestrogen",
+    "Progesterone",
     "FSH",
     "LH",
     "Prolactin"
@@ -191,13 +191,13 @@
    "stem": "The endometrium in the secretory phase shows:",
    "options": [
     "Straight narrow glands",
-    "Coiled glands with secretions and oedematous stroma",
+    "Coiled glands with secretions",
     "Shedding of the basal layer",
     "Squamous metaplasia",
     "Keratin"
    ],
    "answer": 1,
-   "explanation": "Progesterone after ovulation makes glands tortuous with subnuclear then luminal secretion.",
+   "explanation": "Progesterone after ovulation makes glands tortuous with subnuclear then luminal secretion. In full: coiled glands with secretions and oedematous stroma.",
    "links": [
     "endometrium"
    ]
@@ -208,7 +208,7 @@
    "stem": "The layer of endometrium that is shed at menstruation is the:",
    "options": [
     "Stratum basalis",
-    "Stratum functionalis",
+    "Functional layer",
     "Myometrium",
     "Perimetrium",
     "Basal lamina"
@@ -225,7 +225,7 @@
    "stem": "The uterine tube epithelium contains:",
    "options": [
     "Stratified squamous cells",
-    "Ciliated and secretory (peg) cells",
+    "Ciliated and secretory cells",
     "Goblet cells",
     "Transitional cells",
     "Keratinised cells"
@@ -242,7 +242,7 @@
    "stem": "The ectocervix is covered by:",
    "options": [
     "Simple columnar mucinous epithelium",
-    "Non-keratinised stratified squamous epithelium",
+    "Stratified squamous epithelium",
     "Transitional epithelium",
     "Ciliated epithelium",
     "Simple cuboidal"
@@ -259,13 +259,13 @@
    "stem": "The vagina has no glands; it is lubricated by:",
    "options": [
     "Vaginal glands",
-    "Cervical mucus and transudate, plus Bartholin glands at the vestibule",
+    "Cervical mucus",
     "Sebaceous glands",
     "Sweat glands",
     "Bulbourethral glands"
    ],
    "answer": 1,
-   "explanation": "The vaginal epithelium stores glycogen, fermented by lactobacilli to lactic acid.",
+   "explanation": "The vaginal epithelium stores glycogen, fermented by lactobacilli to lactic acid. In full: cervical mucus and transudate, plus Bartholin glands at the vestibule.",
    "links": [
     "vagina"
    ]
@@ -293,13 +293,13 @@
    "stem": "Placental chorionic villi in late pregnancy are covered mainly by:",
    "options": [
     "Cytotrophoblast only",
-    "Syncytiotrophoblast, with sparse cytotrophoblast",
+    "Syncytiotrophoblast",
     "Amnion",
     "Decidua",
     "Endometrial glands"
    ],
    "answer": 1,
-   "explanation": "The syncytiotrophoblast secretes hCG and other hormones and forms the barrier between maternal and fetal blood.",
+   "explanation": "The syncytiotrophoblast secretes hCG and other hormones and forms the barrier between maternal and fetal blood. In full: syncytiotrophoblast, with sparse cytotrophoblast.",
    "links": [
     "placenta"
    ]
@@ -324,14 +324,14 @@
    "type": "sba",
    "stem": "The penis erectile tissue consists of:",
    "options": [
-    "Skeletal muscle",
-    "Vascular spaces lined by endothelium and surrounded by smooth muscle trabeculae",
+    "Skeletal muscle with a dense capsule",
+    "Vascular spaces with smooth muscle",
     "Cartilage",
     "Bone",
     "Adipose tissue"
    ],
    "answer": 1,
-   "explanation": "Nitric oxide relaxes the trabecular smooth muscle, filling the spaces with blood; sildenafil prolongs this.",
+   "explanation": "Nitric oxide relaxes the trabecular smooth muscle, filling the spaces with blood; sildenafil prolongs this. In full: vascular spaces lined by endothelium and surrounded by smooth muscle trabeculae.",
    "links": []
   },
   {
@@ -340,13 +340,13 @@
    "stem": "Fibroadenoma of the breast consists of:",
    "options": [
     "Only fat",
-    "Lactating lobules",
-    "Proliferated stroma that compresses ducts into slits",
+    "Lactating lobules full of milk",
+    "Stroma that compresses the ducts",
     "Cartilage and bone",
     "Malignant ducts without myoepithelium"
    ],
    "answer": 2,
-   "explanation": "It is the commonest benign breast tumour of young women.",
+   "explanation": "It is the commonest benign breast tumour of young women. In full: proliferated stroma that compresses ducts into slits.",
    "links": []
   },
   {
@@ -370,13 +370,13 @@
    "stem": "Hydatidiform mole shows:",
    "options": [
     "Smooth muscle bundles",
-    "Swollen chorionic villi with trophoblast proliferation",
+    "Swollen villi and excess trophoblast",
     "Decidua without villi",
     "Endometrial glands in secretion",
     "Normal mature villi with many vessels"
    ],
    "answer": 1,
-   "explanation": "Human chorionic gonadotropin is very high; choriocarcinoma can follow.",
+   "explanation": "Human chorionic gonadotropin is very high; choriocarcinoma can follow. In full: swollen chorionic villi with trophoblast proliferation.",
    "links": []
   },
   {
@@ -387,11 +387,11 @@
     "Columnar cells with goblet cells",
     "Cells with melanin",
     "Small dark cells with moulding",
-    "Large and clear with central nuclei, in sheets divided by septa with lymphocytes",
+    "Large and clear with central nuclei",
     "Spindle cells in bundles"
    ],
    "answer": 3,
-   "explanation": "It is the commonest pure germ cell tumour of the testis and responds well to radiation.",
+   "explanation": "It is the commonest pure germ cell tumour of the testis and responds well to radiation. In full: large and clear with central nuclei, in sheets divided by septa with lymphocytes.",
    "links": []
   },
   {
@@ -402,11 +402,11 @@
     "Contain keratin pearls in lymph nodes",
     "Are glandular",
     "Invade the muscle",
-    "Stay above the basement membrane and lie in a varying part of the epithelial thickness",
+    "Stay above the basement membrane",
     "Lie only in the stroma"
    ],
    "answer": 3,
-   "explanation": "HPV types 16 and 18 are the main cause; koilocytes have wrinkled nuclei and a clear halo.",
+   "explanation": "HPV types 16 and 18 are the main cause; koilocytes have wrinkled nuclei and a clear halo. In full: stay above the basement membrane and lie in a varying part of the epithelial thickness.",
    "links": []
   },
   {
@@ -415,13 +415,13 @@
    "stem": "Endometriosis is proved by finding outside the uterus:",
    "options": [
     "Smooth muscle only",
-    "Endometrial glands and stroma, often with old bleeding",
+    "Endometrial glands and stroma",
     "Ovarian follicles",
-    "Chorionic villi",
+    "Chorionic villi and trophoblast",
     "Tubal cilia only"
    ],
    "answer": 1,
-   "explanation": "Haemosiderin in macrophages marks repeated bleeding.",
+   "explanation": "Haemosiderin in macrophages marks repeated bleeding. In full: endometrial glands and stroma, often with old bleeding.",
    "links": []
   },
   {
@@ -562,14 +562,14 @@
     "Loss of the functional layer",
     "Cartilage in the stroma",
     "Keratin on the surface",
-    "Wide saw-toothed glands with glycogen and spiral arteries near the surface",
+    "Wide saw-toothed glands with glycogen",
     "Narrow straight glands with many mitoses"
    ],
    "why": [
     "This is menstruation.",
     "It is not normal there.",
     "It is not normal there.",
-    "Progesterone of the corpus luteum causes them.",
+    "Progesterone of the corpus luteum causes them. In full: wide saw-toothed glands with glycogen and spiral arteries near the surface.",
     "This is the proliferative phase."
    ],
    "st": "repro-s3",
@@ -614,14 +614,14 @@
     "Absent",
     "Thick and sticky",
     "Full of keratin",
-    "Thin, clear and easy to pass for sperm",
+    "Thin and clear",
     "Bloody as a rule"
    ],
    "why": [
     "It is most abundant then.",
     "This is the effect of progesterone.",
     "It is not.",
-    "Oestrogen is high.",
+    "Oestrogen is high. In full: thin, clear and easy to pass for sperm.",
     "It is not."
    ],
    "st": "repro-s4",
@@ -701,14 +701,14 @@
     "It moves into the uterine tube",
     "It turns into theca cells",
     "It lasts for nine months",
-    "It shrinks after about 10–14 days and leaves a corpus albicans"
+    "It leaves a corpus albicans"
    ],
    "why": [
     "It does not.",
     "The oocyte does this.",
     "It does not.",
     "It is replaced by the placenta even in pregnancy.",
-    "Progesterone falls and menstruation begins."
+    "Progesterone falls and menstruation begins. In full: it shrinks after about 10–14 days and leaves a corpus albicans."
    ],
    "answer": 4
   },
@@ -737,10 +737,10 @@
    "type": "sba",
    "stem": "Which cells separate the blood of mother and child in the early placenta?",
    "options": [
-    "Syncytiotrophoblast, cytotrophoblast, connective tissue and endothelium",
+    "Trophoblast, connective tissue, endothelium",
     "Decidua alone",
     "Smooth muscle",
-    "Endothelium of the mother alone",
+    "Endothelium of the uterine vessels of the mother",
     "Amnion only"
    ],
    "why": [

@@ -24,8 +24,8 @@
    "type": "sba",
    "stem": "The stratum lucidum is present only in:",
    "options": [
-    "Scalp",
-    "Thick skin of palms and soles",
+    "Scalp and forehead",
+    "Palms and soles",
     "Lips",
     "Eyelids",
     "Axilla"
@@ -58,14 +58,14 @@
    "type": "sba",
    "stem": "Langerhans cells of the epidermis are:",
    "options": [
-    "Mechanoreceptors",
-    "Antigen-presenting dendritic cells with Birbeck granules",
+    "Touch mechanoreceptors",
+    "Antigen-presenting cells",
     "Melanocytes",
     "Stem cells",
     "Mast cells"
    ],
    "answer": 1,
-   "explanation": "They arise mainly from yolk-sac and fetal liver precursors that settle in the epidermis before birth. They sit in the stratum spinosum and carry antigens to lymph nodes.",
+   "explanation": "They arise mainly from yolk-sac and fetal liver precursors that settle in the epidermis before birth. They sit in the stratum spinosum and carry antigens to lymph nodes. In full: Antigen-presenting dendritic cells with Birbeck granules.",
    "links": []
   },
   {
@@ -74,13 +74,13 @@
    "stem": "Merkel cells function as:",
    "options": [
     "Pigment cells",
-    "Mechanoreceptors in the stratum basale associated with nerve endings",
+    "Mechanoreceptors",
     "Antigen-presenting cells",
     "Sweat glands",
     "Stem cells for hair"
    ],
    "answer": 1,
-   "explanation": "Merkel cells detect light touch, especially in fingertips.",
+   "explanation": "Merkel cells detect light touch, especially in fingertips. In full: mechanoreceptors in the stratum basale associated with nerve endings.",
    "links": []
   },
   {
@@ -89,13 +89,13 @@
    "stem": "Spines seen on cells of the stratum spinosum are:",
    "options": [
     "Microvilli",
-    "Desmosomes between cells, exaggerated by shrinkage",
+    "Desmosomes between cells",
     "Cilia",
-    "Tight junctions",
+    "Tight junctions between cells",
     "Gap junctions"
    ],
    "answer": 1,
-   "explanation": "Intercellular bridges are desmosomes anchoring tonofilaments.",
+   "explanation": "Intercellular bridges are desmosomes anchoring tonofilaments. In full: desmosomes between cells, exaggerated by shrinkage.",
    "links": [
     "stratum spinosum"
    ]
@@ -106,13 +106,13 @@
    "stem": "Eccrine sweat glands are:",
    "options": [
     "Holocrine glands opening into hair follicles",
-    "Simple coiled tubular glands opening directly onto skin, innervated by cholinergic sympathetic fibres",
+    "Simple coiled tubular glands",
     "Apocrine glands of the axilla",
     "Sebaceous glands",
     "Mammary glands"
    ],
    "answer": 1,
-   "explanation": "Eccrine glands produce watery sweat for cooling; the duct reabsorbs Na+ and Cl- (high sweat chloride in cystic fibrosis).",
+   "explanation": "Eccrine glands produce watery sweat for cooling; the duct reabsorbs Na+ and Cl- (high sweat chloride in cystic fibrosis). In full: simple coiled tubular glands opening directly onto skin, innervated by cholinergic sympathetic fibres.",
    "links": [
     "sweat glands"
    ]
@@ -123,13 +123,13 @@
    "stem": "Apocrine sweat glands open into:",
    "options": [
     "The skin surface everywhere",
-    "Hair follicles in the axilla and anogenital region",
+    "Hair follicles of the axilla",
     "The oral mucosa",
     "The palms",
     "Sebaceous glands"
    ],
    "answer": 1,
-   "explanation": "Apocrine glands become active at puberty; bacterial breakdown of their secretion causes body odour.",
+   "explanation": "Apocrine glands become active at puberty; bacterial breakdown of their secretion causes body odour. In full: hair follicles in the axilla and anogenital region.",
    "links": []
   },
   {
@@ -138,7 +138,7 @@
    "stem": "Dermal papillae contain:",
    "options": [
     "Hair follicles",
-    "Capillary loops and Meissner corpuscles",
+    "Capillary loops",
     "Pacinian corpuscles",
     "Sebaceous glands",
     "Fat lobules"
@@ -155,13 +155,13 @@
    "stem": "Pacinian corpuscles detect:",
    "options": [
     "Light touch",
-    "Vibration and deep pressure",
-    "Pain",
+    "Vibration",
+    "Sharp pain",
     "Cold",
     "Itch"
    ],
    "answer": 1,
-   "explanation": "Onion-like lamellae around a nerve ending adapt rapidly, sensing vibration.",
+   "explanation": "Onion-like lamellae around a nerve ending adapt rapidly, sensing vibration. In full: vibration and deep pressure.",
    "links": [
     "Pacinian corpuscle"
    ]
@@ -172,13 +172,13 @@
    "stem": "The arrector pili muscle is:",
    "options": [
     "Skeletal muscle",
-    "Smooth muscle attached to the hair follicle, innervated by sympathetic fibres",
+    "Smooth muscle",
     "Cardiac muscle",
     "Myoepithelium",
     "A tendon"
    ],
    "answer": 1,
-   "explanation": "Contraction raises the hair (goose bumps) and helps empty sebaceous glands.",
+   "explanation": "Contraction raises the hair (goose bumps) and helps empty sebaceous glands. In full: smooth muscle attached to the hair follicle, innervated by sympathetic fibres.",
    "links": [
     "hair follicle"
    ]
@@ -206,13 +206,13 @@
    "stem": "Psoriasis shows:",
    "options": [
     "Thin epidermis",
-    "Epidermal thickening with retained nuclei in the stratum corneum (parakeratosis) and loss of stratum granulosum",
-    "Blistering beneath the epidermis",
+    "Retained nuclei in the stratum corneum",
+    "Blistering beneath the epidermis with scars",
     "Loss of melanocytes",
     "Dermal fibrosis only"
    ],
    "answer": 1,
-   "explanation": "Rapid keratinocyte turnover gives scaly plaques, elongated rete ridges and neutrophil microabscesses.",
+   "explanation": "Rapid keratinocyte turnover gives scaly plaques, elongated rete ridges and neutrophil microabscesses. In full: epidermal thickening with retained nuclei in the stratum corneum (parakeratosis) and loss of stratum granulosum.",
    "links": []
   },
   {
@@ -251,13 +251,13 @@
    "stem": "The hair shaft is produced by:",
    "options": [
     "The arrector pili",
-    "Matrix cells of the hair bulb over the dermal papilla",
+    "Matrix cells of the hair bulb",
     "The sebaceous gland",
-    "The outer root sheath",
+    "Cells of the outer root sheath",
     "Melanocytes only"
    ],
    "answer": 1,
-   "explanation": "Matrix cells proliferate and keratinise to form the hair; melanocytes in the bulb add pigment.",
+   "explanation": "Matrix cells proliferate and keratinise to form the hair; melanocytes in the bulb add pigment. In full: Matrix cells of the hair bulb over the dermal papilla.",
    "links": [
     "hair follicle"
    ]
@@ -268,13 +268,13 @@
    "stem": "Nails grow from the:",
    "options": [
     "Nail bed",
-    "Nail matrix under the proximal nail fold",
+    "Nail matrix",
     "Hyponychium",
     "Lunula only",
     "Eponychium"
    ],
    "answer": 1,
-   "explanation": "The matrix produces hard keratin; the lunula is its visible distal part.",
+   "explanation": "The matrix produces hard keratin; the lunula is its visible distal part. In full: nail matrix under the proximal nail fold.",
    "links": []
   },
   {
@@ -283,13 +283,13 @@
    "stem": "Vitamin D synthesis in the skin starts with UV conversion of 7-dehydrocholesterol in the:",
    "options": [
     "Dermis",
-    "Epidermis, mainly stratum basale and spinosum",
+    "Epidermis",
     "Hypodermis",
     "Sweat glands",
     "Hair"
    ],
    "answer": 1,
-   "explanation": "UVB converts 7-dehydrocholesterol to previtamin D3, later hydroxylated in liver and kidney.",
+   "explanation": "UVB converts 7-dehydrocholesterol to previtamin D3, later hydroxylated in liver and kidney. In full: epidermis, mainly stratum basale and spinosum.",
    "links": []
   },
   {
@@ -298,13 +298,13 @@
    "stem": "Thin skin differs from thick skin in having:",
    "options": [
     "A thick stratum corneum",
-    "Hair follicles and sebaceous glands",
+    "Hair follicles",
     "A stratum lucidum",
     "No dermis",
     "No sweat glands"
    ],
    "answer": 1,
-   "explanation": "Thin skin covers most of the body and has hair; thick skin of palms and soles lacks hair.",
+   "explanation": "Thin skin covers most of the body and has hair; thick skin of palms and soles lacks hair. In full: hair follicles and sebaceous glands.",
    "links": [
     "thin skin"
    ]
@@ -315,7 +315,7 @@
    "stem": "Bullous pemphigoid blisters form:",
    "options": [
     "Within the stratum spinosum",
-    "Below the epidermis at the dermal-epidermal junction",
+    "At the dermal-epidermal junction",
     "In the stratum corneum",
     "In the hypodermis",
     "Inside hair follicles"
@@ -329,14 +329,14 @@
    "type": "sba",
    "stem": "Keratin pearls are seen in:",
    "options": [
-    "Well-differentiated squamous cell carcinoma",
+    "Squamous cell carcinoma",
     "Psoriasis",
     "Malignant melanoma",
     "Seborrhoeic dermatitis",
     "Basal cell carcinoma"
    ],
    "answer": 0,
-   "explanation": "They are concentric layers of keratinised cells.",
+   "explanation": "They are concentric layers of keratinised cells. In full: Well-differentiated squamous cell carcinoma.",
    "links": []
   },
   {
@@ -361,12 +361,12 @@
    "options": [
     "Amount of keratin",
     "Colour of the lesion",
-    "Depth of invasion in millimetres (Breslow thickness)",
+    "Depth of invasion",
     "Number of hair follicles",
     "Width of the epidermis"
    ],
    "answer": 2,
-   "explanation": "Thickness is measured from the granular layer to the deepest tumour cell.",
+   "explanation": "Thickness is measured from the granular layer to the deepest tumour cell. In full: depth of invasion in millimetres (Breslow thickness).",
    "links": []
   },
   {
@@ -406,9 +406,9 @@
    "options": [
     "The number of Merkel cells",
     "The type of collagen",
-    "The amount and distribution of melanin in keratinocytes",
+    "The amount of melanin in keratinocytes",
     "The thickness of the dermis",
-    "The number of melanocytes"
+    "The number of melanocytes in the epidermis"
    ],
    "answer": 2,
    "explanation": "The number of melanocytes is similar in all people.",
@@ -603,8 +603,8 @@
    "options": [
     "Merkel cells",
     "Fibroblasts",
-    "Sebocytes",
-    "Melanocytes of the matrix",
+    "Sebaceous cells",
+    "Melanocytes",
     "Langerhans cells"
    ],
    "why": [
@@ -669,8 +669,8 @@
    "options": [
     "Glycogen",
     "Melanin",
-    "Keratohyalin with profilaggrin",
-    "Zymogen",
+    "Keratohyalin",
+    "Zymogen of enzymes",
     "Histamine"
    ],
    "why": [
@@ -691,7 +691,7 @@
     "Ruffini ending",
     "Free nerve ending",
     "Muscle spindle",
-    "Meissner (tactile) corpuscle"
+    "Meissner corpuscle"
    ],
    "why": [
     "It lies deep and senses vibration.",
@@ -730,14 +730,14 @@
     "Lips",
     "Palms and soles",
     "Tips of the fingers",
-    "Armpit and genital region",
+    "Armpit",
     "Forehead only"
    ],
    "why": [
     "They have small salivary glands and sebaceous glands.",
     "These have eccrine glands.",
     "They have eccrine glands.",
-    "They open into hair follicles and work from puberty on.",
+    "They open into hair follicles and work from puberty on. In full: armpit and genital region.",
     "This has mainly eccrine and sebaceous glands."
    ],
    "answer": 3
@@ -828,14 +828,14 @@
    "stem": "A mole has changed: it is uneven, with several colours and a growing edge. Which measure in the section tells most about the outlook?",
    "options": [
     "Colour of the horny layer",
-    "Depth of the tumour (Breslow thickness)",
+    "Depth of the tumour",
     "Number of hairs in it",
     "Thickness of the hypodermis",
     "Number of sweat glands"
    ],
    "why": [
     "It has no value.",
-    "The deeper a melanoma, the more likely it has spread.",
+    "The deeper a melanoma, the more likely it has spread. In full: depth of the tumour (Breslow thickness).",
     "It has no value.",
     "It is not used.",
     "It is not used."
@@ -929,14 +929,14 @@
    "options": [
     "Presence of tyrosinase",
     "Thickness of the dermis",
-    "Size, number and lasting of the melanosomes in keratinocytes",
+    "Size and number of the melanosomes",
     "Number of basal cell rows",
-    "Number of Langerhans cells"
+    "Number of the Langerhans cells"
    ],
    "why": [
     "Both have it.",
     "It does not decide the colour.",
-    "Dark skin has larger, single melanosomes that are broken down slowly.",
+    "Dark skin has larger, single melanosomes that are broken down slowly. In full: size, number and lasting of the melanosomes in keratinocytes.",
     "There is one row in both.",
     "It does not decide the colour."
    ],

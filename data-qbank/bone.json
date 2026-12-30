@@ -25,13 +25,13 @@
    "stem": "Osteoclasts are:",
    "options": [
     "Derived from mesenchymal stem cells",
-    "Multinucleated cells of monocyte-macrophage lineage that resorb bone",
+    "Multinucleated cells that resorb bone",
     "Mature osteoblasts",
     "Found only in cartilage",
     "Single-nucleated cells that lay down bone"
    ],
    "answer": 1,
-   "explanation": "Osteoclasts form by fusion of monocyte precursors under RANKL and M-CSF. Their ruffled border secretes acid and cathepsin K into Howship lacunae.",
+   "explanation": "Osteoclasts form by fusion of monocyte precursors under RANKL and M-CSF. Their ruffled border secretes acid and cathepsin K into Howship lacunae. In full: Multinucleated cells of monocyte-macrophage lineage that resorb bone.",
    "links": [
     "osteoclast"
    ]
@@ -57,9 +57,9 @@
    "stem": "The central canal of an osteon (Haversian system) contains:",
    "options": [
     "Osteoclasts only",
-    "Blood vessels and nerves",
+    "Blood vessels",
     "Cartilage",
-    "Marrow fat",
+    "Fatty bone marrow",
     "Periosteum"
    ],
    "answer": 1,
@@ -74,13 +74,13 @@
    "stem": "Canaliculi in bone contain:",
    "options": [
     "Collagen fibres",
-    "Processes of osteocytes linked by gap junctions",
-    "Capillaries",
+    "Processes of osteocytes",
+    "Capillaries and venules",
     "Osteoclasts",
     "Sharpey fibres"
    ],
    "answer": 1,
-   "explanation": "Osteocyte processes in canaliculi exchange nutrients and sense mechanical load, signalling remodelling (e.g. sclerostin).",
+   "explanation": "Osteocyte processes in canaliculi exchange nutrients and sense mechanical load, signalling remodelling (e.g. sclerostin). In full: processes of osteocytes linked by gap junctions.",
    "links": [
     "osteocyte"
    ]
@@ -155,7 +155,7 @@
    "stem": "Fibres that anchor tendons and periosteum into bone are:",
    "options": [
     "Reticular fibres",
-    "Sharpey (perforating) fibres",
+    "Sharpey fibres",
     "Elastic fibres",
     "Purkinje fibres",
     "Tomes fibres"
@@ -169,14 +169,14 @@
    "type": "sba",
    "stem": "Woven (primary) bone differs from lamellar bone in having:",
    "options": [
-    "Regular lamellae",
-    "Irregular collagen and more osteocytes; it is laid down first in development and fracture repair",
+    "Regular parallel lamellae of collagen",
+    "Irregular collagen and more osteocytes",
     "No osteocytes",
     "No mineral",
     "Only in adults"
    ],
    "answer": 1,
-   "explanation": "Woven bone is formed quickly in the fetus, callus and some tumours, and is later remodelled into stronger lamellar bone.",
+   "explanation": "Woven bone is formed quickly in the fetus, callus and some tumours, and is later remodelled into stronger lamellar bone. In full: irregular collagen and more osteocytes; it is laid down first in development and fracture repair.",
    "links": []
   },
   {
@@ -201,7 +201,7 @@
    "options": [
     "Calcitonin",
     "Parathyroid hormone",
-    "Oestrogen",
+    "Oestrogen from the ovary",
     "Insulin",
     "Growth hormone"
    ],
@@ -215,13 +215,13 @@
    "stem": "Spongy (cancellous) bone consists of:",
    "options": [
     "Osteons arranged in parallel",
-    "Trabeculae of lamellar bone with marrow spaces",
+    "Trabeculae with marrow spaces",
     "Calcified cartilage only",
     "Dense fibrous tissue",
     "Woven bone only"
    ],
    "answer": 1,
-   "explanation": "Trabeculae lack Haversian canals and are nourished from the marrow; they fill epiphyses and vertebral bodies.",
+   "explanation": "Trabeculae lack Haversian canals and are nourished from the marrow; they fill epiphyses and vertebral bodies. In full: trabeculae of lamellar bone with marrow spaces.",
    "links": [
     "spongy bone"
    ]
@@ -232,13 +232,13 @@
    "stem": "After a fracture, the first tissue to bridge the gap within days is:",
    "options": [
     "Lamellar bone",
-    "A haematoma and granulation tissue followed by a soft callus of cartilage and fibrous tissue",
+    "Granulation tissue and soft callus",
     "Elastic cartilage",
     "Woven bone without any cartilage",
     "Periosteum only"
    ],
    "answer": 1,
-   "explanation": "Repair goes haematoma, inflammation, soft callus (fibrocartilage), hard callus (woven bone), then remodelling into lamellar bone.",
+   "explanation": "Repair goes haematoma, inflammation, soft callus (fibrocartilage), hard callus (woven bone), then remodelling into lamellar bone. In full: A haematoma and granulation tissue followed by a soft callus of cartilage and fibrous tissue.",
    "links": []
   },
   {
@@ -264,7 +264,7 @@
    "stem": "Osteopetrosis results from:",
    "options": [
     "Overactive osteoclasts",
-    "Failure of osteoclast function",
+    "Failure of osteoclasts",
     "Too little osteoid",
     "Defective collagen",
     "Vitamin D deficiency"
@@ -279,13 +279,13 @@
    "stem": "Bone grows in length by:",
    "options": [
     "Appositional growth beneath the periosteum",
-    "Interstitial growth of cartilage at the epiphyseal plate replaced by bone",
+    "Growth of cartilage at the epiphyseal plate",
     "Division of osteocytes",
     "Resorption by osteoclasts only",
     "Growth of articular cartilage"
    ],
    "answer": 1,
-   "explanation": "Length comes from the growth plate; width comes from appositional growth beneath the periosteum.",
+   "explanation": "Length comes from the growth plate; width comes from appositional growth beneath the periosteum. In full: interstitial growth of cartilage at the epiphyseal plate replaced by bone.",
    "links": [
     "epiphyseal plate"
    ]
@@ -295,8 +295,8 @@
    "type": "sba",
    "stem": "The enzyme marker of osteoclasts is:",
    "options": [
-    "Alkaline phosphatase",
-    "Tartrate-resistant acid phosphatase",
+    "Alkaline phosphatase of the cell membrane",
+    "Acid phosphatase resistant to tartrate",
     "Creatine kinase",
     "Lactase",
     "Myeloperoxidase"
@@ -340,14 +340,14 @@
    "type": "sba",
    "stem": "In a trabecula of osteoporotic bone one finds:",
    "options": [
-    "Thin, widely separated trabeculae with normal mineral content",
+    "Thin trabeculae with normal mineral",
     "Too many thick trabeculae",
     "Wide seams of uncalcified osteoid",
     "Trabeculae filled with cartilage",
     "Woven bone with crowded osteoblasts"
    ],
    "answer": 0,
-   "explanation": "Osteoporosis is loss of bone mass; wide osteoid seams point to osteomalacia.",
+   "explanation": "Osteoporosis is loss of bone mass; wide osteoid seams point to osteomalacia. In full: thin, widely separated trabeculae with normal mineral content.",
    "links": []
   },
   {
@@ -373,8 +373,8 @@
     "Cavities filled with red marrow",
     "Channels between osteons",
     "Spaces that hold osteocytes",
-    "Spaces in cartilage matrix",
-    "Shallow pits where osteoclasts resorb bone"
+    "Spaces that hold chondrocytes in cartilage",
+    "Pits where osteoclasts resorb bone"
    ],
    "answer": 4,
    "explanation": "The ruffled border of the osteoclast faces the pit.",
@@ -387,12 +387,12 @@
    "options": [
     "Are found only in cartilage",
     "Lie in the centre of osteons",
-    "Contain osteocyte processes only",
+    "Contain only the processes of the osteocytes",
     "Hold synovial fluid",
-    "Run across bone and connect Haversian canals with the periosteum"
+    "Run across bone between Haversian canals"
    ],
    "answer": 4,
-   "explanation": "They carry vessels and nerves and are not surrounded by concentric lamellae.",
+   "explanation": "They carry vessels and nerves and are not surrounded by concentric lamellae. In full: run across bone and connect Haversian canals with the periosteum.",
    "links": []
   },
   {
@@ -400,14 +400,14 @@
    "type": "sba",
    "stem": "The histological hallmark of osteosarcoma is:",
    "options": [
-    "Osteoid produced directly by malignant cells",
+    "Osteoid made by malignant cells",
     "Sheets of plasma cells",
     "Lobules of mature cartilage",
     "Giant cells only",
     "Mature lamellar bone with fat"
    ],
    "answer": 0,
-   "explanation": "It is usually a tumour of the metaphysis around the knee in adolescents.",
+   "explanation": "It is usually a tumour of the metaphysis around the knee in adolescents. In full: osteoid produced directly by malignant cells.",
    "links": []
   },
   {
@@ -493,14 +493,14 @@
    "type": "img",
    "stem": "What travels along the marked structures?",
    "options": [
-    "Food, waste and signals between osteocytes",
-    "Synovial fluid",
+    "Food, waste and signals",
+    "Synovial fluid of the joint",
     "Red blood cells",
     "Nerve impulses",
     "Osteoclasts"
    ],
    "why": [
-    "The processes touch at gap junctions.",
+    "The processes touch at gap junctions. In full: food, waste and signals between osteocytes.",
     "It lies in the joint.",
     "They are far too large.",
     "There are no axons here.",
@@ -683,15 +683,15 @@
    "type": "sba",
    "stem": "How does woven bone differ from lamellar bone?",
    "options": [
-    "It has many osteons",
-    "Its collagen runs in all directions and it has more cells",
+    "It has many regular, parallel osteons",
+    "Its collagen runs in all directions",
     "It is stronger",
     "It contains no osteocytes",
     "It is found only in old age"
    ],
    "why": [
     "Osteons are made of lamellae.",
-    "It is made quickly, in the fetus and in a healing fracture.",
+    "It is made quickly, in the fetus and in a healing fracture. In full: its collagen runs in all directions and it has more cells.",
     "It is weaker and is replaced later.",
     "It has many.",
     "It is typical of the young and of repair."
@@ -746,14 +746,14 @@
     "Vessels change into canaliculi",
     "Its collagen changes into lamellae",
     "Chondrocytes fuse to form osteoclasts",
-    "It calcifies, is partly removed and serves as a scaffold for bone",
+    "It calcifies and serves as a scaffold",
     "Perichondrium changes into marrow"
    ],
    "why": [
     "Canaliculi form around processes of osteocytes.",
     "Cartilage collagen is not turned into bone lamellae.",
     "Osteoclasts come from the monocyte line.",
-    "Osteoblasts lay bone on the spicules that remain.",
+    "Osteoblasts lay bone on the spicules that remain. In full: it calcifies, is partly removed and serves as a scaffold for bone.",
     "It becomes periosteum."
    ],
    "answer": 3
@@ -823,7 +823,7 @@
    "type": "clin",
    "stem": "A biopsy of thick, deformed bone in an old man shows a mosaic of irregular cement lines. What is the diagnosis?",
    "options": [
-    "Paget disease of bone",
+    "Paget disease",
     "Rickets",
     "Osteoporosis",
     "Gout",
@@ -843,14 +843,14 @@
    "type": "clin",
    "stem": "A drug for bone metastases binds RANKL. What does it do to bone?",
    "options": [
-    "It keeps osteoclasts from forming and lowers resorption",
+    "It keeps osteoclasts from forming",
     "It dissolves hydroxyapatite",
     "It turns osteocytes into osteoclasts",
     "It activates osteoblasts directly",
     "It blocks the uptake of calcium in the gut"
    ],
    "why": [
-    "Denosumab acts like natural osteoprotegerin.",
+    "Denosumab acts like natural osteoprotegerin. In full: it keeps osteoclasts from forming and lowers resorption.",
     "This would weaken bone.",
     "This does not happen.",
     "This is the effect of pulses of parathyroid hormone analogues.",
@@ -905,7 +905,7 @@
    "options": [
     "It destroys osteoblasts",
     "It lowers the pH of blood",
-    "It makes osteoblasts and osteocytes release RANKL",
+    "It makes osteoblasts release RANKL",
     "It dissolves crystals by itself",
     "It enters osteoclasts and binds DNA"
    ],

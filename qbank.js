@@ -4,7 +4,7 @@ import { t } from './i18n.js?v=ui58';
 import { marked, credit } from './ospe.js?v=ui58';
 
 const $ = (s) => document.querySelector(s);
-const DIR = 'data-qbank/', VER = 'q5';
+const DIR = 'data-qbank/', VER = 'q6';
 let INDEX = null, CASES = null, api = null;
 const S = { list: [], i: 0, score: 0, missed: [], answered: false, order: [], case: null };
 const esc = (x) => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));

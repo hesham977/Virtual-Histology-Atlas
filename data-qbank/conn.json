@@ -71,14 +71,14 @@
    "type": "sba",
    "stem": "Elastic fibres are abundant in the:",
    "options": [
-    "Tendons",
-    "Tunica media of large arteries and the ligamenta flava",
-    "Hyaline cartilage",
+    "Tendons of the limb muscles",
+    "Tunica media of the aorta",
+    "Matrix of hyaline cartilage",
     "Cornea",
     "Basement membrane"
    ],
    "answer": 1,
-   "explanation": "Elastic fibres (elastin around fibrillin microfibrils) are prominent in the aorta, elastic cartilage, lung and ligamenta flava.",
+   "explanation": "Elastic fibres (elastin around fibrillin microfibrils) are prominent in the aorta, elastic cartilage, lung and ligamenta flava. In full: tunica media of large arteries and the ligamenta flava.",
    "links": [
     "elastic artery"
    ]
@@ -140,13 +140,13 @@
    "stem": "Brown adipose tissue differs from white fat in having:",
    "options": [
     "A single large lipid droplet",
-    "Multiple small lipid droplets, many mitochondria with uncoupling protein 1",
+    "Many small lipid droplets",
     "No blood supply",
-    "No nerves",
+    "No sympathetic nerve supply",
     "Only one nucleus per many cells"
    ],
    "answer": 1,
-   "explanation": "Brown fat is multilocular and generates heat through UCP1 (thermogenin); it is prominent in newborns.",
+   "explanation": "Brown fat is multilocular and generates heat through UCP1 (thermogenin); it is prominent in newborns. In full: multiple small lipid droplets, many mitochondria with uncoupling protein 1.",
    "links": [
     "brown adipose tissue"
    ]
@@ -156,8 +156,8 @@
    "type": "sba",
    "stem": "Ground substance of connective tissue is rich in:",
    "options": [
-    "Collagen",
-    "Glycosaminoglycans and proteoglycans",
+    "Collagen fibrils",
+    "Glycosaminoglycans",
     "Keratin",
     "Actin",
     "Elastin"
@@ -172,13 +172,13 @@
    "stem": "Ehlers-Danlos syndrome (classic and vascular types) is a disorder of:",
    "options": [
     "Elastin",
-    "Collagen synthesis or processing",
+    "Collagen",
     "Fibrillin",
     "Keratin",
     "Dystrophin"
    ],
    "answer": 1,
-   "explanation": "Defects in collagen (type V in classic, type III in vascular EDS) give hyperextensible skin, lax joints and fragile vessels.",
+   "explanation": "Defects in collagen (type V in classic, type III in vascular EDS) give hyperextensible skin, lax joints and fragile vessels. In full: collagen synthesis or processing.",
    "links": []
   },
   {
@@ -187,7 +187,7 @@
    "stem": "Hyaline cartilage contains mainly:",
    "options": [
     "Type I collagen",
-    "Type II collagen and aggrecan",
+    "Type II collagen",
     "Elastic fibres",
     "Type III collagen",
     "Hydroxyapatite"
@@ -204,7 +204,7 @@
    "stem": "Elastic cartilage is found in the:",
    "options": [
     "Trachea",
-    "Epiglottis and external ear",
+    "Epiglottis",
     "Intervertebral disc",
     "Pubic symphysis",
     "Articular surfaces"
@@ -255,7 +255,7 @@
    "stem": "Articular cartilage heals poorly after injury because it:",
    "options": [
     "Has a rich blood supply",
-    "Is avascular and lacks a perichondrium",
+    "Is avascular",
     "Contains elastic fibres",
     "Is calcified",
     "Lacks chondrocytes"
@@ -285,9 +285,9 @@
    "stem": "Dense irregular connective tissue forms the:",
    "options": [
     "Tendons",
-    "Reticular layer of the dermis and organ capsules",
+    "Reticular layer of the dermis",
     "Ligamentum nuchae",
-    "Lymph node stroma",
+    "Stroma of the lymph nodes",
     "Bone marrow"
    ],
    "answer": 1,
@@ -302,13 +302,13 @@
    "stem": "Mesenchyme is:",
    "options": [
     "Adult loose connective tissue",
-    "Embryonic connective tissue with stellate cells that give rise to all connective tissues",
+    "Embryonic connective tissue",
     "Mature cartilage",
     "A type of epithelium",
     "Fat tissue"
    ],
    "answer": 1,
-   "explanation": "Mesenchyme is loose embryonic tissue, mostly from mesoderm; Wharton jelly of the umbilical cord is mucous connective tissue.",
+   "explanation": "Mesenchyme is loose embryonic tissue, mostly from mesoderm; Wharton jelly of the umbilical cord is mucous connective tissue. In full: embryonic connective tissue with stellate cells that give rise to all connective tissues.",
    "links": []
   },
   {
@@ -361,14 +361,14 @@
    "type": "sba",
    "stem": "Under the electron microscope collagen type I fibrils show:",
    "options": [
-    "Triplet microtubules",
+    "Triplet microtubules in a ring",
     "No visible structure",
     "A hollow core",
-    "Cross-banding with a period of about 67 nm",
+    "Cross-banding every 67 nm",
     "Branching without bands"
    ],
    "answer": 3,
-   "explanation": "The bands result from the staggered arrangement of tropocollagen molecules.",
+   "explanation": "The bands result from the staggered arrangement of tropocollagen molecules. In full: Cross-banding with a period of about 67 nm.",
    "links": []
   },
   {
@@ -376,14 +376,14 @@
    "type": "sba",
    "stem": "Oedema of loose connective tissue in inflammation is mostly due to:",
    "options": [
-    "Leakage of plasma from venules made permeable by histamine",
+    "Leakage of plasma from venules",
     "Growth of adipocytes",
     "Loss of collagen fibres",
-    "Contraction of fibroblasts",
+    "Contraction of the fibroblasts",
     "Swelling of elastic fibres"
    ],
    "answer": 0,
-   "explanation": "Mast cell histamine opens gaps between endothelial cells of postcapillary venules.",
+   "explanation": "Mast cell histamine opens gaps between endothelial cells of postcapillary venules. In full: leakage of plasma from venules made permeable by histamine.",
    "links": []
   },
   {
@@ -391,14 +391,14 @@
    "type": "sba",
    "stem": "A keloid differs from a normal scar because it:",
    "options": [
-    "Is a malignant tumour",
+    "Is a malignant tumour of fibroblasts",
     "Has no collagen",
     "Contains only fat",
-    "Contains thick excess collagen and grows beyond the wound",
+    "Grows beyond the original wound",
     "Consists of cartilage"
    ],
    "answer": 3,
-   "explanation": "Keloids show broad eosinophilic collagen bundles and extend past the borders of the wound.",
+   "explanation": "Keloids show broad eosinophilic collagen bundles and extend past the borders of the wound. In full: contains thick excess collagen and grows beyond the wound.",
    "links": []
   },
   {
@@ -406,9 +406,9 @@
    "type": "sba",
    "stem": "The perichondrium is important because it:",
    "options": [
-    "Forms the articular surface",
+    "Forms the smooth surface of synovial joints",
     "Is made of osteoclasts",
-    "Supplies nutrients and chondroblasts to the cartilage",
+    "Supplies the cartilage with chondroblasts",
     "Produces elastin only",
     "Contains synovial fluid"
    ],
@@ -421,14 +421,14 @@
    "type": "img",
    "stem": "What do the large empty-looking spaces represent?",
    "options": [
-    "Fat droplets dissolved during preparation",
-    "Lacunae of cartilage",
+    "Fat droplets lost in preparation",
+    "Lacunae of hyaline cartilage cells",
     "Lumens of capillaries",
     "Alveoli of the lung",
     "Follicles of the thyroid"
    ],
    "why": [
-    "Each unilocular adipocyte held one droplet; alcohol and xylene wash it out.",
+    "Each unilocular adipocyte held one droplet; alcohol and xylene wash it out. In full: fat droplets dissolved during preparation.",
     "They lie in firm matrix and hold chondrocytes.",
     "Capillaries are only as wide as one red cell and are lined by endothelium.",
     "Their walls carry capillaries and two types of pneumocytes.",
@@ -603,7 +603,7 @@
    "type": "img",
    "stem": "Where is this type of cartilage found?",
    "options": [
-    "External ear and epiglottis",
+    "External ear",
     "Rings of the trachea",
     "Surface of a joint",
     "Growth plate",
@@ -673,7 +673,7 @@
     "The disulfide bonds of keratin",
     "The triple helix of collagen",
     "The hydrophobic core of elastin",
-    "The negative charges of glycosaminoglycans"
+    "The charges of glycosaminoglycans"
    ],
    "why": [
     "It lies in erythrocytes.",
@@ -690,15 +690,15 @@
    "stem": "Which connective tissue fills the umbilical cord?",
    "options": [
     "Fibrocartilage",
-    "Dense regular tissue",
-    "Mucous connective tissue (Wharton jelly)",
+    "Dense regular connective tissue",
+    "Mucous connective tissue",
     "Elastic tissue",
     "Brown fat"
    ],
    "why": [
     "It lies in discs and at the insertion of tendons.",
     "It forms tendons and ligaments.",
-    "It is rich in hyaluronan and poor in fibres.",
+    "It is rich in hyaluronan and poor in fibres. In full: mucous connective tissue (Wharton jelly).",
     "It forms the ligamenta flava.",
     "It lies between the shoulder blades and around the kidneys of newborns."
    ],
@@ -709,8 +709,8 @@
    "type": "sba",
    "stem": "Which feature sets fibrocartilage apart from hyaline cartilage?",
    "options": [
-    "Visible bundles of type I collagen and no perichondrium",
-    "A net of elastic fibres",
+    "Visible bundles of type I collagen",
+    "A dense net of branching elastic fibres",
     "Many vessels in the matrix",
     "A glassy, even matrix",
     "Calcified lamellae around canals"
@@ -749,16 +749,16 @@
    "type": "sba",
    "stem": "What gives brown adipose tissue its colour?",
    "options": [
-    "Stored iron",
+    "Iron stored in hemosiderin",
     "Carotene",
-    "Many mitochondria with cytochromes and many capillaries",
-    "Lipofuscin of old age",
+    "Mitochondria with cytochromes",
+    "Lipofuscin that builds up with age",
     "Melanin"
    ],
    "why": [
     "Iron is stored in liver, spleen and bone marrow.",
     "It gives white fat its yellow tint.",
-    "Its cells burn fat to make heat.",
+    "Its cells burn fat to make heat. In full: many mitochondria with cytochromes and many capillaries.",
     "Brown fat is best developed in newborns.",
     "This pigment belongs to melanocytes."
    ],
@@ -809,7 +809,7 @@
    "type": "clin",
    "stem": "A child has very stretchable skin, loose joints and easy bruising. Which group of diseases fits best?",
    "options": [
-    "Rickets",
+    "Vitamin D deficiency rickets",
     "Osteopetrosis",
     "Psoriasis",
     "Scurvy",
@@ -871,14 +871,14 @@
    "options": [
     "Its perichondrium grows too fast",
     "Its cells lack nuclei",
-    "Cartilage has no blood vessels and its cells divide little",
+    "It has no blood vessels",
     "It has too many nerves",
     "Its matrix is made of keratin"
    ],
    "why": [
     "Joint cartilage has no perichondrium.",
     "Chondrocytes have nuclei.",
-    "Repair cells and food reach it only by diffusion.",
+    "Repair cells and food reach it only by diffusion. In full: cartilage has no blood vessels and its cells divide little.",
     "Cartilage has no nerves.",
     "The matrix is made of type II collagen and aggrecan."
    ],
@@ -912,14 +912,14 @@
     "Mineral content of bone",
     "Adhesion of epithelial cells",
     "Swelling pressure of proteoglycans",
-    "Tensile strength of collagen and recoil of elastin",
+    "Tensile strength of collagen",
     "Contraction of fibroblasts"
    ],
    "why": [
     "It depends on calcium and phosphate.",
     "It depends on cadherins.",
     "It depends on the charged sugars.",
-    "Both need cross-links between lysine residues.",
+    "Both need cross-links between lysine residues. In full: tensile strength of collagen and recoil of elastin.",
     "It depends on actin and myosin."
    ],
    "answer": 3
@@ -929,10 +929,10 @@
    "type": "adv",
    "stem": "Why does articular cartilage return to its shape after pressure is taken away?",
    "options": [
-    "Chondrocytes contract",
+    "Chondrocytes contract and pull the matrix",
     "Collagen fibrils lengthen and shorten",
     "Elastic fibres pull it back",
-    "Water squeezed out of the aggrecan gel flows back",
+    "Water flows back into the aggrecan gel",
     "Vessels refill with blood"
    ],
    "why": [

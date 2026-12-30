@@ -25,13 +25,13 @@
    "stem": "Type I pneumocytes:",
    "options": [
     "Secrete surfactant",
-    "Are thin squamous cells covering about 95 percent of the alveolar surface and form the air-blood barrier",
+    "Are thin squamous cells of the air-blood barrier",
     "Are ciliated",
     "Are macrophages",
-    "Divide to repair alveoli"
+    "Divide to repair the alveoli after an injury"
    ],
    "answer": 1,
-   "explanation": "Type I cells are extremely thin for gas exchange but cannot divide.",
+   "explanation": "Type I cells are extremely thin for gas exchange but cannot divide. In full: are thin squamous cells covering about 95 percent of the alveolar surface and form the air-blood barrier.",
    "links": [
     "type I pneumocytes"
    ]
@@ -41,14 +41,14 @@
    "type": "sba",
    "stem": "The air-blood barrier consists of:",
    "options": [
-    "Type II cells and smooth muscle",
-    "Surfactant, type I cell cytoplasm, fused basal laminae and capillary endothelium",
+    "Type II cells, smooth muscle and lymphatic vessels",
+    "Type I cell, fused basal laminae, endothelium",
     "Cartilage and epithelium",
     "Ciliated cells and goblet cells",
     "Macrophages only"
    ],
    "answer": 1,
-   "explanation": "At its thinnest the barrier is about 0.2 to 0.5 micrometres.",
+   "explanation": "At its thinnest the barrier is about 0.2 to 0.5 micrometres. In full: surfactant, type I cell cytoplasm, fused basal laminae and capillary endothelium.",
    "links": [
     "alveoli"
    ]
@@ -59,13 +59,13 @@
    "stem": "Respiratory distress syndrome of premature infants is caused by:",
    "options": [
     "Too much surfactant",
-    "Insufficient surfactant from immature type II cells",
+    "Insufficient surfactant",
     "Absent cilia",
     "Pulmonary hypoplasia only",
     "Infection"
    ],
    "answer": 1,
-   "explanation": "Adequate surfactant is usually present only from about 34 to 35 weeks; antenatal corticosteroids speed lung maturation.",
+   "explanation": "Adequate surfactant is usually present only from about 34 to 35 weeks; antenatal corticosteroids speed lung maturation. In full: insufficient surfactant from immature type II cells.",
    "links": []
   },
   {
@@ -73,9 +73,9 @@
    "type": "sba",
    "stem": "Club (Clara) cells are found in the:",
    "options": [
-    "Trachea",
-    "Terminal and respiratory bronchioles",
-    "Alveoli",
+    "Trachea and larynx",
+    "Terminal bronchioles",
+    "Alveolar septa",
     "Nasal cavity",
     "Larynx"
    ],
@@ -91,7 +91,7 @@
    "stem": "Bronchioles are distinguished from bronchi by lacking:",
    "options": [
     "Smooth muscle",
-    "Cartilage and glands",
+    "Cartilage",
     "Epithelium",
     "Elastic fibres",
     "Blood vessels"
@@ -108,13 +108,13 @@
    "stem": "The trachea is held open by:",
    "options": [
     "Complete rings of elastic cartilage",
-    "C-shaped rings of hyaline cartilage closed posteriorly by the trachealis muscle",
+    "C-shaped rings of hyaline cartilage",
     "Bone",
     "Smooth muscle only",
     "Fibrocartilage plates"
    ],
    "answer": 1,
-   "explanation": "The posterior gap allows the oesophagus to expand during swallowing.",
+   "explanation": "The posterior gap allows the oesophagus to expand during swallowing. In full: C-shaped rings of hyaline cartilage closed posteriorly by the trachealis muscle.",
    "links": [
     "trachea"
    ]
@@ -125,13 +125,13 @@
    "stem": "Olfactory epithelium contains:",
    "options": [
     "Ciliated columnar cells only",
-    "Bipolar olfactory neurons, supporting cells and basal stem cells, with Bowman glands below",
+    "Bipolar neurons and supporting cells",
     "Taste buds",
     "Goblet cells only",
-    "Stratified squamous epithelium"
+    "Stratified squamous cells with keratin"
    ],
    "answer": 1,
-   "explanation": "Olfactory neurons are true neurons that are replaced throughout life; Bowman glands secrete serous fluid.",
+   "explanation": "Olfactory neurons are true neurons that are replaced throughout life; Bowman glands secrete serous fluid. In full: bipolar olfactory neurons, supporting cells and basal stem cells, with Bowman glands below.",
    "links": [
     "olfactory epithelium"
    ]
@@ -142,7 +142,7 @@
    "stem": "The vocal folds are covered by:",
    "options": [
     "Pseudostratified ciliated epithelium",
-    "Non-keratinised stratified squamous epithelium",
+    "Stratified squamous epithelium",
     "Transitional epithelium",
     "Simple cuboidal",
     "Simple columnar"
@@ -159,13 +159,13 @@
    "stem": "In asthma, the airway wall shows:",
    "options": [
     "Loss of smooth muscle",
-    "Thickened basement membrane, goblet cell hyperplasia, smooth muscle hypertrophy and eosinophils",
-    "Destruction of alveolar walls",
+    "Goblet cell hyperplasia and eosinophils",
+    "Destruction of the alveolar walls",
     "Squamous metaplasia only",
     "Cartilage loss"
    ],
    "answer": 1,
-   "explanation": "Airway remodelling with mucus plugs and Curschmann spirals and Charcot-Leyden crystals.",
+   "explanation": "Airway remodelling with mucus plugs and Curschmann spirals and Charcot-Leyden crystals. In full: thickened basement membrane, goblet cell hyperplasia, smooth muscle hypertrophy and eosinophils.",
    "links": []
   },
   {
@@ -174,13 +174,13 @@
    "stem": "Emphysema is defined by:",
    "options": [
     "Bronchial gland enlargement",
-    "Permanent enlargement of air spaces distal to terminal bronchioles with destruction of their walls",
+    "Enlarged air spaces with destroyed walls",
     "Fluid in alveoli",
-    "Fibrosis of the interstitium",
+    "Fibrosis of the interstitium with scars",
     "Thickened basement membranes"
    ],
    "answer": 1,
-   "explanation": "Smoking causes centriacinar emphysema; alpha-1 antitrypsin deficiency causes panacinar emphysema.",
+   "explanation": "Smoking causes centriacinar emphysema; alpha-1 antitrypsin deficiency causes panacinar emphysema. In full: permanent enlargement of air spaces distal to terminal bronchioles with destruction of their walls.",
    "links": []
   },
   {
@@ -190,8 +190,8 @@
    "options": [
     "Foam cells",
     "Heart failure cells",
-    "Dust cells",
-    "Giant cells",
+    "Dust or carbon cells",
+    "Langhans giant cells",
     "Kupffer cells"
    ],
    "answer": 1,
@@ -206,7 +206,7 @@
    "stem": "Pores of Kohn are:",
    "options": [
     "Openings of bronchial glands",
-    "Openings between neighbouring alveoli",
+    "Openings between alveoli",
     "Lymphatic openings",
     "Fenestrae in capillaries",
     "Junctions between bronchioles"
@@ -221,13 +221,13 @@
    "stem": "Cystic fibrosis damages the lungs mainly by:",
    "options": [
     "Destroying alveolar walls",
-    "Thick dehydrated mucus that impairs mucociliary clearance, leading to infection and bronchiectasis",
-    "Surfactant deficiency",
+    "Thick mucus that is not cleared",
+    "Deficiency of alveolar surfactant",
     "Pulmonary embolism",
     "Fibrosis of the pleura"
    ],
    "answer": 1,
-   "explanation": "Defective CFTR chloride channels dehydrate airway surface liquid.",
+   "explanation": "Defective CFTR chloride channels dehydrate airway surface liquid. In full: thick dehydrated mucus that impairs mucociliary clearance, leading to infection and bronchiectasis.",
    "links": []
   },
   {
@@ -268,13 +268,13 @@
    "stem": "Small cell carcinoma of the lung arises from:",
    "options": [
     "Type I pneumocytes",
-    "Neuroendocrine cells of the bronchial epithelium",
+    "Neuroendocrine cells",
     "Club cells",
     "Goblet cells",
     "Mesothelium"
    ],
    "answer": 1,
-   "explanation": "It is highly linked to smoking and may secrete ACTH or ADH.",
+   "explanation": "It is highly linked to smoking and may secrete ACTH or ADH. In full: Neuroendocrine cells of the bronchial epithelium.",
    "links": []
   },
   {
@@ -297,14 +297,14 @@
    "type": "sba",
    "stem": "The nasal vestibule is lined by:",
    "options": [
-    "Respiratory epithelium",
-    "Keratinised stratified squamous epithelium with hairs (vibrissae)",
+    "Pseudostratified respiratory epithelium",
+    "Keratinised squamous epithelium",
     "Olfactory epithelium",
     "Transitional epithelium",
     "Simple cuboidal"
    ],
    "answer": 1,
-   "explanation": "Skin continues into the vestibule; beyond it is respiratory epithelium.",
+   "explanation": "Skin continues into the vestibule; beyond it is respiratory epithelium. In full: keratinised stratified squamous epithelium with hairs (vibrissae).",
    "links": []
   },
   {
@@ -348,7 +348,7 @@
     "Foamy lipid only",
     "Air",
     "Caseous material",
-    "Red cells, neutrophils and fibrin"
+    "Red cells and fibrin"
    ],
    "answer": 4,
    "explanation": "The lung is firm like liver; grey hepatisation follows as red cells break down.",
@@ -359,14 +359,14 @@
    "type": "sba",
    "stem": "Hyaline membranes lining the alveoli are seen in:",
    "options": [
-    "Acute respiratory distress syndrome and surfactant deficiency",
+    "Respiratory distress syndrome",
     "Emphysema",
     "Normal newborn lungs",
     "Asthma",
-    "Lobar pneumonia only"
+    "Lobar pneumonia of the adult"
    ],
    "answer": 0,
-   "explanation": "They consist of fibrin and debris of dead cells.",
+   "explanation": "They consist of fibrin and debris of dead cells. In full: acute respiratory distress syndrome and surfactant deficiency.",
    "links": []
   },
   {
@@ -377,11 +377,11 @@
     "Mature cartilage",
     "Keratin pearls",
     "Glands with mucin",
-    "Large clear cells with glycogen",
-    "Small dark cells with scant cytoplasm, nuclear moulding and necrosis"
+    "Large clear cells that are rich in glycogen",
+    "Small dark cells with nuclear moulding"
    ],
    "answer": 4,
-   "explanation": "It is a neuroendocrine carcinoma strongly linked to smoking.",
+   "explanation": "It is a neuroendocrine carcinoma strongly linked to smoking. In full: small dark cells with scant cytoplasm, nuclear moulding and necrosis.",
    "links": []
   },
   {
@@ -393,7 +393,7 @@
     "Urothelium",
     "Olfactory epithelium",
     "Simple squamous epithelium",
-    "Non-keratinised stratified squamous epithelium"
+    "Stratified squamous epithelium"
    ],
    "answer": 4,
    "explanation": "The lower laryngeal surface changes to respiratory epithelium; the core is elastic cartilage.",
@@ -406,12 +406,12 @@
    "options": [
     "Passing through the pleura",
     "Turning into fibroblasts",
-    "Being digested by surfactant",
+    "Being digested by alveolar surfactant",
     "Entering type I cells",
-    "Moving to the bronchioles and up the mucociliary escalator"
+    "Riding up the mucociliary escalator"
    ],
    "answer": 4,
-   "explanation": "Some enter the interstitium and lymphatics, which darkens the lung with carbon.",
+   "explanation": "Some enter the interstitium and lymphatics, which darkens the lung with carbon. In full: moving to the bronchioles and up the mucociliary escalator.",
    "links": []
   },
   {
@@ -525,9 +525,9 @@
    "options": [
     "A lymph vessel",
     "A gland",
-    "Air space of alveoli and alveolar ducts",
+    "Air space of alveoli",
     "A fat cell",
-    "Lumen of a vein"
+    "Lumen of a small vein"
    ],
    "why": [
     "It has a thin wall of endothelium.",
@@ -707,8 +707,8 @@
    "type": "sba",
    "stem": "Which layers form the blood–air barrier at its thinnest point?",
    "options": [
-    "Type II cell, collagen, smooth muscle",
-    "Type I cell, fused basal laminae, endothelium",
+    "Type II cell, collagen and smooth muscle",
+    "Type I cell, basal laminae, endothelium",
     "Ciliated cell and basement membrane",
     "Mesothelium and type I cell",
     "Two endothelial cells"
@@ -791,7 +791,7 @@
     "Smooth muscle of the trachea",
     "Type II cells only",
     "Cartilage of the bronchi",
-    "Elastic fibres of the alveolar walls"
+    "Elastic fibres of the alveoli"
    ],
    "why": [
     "It is stretched but not the first target.",
@@ -827,14 +827,14 @@
    "type": "clin",
    "stem": "Sputum of a patient with heart failure holds macrophages that are blue with an iron stain. Where does the iron come from?",
    "options": [
-    "Red cells that leaked from full capillaries",
+    "Red cells that leaked out",
     "Broken cartilage",
     "Iron tablets in the airway",
     "Dust of a mine",
     "Tobacco smoke"
    ],
    "why": [
-    "These are heart failure cells with hemosiderin.",
+    "These are heart failure cells with hemosiderin. In full: Red cells that leaked from full capillaries.",
     "It holds no iron.",
     "This is not the usual source.",
     "It would be black or crystalline.",
@@ -849,7 +849,7 @@
    "options": [
     "Chondrocytes",
     "Neuroendocrine cells",
-    "Mesothelial cells of the pleura",
+    "Mesothelial cells",
     "Goblet cells",
     "Type I pneumocytes"
    ],
@@ -889,14 +889,14 @@
    "options": [
     "Thickness of the pleura with the lung",
     "Width of the lumen with the body weight",
-    "Thickness of the gland layer with the wall between epithelium and cartilage",
+    "Thickness of the gland layer with that of the wall",
     "Number of cilia with goblet cells",
     "Number of alveoli with number of capillaries"
    ],
    "why": [
     "This is not the index.",
     "This is not the index.",
-    "Mucous glands grow in smokers.",
+    "Mucous glands grow in smokers. In full: thickness of the gland layer with the wall between epithelium and cartilage.",
     "This is not the index.",
     "This is not the index."
    ],
