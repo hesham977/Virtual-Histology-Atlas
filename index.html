@@ -2,7 +2,7 @@
 <html lang="en" data-atlas="histology">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-5wA3Z8E0Y0OTGN2sJH6JJETuF5CYTp6eGDxFbK0Gl1s=' 'sha256-y+AzcWoezivxPvmF5UxkTAwZ/QKKiT0Rylkb2d655Xo=' https://www.gstatic.com/firebasejs/11.0.2/ https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self'; font-src 'self'; connect-src 'self' https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://storage.googleapis.com/idc-open-data/ https://idc-open-data.s3.amazonaws.com; frame-src https://anatomy-atlas-efd81.firebaseapp.com https://histologyslides.med.umich.edu; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-5wA3Z8E0Y0OTGN2sJH6JJETuF5CYTp6eGDxFbK0Gl1s=' 'sha256-y+AzcWoezivxPvmF5UxkTAwZ/QKKiT0Rylkb2d655Xo=' https://www.gstatic.com/firebasejs/11.0.2/ https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self'; font-src 'self'; manifest-src 'self'; connect-src 'self' https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://storage.googleapis.com/idc-open-data/ https://idc-open-data.s3.amazonaws.com; frame-src https://anatomy-atlas-efd81.firebaseapp.com https://histologyslides.med.umich.edu; object-src 'none'; base-uri 'none'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Virtual Histology Atlas</title>
@@ -25,6 +25,22 @@
 <link rel="stylesheet" href="m3d/m3d.css?v=ui58">
 <link rel="stylesheet" href="top.css?v=t3">
 <link rel="stylesheet" href="menus.css?v=m1">
+<!-- pages:head -->
+<link rel="canonical" href="https://hesham977.github.io/Virtual-Histology-Atlas/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Virtual Histology Atlas">
+<meta property="og:title" content="Virtual Histology Atlas">
+<meta property="og:description" content="Free virtual histology atlas: 5,000 light and electron micrographs of cells, tissues and organ systems, with on-demand labels, zoom and self-tests, in 10 languages.">
+<meta property="og:url" content="https://hesham977.github.io/Virtual-Histology-Atlas/">
+<meta property="og:image" content="https://hesham977.github.io/Virtual-Histology-Atlas/icons/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Virtual Histology Atlas">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="app.webmanifest">
+<link rel="apple-touch-icon" href="icons/app-192.png">
+<meta name="theme-color" content="#161719">
+<!-- /pages:head -->
 </head>
 <body class="rad histoSite">
 <header id="top" class="tb">
@@ -97,6 +113,7 @@
     <p>&copy; 2026 Prof. Hesham N. Mustafa. Interface, software, chapter layout and translations. Underlying images, labels and descriptions remain the property of their owners under the licences below.</p>
     <p>Images, labels and descriptions: <a href="https://digitalhistology.org" target="_blank" rel="noopener">Digital Histology</a>, Virginia Commonwealth University (A. S. Pakurar, J. W. Bigbee), licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>, adapted (see <a href="ATTRIBUTION.md">ATTRIBUTION</a>); some images and the SecondLook review slides (M. Hortsch) from the University of Michigan under the same licence; whole slides and calibrated pictures of human tissue from the <a href="https://doi.org/10.5281/zenodo.11099099" target="_blank" rel="noopener">GTEx Project, NCI Imaging Data Commons</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>); further images from Wikimedia Commons and the Human Protein Atlas, each with its own licence and credit under the image. The images, labels and adapted descriptions are shared under the same licence. Code: GNU AGPL 3.0. Part of a set with the <a href="https://hesham977.github.io/Anatomy-Atlas/">3D Anatomy Atlas</a> and the <a href="https://hesham977.github.io/Virtual-Embryology-Atlas/">Virtual Embryology Atlas</a>. Question bank and clinical cases: original material written for this atlas. Free, non-commercial educational use; not a diagnostic tool.</p>
     <p><b>Original scientific content: all rights reserved.</b> Free to use on this website for personal study. Any copying, re-hosting, modification, sale or AI training use needs prior written permission: <a href="mailto:hesham9770@gmail.com">hesham9770@gmail.com</a>. The program code is <a href="LICENSE">GNU AGPL 3.0</a> and third-party material keeps its own licence. See <a href="LICENSE">LICENSE</a>.</p>
+    <p class="lecpages"><a href="lectures/">Lecture notes as plain pages</a></p>
   </footer>
 </aside>
 
