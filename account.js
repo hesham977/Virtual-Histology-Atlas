@@ -3,15 +3,16 @@
    address, so one sign-in works in all of them. Each atlas has its own counter document (PAGE). */
 import { firebaseConfig } from './firebase-config.js?v=ui58';
 import { t } from './i18n.js?v=ui58';
+import { appCheck } from './shared/appcheck.js';
 const V = '11.0.2', CDN = `https://www.gstatic.com/firebasejs/${V}`;
 const PAGE = document.documentElement.dataset.atlas || 'site', KEY = PAGE === 'site' ? 'atlas.visitor' : 'atlas.visitor.' + PAGE;
 const $ = (s) => document.querySelector(s);
 let A, F, auth, db;
 
 async function boot() {
-  const [app, au, fs] = await Promise.all([import(`${CDN}/firebase-app.js`), import(`${CDN}/firebase-auth.js`), import(`${CDN}/firebase-firestore.js`)]);
+  const [app, au, fs, check] = await Promise.all([import(`${CDN}/firebase-app.js`), import(`${CDN}/firebase-auth.js`), import(`${CDN}/firebase-firestore.js`), appCheck(CDN)]);
   A = au; F = fs;
-  const fb = app.initializeApp(firebaseConfig);
+  const fb = app.initializeApp(firebaseConfig); check(fb);
   auth = A.getAuth(fb); db = F.getFirestore(fb);
   A.onAuthStateChanged(auth, showUser);
   await countVisit();
