@@ -11,7 +11,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent.parent
 NAMES = ['Anatomy-Atlas', 'Virtual-Histology-Atlas', 'Virtual-Embryology-Atlas', 'Virtual-Radiology-Atlas']
-FILES = ['shared/review.js', 'shared/class.js', 'shared/offline.js', 'sw.js', 'account.js', 'firebase-config.js', 'top.css', 'phone.js', 'tools/build_pages.py', 'tools/shared.py']
+FILES = ['shared/review.js', 'shared/class.js', 'shared/offline.js', 'shared/appcheck.js', 'sw.js', 'account.js', 'firebase-config.js', 'top.css', 'phone.js', 'tools/build_pages.py', 'tools/shared.py']
 MARK = re.compile(r"(?<=\?v=)[\w.]+")
 read = lambda p: p.read_bytes().decode('utf-8')
 
