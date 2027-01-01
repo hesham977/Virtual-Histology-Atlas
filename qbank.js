@@ -2,6 +2,7 @@
    Questions are original, written for this atlas (data-qbank/, English). Self-contained: wires its own panel. */
 import { t } from './i18n.js?v=ui58';
 import { marked, credit } from './ospe.js?v=ui58';
+import { graded, due, reviewButton } from './shared/review.js';
 
 const $ = (s) => document.querySelector(s);
 const DIR = 'data-qbank/', VER = 'q6';
@@ -43,6 +44,13 @@ export async function qbStart(len) {
   S.list = shuffle(all).slice(0, len); S.i = 0; S.score = 0; S.missed = [];
   $('#qbEnd').hidden = true; $('#qbCard').hidden = false;
   next();
+}
+
+/* spaced review: the questions whose day has come, from all sets, at most 30 at a time */
+async function dueStart() {
+  const ids = due(), sets = await Promise.all(INDEX.sets.map(s => get(s.file))), all = new Map(sets.flatMap(s => s.questions.map(q => [q.id, { ...q, set: s.id }])));
+  const list = ids.filter(id => all.has(id)).slice(0, 30).map(id => all.get(id)); if (!list.length) return;
+  S.case = null; S.list = shuffle(list); S.i = 0; S.score = 0; S.missed = []; $('#qbEnd').hidden = true; $('#qbCard').hidden = false; next();
 }
 
 /* clinical cases: a scenario followed by questions in a fixed order, then the key points */
@@ -108,7 +116,7 @@ function render() {
 function answer(k) {
   if (S.answered) return;
   const q = S.list[S.i];
-  S.answered = true; S.picked = k;
+  S.answered = true; S.picked = k; graded(q.id, S.case?.region || q.set, k === q.answer);
   if (k === q.answer) S.score++; else S.missed.push(q);
   dispatchEvent(new CustomEvent('atlasanswer', { detail: [q.set || S.case?.region || 'case', k === q.answer] }));
   render();
@@ -178,3 +186,5 @@ new MutationObserver(() => { if (!$('#qbCard').hidden && (innerWidth < 760 || in
 
 // the other top-bar buttons leave the question bank; the atlas script opens the page itself
 for (const b of document.querySelectorAll('.b3d.go')) b.addEventListener('click', () => { qbClose(); focusQb(null); if (innerWidth < 760 || innerHeight < 481) $('#side').classList.add('closed'); });
+
+reviewButton($('#quizStart'), () => load().then(dueStart).catch((e) => console.warn('review', e)));
