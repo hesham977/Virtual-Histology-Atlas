@@ -65,7 +65,14 @@ async function join() {
     w.btn(L('Sign in', 'تسجيل الدخول'), true).onclick = () => { w.d.close(); w.d.remove(); document.getElementById('signBtn').click(); const off = A.onAuthStateChanged(auth, (x) => { if (x) { off(); join(); } }); };
     w.btn(L('Not now', 'ليس الآن')).onclick = w.close; w.d.showModal(); return;
   }
-  let c = null; try { const s = await F.getDoc(F.doc(db, 'classes', code)); c = s.exists() ? s.data() : null; } catch (e) { console.warn('class', e.message); }
+  let c = null, off = false;
+  for (let i = 0; i < 4; i++) {      // a slow connection is not a missing class: try again before saying anything
+    try { const s = await F.getDoc(F.doc(db, 'classes', code)); off = false; c = s.exists() ? s.data() : null; break; } catch (e) { off = true; console.warn('class', e.message); await new Promise((r) => setTimeout(r, 2500)); }
+  }
+  if (off) {
+    w.line('p', L('The connection is slow or missing. Check the internet and try again.', 'الاتصال بطيء أو مقطوع. تحقق من الإنترنت ثم حاول مرة أخرى.'));
+    w.btn(L('Try again', 'حاول مرة أخرى'), true).onclick = () => { w.d.close(); w.d.remove(); join(); }; w.btn(L('Not now', 'ليس الآن')).onclick = w.close; w.d.showModal(); return;
+  }
   if (!c) { w.line('p', L('This class was not found. Ask your teacher for a new link.', 'لم يُعثر على هذا الصف. اطلب من أستاذك رابطًا جديدًا.')); w.btn(L('Close', 'إغلاق'), true).onclick = w.close; w.d.showModal(); return; }
   w.line('h3', L(`Join the class: ${c.name}`, `الانضمام إلى الصف: ${c.name}`)).style.marginTop = 0;
   w.line('p', L('Your teacher will see your name, the number of your answers and right answers for each topic in the four atlases, and the date of the last answer. Your e-mail and the single answers are not shared. You can leave at any time from the account menu, and your results are then deleted.', 'سيرى أستاذك اسمك، وعدد إجاباتك والصحيح منها في كل موضوع في الأطالس الأربعة، وتاريخ آخر إجابة. لا يُشارَك بريدك ولا إجاباتك المفردة. يمكنك المغادرة في أي وقت من قائمة الحساب، وعندها تُحذف نتائجك.'));
