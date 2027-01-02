@@ -1,0 +1,25 @@
+/* first visit, text size, remarks (study-ui.js) */
+#top.tb #fbBtn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.tz #lesCard>*,.tz #learn .lnb>*{zoom:var(--tz)}
+#txtKey{display:inline-flex!important;align-items:baseline;justify-content:center;gap:1px;flex:none!important;min-width:40px;width:auto!important} #txtKey span{font-size:12px} #txtKey b{font-size:18px;line-height:1}
+#fbBox{width:min(460px,calc(100vw - 24px));box-sizing:border-box;border:1px solid rgba(228,192,126,.4);border-radius:18px;padding:20px;background:#1a1d24;color:#f2f4f8;font:16px/1.55 system-ui,"Segoe UI",Arial,sans-serif} #fbBox::backdrop{background:rgba(0,0,0,.6)}
+#fbBox h3{margin:0 0 12px;font-size:19px;line-height:1.3;color:#f0cd8f} #fbBox textarea{width:100%;box-sizing:border-box;border-radius:12px;border:1px solid #4a5060;background:#0f1116;color:#fff;font:inherit;padding:10px 12px;resize:vertical} #fbBox .fn{margin:8px 0 0;font-size:14px;color:#b9c0cc} #fbBox .fo{margin:6px 0 0;min-height:1.4em;font-size:14.5px;color:#ffd58a}
+#fbBox .fk,#fbBox .fr{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px} #fbBox .fr{margin:8px 0 0} #fbBox button,#tourBox button{min-height:44px;padding:8px 16px;border:1px solid #4a5060;border-radius:12px;background:#2a2f3a;color:#f2f4f8;font:650 15px/1.2 inherit;font-family:inherit;cursor:pointer} #fbBox .fk .on{border-color:#e4c07e;background:#4a3c20}
+#fbBox .gold,#tourBox .gold{background:#e7c98f;border-color:#e7c98f;color:#1b1408} #fbBox .ft{margin-top:10px;padding-inline:0;border:0;background:none;color:#e7c98f;text-decoration:underline}
+#tourRing{position:fixed;z-index:95;border-radius:16px;border:3px solid #ffd58a;box-shadow:0 0 0 9999px rgba(0,0,0,.55);pointer-events:none;box-sizing:border-box}
+#tourBox{position:fixed;z-index:96;width:min(330px,calc(100vw - 20px));box-sizing:border-box;padding:16px;border-radius:16px;background:#1a1d24;color:#f2f4f8;border:1px solid #e4c07e;font:16px/1.55 system-ui,"Segoe UI",Arial,sans-serif;box-shadow:0 18px 50px rgba(0,0,0,.6)} #tourBox small{color:#b9c0cc;direction:ltr;display:inline-block} #tourBox b{display:block;font-size:19px;color:#f0cd8f} #tourBox p{margin:4px 0 12px} #tourBox div{display:flex;gap:8px}
+:root[data-theme=light] :is(#fbBox,#tourBox){background:#fffdf9;color:#1f2129} :root[data-theme=light] :is(#fbBox h3,#tourBox b){color:#6d4708} :root[data-theme=light] :is(#fbBox .fn,#tourBox small){color:#555b66} :root[data-theme=light] #fbBox .fo{color:#8a3b00} :root[data-theme=light] #fbBox textarea{background:#fff;color:#1f2129} :root[data-theme=light] :is(#fbBox button,#tourBox button):not(.gold){background:#efe9e1;color:#1f2129} :root[data-theme=light] #fbBox .fk .on{background:#ecd9b0} :root[data-theme=light] #fbBox .ft{background:none!important;color:#6d4708!important}
+@media (max-width:760px) and (orientation:portrait){ #top.tb #fbBtn{order:4;margin:0} [data-atlas=site] #top.tb #fbBtn{order:-1} [data-atlas=site] #top.tb .brand{flex:1 1 0;gap:6px} [data-atlas=site] #top.tb .bt b{font-size:13px;max-width:100%;overflow:hidden;text-overflow:ellipsis} }
+/* keys for the finger: at least 40 pixels */
+#fbBox .ft{box-shadow:none!important}
+@media (max-width:760px) and (orientation:portrait){
+  #top.tb a.brand{min-height:42px} #top.tb #modeBtn{width:42px;min-width:42px} #top.tb #bodySeg button{min-width:40px;padding:0 6px} #top.tb .search{padding:0 8px} [data-atlas=site] #top.tb .bt{overflow:hidden} [data-atlas=site] #top.tb .bt span#sub{font-size:11.3px!important;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+  #top.tb .top3d.mnu.mnu button.b3d span:nth-child(n){white-space:normal;line-height:1.02} #lesBar :is(button,select),#learn .lnh :is(button,select),#learn :is(#lnp,#lnn){min-height:42px;min-width:40px}
+  body #mTools.mTools button,body #mTools button:nth-child(n){min-width:42px;min-height:42px}
+  #radSliceBox button{min-width:42px;min-height:42px} #radUp,#radDown{width:42px!important;height:42px!important} #plBar button,#plPlay{min-width:42px;min-height:42px}
+  #toolBtn,#nameBtn,#pad button,#viewCtl button{min-height:40px!important;min-width:40px}
+}
+@media (max-width:760px) and (orientation:portrait){ #viewSeg button{min-height:40px!important;min-width:40px!important;padding-inline:4px!important} #plBar button,.plBar button{min-width:42px!important;min-height:42px!important} }
+@media (max-width:760px) and (orientation:portrait){ #lesBar #lesDirs button,#lesBar :is(#lesNames,#lesTest,#lesFacts){min-width:max-content;flex:none} }
+@media (max-width:760px) and (orientation:portrait){ #top.tb .brand{flex:1 1 0} #top.tb .brand .bt{overflow:hidden} #top.tb .bt b{max-width:100%;overflow:hidden;text-overflow:ellipsis} }
+@media (max-width:380px) and (orientation:portrait){ #top.tb .top3d.mnu.mnu button.b3d:nth-child(n){padding:4px 0} #top.tb .top3d.mnu.mnu button.b3d span:nth-child(n){font-size:10.8px;letter-spacing:-.1px} #top.tb .top3d.mnu.mnu button.b3d svg.cv{inset-inline-end:4px} }
