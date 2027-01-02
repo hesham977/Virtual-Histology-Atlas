@@ -1,7 +1,7 @@
 /* first visit, text size, remarks (study-ui.js) */
 #top.tb #fbBtn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .tz #lesCard>*,.tz #learn .lnb>*{zoom:var(--tz)}
-#txtKey{display:inline-flex!important;align-items:baseline;justify-content:center;gap:1px;flex:none!important;min-width:40px;width:auto!important} #txtKey span{font-size:12px} #txtKey b{font-size:18px;line-height:1}
+#txtKey{display:inline-flex!important;align-items:center;justify-content:center;gap:1px;flex:none!important;min-width:40px;width:auto!important} #txtKey span{font-size:12px} #txtKey b{font-size:18px;line-height:1}
 #fbBox{width:min(460px,calc(100vw - 24px));box-sizing:border-box;border:1px solid rgba(228,192,126,.4);border-radius:18px;padding:20px;background:#1a1d24;color:#f2f4f8;font:16px/1.55 system-ui,"Segoe UI",Arial,sans-serif} #fbBox::backdrop{background:rgba(0,0,0,.6)}
 #fbBox h3{margin:0 0 12px;font-size:19px;line-height:1.3;color:#f0cd8f} #fbBox textarea{width:100%;box-sizing:border-box;border-radius:12px;border:1px solid #4a5060;background:#0f1116;color:#fff;font:inherit;padding:10px 12px;resize:vertical} #fbBox .fn{margin:8px 0 0;font-size:14px;color:#b9c0cc} #fbBox .fo{margin:6px 0 0;min-height:1.4em;font-size:14.5px;color:#ffd58a}
 #fbBox .fk,#fbBox .fr{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px} #fbBox .fr{margin:8px 0 0} #fbBox button,#tourBox button{min-height:44px;padding:8px 16px;border:1px solid #4a5060;border-radius:12px;background:#2a2f3a;color:#f2f4f8;font:650 15px/1.2 inherit;font-family:inherit;cursor:pointer} #fbBox .fk .on{border-color:#e4c07e;background:#4a3c20}
